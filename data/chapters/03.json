@@ -1,0 +1,800 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "باب الإبعاد عند قضاء الحاجة",
+    "hadith_count": 3,
+    "first_hadith": 993,
+    "last_hadith": 995
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب الارتياد للبول",
+    "hadith_count": 1,
+    "first_hadith": 996,
+    "last_hadith": 996
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب ما نهي عن التخلي فيه",
+    "hadith_count": 7,
+    "first_hadith": 997,
+    "last_hadith": 1003
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "باب فيه وفي أدب الخلاء",
+    "hadith_count": 2,
+    "first_hadith": 1004,
+    "last_hadith": 1005
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب ما يقول عند الخلاء",
+    "hadith_count": 1,
+    "first_hadith": 1006,
+    "last_hadith": 1006
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "باب التستر عند قضاء الحاجة",
+    "hadith_count": 1,
+    "first_hadith": 1007,
+    "last_hadith": 1007
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "باب استقبال القبلة عند الحاجة",
+    "hadith_count": 7,
+    "first_hadith": 1008,
+    "last_hadith": 1014
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "باب البول قائما",
+    "hadith_count": 4,
+    "first_hadith": 1015,
+    "last_hadith": 1018
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "باب متى يرفع ثوبه عند قضاء الحاجة",
+    "hadith_count": 1,
+    "first_hadith": 1019,
+    "last_hadith": 1019
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "باب كيف الجلوس للحاجة",
+    "hadith_count": 1,
+    "first_hadith": 1020,
+    "last_hadith": 1020
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "باب النهي عن الكلام على الخلاء",
+    "hadith_count": 1,
+    "first_hadith": 1021,
+    "last_hadith": 1021
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "باب كراهية الضحك من الضرطة",
+    "hadith_count": 1,
+    "first_hadith": 1022,
+    "last_hadith": 1022
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "باب الاستنزاه من البول والاحتراز منه لما فيه من العذاب",
+    "hadith_count": 14,
+    "first_hadith": 1023,
+    "last_hadith": 1036
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "باب ما نهي أن يستنجى به",
+    "hadith_count": 3,
+    "first_hadith": 1037,
+    "last_hadith": 1039
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "باب لا يقال أهرقت الماء",
+    "hadith_count": 1,
+    "first_hadith": 1045,
+    "last_hadith": 1045
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "باب الاستجمار بالحجر",
+    "hadith_count": 11,
+    "first_hadith": 1041,
+    "last_hadith": 1052
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "باب الجمع بين الماء والحجر",
+    "hadith_count": 1,
+    "first_hadith": 1053,
+    "last_hadith": 1053
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "باب الاستنجاء بالماء",
+    "hadith_count": 9,
+    "first_hadith": 1054,
+    "last_hadith": 1062
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "باب ما جاء في الماء",
+    "hadith_count": 8,
+    "first_hadith": 1063,
+    "last_hadith": 1070
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "باب الوضوء من المطاهر",
+    "hadith_count": 1,
+    "first_hadith": 1071,
+    "last_hadith": 1071
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "باب الوضوء بالمشمس",
+    "hadith_count": 1,
+    "first_hadith": 1072,
+    "last_hadith": 1072
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "باب الوضوء بالماء المسخن",
+    "hadith_count": 2,
+    "first_hadith": 1073,
+    "last_hadith": 1074
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "باب الوضوء من النحاس",
+    "hadith_count": 2,
+    "first_hadith": 1075,
+    "last_hadith": 1076
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "باب الوضوء بالنبيذ",
+    "hadith_count": 1,
+    "first_hadith": 1077,
+    "last_hadith": 1077
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "باب في ماء البحر",
+    "hadith_count": 5,
+    "first_hadith": 1078,
+    "last_hadith": 1082
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "باب الوضوء بفضل السواك",
+    "hadith_count": 1,
+    "first_hadith": 1083,
+    "last_hadith": 1083
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "باب الوضوء بفضل الهر",
+    "hadith_count": 3,
+    "first_hadith": 1084,
+    "last_hadith": 1086
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "باب التوضؤ من جلود الميتة والانتفاع بها إذا دبغت",
+    "hadith_count": 12,
+    "first_hadith": 1087,
+    "last_hadith": 1098
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "باب ما يكفي من الماء للوضوء والغسل",
+    "hadith_count": 9,
+    "first_hadith": 1099,
+    "last_hadith": 1107
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "باب ما يفعل بما فضل من وضوئه",
+    "hadith_count": 2,
+    "first_hadith": 1108,
+    "last_hadith": 1109
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "باب غسل يده قبل أن يدخلها في الإناء والتسمية",
+    "hadith_count": 1,
+    "first_hadith": 1110,
+    "last_hadith": 1110
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "باب التسمية عند الوضوء",
+    "hadith_count": 2,
+    "first_hadith": 1111,
+    "last_hadith": 1112
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "باب في السواك",
+    "hadith_count": 10,
+    "first_hadith": 1113,
+    "last_hadith": 1122
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "باب فضل الوضوء",
+    "hadith_count": 23,
+    "first_hadith": 1123,
+    "last_hadith": 1145
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "باب فيمن يبيت على طهارة",
+    "hadith_count": 1,
+    "first_hadith": 1146,
+    "last_hadith": 1146
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "باب في الاستعانة على الوضوء",
+    "hadith_count": 2,
+    "first_hadith": 1147,
+    "last_hadith": 1148
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "باب فرض الوضوء",
+    "hadith_count": 11,
+    "first_hadith": 1149,
+    "last_hadith": 1159
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "باب في الوضوء",
+    "hadith_count": 1,
+    "first_hadith": 1160,
+    "last_hadith": 1160
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "باب ما جاء في الوضوء",
+    "hadith_count": 33,
+    "first_hadith": 1162,
+    "last_hadith": 1194
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "باب في الأذنين",
+    "hadith_count": 3,
+    "first_hadith": 1195,
+    "last_hadith": 1197
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "باب التخليل",
+    "hadith_count": 15,
+    "first_hadith": 1198,
+    "last_hadith": 1212
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "باب في إسباغ الوضوء",
+    "hadith_count": 13,
+    "first_hadith": 1213,
+    "last_hadith": 1225
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "باب إزالة الوسخ من الأظفار",
+    "hadith_count": 2,
+    "first_hadith": 1226,
+    "last_hadith": 1227
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "باب ما يقول بعد الوضوء",
+    "hadith_count": 3,
+    "first_hadith": 1229,
+    "last_hadith": 1231
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "باب إذا توضأت فلا تشبك أصابعك",
+    "hadith_count": 1,
+    "first_hadith": 1232,
+    "last_hadith": 1232
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "باب الطيب بعد الوضوء",
+    "hadith_count": 1,
+    "first_hadith": 1233,
+    "last_hadith": 1233
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "باب فيمن نسي مسح رأسه",
+    "hadith_count": 1,
+    "first_hadith": 1234,
+    "last_hadith": 1234
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "باب فيمن لم يحسن الوضوء",
+    "hadith_count": 7,
+    "first_hadith": 1235,
+    "last_hadith": 1241
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "باب المحافظة على الوضوء",
+    "hadith_count": 1,
+    "first_hadith": 1242,
+    "last_hadith": 1242
+  },
+  {
+    "chapter_number": 50,
+    "title_ar": "باب الدوام على الطهارة",
+    "hadith_count": 1,
+    "first_hadith": 1243,
+    "last_hadith": 1243
+  },
+  {
+    "chapter_number": 51,
+    "title_ar": "باب فيمن لم يتوضأ بعد الحدث",
+    "hadith_count": 1,
+    "first_hadith": 1244,
+    "last_hadith": 1244
+  },
+  {
+    "chapter_number": 52,
+    "title_ar": "باب نضح الفرج بعد الوضوء",
+    "hadith_count": 1,
+    "first_hadith": 1245,
+    "last_hadith": 1245
+  },
+  {
+    "chapter_number": 53,
+    "title_ar": "باب فيمن كان على طهارة وشك في الحدث",
+    "hadith_count": 7,
+    "first_hadith": 1246,
+    "last_hadith": 1253
+  },
+  {
+    "chapter_number": 54,
+    "title_ar": "باب الوضوء من الريح",
+    "hadith_count": 3,
+    "first_hadith": 1254,
+    "last_hadith": 1256
+  },
+  {
+    "chapter_number": 55,
+    "title_ar": "باب الستر على من خرج منه ريح",
+    "hadith_count": 1,
+    "first_hadith": 1257,
+    "last_hadith": 1257
+  },
+  {
+    "chapter_number": 56,
+    "title_ar": "باب فيمن مس فرجه",
+    "hadith_count": 15,
+    "first_hadith": 1258,
+    "last_hadith": 1272
+  },
+  {
+    "chapter_number": 57,
+    "title_ar": "باب الوضوء من مس الأصنام",
+    "hadith_count": 1,
+    "first_hadith": 1273,
+    "last_hadith": 1273
+  },
+  {
+    "chapter_number": 58,
+    "title_ar": "باب فيمن مس كافرا",
+    "hadith_count": 1,
+    "first_hadith": 1274,
+    "last_hadith": 1274
+  },
+  {
+    "chapter_number": 59,
+    "title_ar": "باب فيمن مس الأبرص",
+    "hadith_count": 1,
+    "first_hadith": 1275,
+    "last_hadith": 1275
+  },
+  {
+    "chapter_number": 60,
+    "title_ar": "باب فيمن سال منه دم",
+    "hadith_count": 2,
+    "first_hadith": 1276,
+    "last_hadith": 1277
+  },
+  {
+    "chapter_number": 61,
+    "title_ar": "باب الوضوء من الضحك",
+    "hadith_count": 1,
+    "first_hadith": 1278,
+    "last_hadith": 1278
+  },
+  {
+    "chapter_number": 62,
+    "title_ar": "باب فيمن قبل أو لامس",
+    "hadith_count": 5,
+    "first_hadith": 1279,
+    "last_hadith": 1283
+  },
+  {
+    "chapter_number": 63,
+    "title_ar": "باب فيمن يكون به الباسور",
+    "hadith_count": 1,
+    "first_hadith": 1284,
+    "last_hadith": 1284
+  },
+  {
+    "chapter_number": 64,
+    "title_ar": "باب في الوضوء من النوم",
+    "hadith_count": 8,
+    "first_hadith": 1285,
+    "last_hadith": 1292
+  },
+  {
+    "chapter_number": 65,
+    "title_ar": "باب الوضوء مما مست النار",
+    "hadith_count": 13,
+    "first_hadith": 1293,
+    "last_hadith": 1305
+  },
+  {
+    "chapter_number": 66,
+    "title_ar": "باب الوضوء من لحوم الإبل وألبانها",
+    "hadith_count": 5,
+    "first_hadith": 1306,
+    "last_hadith": 1310
+  },
+  {
+    "chapter_number": 67,
+    "title_ar": "باب المضمضة من اللبن",
+    "hadith_count": 1,
+    "first_hadith": 1311,
+    "last_hadith": 1311
+  },
+  {
+    "chapter_number": 68,
+    "title_ar": "باب ترك الوضوء مما مست النار",
+    "hadith_count": 34,
+    "first_hadith": 1312,
+    "last_hadith": 1345
+  },
+  {
+    "chapter_number": 69,
+    "title_ar": "باب المسح على الخفين",
+    "hadith_count": 38,
+    "first_hadith": 1346,
+    "last_hadith": 1383
+  },
+  {
+    "chapter_number": 70,
+    "title_ar": "باب التوقيت في المسح على الخفين",
+    "hadith_count": 20,
+    "first_hadith": 1384,
+    "last_hadith": 1403
+  },
+  {
+    "chapter_number": 71,
+    "title_ar": "باب في التيمم",
+    "hadith_count": 18,
+    "first_hadith": 1404,
+    "last_hadith": 1421
+  },
+  {
+    "chapter_number": 72,
+    "title_ar": "باب منه في التيمم",
+    "hadith_count": 2,
+    "first_hadith": 1422,
+    "last_hadith": 1423
+  },
+  {
+    "chapter_number": 73,
+    "title_ar": "باب التيمم لأجل شدة البرد",
+    "hadith_count": 2,
+    "first_hadith": 1424,
+    "last_hadith": 1425
+  },
+  {
+    "chapter_number": 74,
+    "title_ar": "باب التيمم للمرض",
+    "hadith_count": 1,
+    "first_hadith": 1426,
+    "last_hadith": 1426
+  },
+  {
+    "chapter_number": 75,
+    "title_ar": "باب التيمم على الجدار",
+    "hadith_count": 1,
+    "first_hadith": 1427,
+    "last_hadith": 1427
+  },
+  {
+    "chapter_number": 76,
+    "title_ar": "باب كم يصلي بالتيمم",
+    "hadith_count": 1,
+    "first_hadith": 1428,
+    "last_hadith": 1428
+  },
+  {
+    "chapter_number": 77,
+    "title_ar": "باب فيمن تيمم وصلى، ثم وجد الماء",
+    "hadith_count": 1,
+    "first_hadith": 1429,
+    "last_hadith": 1429
+  },
+  {
+    "chapter_number": 78,
+    "title_ar": "باب في المسح على الجبيرة",
+    "hadith_count": 1,
+    "first_hadith": 1430,
+    "last_hadith": 1430
+  },
+  {
+    "chapter_number": 79,
+    "title_ar": "باب في قوله: الماء من الماء",
+    "hadith_count": 15,
+    "first_hadith": 1431,
+    "last_hadith": 1445
+  },
+  {
+    "chapter_number": 80,
+    "title_ar": "باب الاحتلام",
+    "hadith_count": 8,
+    "first_hadith": 1446,
+    "last_hadith": 1453
+  },
+  {
+    "chapter_number": 81,
+    "title_ar": "باب التستر عند الاغتسال والنهي عن الاغتسال بالفضاء",
+    "hadith_count": 9,
+    "first_hadith": 1454,
+    "last_hadith": 1462
+  },
+  {
+    "chapter_number": 82,
+    "title_ar": "باب أي وقت يكره الاغتسال",
+    "hadith_count": 1,
+    "first_hadith": 1463,
+    "last_hadith": 1463
+  },
+  {
+    "chapter_number": 83,
+    "title_ar": "باب الغسل من الجنابة",
+    "hadith_count": 16,
+    "first_hadith": 1464,
+    "last_hadith": 1479
+  },
+  {
+    "chapter_number": 84,
+    "title_ar": "باب فيمن ينسى بعض جسده ولم يغسله",
+    "hadith_count": 1,
+    "first_hadith": 1480,
+    "last_hadith": 1480
+  },
+  {
+    "chapter_number": 85,
+    "title_ar": "باب في الجنب يغسل رأسه بالخطمي",
+    "hadith_count": 3,
+    "first_hadith": 1481,
+    "last_hadith": 1483
+  },
+  {
+    "chapter_number": 86,
+    "title_ar": "باب فيمن توضأ بعد الغسل",
+    "hadith_count": 1,
+    "first_hadith": 1484,
+    "last_hadith": 1484
+  },
+  {
+    "chapter_number": 87,
+    "title_ar": "باب اغتسال الرجال والنساء من إناء واحد",
+    "hadith_count": 1,
+    "first_hadith": 1485,
+    "last_hadith": 1485
+  },
+  {
+    "chapter_number": 88,
+    "title_ar": "باب الوضوء بفضل المرأة",
+    "hadith_count": 1,
+    "first_hadith": 1486,
+    "last_hadith": 1486
+  },
+  {
+    "chapter_number": 89,
+    "title_ar": "باب فيمن أراد النوم والأكل والشرب وهو جنب",
+    "hadith_count": 12,
+    "first_hadith": 1487,
+    "last_hadith": 1498
+  },
+  {
+    "chapter_number": 90,
+    "title_ar": "باب في الرخصة في النوم قبل الغسل",
+    "hadith_count": 1,
+    "first_hadith": 1499,
+    "last_hadith": 1499
+  },
+  {
+    "chapter_number": 91,
+    "title_ar": "باب طهارة الجنب",
+    "hadith_count": 3,
+    "first_hadith": 1500,
+    "last_hadith": 1502
+  },
+  {
+    "chapter_number": 92,
+    "title_ar": "باب فيمن خرج منه شيء بعد الغسل",
+    "hadith_count": 1,
+    "first_hadith": 1503,
+    "last_hadith": 1503
+  },
+  {
+    "chapter_number": 93,
+    "title_ar": "باب ذكر الله تعالى للمحدث",
+    "hadith_count": 4,
+    "first_hadith": 1504,
+    "last_hadith": 1507
+  },
+  {
+    "chapter_number": 94,
+    "title_ar": "باب قراءة الجنب",
+    "hadith_count": 4,
+    "first_hadith": 1508,
+    "last_hadith": 1511
+  },
+  {
+    "chapter_number": 95,
+    "title_ar": "باب في مس القرآن",
+    "hadith_count": 3,
+    "first_hadith": 1512,
+    "last_hadith": 1514
+  },
+  {
+    "chapter_number": 96,
+    "title_ar": "باب في الحمام والنورة",
+    "hadith_count": 16,
+    "first_hadith": 1515,
+    "last_hadith": 1530
+  },
+  {
+    "chapter_number": 97,
+    "title_ar": "باب فيما يكشف في الحمام",
+    "hadith_count": 1,
+    "first_hadith": 1531,
+    "last_hadith": 1531
+  },
+  {
+    "chapter_number": 98,
+    "title_ar": "باب ما جاء في المني",
+    "hadith_count": 3,
+    "first_hadith": 1532,
+    "last_hadith": 1534
+  },
+  {
+    "chapter_number": 99,
+    "title_ar": "باب ما جاء في الحيض والمستحاضة",
+    "hadith_count": 10,
+    "first_hadith": 1535,
+    "last_hadith": 1544
+  },
+  {
+    "chapter_number": 100,
+    "title_ar": "باب في النفساء",
+    "hadith_count": 3,
+    "first_hadith": 1545,
+    "last_hadith": 1547
+  },
+  {
+    "chapter_number": 101,
+    "title_ar": "باب مباشرة الحائض ومضاجعتها",
+    "hadith_count": 6,
+    "first_hadith": 1548,
+    "last_hadith": 1553
+  },
+  {
+    "chapter_number": 102,
+    "title_ar": "باب في دم الحائض يصيب الثوب",
+    "hadith_count": 3,
+    "first_hadith": 1554,
+    "last_hadith": 1556
+  },
+  {
+    "chapter_number": 103,
+    "title_ar": "باب دخول الحائض المسجد",
+    "hadith_count": 3,
+    "first_hadith": 1557,
+    "last_hadith": 1559
+  },
+  {
+    "chapter_number": 104,
+    "title_ar": "باب غسل الكافر إذا أسلم",
+    "hadith_count": 4,
+    "first_hadith": 1560,
+    "last_hadith": 1563
+  },
+  {
+    "chapter_number": 105,
+    "title_ar": "باب ما يغسل من النجاسة",
+    "hadith_count": 2,
+    "first_hadith": 1564,
+    "last_hadith": 1565
+  },
+  {
+    "chapter_number": 106,
+    "title_ar": "باب في المذي",
+    "hadith_count": 2,
+    "first_hadith": 1566,
+    "last_hadith": 1567
+  },
+  {
+    "chapter_number": 107,
+    "title_ar": "باب في بول الصبي والجارية",
+    "hadith_count": 8,
+    "first_hadith": 1568,
+    "last_hadith": 1575
+  },
+  {
+    "chapter_number": 108,
+    "title_ar": "باب فيما صبغ بالنجاسة",
+    "hadith_count": 1,
+    "first_hadith": 1576,
+    "last_hadith": 1576
+  },
+  {
+    "chapter_number": 109,
+    "title_ar": "باب الحكم بطهارة الأرض",
+    "hadith_count": 2,
+    "first_hadith": 1577,
+    "last_hadith": 1578
+  },
+  {
+    "chapter_number": 110,
+    "title_ar": "باب في الأرض تصيبها النجاسة",
+    "hadith_count": 5,
+    "first_hadith": 1579,
+    "last_hadith": 1583
+  },
+  {
+    "chapter_number": 111,
+    "title_ar": "باب في السنور والكلب",
+    "hadith_count": 4,
+    "first_hadith": 1584,
+    "last_hadith": 1587
+  },
+  {
+    "chapter_number": 112,
+    "title_ar": "باب فيمن ركب حمارا فعرق",
+    "hadith_count": 1,
+    "first_hadith": 1588,
+    "last_hadith": 1588
+  },
+  {
+    "chapter_number": 113,
+    "title_ar": "باب في الفأرة والنجاسة تقع في الطعام أو الشراب",
+    "hadith_count": 5,
+    "first_hadith": 1589,
+    "last_hadith": 1593
+  },
+  {
+    "chapter_number": 114,
+    "title_ar": "باب في سؤر الكافر",
+    "hadith_count": 1,
+    "first_hadith": 1594,
+    "last_hadith": 1594
+  }
+]

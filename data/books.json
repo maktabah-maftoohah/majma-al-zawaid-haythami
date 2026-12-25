@@ -1,0 +1,542 @@
+[
+  {
+    "book_number": 0,
+    "title": {
+      "ar": "خطبة الكتاب",
+      "ms": "Mukadimah Pengarang (Khutbah al-Kitab)",
+      "en": "Author's Introduction (Khutbah al-Kitab)"
+    },
+    "volume_start": 1,
+    "page_start": 7,
+    "chapter_count": 1,
+    "hadith_count": 1
+  },
+  {
+    "book_number": 1,
+    "title": {
+      "ar": "كتاب الإيمان",
+      "ms": "Kitab Iman",
+      "en": "Book of Faith"
+    },
+    "volume_start": 1,
+    "page_start": 13,
+    "chapter_count": 73,
+    "hadith_count": 471
+  },
+  {
+    "book_number": 2,
+    "title": {
+      "ar": "كتاب العلم",
+      "ms": "Kitab Ilmu",
+      "en": "Book of Knowledge"
+    },
+    "volume_start": 1,
+    "page_start": 118,
+    "chapter_count": 107,
+    "hadith_count": 520
+  },
+  {
+    "book_number": 3,
+    "title": {
+      "ar": "كتاب الطهارة",
+      "ms": "Kitab Taharah (Bersuci)",
+      "en": "Book of Purification"
+    },
+    "volume_start": 1,
+    "page_start": 202,
+    "chapter_count": 114,
+    "hadith_count": 598
+  },
+  {
+    "book_number": 4,
+    "title": {
+      "ar": "كتاب الصلاة",
+      "ms": "Kitab Solat",
+      "en": "Book of Prayer"
+    },
+    "volume_start": 1,
+    "page_start": 287,
+    "chapter_count": 349,
+    "hadith_count": 2119
+  },
+  {
+    "book_number": 5,
+    "title": {
+      "ar": "كتاب الجنائز",
+      "ms": "Kitab Jenazah",
+      "en": "Book of Funerals"
+    },
+    "volume_start": 2,
+    "page_start": 289,
+    "chapter_count": 111,
+    "hadith_count": 597
+  },
+  {
+    "book_number": 6,
+    "title": {
+      "ar": "كتاب الزكاة",
+      "ms": "Kitab Zakat",
+      "en": "Book of Zakat (Almsgiving)"
+    },
+    "volume_start": 3,
+    "page_start": 61,
+    "chapter_count": 89,
+    "hadith_count": 443
+  },
+  {
+    "book_number": 7,
+    "title": {
+      "ar": "كتاب الصيام",
+      "ms": "Kitab Puasa",
+      "en": "Book of Fasting"
+    },
+    "volume_start": 3,
+    "page_start": 138,
+    "chapter_count": 65,
+    "hadith_count": 472
+  },
+  {
+    "book_number": 8,
+    "title": {
+      "ar": "كتاب الحج",
+      "ms": "Kitab Haji",
+      "en": "Book of Pilgrimage (Hajj)"
+    },
+    "volume_start": 3,
+    "page_start": 203,
+    "chapter_count": 185,
+    "hadith_count": 677
+  },
+  {
+    "book_number": 9,
+    "title": {
+      "ar": "كتاب الأضاحي",
+      "ms": "Kitab Korban",
+      "en": "Book of Sacrifices"
+    },
+    "volume_start": 4,
+    "page_start": 15,
+    "chapter_count": 23,
+    "hadith_count": 80
+  },
+  {
+    "book_number": 10,
+    "title": {
+      "ar": "كتاب الصيد والذبائح",
+      "ms": "Kitab Buruan & Sembelihan",
+      "en": "Book of Hunting & Slaughtering"
+    },
+    "volume_start": 4,
+    "page_start": 28,
+    "chapter_count": 49,
+    "hadith_count": 201
+  },
+  {
+    "book_number": 11,
+    "title": {
+      "ar": "كتاب البيوع",
+      "ms": "Kitab Jual Beli (Muamalat)",
+      "en": "Book of Commercial Transactions"
+    },
+    "volume_start": 4,
+    "page_start": 59,
+    "chapter_count": 157,
+    "hadith_count": 682
+  },
+  {
+    "book_number": 12,
+    "title": {
+      "ar": "كتاب الأيمان والنذور",
+      "ms": "Kitab Sumpah & Nazar",
+      "en": "Book of Oaths & Vows"
+    },
+    "volume_start": 4,
+    "page_start": 176,
+    "chapter_count": 20,
+    "hadith_count": 89
+  },
+  {
+    "book_number": 13,
+    "title": {
+      "ar": "كتاب الأحكام",
+      "ms": "Kitab Kehakiman & Hukum",
+      "en": "Book of Judgments"
+    },
+    "volume_start": 4,
+    "page_start": 191,
+    "chapter_count": 28,
+    "hadith_count": 93
+  },
+  {
+    "book_number": 14,
+    "title": {
+      "ar": "كتاب الوصايا",
+      "ms": "Kitab Wasiat",
+      "en": "Book of Wills & Bequests"
+    },
+    "volume_start": 4,
+    "page_start": 208,
+    "chapter_count": 21,
+    "hadith_count": 54
+  },
+  {
+    "book_number": 15,
+    "title": {
+      "ar": "كتاب الفرائض",
+      "ms": "Kitab Faraid (Pusaka)",
+      "en": "Book of Inheritance"
+    },
+    "volume_start": 4,
+    "page_start": 222,
+    "chapter_count": 27,
+    "hadith_count": 66
+  },
+  {
+    "book_number": 16,
+    "title": {
+      "ar": "كتاب العتق",
+      "ms": "Kitab Pembebasan Hamba",
+      "en": "Book of Manumission"
+    },
+    "volume_start": 4,
+    "page_start": 233,
+    "chapter_count": 21,
+    "hadith_count": 97
+  },
+  {
+    "book_number": 17,
+    "title": {
+      "ar": "كتاب النكاح",
+      "ms": "Kitab Nikah",
+      "en": "Book of Marriage"
+    },
+    "volume_start": 4,
+    "page_start": 249,
+    "chapter_count": 84,
+    "hadith_count": 445
+  },
+  {
+    "book_number": 18,
+    "title": {
+      "ar": "كتاب الطلاق",
+      "ms": "Kitab Talak",
+      "en": "Book of Divorce"
+    },
+    "volume_start": 4,
+    "page_start": 332,
+    "chapter_count": 26,
+    "hadith_count": 116
+  },
+  {
+    "book_number": 19,
+    "title": {
+      "ar": "كتاب الأطعمة",
+      "ms": "Kitab Makanan",
+      "en": "Book of Foods"
+    },
+    "volume_start": 5,
+    "page_start": 15,
+    "chapter_count": 78,
+    "hadith_count": 210
+  },
+  {
+    "book_number": 20,
+    "title": {
+      "ar": "كتاب الأشربة",
+      "ms": "Kitab Minuman",
+      "en": "Book of Drinks"
+    },
+    "volume_start": 5,
+    "page_start": 50,
+    "chapter_count": 28,
+    "hadith_count": 200
+  },
+  {
+    "book_number": 21,
+    "title": {
+      "ar": "كتاب الطب",
+      "ms": "Kitab Perubatan",
+      "en": "Book of Medicine"
+    },
+    "volume_start": 5,
+    "page_start": 83,
+    "chapter_count": 58,
+    "hadith_count": 215
+  },
+  {
+    "book_number": 22,
+    "title": {
+      "ar": "كتاب اللباس",
+      "ms": "Kitab Pakaian & Perhiasan",
+      "en": "Book of Dress & Adornment"
+    },
+    "volume_start": 5,
+    "page_start": 117,
+    "chapter_count": 61,
+    "hadith_count": 416
+  },
+  {
+    "book_number": 23,
+    "title": {
+      "ar": "كتاب الخلافة",
+      "ms": "Kitab Khilafah & Pemerintahan",
+      "en": "Book of Caliphate & Governance"
+    },
+    "volume_start": 5,
+    "page_start": 174,
+    "chapter_count": 49,
+    "hadith_count": 367
+  },
+  {
+    "book_number": 24,
+    "title": {
+      "ar": "كتاب الجهاد",
+      "ms": "Kitab Jihad",
+      "en": "Book of Jihad"
+    },
+    "volume_start": 5,
+    "page_start": 248,
+    "chapter_count": 132,
+    "hadith_count": 530
+  },
+  {
+    "book_number": 25,
+    "title": {
+      "ar": "كتاب المغازي والسير",
+      "ms": "Kitab Peperangan & Sirah Nabawiyyah",
+      "en": "Book of Expeditions & Sirah"
+    },
+    "volume_start": 6,
+    "page_start": 13,
+    "chapter_count": 74,
+    "hadith_count": 591
+  },
+  {
+    "book_number": 26,
+    "title": {
+      "ar": "كتاب قتال أهل البغي",
+      "ms": "Kitab Memerangi Pemberontak",
+      "en": "Book of Fighting Rebels"
+    },
+    "volume_start": 6,
+    "page_start": 224,
+    "chapter_count": 9,
+    "hadith_count": 73
+  },
+  {
+    "book_number": 27,
+    "title": {
+      "ar": "كتاب الحدود والديات",
+      "ms": "Kitab Hudud & Diyat",
+      "en": "Book of Prescribed Punishments & Blood-Money"
+    },
+    "volume_start": 6,
+    "page_start": 245,
+    "chapter_count": 55,
+    "hadith_count": 229
+  },
+  {
+    "book_number": 28,
+    "title": {
+      "ar": "كتاب الديات",
+      "ms": "Kitab Diyat (Pampasan)",
+      "en": "Book of Blood-Money (Diyat)"
+    },
+    "volume_start": 6,
+    "page_start": 282,
+    "chapter_count": 33,
+    "hadith_count": 103
+  },
+  {
+    "book_number": 29,
+    "title": {
+      "ar": "كتاب التفسير",
+      "ms": "Kitab Tafsir Al-Quran",
+      "en": "Book of Quranic Exegesis (Tafsir)"
+    },
+    "volume_start": 6,
+    "page_start": 302,
+    "chapter_count": 135,
+    "hadith_count": 893
+  },
+  {
+    "book_number": 30,
+    "title": {
+      "ar": "كتاب التعبير",
+      "ms": "Kitab Ta'bir Mimpi",
+      "en": "Book of Dream Interpretation"
+    },
+    "volume_start": 7,
+    "page_start": 171,
+    "chapter_count": 7,
+    "hadith_count": 63
+  },
+  {
+    "book_number": 31,
+    "title": {
+      "ar": "كتاب القدر",
+      "ms": "Kitab Qadar (Takdir)",
+      "en": "Book of Divine Decree (Qadar)"
+    },
+    "volume_start": 7,
+    "page_start": 184,
+    "chapter_count": 31,
+    "hadith_count": 180
+  },
+  {
+    "book_number": 32,
+    "title": {
+      "ar": "كتاب الفتن",
+      "ms": "Kitab Fitnah Akhir Zaman",
+      "en": "Book of Tribulations (Fitan)"
+    },
+    "volume_start": 7,
+    "page_start": 219,
+    "chapter_count": 105,
+    "hadith_count": 652
+  },
+  {
+    "book_number": 33,
+    "title": {
+      "ar": "كتاب الأدب",
+      "ms": "Kitab Adab & Akhlak",
+      "en": "Book of Manners & Etiquette"
+    },
+    "volume_start": 8,
+    "page_start": 13,
+    "chapter_count": 183,
+    "hadith_count": 777
+  },
+  {
+    "book_number": 34,
+    "title": {
+      "ar": "كتاب البر والصلة",
+      "ms": "Kitab Kebaikan & Silaturahim",
+      "en": "Book of Righteousness & Kinship"
+    },
+    "volume_start": 8,
+    "page_start": 135,
+    "chapter_count": 60,
+    "hadith_count": 353
+  },
+  {
+    "book_number": 35,
+    "title": {
+      "ar": "كتاب فيه ذكر الأنبياء",
+      "ms": "Kitab Kisah Para Nabi",
+      "en": "Book of the Prophets"
+    },
+    "volume_start": 8,
+    "page_start": 196,
+    "chapter_count": 16,
+    "hadith_count": 72
+  },
+  {
+    "book_number": 36,
+    "title": {
+      "ar": "كتاب علامات النبوة",
+      "ms": "Kitab Tanda-Tanda Kenabian",
+      "en": "Book of Signs of Prophethood"
+    },
+    "volume_start": 8,
+    "page_start": 213,
+    "chapter_count": 68,
+    "hadith_count": 468
+  },
+  {
+    "book_number": 37,
+    "title": {
+      "ar": "كتاب المناقب",
+      "ms": "Kitab Keutamaan & Manaqib Sahabat",
+      "en": "Book of Virtues (Manaqib)"
+    },
+    "volume_start": 9,
+    "page_start": 39,
+    "chapter_count": 382,
+    "hadith_count": 2448
+  },
+  {
+    "book_number": 38,
+    "title": {
+      "ar": "كتاب الأذكار",
+      "ms": "Kitab Zikir-Zikir",
+      "en": "Book of Remembrances (Adhkar)"
+    },
+    "volume_start": 10,
+    "page_start": 72,
+    "chapter_count": 77,
+    "hadith_count": 447
+  },
+  {
+    "book_number": 39,
+    "title": {
+      "ar": "كتاب الأدعية",
+      "ms": "Kitab Doa-Doa",
+      "en": "Book of Supplications (Ad'iyah)"
+    },
+    "volume_start": 10,
+    "page_start": 145,
+    "chapter_count": 44,
+    "hadith_count": 264
+  },
+  {
+    "book_number": 40,
+    "title": {
+      "ar": "كتاب التوبة",
+      "ms": "Kitab Taubat",
+      "en": "Book of Repentance"
+    },
+    "volume_start": 10,
+    "page_start": 187,
+    "chapter_count": 53,
+    "hadith_count": 185
+  },
+  {
+    "book_number": 41,
+    "title": {
+      "ar": "كتاب الزهد",
+      "ms": "Kitab Zuhud & Kelembutan Hati",
+      "en": "Book of Asceticism (Zuhd)"
+    },
+    "volume_start": 10,
+    "page_start": 217,
+    "chapter_count": 137,
+    "hadith_count": 663
+  },
+  {
+    "book_number": 42,
+    "title": {
+      "ar": "كتاب البعث",
+      "ms": "Kitab Hari Kebangkitan",
+      "en": "Book of Resurrection"
+    },
+    "volume_start": 10,
+    "page_start": 327,
+    "chapter_count": 30,
+    "hadith_count": 262
+  },
+  {
+    "book_number": 43,
+    "title": {
+      "ar": "كتاب صفة النار",
+      "ms": "Kitab Sifat Neraka",
+      "en": "Book of Description of Hellfire"
+    },
+    "volume_start": 10,
+    "page_start": 384,
+    "chapter_count": 15,
+    "hadith_count": 69
+  },
+  {
+    "book_number": 44,
+    "title": {
+      "ar": "كتاب أهل الجنة",
+      "ms": "Kitab Ahli Syurga",
+      "en": "Book of the People of Paradise"
+    },
+    "volume_start": 10,
+    "page_start": 395,
+    "chapter_count": 37,
+    "hadith_count": 139
+  }
+]

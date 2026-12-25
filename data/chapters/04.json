@@ -1,0 +1,2445 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "باب فرض الصلاة",
+    "hadith_count": 31,
+    "first_hadith": 1595,
+    "last_hadith": 1625
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب في أمر الصبي بالصلاة",
+    "hadith_count": 6,
+    "first_hadith": 1626,
+    "last_hadith": 1631
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب في تارك الصلاة",
+    "hadith_count": 8,
+    "first_hadith": 1632,
+    "last_hadith": 1639
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "باب فضل الصلاة وحقنها للدم",
+    "hadith_count": 34,
+    "first_hadith": 1640,
+    "last_hadith": 1674
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب في المحافظة على الصلاة لوقتها",
+    "hadith_count": 5,
+    "first_hadith": 1675,
+    "last_hadith": 1679
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "باب الصلاة في أول الوقت",
+    "hadith_count": 1,
+    "first_hadith": 1680,
+    "last_hadith": 1680
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "باب بيان الوقت",
+    "hadith_count": 10,
+    "first_hadith": 1681,
+    "last_hadith": 1690
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "باب وقت الظهر",
+    "hadith_count": 16,
+    "first_hadith": 1691,
+    "last_hadith": 1706
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "باب وقت صلاة العصر",
+    "hadith_count": 10,
+    "first_hadith": 1707,
+    "last_hadith": 1716
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "باب في الصلاة الوسطى",
+    "hadith_count": 10,
+    "first_hadith": 1717,
+    "last_hadith": 1726
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "باب وقت المغرب",
+    "hadith_count": 16,
+    "first_hadith": 1727,
+    "last_hadith": 1742
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "باب وقت العشاء الآخرة",
+    "hadith_count": 15,
+    "first_hadith": 1743,
+    "last_hadith": 1757
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "باب في اسم العشاء",
+    "hadith_count": 1,
+    "first_hadith": 1758,
+    "last_hadith": 1758
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "باب في النوم قبلها والحديث بعدها",
+    "hadith_count": 6,
+    "first_hadith": 1759,
+    "last_hadith": 1764
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "باب منه",
+    "hadith_count": 7,
+    "first_hadith": 1765,
+    "last_hadith": 3546
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "باب وقت صلاة الصبح",
+    "hadith_count": 11,
+    "first_hadith": 1766,
+    "last_hadith": 1776
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "باب منه في وقت صلاة الصبح",
+    "hadith_count": 14,
+    "first_hadith": 1777,
+    "last_hadith": 1790
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "باب في النوم بعد الصبح",
+    "hadith_count": 1,
+    "first_hadith": 1791,
+    "last_hadith": 1791
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "باب فيمن نام عن صلاة أو نسيها",
+    "hadith_count": 25,
+    "first_hadith": 1792,
+    "last_hadith": 1816
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "باب فيمن صلى صلاة وعليه غيرها",
+    "hadith_count": 2,
+    "first_hadith": 1817,
+    "last_hadith": 1818
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "باب فيمن يؤخر الصلاة عن الوقت",
+    "hadith_count": 8,
+    "first_hadith": 1819,
+    "last_hadith": 1826
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "باب فضل الأذان",
+    "hadith_count": 24,
+    "first_hadith": 1827,
+    "last_hadith": 1850
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "باب بدء الأذان",
+    "hadith_count": 3,
+    "first_hadith": 1851,
+    "last_hadith": 1853
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "باب كيف الأذان",
+    "hadith_count": 11,
+    "first_hadith": 1854,
+    "last_hadith": 1864
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "باب مشروعية الأذان",
+    "hadith_count": 1,
+    "first_hadith": 1865,
+    "last_hadith": 1865
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "باب إجابة المؤذن، وما يقول عند الأذان والإقامة",
+    "hadith_count": 18,
+    "first_hadith": 1866,
+    "last_hadith": 1883
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "باب الدعاء بين الأذان والإقامة",
+    "hadith_count": 3,
+    "first_hadith": 1884,
+    "last_hadith": 1886
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "باب في المؤذن يجعل إصبعيه في أذنيه",
+    "hadith_count": 1,
+    "first_hadith": 1887,
+    "last_hadith": 1887
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "باب الأذان في السفر",
+    "hadith_count": 10,
+    "first_hadith": 1888,
+    "last_hadith": 1897
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "باب الأذان لأمر يحدث",
+    "hadith_count": 1,
+    "first_hadith": 1898,
+    "last_hadith": 1898
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "باب فيمن يؤذن",
+    "hadith_count": 3,
+    "first_hadith": 1899,
+    "last_hadith": 1901
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "باب الإمام ضامن والمؤذن مؤتمن",
+    "hadith_count": 4,
+    "first_hadith": 1902,
+    "last_hadith": 1905
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "باب أذان الأعمى",
+    "hadith_count": 2,
+    "first_hadith": 1906,
+    "last_hadith": 1907
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "باب أجر المؤذن",
+    "hadith_count": 2,
+    "first_hadith": 1908,
+    "last_hadith": 1909
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "باب المؤذن المحتسب",
+    "hadith_count": 2,
+    "first_hadith": 1910,
+    "last_hadith": 1911
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "باب من أذن فهو يقيم",
+    "hadith_count": 1,
+    "first_hadith": 1912,
+    "last_hadith": 1912
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "باب فيمن صلى بغير أذان ولا إقامة",
+    "hadith_count": 1,
+    "first_hadith": 1913,
+    "last_hadith": 1913
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "باب التأذين للفوائت وترتيبها",
+    "hadith_count": 3,
+    "first_hadith": 1914,
+    "last_hadith": 1916
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "باب مقدار ما بين الأذان والإقامة",
+    "hadith_count": 1,
+    "first_hadith": 1917,
+    "last_hadith": 1917
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "باب في الإقامة وما يقول عندها",
+    "hadith_count": 2,
+    "first_hadith": 1918,
+    "last_hadith": 1919
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "باب ما يفعل إذا أقيمت الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 1920,
+    "last_hadith": 1920
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "باب فيمن يؤذن قبل دخول الوقت",
+    "hadith_count": 1,
+    "first_hadith": 1921,
+    "last_hadith": 1921
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "باب فيمن خرج من المسجد بعد الأذان",
+    "hadith_count": 2,
+    "first_hadith": 1922,
+    "last_hadith": 1923
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "باب إذا أقيمت الصلاة فلا يصلى غيرها",
+    "hadith_count": 2,
+    "first_hadith": 1924,
+    "last_hadith": 1925
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "باب فضل المساجد ومواضع الذكر والسجود",
+    "hadith_count": 9,
+    "first_hadith": 1926,
+    "last_hadith": 1934
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "باب بناء المساجد",
+    "hadith_count": 22,
+    "first_hadith": 1935,
+    "last_hadith": 1956
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "باب تنظيف المساجد",
+    "hadith_count": 1,
+    "first_hadith": 1957,
+    "last_hadith": 1957
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "باب تطهير المساجد",
+    "hadith_count": 2,
+    "first_hadith": 1958,
+    "last_hadith": 1959
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "باب إجمار المسجد",
+    "hadith_count": 1,
+    "first_hadith": 1960,
+    "last_hadith": 1960
+  },
+  {
+    "chapter_number": 50,
+    "title_ar": "باب توسعة المساجد",
+    "hadith_count": 2,
+    "first_hadith": 1961,
+    "last_hadith": 1962
+  },
+  {
+    "chapter_number": 51,
+    "title_ar": "باب اتخاذ المساجد في الدور والبساتين",
+    "hadith_count": 2,
+    "first_hadith": 1963,
+    "last_hadith": 1964
+  },
+  {
+    "chapter_number": 52,
+    "title_ar": "باب أين تتخذ المساجد",
+    "hadith_count": 2,
+    "first_hadith": 1965,
+    "last_hadith": 1966
+  },
+  {
+    "chapter_number": 53,
+    "title_ar": "باب ما جاء في القبلة",
+    "hadith_count": 13,
+    "first_hadith": 1967,
+    "last_hadith": 1979
+  },
+  {
+    "chapter_number": 54,
+    "title_ar": "باب علامة القبلة",
+    "hadith_count": 1,
+    "first_hadith": 1980,
+    "last_hadith": 1980
+  },
+  {
+    "chapter_number": 55,
+    "title_ar": "باب الاجتهاد في القبلة",
+    "hadith_count": 1,
+    "first_hadith": 1981,
+    "last_hadith": 1981
+  },
+  {
+    "chapter_number": 56,
+    "title_ar": "باب الصلاة في المحراب وما جاء فيه",
+    "hadith_count": 1,
+    "first_hadith": 1982,
+    "last_hadith": 1982
+  },
+  {
+    "chapter_number": 57,
+    "title_ar": "باب الصلاة في مقدم المسجد في السحر",
+    "hadith_count": 1,
+    "first_hadith": 1983,
+    "last_hadith": 1983
+  },
+  {
+    "chapter_number": 58,
+    "title_ar": "باب الصلاة في بقاع المسجد",
+    "hadith_count": 1,
+    "first_hadith": 1984,
+    "last_hadith": 1984
+  },
+  {
+    "chapter_number": 59,
+    "title_ar": "باب فضل الدار القريبة من المسجد",
+    "hadith_count": 1,
+    "first_hadith": 1985,
+    "last_hadith": 1985
+  },
+  {
+    "chapter_number": 60,
+    "title_ar": "باب في المساجد المشرفة والمزينة",
+    "hadith_count": 3,
+    "first_hadith": 1986,
+    "last_hadith": 1988
+  },
+  {
+    "chapter_number": 61,
+    "title_ar": "باب فيمن أكل ثوما أو نحوه ثم أتى المسجد",
+    "hadith_count": 11,
+    "first_hadith": 1989,
+    "last_hadith": 1999
+  },
+  {
+    "chapter_number": 62,
+    "title_ar": "باب في البصاق في المسجد",
+    "hadith_count": 12,
+    "first_hadith": 2000,
+    "last_hadith": 2011
+  },
+  {
+    "chapter_number": 63,
+    "title_ar": "باب البصاق في غير المسجد",
+    "hadith_count": 2,
+    "first_hadith": 2012,
+    "last_hadith": 2013
+  },
+  {
+    "chapter_number": 64,
+    "title_ar": "باب فيمن وجد قملة وهو في المسجد",
+    "hadith_count": 4,
+    "first_hadith": 2014,
+    "last_hadith": 2017
+  },
+  {
+    "chapter_number": 65,
+    "title_ar": "باب الأكل والشرب في المسجد",
+    "hadith_count": 2,
+    "first_hadith": 2021,
+    "last_hadith": 2022
+  },
+  {
+    "chapter_number": 66,
+    "title_ar": "باب النوم في المسجد",
+    "hadith_count": 1,
+    "first_hadith": 2024,
+    "last_hadith": 2024
+  },
+  {
+    "chapter_number": 67,
+    "title_ar": "باب لزوم المساجد",
+    "hadith_count": 10,
+    "first_hadith": 2025,
+    "last_hadith": 2034
+  },
+  {
+    "chapter_number": 68,
+    "title_ar": "باب اجتماع النساء في المسجد",
+    "hadith_count": 1,
+    "first_hadith": 2035,
+    "last_hadith": 2035
+  },
+  {
+    "chapter_number": 69,
+    "title_ar": "باب كيف الجلوس في المسجد",
+    "hadith_count": 1,
+    "first_hadith": 2036,
+    "last_hadith": 2036
+  },
+  {
+    "chapter_number": 70,
+    "title_ar": "باب فيمن يتبع المساجد",
+    "hadith_count": 1,
+    "first_hadith": 2037,
+    "last_hadith": 2037
+  },
+  {
+    "chapter_number": 71,
+    "title_ar": "باب فيمن دخل المسجد لغير صلاة ونحو ذلك",
+    "hadith_count": 5,
+    "first_hadith": 2038,
+    "last_hadith": 2042
+  },
+  {
+    "chapter_number": 72,
+    "title_ar": "باب فيمن نشد ضالة في المسجد أو ينشد شعرا أو يبيع أو يبتاع ونحو ذلك",
+    "hadith_count": 3,
+    "first_hadith": 2043,
+    "last_hadith": 2045
+  },
+  {
+    "chapter_number": 73,
+    "title_ar": "باب منه في كرامة المساجد وما نهي عن فعله فيها من تشبيك الأصابع وإقامة الحدود والبيع ونحو ذلك",
+    "hadith_count": 6,
+    "first_hadith": 2046,
+    "last_hadith": 2051
+  },
+  {
+    "chapter_number": 74,
+    "title_ar": "باب الصلاة في مرابد الغنم",
+    "hadith_count": 5,
+    "first_hadith": 2052,
+    "last_hadith": 2056
+  },
+  {
+    "chapter_number": 75,
+    "title_ar": "باب في الصلاة بين القبور واتخاذها مساجد والصلاة إليها",
+    "hadith_count": 9,
+    "first_hadith": 2057,
+    "last_hadith": 2065
+  },
+  {
+    "chapter_number": 76,
+    "title_ar": "باب دخول الحائض المسجد",
+    "hadith_count": 1,
+    "first_hadith": 2066,
+    "last_hadith": 2066
+  },
+  {
+    "chapter_number": 77,
+    "title_ar": "باب دخول الكافر المسجد",
+    "hadith_count": 1,
+    "first_hadith": 2067,
+    "last_hadith": 2067
+  },
+  {
+    "chapter_number": 78,
+    "title_ar": "باب فيمن توضأ ثم أتى المسجد فصلى فيه",
+    "hadith_count": 2,
+    "first_hadith": 2068,
+    "last_hadith": 2069
+  },
+  {
+    "chapter_number": 79,
+    "title_ar": "باب المشي إلى المساجد",
+    "hadith_count": 19,
+    "first_hadith": 2070,
+    "last_hadith": 2088
+  },
+  {
+    "chapter_number": 80,
+    "title_ar": "باب كيف المشي إلى الصلاة",
+    "hadith_count": 7,
+    "first_hadith": 2089,
+    "last_hadith": 2095
+  },
+  {
+    "chapter_number": 81,
+    "title_ar": "باب ما يقول إذا دخل المسجد وإذا خرج منه",
+    "hadith_count": 2,
+    "first_hadith": 2096,
+    "last_hadith": 2097
+  },
+  {
+    "chapter_number": 82,
+    "title_ar": "باب خروج النساء إلى المساجد وغير ذلك وصلاتهن في بيوتهن وصلاتهن في المسجد",
+    "hadith_count": 23,
+    "first_hadith": 2098,
+    "last_hadith": 2120
+  },
+  {
+    "chapter_number": 83,
+    "title_ar": "باب انتظار الصلاة",
+    "hadith_count": 12,
+    "first_hadith": 2121,
+    "last_hadith": 2132
+  },
+  {
+    "chapter_number": 84,
+    "title_ar": "باب الصلاة في الجماعة",
+    "hadith_count": 12,
+    "first_hadith": 2133,
+    "last_hadith": 2144
+  },
+  {
+    "chapter_number": 85,
+    "title_ar": "باب في صلاة العشاء الآخرة والصبح في جماعة",
+    "hadith_count": 14,
+    "first_hadith": 2145,
+    "last_hadith": 2158
+  },
+  {
+    "chapter_number": 86,
+    "title_ar": "باب التشديد في ترك الجماعة",
+    "hadith_count": 14,
+    "first_hadith": 2159,
+    "last_hadith": 2172
+  },
+  {
+    "chapter_number": 87,
+    "title_ar": "باب فيمن صلى في بيته ثم وجد الناس يصلون في المسجد",
+    "hadith_count": 4,
+    "first_hadith": 2173,
+    "last_hadith": 2176
+  },
+  {
+    "chapter_number": 88,
+    "title_ar": "باب فيمن جاء إلى المسجد فوجد الناس قد صلوا",
+    "hadith_count": 1,
+    "first_hadith": 2177,
+    "last_hadith": 2177
+  },
+  {
+    "chapter_number": 89,
+    "title_ar": "باب فيمن تحصل بهم فضيلة الجماعة",
+    "hadith_count": 7,
+    "first_hadith": 2178,
+    "last_hadith": 2184
+  },
+  {
+    "chapter_number": 90,
+    "title_ar": "باب فضل الصلاة في المسجد الجامع وغيره",
+    "hadith_count": 1,
+    "first_hadith": 2185,
+    "last_hadith": 2185
+  },
+  {
+    "chapter_number": 91,
+    "title_ar": "باب الأعذار في ترك الجماعة",
+    "hadith_count": 11,
+    "first_hadith": 2186,
+    "last_hadith": 2196
+  },
+  {
+    "chapter_number": 92,
+    "title_ar": "باب فيمن اشتغل بالسبب عن الصلاة في الجماعة",
+    "hadith_count": 1,
+    "first_hadith": 2197,
+    "last_hadith": 2197
+  },
+  {
+    "chapter_number": 93,
+    "title_ar": "باب الصلاة في الثوب الواحد وأكثر منه",
+    "hadith_count": 31,
+    "first_hadith": 2198,
+    "last_hadith": 2228
+  },
+  {
+    "chapter_number": 94,
+    "title_ar": "باب الصلاة في السراويل",
+    "hadith_count": 1,
+    "first_hadith": 2229,
+    "last_hadith": 2229
+  },
+  {
+    "chapter_number": 95,
+    "title_ar": "باب ما تلبس المرأة في الصلاة",
+    "hadith_count": 2,
+    "first_hadith": 2230,
+    "last_hadith": 2231
+  },
+  {
+    "chapter_number": 96,
+    "title_ar": "باب ما جاء في العورة",
+    "hadith_count": 6,
+    "first_hadith": 2232,
+    "last_hadith": 2237
+  },
+  {
+    "chapter_number": 97,
+    "title_ar": "باب الصلاة بالنعلين",
+    "hadith_count": 24,
+    "first_hadith": 2238,
+    "last_hadith": 2261
+  },
+  {
+    "chapter_number": 98,
+    "title_ar": "باب",
+    "hadith_count": 15,
+    "first_hadith": 2262,
+    "last_hadith": 3627
+  },
+  {
+    "chapter_number": 99,
+    "title_ar": "باب فيما يعفى عنه في الصلاة",
+    "hadith_count": 2,
+    "first_hadith": 2274,
+    "last_hadith": 2275
+  },
+  {
+    "chapter_number": 100,
+    "title_ar": "باب حمل الصغير في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2276,
+    "last_hadith": 2276
+  },
+  {
+    "chapter_number": 101,
+    "title_ar": "باب سترة المصلي",
+    "hadith_count": 6,
+    "first_hadith": 2277,
+    "last_hadith": 2282
+  },
+  {
+    "chapter_number": 102,
+    "title_ar": "باب الصلاة على البعير",
+    "hadith_count": 2,
+    "first_hadith": 2283,
+    "last_hadith": 2284
+  },
+  {
+    "chapter_number": 103,
+    "title_ar": "باب الدنو من السترة",
+    "hadith_count": 6,
+    "first_hadith": 2285,
+    "last_hadith": 2290
+  },
+  {
+    "chapter_number": 104,
+    "title_ar": "باب ما يقطع الصلاة",
+    "hadith_count": 5,
+    "first_hadith": 2291,
+    "last_hadith": 2295
+  },
+  {
+    "chapter_number": 105,
+    "title_ar": "باب رد من يمر بين يدي المصلي",
+    "hadith_count": 5,
+    "first_hadith": 2296,
+    "last_hadith": 2300
+  },
+  {
+    "chapter_number": 106,
+    "title_ar": "باب فيمن يمر بين يدي المصلي",
+    "hadith_count": 3,
+    "first_hadith": 2301,
+    "last_hadith": 2303
+  },
+  {
+    "chapter_number": 107,
+    "title_ar": "باب فيمن صلى وبين يديه أحد",
+    "hadith_count": 2,
+    "first_hadith": 2304,
+    "last_hadith": 2305
+  },
+  {
+    "chapter_number": 108,
+    "title_ar": "باب سترة الإمام سترة من خلفه",
+    "hadith_count": 1,
+    "first_hadith": 2306,
+    "last_hadith": 2306
+  },
+  {
+    "chapter_number": 109,
+    "title_ar": "باب لا يقطع الصلاة شيء",
+    "hadith_count": 8,
+    "first_hadith": 2307,
+    "last_hadith": 2314
+  },
+  {
+    "chapter_number": 110,
+    "title_ar": "باب الصلاة إلى غير سترة",
+    "hadith_count": 3,
+    "first_hadith": 2315,
+    "last_hadith": 2317
+  },
+  {
+    "chapter_number": 111,
+    "title_ar": "باب الإمامة",
+    "hadith_count": 10,
+    "first_hadith": 2318,
+    "last_hadith": 2327
+  },
+  {
+    "chapter_number": 112,
+    "title_ar": "باب إمامة الأعمى",
+    "hadith_count": 4,
+    "first_hadith": 2328,
+    "last_hadith": 2331
+  },
+  {
+    "chapter_number": 113,
+    "title_ar": "باب إمامة الرجل في رحله",
+    "hadith_count": 3,
+    "first_hadith": 2332,
+    "last_hadith": 2334
+  },
+  {
+    "chapter_number": 114,
+    "title_ar": "باب الإمام ضامن",
+    "hadith_count": 2,
+    "first_hadith": 2335,
+    "last_hadith": 2336
+  },
+  {
+    "chapter_number": 115,
+    "title_ar": "باب في إمامة الجاهل",
+    "hadith_count": 1,
+    "first_hadith": 2337,
+    "last_hadith": 2337
+  },
+  {
+    "chapter_number": 116,
+    "title_ar": "باب إمامة الفاسق",
+    "hadith_count": 1,
+    "first_hadith": 2338,
+    "last_hadith": 2338
+  },
+  {
+    "chapter_number": 117,
+    "title_ar": "باب الصلاة خلف كل إمام",
+    "hadith_count": 2,
+    "first_hadith": 2339,
+    "last_hadith": 2340
+  },
+  {
+    "chapter_number": 118,
+    "title_ar": "باب الإمام يصلي على المكان المرتفع",
+    "hadith_count": 1,
+    "first_hadith": 2341,
+    "last_hadith": 2341
+  },
+  {
+    "chapter_number": 119,
+    "title_ar": "باب الإمام يصلي جالسا",
+    "hadith_count": 2,
+    "first_hadith": 2342,
+    "last_hadith": 2343
+  },
+  {
+    "chapter_number": 120,
+    "title_ar": "باب فيمن أم قوما وهم له كارهون",
+    "hadith_count": 1,
+    "first_hadith": 2344,
+    "last_hadith": 2344
+  },
+  {
+    "chapter_number": 121,
+    "title_ar": "باب في الإمام يسيء الصلاة",
+    "hadith_count": 3,
+    "first_hadith": 2345,
+    "last_hadith": 2347
+  },
+  {
+    "chapter_number": 122,
+    "title_ar": "باب في الإمام يذكر أنه محدث",
+    "hadith_count": 4,
+    "first_hadith": 2348,
+    "last_hadith": 2351
+  },
+  {
+    "chapter_number": 123,
+    "title_ar": "باب تلقين الإمام",
+    "hadith_count": 8,
+    "first_hadith": 2352,
+    "last_hadith": 2359
+  },
+  {
+    "chapter_number": 124,
+    "title_ar": "باب صلاة المتيمم بالمتوضئ",
+    "hadith_count": 1,
+    "first_hadith": 2360,
+    "last_hadith": 2360
+  },
+  {
+    "chapter_number": 125,
+    "title_ar": "باب من أم الناس فليخفف",
+    "hadith_count": 25,
+    "first_hadith": 2361,
+    "last_hadith": 2385
+  },
+  {
+    "chapter_number": 126,
+    "title_ar": "باب في الرجل يؤم النساء",
+    "hadith_count": 2,
+    "first_hadith": 2386,
+    "last_hadith": 2387
+  },
+  {
+    "chapter_number": 127,
+    "title_ar": "باب في الإمام تكون له الحاجة فيصلي غيره",
+    "hadith_count": 1,
+    "first_hadith": 2388,
+    "last_hadith": 2388
+  },
+  {
+    "chapter_number": 128,
+    "title_ar": "باب إيذان الإمام بالصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2389,
+    "last_hadith": 2389
+  },
+  {
+    "chapter_number": 129,
+    "title_ar": "باب في إقامة الصلاة قبل مجيء الإمام",
+    "hadith_count": 1,
+    "first_hadith": 2390,
+    "last_hadith": 2390
+  },
+  {
+    "chapter_number": 130,
+    "title_ar": "باب إذا أقيمت الصلاة هل يصلى غيرها",
+    "hadith_count": 8,
+    "first_hadith": 2391,
+    "last_hadith": 2398
+  },
+  {
+    "chapter_number": 131,
+    "title_ar": "باب فيما يدرك مع الإمام وما فاته",
+    "hadith_count": 3,
+    "first_hadith": 2399,
+    "last_hadith": 2401
+  },
+  {
+    "chapter_number": 132,
+    "title_ar": "باب فيمن أدرك الركوع",
+    "hadith_count": 4,
+    "first_hadith": 2402,
+    "last_hadith": 2405
+  },
+  {
+    "chapter_number": 133,
+    "title_ar": "باب متابعة الإمام",
+    "hadith_count": 16,
+    "first_hadith": 2406,
+    "last_hadith": 2421
+  },
+  {
+    "chapter_number": 134,
+    "title_ar": "باب الاقتداء بمن صلى",
+    "hadith_count": 1,
+    "first_hadith": 2422,
+    "last_hadith": 2422
+  },
+  {
+    "chapter_number": 135,
+    "title_ar": "باب لا يخص الإمام نفسه بالدعاء",
+    "hadith_count": 1,
+    "first_hadith": 2423,
+    "last_hadith": 2423
+  },
+  {
+    "chapter_number": 136,
+    "title_ar": "باب ما ينهى عنه في الصلاة من الضحك والالتفات وغير ذلك",
+    "hadith_count": 11,
+    "first_hadith": 2424,
+    "last_hadith": 2434
+  },
+  {
+    "chapter_number": 137,
+    "title_ar": "باب في الكلام في الصلاة والإشارة",
+    "hadith_count": 5,
+    "first_hadith": 2435,
+    "last_hadith": 2439
+  },
+  {
+    "chapter_number": 138,
+    "title_ar": "باب الضحك والتبسم في الصلاة",
+    "hadith_count": 5,
+    "first_hadith": 2440,
+    "last_hadith": 2444
+  },
+  {
+    "chapter_number": 139,
+    "title_ar": "باب رفع البصر في الصلاة",
+    "hadith_count": 5,
+    "first_hadith": 2445,
+    "last_hadith": 2449
+  },
+  {
+    "chapter_number": 140,
+    "title_ar": "باب تغميض البصر في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2450,
+    "last_hadith": 2450
+  },
+  {
+    "chapter_number": 141,
+    "title_ar": "باب وضع الثوب على الأنف في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2451,
+    "last_hadith": 2451
+  },
+  {
+    "chapter_number": 142,
+    "title_ar": "باب النفخ في الصلاة",
+    "hadith_count": 2,
+    "first_hadith": 2452,
+    "last_hadith": 2453
+  },
+  {
+    "chapter_number": 143,
+    "title_ar": "باب مسح الجبهة في الصلاة",
+    "hadith_count": 5,
+    "first_hadith": 2454,
+    "last_hadith": 2458
+  },
+  {
+    "chapter_number": 144,
+    "title_ar": "باب قتل العقرب في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2459,
+    "last_hadith": 2459
+  },
+  {
+    "chapter_number": 145,
+    "title_ar": "باب فتح الباب في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2460,
+    "last_hadith": 2460
+  },
+  {
+    "chapter_number": 146,
+    "title_ar": "باب ما نهى عنه في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2461,
+    "last_hadith": 2461
+  },
+  {
+    "chapter_number": 147,
+    "title_ar": "باب الاختصار في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2462,
+    "last_hadith": 2462
+  },
+  {
+    "chapter_number": 148,
+    "title_ar": "باب مس اللحية في الصلاة",
+    "hadith_count": 4,
+    "first_hadith": 2463,
+    "last_hadith": 2466
+  },
+  {
+    "chapter_number": 149,
+    "title_ar": "باب الإقعاء والتورك في الصلاة",
+    "hadith_count": 2,
+    "first_hadith": 2467,
+    "last_hadith": 2468
+  },
+  {
+    "chapter_number": 150,
+    "title_ar": "باب فيمن يصلي ورأسه معقوص",
+    "hadith_count": 1,
+    "first_hadith": 2469,
+    "last_hadith": 2469
+  },
+  {
+    "chapter_number": 151,
+    "title_ar": "باب التثاؤب والعطاس في الصلاة",
+    "hadith_count": 3,
+    "first_hadith": 2470,
+    "last_hadith": 2472
+  },
+  {
+    "chapter_number": 152,
+    "title_ar": "باب مسح الحصى في الصلاة",
+    "hadith_count": 6,
+    "first_hadith": 2473,
+    "last_hadith": 2478
+  },
+  {
+    "chapter_number": 153,
+    "title_ar": "باب ما يجوز من العمل في الصلاة",
+    "hadith_count": 7,
+    "first_hadith": 2479,
+    "last_hadith": 2485
+  },
+  {
+    "chapter_number": 154,
+    "title_ar": "باب البكاء في الصلاة",
+    "hadith_count": 1,
+    "first_hadith": 2486,
+    "last_hadith": 2486
+  },
+  {
+    "chapter_number": 155,
+    "title_ar": "باب صلاة الحاقن",
+    "hadith_count": 4,
+    "first_hadith": 2487,
+    "last_hadith": 2490
+  },
+  {
+    "chapter_number": 156,
+    "title_ar": "باب في الصف للصلاة",
+    "hadith_count": 5,
+    "first_hadith": 2491,
+    "last_hadith": 2495
+  },
+  {
+    "chapter_number": 157,
+    "title_ar": "باب صلة الصفوف وسد الفرج",
+    "hadith_count": 8,
+    "first_hadith": 2501,
+    "last_hadith": 2508
+  },
+  {
+    "chapter_number": 158,
+    "title_ar": "باب في الصف الأول",
+    "hadith_count": 4,
+    "first_hadith": 2509,
+    "last_hadith": 2512
+  },
+  {
+    "chapter_number": 159,
+    "title_ar": "باب منه في الصف الأول وميمنة الإمام",
+    "hadith_count": 5,
+    "first_hadith": 2513,
+    "last_hadith": 2517
+  },
+  {
+    "chapter_number": 160,
+    "title_ar": "باب منه في تعديل الصفوف وصفوف الرجال والنساء",
+    "hadith_count": 6,
+    "first_hadith": 2518,
+    "last_hadith": 2523
+  },
+  {
+    "chapter_number": 161,
+    "title_ar": "باب فيمن يستحق أن يكون في الصف الأول",
+    "hadith_count": 3,
+    "first_hadith": 2524,
+    "last_hadith": 2526
+  },
+  {
+    "chapter_number": 162,
+    "title_ar": "باب في مقام الاثنين خلف الإمام",
+    "hadith_count": 1,
+    "first_hadith": 2527,
+    "last_hadith": 2527
+  },
+  {
+    "chapter_number": 163,
+    "title_ar": "باب في جانب المسجد الأيسر",
+    "hadith_count": 1,
+    "first_hadith": 2528,
+    "last_hadith": 2528
+  },
+  {
+    "chapter_number": 164,
+    "title_ar": "باب إذا كان إمام ومأموم",
+    "hadith_count": 4,
+    "first_hadith": 2529,
+    "last_hadith": 2532
+  },
+  {
+    "chapter_number": 165,
+    "title_ar": "باب الصف بين السواري",
+    "hadith_count": 2,
+    "first_hadith": 2533,
+    "last_hadith": 2534
+  },
+  {
+    "chapter_number": 166,
+    "title_ar": "باب فيمن وجد فرجة في صف فلم يسدها",
+    "hadith_count": 1,
+    "first_hadith": 2535,
+    "last_hadith": 2535
+  },
+  {
+    "chapter_number": 167,
+    "title_ar": "باب من ترك الصف الأول مخافة أن يؤذي غيره",
+    "hadith_count": 1,
+    "first_hadith": 2536,
+    "last_hadith": 2536
+  },
+  {
+    "chapter_number": 168,
+    "title_ar": "باب ما يفعل من جاء بعد تمام الصف",
+    "hadith_count": 2,
+    "first_hadith": 2537,
+    "last_hadith": 2538
+  },
+  {
+    "chapter_number": 169,
+    "title_ar": "باب فيمن ركع وحده ثم دخل في الصف",
+    "hadith_count": 2,
+    "first_hadith": 2539,
+    "last_hadith": 2540
+  },
+  {
+    "chapter_number": 170,
+    "title_ar": "باب فيمن صلى خلف الصف وحده",
+    "hadith_count": 2,
+    "first_hadith": 2541,
+    "last_hadith": 2542
+  },
+  {
+    "chapter_number": 171,
+    "title_ar": "باب ما جاء في السواك",
+    "hadith_count": 30,
+    "first_hadith": 2543,
+    "last_hadith": 2572
+  },
+  {
+    "chapter_number": 172,
+    "title_ar": "باب كيف يستاك",
+    "hadith_count": 1,
+    "first_hadith": 2573,
+    "last_hadith": 2573
+  },
+  {
+    "chapter_number": 173,
+    "title_ar": "باب السواك لمن ليست له أسنان",
+    "hadith_count": 1,
+    "first_hadith": 2574,
+    "last_hadith": 2574
+  },
+  {
+    "chapter_number": 174,
+    "title_ar": "باب بأي شيء يستاك",
+    "hadith_count": 2,
+    "first_hadith": 2575,
+    "last_hadith": 2576
+  },
+  {
+    "chapter_number": 175,
+    "title_ar": "باب ما يفعل عند عدم السواك",
+    "hadith_count": 1,
+    "first_hadith": 2577,
+    "last_hadith": 2577
+  },
+  {
+    "chapter_number": 176,
+    "title_ar": "باب النية والنهي عن الخروج من الصلاة",
+    "hadith_count": 3,
+    "first_hadith": 2578,
+    "last_hadith": 2580
+  },
+  {
+    "chapter_number": 177,
+    "title_ar": "باب رفع اليدين في الصلاة",
+    "hadith_count": 16,
+    "first_hadith": 2581,
+    "last_hadith": 2596
+  },
+  {
+    "chapter_number": 178,
+    "title_ar": "باب التكبير",
+    "hadith_count": 5,
+    "first_hadith": 2597,
+    "last_hadith": 2601
+  },
+  {
+    "chapter_number": 179,
+    "title_ar": "باب تحريم الصلاة وتحليلها",
+    "hadith_count": 3,
+    "first_hadith": 2603,
+    "last_hadith": 2605
+  },
+  {
+    "chapter_number": 180,
+    "title_ar": "باب وضع اليد على الأخرى",
+    "hadith_count": 7,
+    "first_hadith": 2606,
+    "last_hadith": 2612
+  },
+  {
+    "chapter_number": 181,
+    "title_ar": "باب ما يستفتح به الصلاة",
+    "hadith_count": 13,
+    "first_hadith": 2613,
+    "last_hadith": 2625
+  },
+  {
+    "chapter_number": 182,
+    "title_ar": "باب في بسم الله الرحمن الرحيم",
+    "hadith_count": 13,
+    "first_hadith": 2626,
+    "last_hadith": 2638
+  },
+  {
+    "chapter_number": 183,
+    "title_ar": "باب القراءة في الصلاة",
+    "hadith_count": 31,
+    "first_hadith": 2639,
+    "last_hadith": 2681
+  },
+  {
+    "chapter_number": 184,
+    "title_ar": "باب قراءة الفاتحة قبل السورة",
+    "hadith_count": 3,
+    "first_hadith": 2659,
+    "last_hadith": 2661
+  },
+  {
+    "chapter_number": 185,
+    "title_ar": "باب التأمين",
+    "hadith_count": 8,
+    "first_hadith": 2662,
+    "last_hadith": 2669
+  },
+  {
+    "chapter_number": 186,
+    "title_ar": "باب القراءة في الظهر والعصر",
+    "hadith_count": 16,
+    "first_hadith": 2682,
+    "last_hadith": 2697
+  },
+  {
+    "chapter_number": 187,
+    "title_ar": "باب فيمن يجهر بالقراءة في صلاة النهار",
+    "hadith_count": 1,
+    "first_hadith": 2698,
+    "last_hadith": 2698
+  },
+  {
+    "chapter_number": 188,
+    "title_ar": "باب القراءة في صلاة المغرب",
+    "hadith_count": 7,
+    "first_hadith": 2699,
+    "last_hadith": 2705
+  },
+  {
+    "chapter_number": 189,
+    "title_ar": "باب القراءة في العشاء الآخرة",
+    "hadith_count": 4,
+    "first_hadith": 2706,
+    "last_hadith": 2709
+  },
+  {
+    "chapter_number": 190,
+    "title_ar": "باب القراءة في صلاة الفجر",
+    "hadith_count": 9,
+    "first_hadith": 2710,
+    "last_hadith": 2718
+  },
+  {
+    "chapter_number": 191,
+    "title_ar": "باب ما جاء في الركوع والسجود",
+    "hadith_count": 8,
+    "first_hadith": 2719,
+    "last_hadith": 2726
+  },
+  {
+    "chapter_number": 192,
+    "title_ar": "باب فيمن لا يتم صلاته ونسي ركوعها وسجودها",
+    "hadith_count": 10,
+    "first_hadith": 2727,
+    "last_hadith": 2736
+  },
+  {
+    "chapter_number": 193,
+    "title_ar": "باب صفة الركوع",
+    "hadith_count": 4,
+    "first_hadith": 2737,
+    "last_hadith": 2740
+  },
+  {
+    "chapter_number": 194,
+    "title_ar": "باب ما يقول إذا رفع رأسه من الركوع",
+    "hadith_count": 5,
+    "first_hadith": 2741,
+    "last_hadith": 2745
+  },
+  {
+    "chapter_number": 195,
+    "title_ar": "باب السجود",
+    "hadith_count": 25,
+    "first_hadith": 2746,
+    "last_hadith": 2770
+  },
+  {
+    "chapter_number": 196,
+    "title_ar": "باب فضل السجود",
+    "hadith_count": 1,
+    "first_hadith": 2771,
+    "last_hadith": 2771
+  },
+  {
+    "chapter_number": 197,
+    "title_ar": "باب ما يقول في ركوعه وسجوده",
+    "hadith_count": 16,
+    "first_hadith": 2772,
+    "last_hadith": 2787
+  },
+  {
+    "chapter_number": 198,
+    "title_ar": "باب صفة الصلاة والتكبير فيها",
+    "hadith_count": 25,
+    "first_hadith": 2788,
+    "last_hadith": 2812
+  },
+  {
+    "chapter_number": 199,
+    "title_ar": "باب الخشوع",
+    "hadith_count": 6,
+    "first_hadith": 2813,
+    "last_hadith": 2818
+  },
+  {
+    "chapter_number": 200,
+    "title_ar": "باب القنوت",
+    "hadith_count": 19,
+    "first_hadith": 2819,
+    "last_hadith": 2837
+  },
+  {
+    "chapter_number": 201,
+    "title_ar": "باب التشهد والجلوس والإشارة بالإصبع فيه",
+    "hadith_count": 30,
+    "first_hadith": 2838,
+    "last_hadith": 2867
+  },
+  {
+    "chapter_number": 202,
+    "title_ar": "باب الصلاة على النبي",
+    "hadith_count": 5,
+    "first_hadith": 2868,
+    "last_hadith": 2872
+  },
+  {
+    "chapter_number": 203,
+    "title_ar": "باب الانصراف من الصلاة",
+    "hadith_count": 16,
+    "first_hadith": 2873,
+    "last_hadith": 2888
+  },
+  {
+    "chapter_number": 204,
+    "title_ar": "باب علامة قبول الصلاة",
+    "hadith_count": 2,
+    "first_hadith": 2889,
+    "last_hadith": 2890
+  },
+  {
+    "chapter_number": 205,
+    "title_ar": "باب ما يقول من الذكر والدعاء عقيب الصلاة",
+    "hadith_count": 3,
+    "first_hadith": 2891,
+    "last_hadith": 2893
+  },
+  {
+    "chapter_number": 206,
+    "title_ar": "باب صلاة المريض وصلاة الجالس",
+    "hadith_count": 13,
+    "first_hadith": 2894,
+    "last_hadith": 2906
+  },
+  {
+    "chapter_number": 207,
+    "title_ar": "باب السهو في الصلاة",
+    "hadith_count": 22,
+    "first_hadith": 2907,
+    "last_hadith": 2928
+  },
+  {
+    "chapter_number": 208,
+    "title_ar": "باب فيما لا سجود فيه",
+    "hadith_count": 1,
+    "first_hadith": 2929,
+    "last_hadith": 2929
+  },
+  {
+    "chapter_number": 209,
+    "title_ar": "باب فيمن سها في صلاة الخوف",
+    "hadith_count": 1,
+    "first_hadith": 2930,
+    "last_hadith": 2930
+  },
+  {
+    "chapter_number": 210,
+    "title_ar": "باب صلاة السفر",
+    "hadith_count": 17,
+    "first_hadith": 2931,
+    "last_hadith": 2947
+  },
+  {
+    "chapter_number": 211,
+    "title_ar": "باب فيمن سافر فتأهل في بلد",
+    "hadith_count": 2,
+    "first_hadith": 2948,
+    "last_hadith": 2949
+  },
+  {
+    "chapter_number": 212,
+    "title_ar": "باب فيمن أتم الصلاة في السفر",
+    "hadith_count": 4,
+    "first_hadith": 2950,
+    "last_hadith": 2953
+  },
+  {
+    "chapter_number": 213,
+    "title_ar": "باب فيما تقصر فيه الصلاة ومدة القصر",
+    "hadith_count": 7,
+    "first_hadith": 2954,
+    "last_hadith": 2960
+  },
+  {
+    "chapter_number": 214,
+    "title_ar": "باب الجمع بين الصلاتين في السفر",
+    "hadith_count": 15,
+    "first_hadith": 2961,
+    "last_hadith": 2975
+  },
+  {
+    "chapter_number": 215,
+    "title_ar": "باب مدة الجمع",
+    "hadith_count": 1,
+    "first_hadith": 2976,
+    "last_hadith": 2976
+  },
+  {
+    "chapter_number": 216,
+    "title_ar": "باب الجمع للحاجة",
+    "hadith_count": 2,
+    "first_hadith": 2977,
+    "last_hadith": 2978
+  },
+  {
+    "chapter_number": 217,
+    "title_ar": "باب الصلاة على الدابة",
+    "hadith_count": 12,
+    "first_hadith": 2979,
+    "last_hadith": 2990
+  },
+  {
+    "chapter_number": 218,
+    "title_ar": "باب الصلاة في السفينة",
+    "hadith_count": 2,
+    "first_hadith": 2991,
+    "last_hadith": 2992
+  },
+  {
+    "chapter_number": 219,
+    "title_ar": "باب التطوع في السفر",
+    "hadith_count": 2,
+    "first_hadith": 2993,
+    "last_hadith": 2994
+  },
+  {
+    "chapter_number": 220,
+    "title_ar": "باب في الجمعة وفضلها",
+    "hadith_count": 14,
+    "first_hadith": 2995,
+    "last_hadith": 3008
+  },
+  {
+    "chapter_number": 221,
+    "title_ar": "باب في الساعة التي في يوم الجمعة",
+    "hadith_count": 8,
+    "first_hadith": 3009,
+    "last_hadith": 3016
+  },
+  {
+    "chapter_number": 222,
+    "title_ar": "باب ما يقرأ ليلة الجمعة ويوم الجمعة",
+    "hadith_count": 2,
+    "first_hadith": 3017,
+    "last_hadith": 3018
+  },
+  {
+    "chapter_number": 223,
+    "title_ar": "باب ما يقول قبل صلاة الصبح يوم الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3019,
+    "last_hadith": 3019
+  },
+  {
+    "chapter_number": 224,
+    "title_ar": "باب في صلاة الصبح يوم الجمعة في جماعة",
+    "hadith_count": 1,
+    "first_hadith": 3020,
+    "last_hadith": 3020
+  },
+  {
+    "chapter_number": 225,
+    "title_ar": "باب ما يقرأ فيهما",
+    "hadith_count": 3,
+    "first_hadith": 3021,
+    "last_hadith": 3024
+  },
+  {
+    "chapter_number": 226,
+    "title_ar": "باب الصلاة على النبي صلى الله عليه وسلم يوم الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3025,
+    "last_hadith": 3025
+  },
+  {
+    "chapter_number": 227,
+    "title_ar": "باب ما يفعل من الخير يوم الجمعة",
+    "hadith_count": 3,
+    "first_hadith": 3026,
+    "last_hadith": 3028
+  },
+  {
+    "chapter_number": 228,
+    "title_ar": "باب فرض الجمعة ومن لا تجب عليه",
+    "hadith_count": 7,
+    "first_hadith": 3029,
+    "last_hadith": 3035
+  },
+  {
+    "chapter_number": 229,
+    "title_ar": "باب الأخذ من الشعر والظفر يوم الجمعة",
+    "hadith_count": 2,
+    "first_hadith": 3036,
+    "last_hadith": 3037
+  },
+  {
+    "chapter_number": 230,
+    "title_ar": "باب حقوق الجمعة من الغسل والطيب ونحو ذلك",
+    "hadith_count": 29,
+    "first_hadith": 3038,
+    "last_hadith": 3066
+  },
+  {
+    "chapter_number": 231,
+    "title_ar": "باب فيمن اقتصر على الوضوء",
+    "hadith_count": 7,
+    "first_hadith": 3067,
+    "last_hadith": 3073
+  },
+  {
+    "chapter_number": 232,
+    "title_ar": "باب اللباس للجمعة",
+    "hadith_count": 2,
+    "first_hadith": 3074,
+    "last_hadith": 3075
+  },
+  {
+    "chapter_number": 233,
+    "title_ar": "باب في أول من صلى الجمعة بالمدينة",
+    "hadith_count": 1,
+    "first_hadith": 3076,
+    "last_hadith": 3076
+  },
+  {
+    "chapter_number": 234,
+    "title_ar": "باب عدة من يحضر الجمعة",
+    "hadith_count": 2,
+    "first_hadith": 3077,
+    "last_hadith": 3078
+  },
+  {
+    "chapter_number": 235,
+    "title_ar": "باب التبكير إلى الجمعة",
+    "hadith_count": 11,
+    "first_hadith": 3079,
+    "last_hadith": 3089
+  },
+  {
+    "chapter_number": 236,
+    "title_ar": "باب التحلق يوم الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3090,
+    "last_hadith": 3090
+  },
+  {
+    "chapter_number": 237,
+    "title_ar": "باب فيمن يتخطى رقاب الناس يوم الجمعة",
+    "hadith_count": 3,
+    "first_hadith": 3091,
+    "last_hadith": 3093
+  },
+  {
+    "chapter_number": 238,
+    "title_ar": "باب منه فيمن يتخطى رقاب الناس",
+    "hadith_count": 2,
+    "first_hadith": 3094,
+    "last_hadith": 3095
+  },
+  {
+    "chapter_number": 239,
+    "title_ar": "باب فيمن قام من مجلسه يوم الجمعة ثم رجع إليه",
+    "hadith_count": 1,
+    "first_hadith": 3096,
+    "last_hadith": 3096
+  },
+  {
+    "chapter_number": 240,
+    "title_ar": "باب فيمن نعس يوم الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3097,
+    "last_hadith": 3097
+  },
+  {
+    "chapter_number": 241,
+    "title_ar": "باب في المنبر",
+    "hadith_count": 12,
+    "first_hadith": 3098,
+    "last_hadith": 3109
+  },
+  {
+    "chapter_number": 242,
+    "title_ar": "باب الخطبة على المنبر والعيدين على المنبر",
+    "hadith_count": 1,
+    "first_hadith": 3110,
+    "last_hadith": 3110
+  },
+  {
+    "chapter_number": 243,
+    "title_ar": "باب مقام الخطيب بمكة",
+    "hadith_count": 1,
+    "first_hadith": 3111,
+    "last_hadith": 3111
+  },
+  {
+    "chapter_number": 244,
+    "title_ar": "باب وقت الجمعة",
+    "hadith_count": 7,
+    "first_hadith": 3112,
+    "last_hadith": 3118
+  },
+  {
+    "chapter_number": 245,
+    "title_ar": "باب فيمن يدخل المسجد والإمام يخطب",
+    "hadith_count": 3,
+    "first_hadith": 3120,
+    "last_hadith": 3122
+  },
+  {
+    "chapter_number": 246,
+    "title_ar": "باب الإنصات والإمام يخطب",
+    "hadith_count": 13,
+    "first_hadith": 3123,
+    "last_hadith": 3135
+  },
+  {
+    "chapter_number": 247,
+    "title_ar": "باب الخطبة قائما والجلوس بين الخطبتين",
+    "hadith_count": 4,
+    "first_hadith": 3137,
+    "last_hadith": 3140
+  },
+  {
+    "chapter_number": 248,
+    "title_ar": "باب على أي شيء يتكئ الخطيب",
+    "hadith_count": 3,
+    "first_hadith": 3141,
+    "last_hadith": 3143
+  },
+  {
+    "chapter_number": 249,
+    "title_ar": "باب الخطبة والقراءة فيها",
+    "hadith_count": 14,
+    "first_hadith": 3144,
+    "last_hadith": 3157
+  },
+  {
+    "chapter_number": 250,
+    "title_ar": "باب قصر الخطبة",
+    "hadith_count": 3,
+    "first_hadith": 3158,
+    "last_hadith": 3160
+  },
+  {
+    "chapter_number": 251,
+    "title_ar": "باب الاستغفار للمؤمنين يوم الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3161,
+    "last_hadith": 3161
+  },
+  {
+    "chapter_number": 252,
+    "title_ar": "باب ما نهى عنه في الخطبة",
+    "hadith_count": 2,
+    "first_hadith": 3162,
+    "last_hadith": 3163
+  },
+  {
+    "chapter_number": 253,
+    "title_ar": "باب فيمن فاتته الخطبة",
+    "hadith_count": 1,
+    "first_hadith": 3164,
+    "last_hadith": 3164
+  },
+  {
+    "chapter_number": 254,
+    "title_ar": "باب في صلاة الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3165,
+    "last_hadith": 3165
+  },
+  {
+    "chapter_number": 255,
+    "title_ar": "باب ما يقرأ في الجمعة",
+    "hadith_count": 2,
+    "first_hadith": 3166,
+    "last_hadith": 3167
+  },
+  {
+    "chapter_number": 256,
+    "title_ar": "باب فيمن أدرك من الجمعة ركعة",
+    "hadith_count": 4,
+    "first_hadith": 3168,
+    "last_hadith": 3171
+  },
+  {
+    "chapter_number": 257,
+    "title_ar": "باب فيمن فاتته الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3172,
+    "last_hadith": 3172
+  },
+  {
+    "chapter_number": 258,
+    "title_ar": "باب فيمن ترك الجمعة",
+    "hadith_count": 11,
+    "first_hadith": 3173,
+    "last_hadith": 3183
+  },
+  {
+    "chapter_number": 259,
+    "title_ar": "باب التخلف عن الجمعة للمطر",
+    "hadith_count": 1,
+    "first_hadith": 3184,
+    "last_hadith": 3184
+  },
+  {
+    "chapter_number": 260,
+    "title_ar": "باب في المسافر يصلي الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3185,
+    "last_hadith": 3185
+  },
+  {
+    "chapter_number": 261,
+    "title_ar": "باب ما يفعل إذا صلى الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3186,
+    "last_hadith": 3186
+  },
+  {
+    "chapter_number": 262,
+    "title_ar": "باب في الجمعة والعيد يكونان في يوم",
+    "hadith_count": 1,
+    "first_hadith": 3187,
+    "last_hadith": 3187
+  },
+  {
+    "chapter_number": 263,
+    "title_ar": "باب في سنة الجمعة",
+    "hadith_count": 6,
+    "first_hadith": 3188,
+    "last_hadith": 3193
+  },
+  {
+    "chapter_number": 264,
+    "title_ar": "باب صلاة الخوف",
+    "hadith_count": 6,
+    "first_hadith": 3194,
+    "last_hadith": 3199
+  },
+  {
+    "chapter_number": 265,
+    "title_ar": "4 - 263 - 1 -",
+    "hadith_count": 3,
+    "first_hadith": 3200,
+    "last_hadith": 3202
+  },
+  {
+    "chapter_number": 266,
+    "title_ar": "4 - 263 - 2 -",
+    "hadith_count": 1,
+    "first_hadith": 3203,
+    "last_hadith": 3203
+  },
+  {
+    "chapter_number": 267,
+    "title_ar": "4 - 263 - 3 -",
+    "hadith_count": 4,
+    "first_hadith": 3204,
+    "last_hadith": 3207
+  },
+  {
+    "chapter_number": 268,
+    "title_ar": "4 - 263 - 4 -",
+    "hadith_count": 1,
+    "first_hadith": 3208,
+    "last_hadith": 3208
+  },
+  {
+    "chapter_number": 269,
+    "title_ar": "4 - 263 - 5 -",
+    "hadith_count": 6,
+    "first_hadith": 3209,
+    "last_hadith": 3214
+  },
+  {
+    "chapter_number": 270,
+    "title_ar": "4 - 263 - 6 -",
+    "hadith_count": 2,
+    "first_hadith": 3215,
+    "last_hadith": 3216
+  },
+  {
+    "chapter_number": 271,
+    "title_ar": "4 - 263 - 7 -",
+    "hadith_count": 6,
+    "first_hadith": 3217,
+    "last_hadith": 3222
+  },
+  {
+    "chapter_number": 272,
+    "title_ar": "4 - 263 - 8 -",
+    "hadith_count": 2,
+    "first_hadith": 3223,
+    "last_hadith": 3224
+  },
+  {
+    "chapter_number": 273,
+    "title_ar": "4 - 263 - 9 -",
+    "hadith_count": 1,
+    "first_hadith": 3225,
+    "last_hadith": 3225
+  },
+  {
+    "chapter_number": 274,
+    "title_ar": "4 - 263 - 10 -",
+    "hadith_count": 1,
+    "first_hadith": 3226,
+    "last_hadith": 3226
+  },
+  {
+    "chapter_number": 275,
+    "title_ar": "4 - 263 - 11 -",
+    "hadith_count": 3,
+    "first_hadith": 3227,
+    "last_hadith": 3229
+  },
+  {
+    "chapter_number": 276,
+    "title_ar": "4 - 263 - 12 -",
+    "hadith_count": 7,
+    "first_hadith": 3230,
+    "last_hadith": 3236
+  },
+  {
+    "chapter_number": 277,
+    "title_ar": "4 - 263 - 13 -",
+    "hadith_count": 3,
+    "first_hadith": 3237,
+    "last_hadith": 3239
+  },
+  {
+    "chapter_number": 278,
+    "title_ar": "4 - 263 - 14 - 1 -",
+    "hadith_count": 3,
+    "first_hadith": 3240,
+    "last_hadith": 3242
+  },
+  {
+    "chapter_number": 279,
+    "title_ar": "4 - 263 - 14 - 2 -",
+    "hadith_count": 1,
+    "first_hadith": 3243,
+    "last_hadith": 3243
+  },
+  {
+    "chapter_number": 280,
+    "title_ar": "4 - 263 - 15 -",
+    "hadith_count": 8,
+    "first_hadith": 3244,
+    "last_hadith": 3251
+  },
+  {
+    "chapter_number": 281,
+    "title_ar": "4 - 263 - 16 -",
+    "hadith_count": 1,
+    "first_hadith": 3252,
+    "last_hadith": 3252
+  },
+  {
+    "chapter_number": 282,
+    "title_ar": "4 - 263 - 17 -",
+    "hadith_count": 1,
+    "first_hadith": 3253,
+    "last_hadith": 3253
+  },
+  {
+    "chapter_number": 283,
+    "title_ar": "4 - 263 - 18 -",
+    "hadith_count": 1,
+    "first_hadith": 3254,
+    "last_hadith": 3254
+  },
+  {
+    "chapter_number": 284,
+    "title_ar": "4 - 263 - 19 -",
+    "hadith_count": 1,
+    "first_hadith": 3255,
+    "last_hadith": 3255
+  },
+  {
+    "chapter_number": 285,
+    "title_ar": "4 - 263 - 20 -",
+    "hadith_count": 2,
+    "first_hadith": 3256,
+    "last_hadith": 3257
+  },
+  {
+    "chapter_number": 286,
+    "title_ar": "4 - 263 - 21 -",
+    "hadith_count": 1,
+    "first_hadith": 3258,
+    "last_hadith": 3258
+  },
+  {
+    "chapter_number": 287,
+    "title_ar": "4 - 263 - 22 -",
+    "hadith_count": 2,
+    "first_hadith": 3259,
+    "last_hadith": 3260
+  },
+  {
+    "chapter_number": 288,
+    "title_ar": "باب الكسوف",
+    "hadith_count": 16,
+    "first_hadith": 3262,
+    "last_hadith": 3277
+  },
+  {
+    "chapter_number": 289,
+    "title_ar": "باب الاستسقاء",
+    "hadith_count": 19,
+    "first_hadith": 3278,
+    "last_hadith": 3296
+  },
+  {
+    "chapter_number": 290,
+    "title_ar": "باب في السحاب وعلامة المطر",
+    "hadith_count": 4,
+    "first_hadith": 3297,
+    "last_hadith": 3300
+  },
+  {
+    "chapter_number": 291,
+    "title_ar": "باب في ركعتي الفجر",
+    "hadith_count": 14,
+    "first_hadith": 3301,
+    "last_hadith": 3314
+  },
+  {
+    "chapter_number": 292,
+    "title_ar": "باب فيما يصلى قبل الظهر وبعدها",
+    "hadith_count": 16,
+    "first_hadith": 3315,
+    "last_hadith": 3330
+  },
+  {
+    "chapter_number": 293,
+    "title_ar": "باب الصلاة قبل العصر",
+    "hadith_count": 5,
+    "first_hadith": 3331,
+    "last_hadith": 3335
+  },
+  {
+    "chapter_number": 294,
+    "title_ar": "باب الصلاة بعد العصر",
+    "hadith_count": 8,
+    "first_hadith": 3336,
+    "last_hadith": 3343
+  },
+  {
+    "chapter_number": 295,
+    "title_ar": "باب النهي عن الصلاة بعد العصر، وغير ذلك",
+    "hadith_count": 25,
+    "first_hadith": 3345,
+    "last_hadith": 3369
+  },
+  {
+    "chapter_number": 296,
+    "title_ar": "باب جواز الصلاة لسبب",
+    "hadith_count": 1,
+    "first_hadith": 3370,
+    "last_hadith": 3370
+  },
+  {
+    "chapter_number": 297,
+    "title_ar": "باب الصلاة يوم الجمعة عند الزوال",
+    "hadith_count": 1,
+    "first_hadith": 3371,
+    "last_hadith": 3371
+  },
+  {
+    "chapter_number": 298,
+    "title_ar": "باب الصلاة بمكة في كل الأوقات",
+    "hadith_count": 4,
+    "first_hadith": 3372,
+    "last_hadith": 3375
+  },
+  {
+    "chapter_number": 299,
+    "title_ar": "باب الصلاة قبل المغرب وبعدها",
+    "hadith_count": 9,
+    "first_hadith": 3376,
+    "last_hadith": 3384
+  },
+  {
+    "chapter_number": 300,
+    "title_ar": "باب الصلاة بعد العشاء",
+    "hadith_count": 3,
+    "first_hadith": 3385,
+    "last_hadith": 3387
+  },
+  {
+    "chapter_number": 301,
+    "title_ar": "باب جامع فيما يصلى قبل الصلاة وبعدها",
+    "hadith_count": 10,
+    "first_hadith": 3388,
+    "last_hadith": 3397
+  },
+  {
+    "chapter_number": 302,
+    "title_ar": "باب الفصل بين الفرض والتطوع",
+    "hadith_count": 1,
+    "first_hadith": 3398,
+    "last_hadith": 3398
+  },
+  {
+    "chapter_number": 303,
+    "title_ar": "باب صلاة الضحى",
+    "hadith_count": 36,
+    "first_hadith": 3399,
+    "last_hadith": 3434
+  },
+  {
+    "chapter_number": 304,
+    "title_ar": "باب ما جاء في الوتر",
+    "hadith_count": 14,
+    "first_hadith": 3435,
+    "last_hadith": 3448
+  },
+  {
+    "chapter_number": 305,
+    "title_ar": "باب عدد الوتر",
+    "hadith_count": 13,
+    "first_hadith": 3449,
+    "last_hadith": 3461
+  },
+  {
+    "chapter_number": 306,
+    "title_ar": "باب الفصل بين الشفع والوتر",
+    "hadith_count": 2,
+    "first_hadith": 3462,
+    "last_hadith": 3463
+  },
+  {
+    "chapter_number": 307,
+    "title_ar": "باب ما يقرأ في الوتر",
+    "hadith_count": 6,
+    "first_hadith": 3464,
+    "last_hadith": 3469
+  },
+  {
+    "chapter_number": 308,
+    "title_ar": "باب القنوت في الوتر",
+    "hadith_count": 4,
+    "first_hadith": 3470,
+    "last_hadith": 3473
+  },
+  {
+    "chapter_number": 309,
+    "title_ar": "باب الوتر أول الليل وآخره وقبل النوم",
+    "hadith_count": 11,
+    "first_hadith": 3474,
+    "last_hadith": 3484
+  },
+  {
+    "chapter_number": 310,
+    "title_ar": "باب فيمن أوتر ثم أراد أن يصلي",
+    "hadith_count": 3,
+    "first_hadith": 3485,
+    "last_hadith": 3487
+  },
+  {
+    "chapter_number": 311,
+    "title_ar": "باب فيمن فاته الوتر",
+    "hadith_count": 6,
+    "first_hadith": 3488,
+    "last_hadith": 3493
+  },
+  {
+    "chapter_number": 312,
+    "title_ar": "باب التطوع في البيوت",
+    "hadith_count": 4,
+    "first_hadith": 3494,
+    "last_hadith": 3497
+  },
+  {
+    "chapter_number": 313,
+    "title_ar": "باب فضل الصلاة",
+    "hadith_count": 18,
+    "first_hadith": 3498,
+    "last_hadith": 3515
+  },
+  {
+    "chapter_number": 314,
+    "title_ar": "باب تكفير الذنوب بالصلاة",
+    "hadith_count": 1,
+    "first_hadith": 3516,
+    "last_hadith": 3516
+  },
+  {
+    "chapter_number": 315,
+    "title_ar": "باب في صلاة الليل",
+    "hadith_count": 15,
+    "first_hadith": 3517,
+    "last_hadith": 3531
+  },
+  {
+    "chapter_number": 316,
+    "title_ar": "باب ثان في صلاة الليل",
+    "hadith_count": 10,
+    "first_hadith": 3532,
+    "last_hadith": 3541
+  },
+  {
+    "chapter_number": 317,
+    "title_ar": "باب لا حسد إلا في اثنتين",
+    "hadith_count": 4,
+    "first_hadith": 3542,
+    "last_hadith": 3545
+  },
+  {
+    "chapter_number": 318,
+    "title_ar": "باب فضل الصلاة على الصيام",
+    "hadith_count": 4,
+    "first_hadith": 3547,
+    "last_hadith": 3550
+  },
+  {
+    "chapter_number": 319,
+    "title_ar": "باب الإكثار من الصلاة",
+    "hadith_count": 4,
+    "first_hadith": 3551,
+    "last_hadith": 3554
+  },
+  {
+    "chapter_number": 320,
+    "title_ar": "باب صلاة الليل تنهى عن الفحشاء",
+    "hadith_count": 1,
+    "first_hadith": 3556,
+    "last_hadith": 3556
+  },
+  {
+    "chapter_number": 321,
+    "title_ar": "باب فيمن لم تنهه صلاته عن الفحشاء",
+    "hadith_count": 2,
+    "first_hadith": 3557,
+    "last_hadith": 3558
+  },
+  {
+    "chapter_number": 322,
+    "title_ar": "باب من أطاع الله فقد ذكره وإن قلت صلاته",
+    "hadith_count": 1,
+    "first_hadith": 3559,
+    "last_hadith": 3559
+  },
+  {
+    "chapter_number": 323,
+    "title_ar": "باب الاقتصار في العمل والدوام عليه",
+    "hadith_count": 14,
+    "first_hadith": 3560,
+    "last_hadith": 3573
+  },
+  {
+    "chapter_number": 324,
+    "title_ar": "باب فيمن نام حتى أصبح",
+    "hadith_count": 5,
+    "first_hadith": 3574,
+    "last_hadith": 3578
+  },
+  {
+    "chapter_number": 325,
+    "title_ar": "باب الإيقاظ للصلاة",
+    "hadith_count": 2,
+    "first_hadith": 3579,
+    "last_hadith": 3580
+  },
+  {
+    "chapter_number": 326,
+    "title_ar": "باب ما يفعل إذا قام من الليل",
+    "hadith_count": 7,
+    "first_hadith": 3581,
+    "last_hadith": 3587
+  },
+  {
+    "chapter_number": 327,
+    "title_ar": "باب صلاة الليل والنهار مثنى مثنى",
+    "hadith_count": 4,
+    "first_hadith": 3588,
+    "last_hadith": 3591
+  },
+  {
+    "chapter_number": 328,
+    "title_ar": "باب صلاة المرأة بغير إذن زوجها",
+    "hadith_count": 1,
+    "first_hadith": 3592,
+    "last_hadith": 3592
+  },
+  {
+    "chapter_number": 329,
+    "title_ar": "باب ما تستفتح به الصلاة",
+    "hadith_count": 2,
+    "first_hadith": 3593,
+    "last_hadith": 3594
+  },
+  {
+    "chapter_number": 330,
+    "title_ar": "باب الجهر بالقرآن، وكيف يقرأ",
+    "hadith_count": 12,
+    "first_hadith": 3595,
+    "last_hadith": 3606
+  },
+  {
+    "chapter_number": 331,
+    "title_ar": "باب التغني بالقرآن",
+    "hadith_count": 1,
+    "first_hadith": 3607,
+    "last_hadith": 3607
+  },
+  {
+    "chapter_number": 332,
+    "title_ar": "باب كم يقرأ في الليل",
+    "hadith_count": 9,
+    "first_hadith": 3608,
+    "last_hadith": 3616
+  },
+  {
+    "chapter_number": 333,
+    "title_ar": "باب ثان منه",
+    "hadith_count": 10,
+    "first_hadith": 3617,
+    "last_hadith": 3689
+  },
+  {
+    "chapter_number": 334,
+    "title_ar": "باب فيمن يقرأ القرآن في النهار ويبيت بالليل",
+    "hadith_count": 1,
+    "first_hadith": 3626,
+    "last_hadith": 3626
+  },
+  {
+    "chapter_number": 335,
+    "title_ar": "باب في عمل السر",
+    "hadith_count": 1,
+    "first_hadith": 3628,
+    "last_hadith": 3628
+  },
+  {
+    "chapter_number": 336,
+    "title_ar": "باب صلاة سيدنا رسول الله صلى الله عليه وسلم",
+    "hadith_count": 34,
+    "first_hadith": 3629,
+    "last_hadith": 3662
+  },
+  {
+    "chapter_number": 337,
+    "title_ar": "باب فيمن صلى صلاة لا يسهو فيها",
+    "hadith_count": 2,
+    "first_hadith": 3664,
+    "last_hadith": 3665
+  },
+  {
+    "chapter_number": 338,
+    "title_ar": "باب صلاة الحاجة",
+    "hadith_count": 3,
+    "first_hadith": 3666,
+    "last_hadith": 3668
+  },
+  {
+    "chapter_number": 339,
+    "title_ar": "باب الاستخارة",
+    "hadith_count": 9,
+    "first_hadith": 3669,
+    "last_hadith": 3677
+  },
+  {
+    "chapter_number": 340,
+    "title_ar": "باب صلاة التسبيح",
+    "hadith_count": 3,
+    "first_hadith": 3678,
+    "last_hadith": 3680
+  },
+  {
+    "chapter_number": 341,
+    "title_ar": "باب صلاة الشكر",
+    "hadith_count": 1,
+    "first_hadith": 3681,
+    "last_hadith": 3681
+  },
+  {
+    "chapter_number": 342,
+    "title_ar": "باب الصلاة إذا نزل منزلا",
+    "hadith_count": 2,
+    "first_hadith": 3682,
+    "last_hadith": 3683
+  },
+  {
+    "chapter_number": 343,
+    "title_ar": "باب الصلاة إذا أراد سفرا",
+    "hadith_count": 1,
+    "first_hadith": 3684,
+    "last_hadith": 3684
+  },
+  {
+    "chapter_number": 344,
+    "title_ar": "باب الصلاة إذا قدم من سفر",
+    "hadith_count": 1,
+    "first_hadith": 3685,
+    "last_hadith": 3685
+  },
+  {
+    "chapter_number": 345,
+    "title_ar": "باب الصلاة إذا دخل منزله وإذا خرج منه",
+    "hadith_count": 1,
+    "first_hadith": 3686,
+    "last_hadith": 3686
+  },
+  {
+    "chapter_number": 346,
+    "title_ar": "باب سجود التلاوة",
+    "hadith_count": 2,
+    "first_hadith": 3687,
+    "last_hadith": 3688
+  },
+  {
+    "chapter_number": 347,
+    "title_ar": "باب ثالث منه",
+    "hadith_count": 22,
+    "first_hadith": 3691,
+    "last_hadith": 3712
+  },
+  {
+    "chapter_number": 348,
+    "title_ar": "باب فيمن يقرأ السجدة وهو ماش",
+    "hadith_count": 1,
+    "first_hadith": 3713,
+    "last_hadith": 3713
+  },
+  {
+    "chapter_number": 349,
+    "title_ar": "باب سجود الشكر",
+    "hadith_count": 13,
+    "first_hadith": 3714,
+    "last_hadith": 3726
+  }
+]

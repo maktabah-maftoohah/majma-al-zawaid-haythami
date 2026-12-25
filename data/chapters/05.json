@@ -1,0 +1,779 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "باب في المعافى الشاكر والمبتلى الصابر",
+    "hadith_count": 3,
+    "first_hadith": 3727,
+    "last_hadith": 3729
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب فيمن يبتلى",
+    "hadith_count": 8,
+    "first_hadith": 3730,
+    "last_hadith": 3737
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب شدة البلاء",
+    "hadith_count": 3,
+    "first_hadith": 3738,
+    "last_hadith": 3740
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "باب بلوغ الدرجات بالابتلاء",
+    "hadith_count": 4,
+    "first_hadith": 3741,
+    "last_hadith": 3744
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب مثل المؤمن كمثل السنبلة",
+    "hadith_count": 6,
+    "first_hadith": 3745,
+    "last_hadith": 3750
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "باب فيمن لم يمرض",
+    "hadith_count": 4,
+    "first_hadith": 3751,
+    "last_hadith": 3754
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "باب",
+    "hadith_count": 14,
+    "first_hadith": 3755,
+    "last_hadith": 4217
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "باب إظهار المريض مرضه",
+    "hadith_count": 1,
+    "first_hadith": 3756,
+    "last_hadith": 3756
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "باب تضرع المريض",
+    "hadith_count": 2,
+    "first_hadith": 3757,
+    "last_hadith": 3758
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "باب دعاء المريض",
+    "hadith_count": 1,
+    "first_hadith": 3759,
+    "last_hadith": 3759
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "باب عيادة المريض",
+    "hadith_count": 23,
+    "first_hadith": 3760,
+    "last_hadith": 3782
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "باب فيما لا يعاد المريض منه",
+    "hadith_count": 1,
+    "first_hadith": 3786,
+    "last_hadith": 3786
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "باب عيادة غير المسلم",
+    "hadith_count": 1,
+    "first_hadith": 3787,
+    "last_hadith": 3787
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "باب كفارة سيئات المريض وما له من الأجر",
+    "hadith_count": 20,
+    "first_hadith": 3788,
+    "last_hadith": 3807
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "باب ما يجري على المريض",
+    "hadith_count": 7,
+    "first_hadith": 3808,
+    "last_hadith": 3814
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "باب جزيل ثواب المرض",
+    "hadith_count": 5,
+    "first_hadith": 3815,
+    "last_hadith": 3819
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "باب في الحمى",
+    "hadith_count": 13,
+    "first_hadith": 3820,
+    "last_hadith": 3832
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "باب فيمن صبر على الحمى واحتسب",
+    "hadith_count": 1,
+    "first_hadith": 3833,
+    "last_hadith": 3833
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "باب فيمن كان به لمم فصبر عليه",
+    "hadith_count": 2,
+    "first_hadith": 3834,
+    "last_hadith": 3835
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "باب فيمن ذهب بصره",
+    "hadith_count": 14,
+    "first_hadith": 3836,
+    "last_hadith": 3849
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "باب فيمن ذهبت عينه الواحدة",
+    "hadith_count": 2,
+    "first_hadith": 3850,
+    "last_hadith": 3851
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "باب في وجع العين",
+    "hadith_count": 1,
+    "first_hadith": 3852,
+    "last_hadith": 3852
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "باب في الطاعون وما تحصل به الشهادة",
+    "hadith_count": 14,
+    "first_hadith": 3853,
+    "last_hadith": 3866
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "باب في الطاعون والثابت فيه والفار منه",
+    "hadith_count": 11,
+    "first_hadith": 3867,
+    "last_hadith": 3877
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "باب جامع فيمن هو شهيد",
+    "hadith_count": 1,
+    "first_hadith": 3878,
+    "last_hadith": 3878
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "باب في المبطون",
+    "hadith_count": 1,
+    "first_hadith": 3879,
+    "last_hadith": 3879
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "باب في ذات الجنب",
+    "hadith_count": 1,
+    "first_hadith": 3880,
+    "last_hadith": 3880
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "باب في موت الغريب",
+    "hadith_count": 1,
+    "first_hadith": 3881,
+    "last_hadith": 3881
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "باب في موت الفجأة والمرض قبل الموت",
+    "hadith_count": 2,
+    "first_hadith": 3882,
+    "last_hadith": 3883
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "باب فيما يستعاذ منه من الموتات",
+    "hadith_count": 3,
+    "first_hadith": 3884,
+    "last_hadith": 3886
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "باب حسن الظن بالله تعالى",
+    "hadith_count": 2,
+    "first_hadith": 3887,
+    "last_hadith": 3888
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "باب فيمن مات في أحد الحرمين",
+    "hadith_count": 2,
+    "first_hadith": 3889,
+    "last_hadith": 3890
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "باب فيمن مات يوم الجمعة",
+    "hadith_count": 1,
+    "first_hadith": 3891,
+    "last_hadith": 3891
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "باب فيمن مات في بيت المقدس",
+    "hadith_count": 1,
+    "first_hadith": 3892,
+    "last_hadith": 3892
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "باب ما جاء في الموت",
+    "hadith_count": 3,
+    "first_hadith": 3893,
+    "last_hadith": 3895
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "باب فيمن يفر من الموت",
+    "hadith_count": 1,
+    "first_hadith": 3896,
+    "last_hadith": 3896
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "باب تحفة المؤمن الموت",
+    "hadith_count": 1,
+    "first_hadith": 3897,
+    "last_hadith": 3897
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "باب لا يترك الموت أحدا لأحد",
+    "hadith_count": 1,
+    "first_hadith": 3898,
+    "last_hadith": 3898
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "باب فيمن أحب لقاء الله تعالى",
+    "hadith_count": 6,
+    "first_hadith": 3899,
+    "last_hadith": 3904
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "باب حمد الله عز وجل عند النزع",
+    "hadith_count": 1,
+    "first_hadith": 3905,
+    "last_hadith": 3905
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "باب ما يخفف الموت",
+    "hadith_count": 1,
+    "first_hadith": 3906,
+    "last_hadith": 3906
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "باب حضور الأعمال عند الموت",
+    "hadith_count": 1,
+    "first_hadith": 3907,
+    "last_hadith": 3907
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "باب تلقين الميت لا إله إلا الله",
+    "hadith_count": 16,
+    "first_hadith": 3908,
+    "last_hadith": 3923
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "باب في موت المؤمن وغيره",
+    "hadith_count": 9,
+    "first_hadith": 3924,
+    "last_hadith": 3932
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "باب عرض أعمال الأحياء على الأموات",
+    "hadith_count": 1,
+    "first_hadith": 3933,
+    "last_hadith": 3933
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "باب في الأرواح",
+    "hadith_count": 5,
+    "first_hadith": 3934,
+    "last_hadith": 3938
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "باب إغماض البصر وما يقول",
+    "hadith_count": 1,
+    "first_hadith": 3939,
+    "last_hadith": 3939
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "باب حضور النساء عند الميت",
+    "hadith_count": 2,
+    "first_hadith": 3940,
+    "last_hadith": 4107
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "باب فيمن يستريح إذا مات",
+    "hadith_count": 2,
+    "first_hadith": 3941,
+    "last_hadith": 3942
+  },
+  {
+    "chapter_number": 50,
+    "title_ar": "باب الاسترجاع وما يسترجع عنده",
+    "hadith_count": 8,
+    "first_hadith": 3943,
+    "last_hadith": 3950
+  },
+  {
+    "chapter_number": 51,
+    "title_ar": "باب فيمن كتم مصيبته",
+    "hadith_count": 1,
+    "first_hadith": 3951,
+    "last_hadith": 3951
+  },
+  {
+    "chapter_number": 52,
+    "title_ar": "باب في الصبر والتسلي بموت سيدنا رسول الله صلى الله عليه وسلم",
+    "hadith_count": 4,
+    "first_hadith": 3952,
+    "last_hadith": 3955
+  },
+  {
+    "chapter_number": 53,
+    "title_ar": "باب التعزية",
+    "hadith_count": 3,
+    "first_hadith": 3956,
+    "last_hadith": 3958
+  },
+  {
+    "chapter_number": 54,
+    "title_ar": "باب الثناء على الميت",
+    "hadith_count": 8,
+    "first_hadith": 3959,
+    "last_hadith": 3966
+  },
+  {
+    "chapter_number": 55,
+    "title_ar": "باب في الطعام يصنع",
+    "hadith_count": 1,
+    "first_hadith": 3967,
+    "last_hadith": 3967
+  },
+  {
+    "chapter_number": 56,
+    "title_ar": "باب في موت الأولاد",
+    "hadith_count": 12,
+    "first_hadith": 3968,
+    "last_hadith": 3979
+  },
+  {
+    "chapter_number": 57,
+    "title_ar": "باب فيمن مات له ابنان",
+    "hadith_count": 11,
+    "first_hadith": 3980,
+    "last_hadith": 3990
+  },
+  {
+    "chapter_number": 58,
+    "title_ar": "باب فيمن مات له واحد",
+    "hadith_count": 10,
+    "first_hadith": 3991,
+    "last_hadith": 4000
+  },
+  {
+    "chapter_number": 59,
+    "title_ar": "باب فيمن لم يقدم ولدا ولا غيره",
+    "hadith_count": 3,
+    "first_hadith": 4001,
+    "last_hadith": 4003
+  },
+  {
+    "chapter_number": 60,
+    "title_ar": "باب فيما يعد فرطا أو مصيبة",
+    "hadith_count": 2,
+    "first_hadith": 4004,
+    "last_hadith": 4005
+  },
+  {
+    "chapter_number": 61,
+    "title_ar": "باب موت البنات",
+    "hadith_count": 1,
+    "first_hadith": 4006,
+    "last_hadith": 4006
+  },
+  {
+    "chapter_number": 62,
+    "title_ar": "باب موت الزوجة",
+    "hadith_count": 1,
+    "first_hadith": 4007,
+    "last_hadith": 4007
+  },
+  {
+    "chapter_number": 63,
+    "title_ar": "باب في النوح",
+    "hadith_count": 23,
+    "first_hadith": 4008,
+    "last_hadith": 4030
+  },
+  {
+    "chapter_number": 64,
+    "title_ar": "باب فيما يقال في الميت مما فيه",
+    "hadith_count": 3,
+    "first_hadith": 4031,
+    "last_hadith": 4033
+  },
+  {
+    "chapter_number": 65,
+    "title_ar": "باب فيمن ضرب الخدود، وغير ذلك",
+    "hadith_count": 2,
+    "first_hadith": 4034,
+    "last_hadith": 4035
+  },
+  {
+    "chapter_number": 66,
+    "title_ar": "باب ما جاء في البكاء",
+    "hadith_count": 27,
+    "first_hadith": 4036,
+    "last_hadith": 4062
+  },
+  {
+    "chapter_number": 67,
+    "title_ar": "باب تقبيل الميت",
+    "hadith_count": 1,
+    "first_hadith": 4063,
+    "last_hadith": 4063
+  },
+  {
+    "chapter_number": 68,
+    "title_ar": "باب تجهيز الميت وغسله والإسراع بذلك",
+    "hadith_count": 15,
+    "first_hadith": 4064,
+    "last_hadith": 4078
+  },
+  {
+    "chapter_number": 69,
+    "title_ar": "باب فيمن يجنب ثم يموت قبل أن يغتسل",
+    "hadith_count": 2,
+    "first_hadith": 4079,
+    "last_hadith": 4080
+  },
+  {
+    "chapter_number": 70,
+    "title_ar": "باب في المرأة تموت مع الرجال ولا محرم لها فيهم",
+    "hadith_count": 1,
+    "first_hadith": 4081,
+    "last_hadith": 4081
+  },
+  {
+    "chapter_number": 71,
+    "title_ar": "باب في الشهيد",
+    "hadith_count": 1,
+    "first_hadith": 4082,
+    "last_hadith": 4082
+  },
+  {
+    "chapter_number": 72,
+    "title_ar": "باب ما جاء في الكفن",
+    "hadith_count": 21,
+    "first_hadith": 4083,
+    "last_hadith": 4103
+  },
+  {
+    "chapter_number": 73,
+    "title_ar": "باب الإيذان بالميت",
+    "hadith_count": 2,
+    "first_hadith": 4104,
+    "last_hadith": 4105
+  },
+  {
+    "chapter_number": 74,
+    "title_ar": "باب إخمار الميت",
+    "hadith_count": 1,
+    "first_hadith": 4106,
+    "last_hadith": 4106
+  },
+  {
+    "chapter_number": 75,
+    "title_ar": "باب ستر سرير المرأة",
+    "hadith_count": 1,
+    "first_hadith": 4108,
+    "last_hadith": 4108
+  },
+  {
+    "chapter_number": 76,
+    "title_ar": "باب حمل السرير",
+    "hadith_count": 1,
+    "first_hadith": 4109,
+    "last_hadith": 4109
+  },
+  {
+    "chapter_number": 77,
+    "title_ar": "باب القيام للجنازة",
+    "hadith_count": 13,
+    "first_hadith": 4110,
+    "last_hadith": 4122
+  },
+  {
+    "chapter_number": 78,
+    "title_ar": "باب اتباع النساء الجنائز",
+    "hadith_count": 6,
+    "first_hadith": 4123,
+    "last_hadith": 4128
+  },
+  {
+    "chapter_number": 79,
+    "title_ar": "باب الصمت والتفكر لمن تبع جنازة",
+    "hadith_count": 2,
+    "first_hadith": 4129,
+    "last_hadith": 4130
+  },
+  {
+    "chapter_number": 80,
+    "title_ar": "باب لا يتبع الميت صوت ولا نار",
+    "hadith_count": 1,
+    "first_hadith": 4131,
+    "last_hadith": 4131
+  },
+  {
+    "chapter_number": 81,
+    "title_ar": "باب اتباع الجنازة والمشي معها والصلاة عليها",
+    "hadith_count": 14,
+    "first_hadith": 4132,
+    "last_hadith": 4145
+  },
+  {
+    "chapter_number": 82,
+    "title_ar": "باب الصلاة على الجنازة",
+    "hadith_count": 26,
+    "first_hadith": 4146,
+    "last_hadith": 4171
+  },
+  {
+    "chapter_number": 83,
+    "title_ar": "باب صلاة النساء على الجنائز",
+    "hadith_count": 1,
+    "first_hadith": 4172,
+    "last_hadith": 4172
+  },
+  {
+    "chapter_number": 84,
+    "title_ar": "باب التكبير على الجنازة",
+    "hadith_count": 13,
+    "first_hadith": 4173,
+    "last_hadith": 4185
+  },
+  {
+    "chapter_number": 85,
+    "title_ar": "باب الصلاة على الجنازة بعد العصر",
+    "hadith_count": 1,
+    "first_hadith": 4186,
+    "last_hadith": 4186
+  },
+  {
+    "chapter_number": 86,
+    "title_ar": "باب الصلاة على الجنازة بين القبور",
+    "hadith_count": 1,
+    "first_hadith": 4187,
+    "last_hadith": 4187
+  },
+  {
+    "chapter_number": 87,
+    "title_ar": "باب الصلاة على أكثر من ميت",
+    "hadith_count": 1,
+    "first_hadith": 4188,
+    "last_hadith": 4188
+  },
+  {
+    "chapter_number": 88,
+    "title_ar": "باب فيمن صلى عليه جماعة",
+    "hadith_count": 2,
+    "first_hadith": 4189,
+    "last_hadith": 4190
+  },
+  {
+    "chapter_number": 89,
+    "title_ar": "باب الصلاة على القبر",
+    "hadith_count": 4,
+    "first_hadith": 4191,
+    "last_hadith": 4194
+  },
+  {
+    "chapter_number": 90,
+    "title_ar": "باب الصلاة على الغائب",
+    "hadith_count": 13,
+    "first_hadith": 4195,
+    "last_hadith": 4207
+  },
+  {
+    "chapter_number": 91,
+    "title_ar": "باب الصلاة على أهل المعاصي",
+    "hadith_count": 3,
+    "first_hadith": 4218,
+    "last_hadith": 4220
+  },
+  {
+    "chapter_number": 92,
+    "title_ar": "باب الصلاة على أهل لا إله إلا الله",
+    "hadith_count": 3,
+    "first_hadith": 4221,
+    "last_hadith": 4223
+  },
+  {
+    "chapter_number": 93,
+    "title_ar": "باب النهي عن الصلاة على المنافقين",
+    "hadith_count": 2,
+    "first_hadith": 4224,
+    "last_hadith": 4225
+  },
+  {
+    "chapter_number": 94,
+    "title_ar": "باب كل أحد يدفن في التربة التي خلق منها",
+    "hadith_count": 3,
+    "first_hadith": 4226,
+    "last_hadith": 4228
+  },
+  {
+    "chapter_number": 95,
+    "title_ar": "باب في اللحد",
+    "hadith_count": 3,
+    "first_hadith": 4229,
+    "last_hadith": 4231
+  },
+  {
+    "chapter_number": 96,
+    "title_ar": "باب في دفن الميت",
+    "hadith_count": 5,
+    "first_hadith": 4232,
+    "last_hadith": 4236
+  },
+  {
+    "chapter_number": 97,
+    "title_ar": "باب الدفن بالليل",
+    "hadith_count": 1,
+    "first_hadith": 4237,
+    "last_hadith": 4237
+  },
+  {
+    "chapter_number": 98,
+    "title_ar": "باب دفن الشهداء في مصارعهم",
+    "hadith_count": 1,
+    "first_hadith": 4238,
+    "last_hadith": 4238
+  },
+  {
+    "chapter_number": 99,
+    "title_ar": "باب ما يقول عند إدخال الميت القبر",
+    "hadith_count": 8,
+    "first_hadith": 4239,
+    "last_hadith": 4246
+  },
+  {
+    "chapter_number": 100,
+    "title_ar": "باب دفن الآثار الصالحة مع الميت",
+    "hadith_count": 1,
+    "first_hadith": 4247,
+    "last_hadith": 4247
+  },
+  {
+    "chapter_number": 101,
+    "title_ar": "باب تلقين الميت بعد دفنه",
+    "hadith_count": 1,
+    "first_hadith": 4248,
+    "last_hadith": 4248
+  },
+  {
+    "chapter_number": 102,
+    "title_ar": "باب رش الماء على القبر",
+    "hadith_count": 2,
+    "first_hadith": 4249,
+    "last_hadith": 4250
+  },
+  {
+    "chapter_number": 103,
+    "title_ar": "باب خطاب القبر",
+    "hadith_count": 2,
+    "first_hadith": 4251,
+    "last_hadith": 4252
+  },
+  {
+    "chapter_number": 104,
+    "title_ar": "باب في ضغطة القبر",
+    "hadith_count": 9,
+    "first_hadith": 4253,
+    "last_hadith": 4261
+  },
+  {
+    "chapter_number": 105,
+    "title_ar": "باب السؤال في القبر",
+    "hadith_count": 19,
+    "first_hadith": 4262,
+    "last_hadith": 4280
+  },
+  {
+    "chapter_number": 106,
+    "title_ar": "باب في العذاب في القبر",
+    "hadith_count": 18,
+    "first_hadith": 4281,
+    "last_hadith": 4298
+  },
+  {
+    "chapter_number": 107,
+    "title_ar": "باب زيارة القبور",
+    "hadith_count": 16,
+    "first_hadith": 4299,
+    "last_hadith": 4314
+  },
+  {
+    "chapter_number": 108,
+    "title_ar": "باب ما يقول إذا زار القبور",
+    "hadith_count": 4,
+    "first_hadith": 4315,
+    "last_hadith": 4318
+  },
+  {
+    "chapter_number": 109,
+    "title_ar": "باب البناء على القبور والجلوس عليها وغير ذلك",
+    "hadith_count": 3,
+    "first_hadith": 4319,
+    "last_hadith": 4321
+  },
+  {
+    "chapter_number": 110,
+    "title_ar": "باب المشي على القبور",
+    "hadith_count": 1,
+    "first_hadith": 4322,
+    "last_hadith": 4322
+  },
+  {
+    "chapter_number": 111,
+    "title_ar": "باب المشي بين القبور في النعال",
+    "hadith_count": 1,
+    "first_hadith": 4323,
+    "last_hadith": 4323
+  }
+]

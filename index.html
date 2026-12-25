@@ -19,6 +19,7 @@
   <meta property="og:title" content="Maktabah Maftoohah — Majma' al-Zawa'id (Al-Haythami)">
   <meta property="og:description" content="Maktabah Maftoohah — Majma' al-Zawa'id (Al-Haythami) (مجمع الزوائد ومنبع الفوائد للحافظ الهيثمي) — Zero-Build Digital Islamic Heritage Library.">
   <meta property="og:url" content="https://maktabah-maftoohah.github.io/majma-al-zawaid-haythami/">
+  <meta property="og:image" content="./assets/og-banner.jpg">
 
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
@@ -28,6 +29,10 @@
     "name": "Maktabah Maftoohah — Majma' al-Zawa'id (Al-Haythami)",
     "url": "https://maktabah-maftoohah.github.io/majma-al-zawaid-haythami/",
     "inLanguage": ["ar", "ms", "en"],
+    "author": {
+      "@type": "Person",
+      "name": "Al-Hafiz Nur ad-Din 'Ali ibn Abi Bakr al-Haythami"
+    },
     "publisher": {
       "@type": "Organization",
       "name": "Maktabah Maftoohah",
@@ -54,18 +59,23 @@
       </div>
       <div class="header-actions">
         <button id="themeToggle" class="btn-icon" title="Tukar Tema">🌙</button>
-        <button id="langToggle" class="btn-pill" title="Tukar Bahasa">MY / EN</button>
+        <button id="langBtnMs" class="btn-pill" title="Tukar Bahasa (Malay)">MS</button>
+        <button id="langBtnEn" class="btn-pill" title="Tukar Bahasa (English)">EN</button>
+        <button id="langBtnAr" class="btn-pill" title="Tukar Bahasa (Arabic)">AR</button>
       </div>
     </div>
   </header>
 
   <main class="app-main">
     <section class="hero-section">
-      <p class="hero-desc">Maktabah Maftoohah — Perpustakaan Digital Terbuka</p>
+      <h1 id="heroDesc">Maktabah Maftoohah — Perpustakaan Digital Terbuka</h1>
+      <section id="statsBar" class="stats-bar"></section>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Cari hadis, nombor, atau perawi / Search / بحث...">
+        <span id="searchStatus"></span>
+      </div>
     </section>
-    <section id="contentView" class="content-container">
-      <p class="loading-state">Memuatkan kandungan...</p>
-    </section>
+    <section id="contentView" class="content-container"></section>
   </main>
 
   <footer class="app-footer">

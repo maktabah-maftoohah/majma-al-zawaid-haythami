@@ -1,0 +1,478 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "باب في كرامة أصله صلى الله عليه وسلم",
+    "hadith_count": 19,
+    "first_hadith": 13819,
+    "last_hadith": 13837
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب ما جاء في مولده ورضاعه وشرح صدره صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 13838,
+    "last_hadith": 13840
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب في أول أمره وشرح صدره أيضا صلى الله عليه وسلم",
+    "hadith_count": 4,
+    "first_hadith": 13841,
+    "last_hadith": 13844
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "باب قدم نبوته صلى الله عليه وسلم",
+    "hadith_count": 7,
+    "first_hadith": 13845,
+    "last_hadith": 13851
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب ختانه صلى الله عليه وسلم.",
+    "hadith_count": 2,
+    "first_hadith": 13852,
+    "last_hadith": 13853
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "باب",
+    "hadith_count": 46,
+    "first_hadith": 13854,
+    "last_hadith": 14282
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "باب عصمته صلى الله عليه وسلم من القرين",
+    "hadith_count": 5,
+    "first_hadith": 13856,
+    "last_hadith": 13860
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "باب عصمته صلى الله عليه وسلم من الباطل",
+    "hadith_count": 7,
+    "first_hadith": 13861,
+    "last_hadith": 13867
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "باب عصمته صلى الله عليه وسلم ممن أراد قتله",
+    "hadith_count": 5,
+    "first_hadith": 13868,
+    "last_hadith": 13872
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "باب تأييده صلى الله عليه وسلم على أعدائه من الإنس والجن",
+    "hadith_count": 5,
+    "first_hadith": 13874,
+    "last_hadith": 13878
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "باب ما كان يدعى به صلى الله عليه وسلم قبل البعثة",
+    "hadith_count": 2,
+    "first_hadith": 13879,
+    "last_hadith": 13880
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "باب ما كان عند أهل الكتاب من أمر نبوته صلى الله عليه وسلم",
+    "hadith_count": 18,
+    "first_hadith": 13883,
+    "last_hadith": 13900
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "باب منه",
+    "hadith_count": 15,
+    "first_hadith": 13901,
+    "last_hadith": 14208
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "باب فيمن أخبر بنبوته صلى الله عليه وسلم",
+    "hadith_count": 10,
+    "first_hadith": 13906,
+    "last_hadith": 13915
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "باب عظم قدره صلى الله عليه وسلم",
+    "hadith_count": 7,
+    "first_hadith": 13916,
+    "last_hadith": 13922
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "....",
+    "hadith_count": 7,
+    "first_hadith": 13923,
+    "last_hadith": 13929
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "باب ما جاء في بعثته صلى الله عليه وسلم وعمومها ونزول الوحي",
+    "hadith_count": 14,
+    "first_hadith": 13930,
+    "last_hadith": 13943
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "باب عموم بعثته صلى الله عليه وسلم",
+    "hadith_count": 11,
+    "first_hadith": 13944,
+    "last_hadith": 13954
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "باب تسليم الحجر والشجر عليه صلى الله عليه وسلم",
+    "hadith_count": 2,
+    "first_hadith": 13955,
+    "last_hadith": 13956
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "باب في مثله ومثل من أطاعه صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 13957,
+    "last_hadith": 13959
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "باب فيمن سمع به ولم يؤمن به صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 13960,
+    "last_hadith": 13962
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "باب وجوب اتباعه صلى الله عليه وسلم على من أدركه",
+    "hadith_count": 1,
+    "first_hadith": 13963,
+    "last_hadith": 13963
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "باب تبلغ بعثته صلى الله عليه وسلم كل أحد",
+    "hadith_count": 2,
+    "first_hadith": 13964,
+    "last_hadith": 13965
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "باب قوله صلى الله عليه وسلم أنا مبلغ والله يهدي",
+    "hadith_count": 1,
+    "first_hadith": 13966,
+    "last_hadith": 13966
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "باب لا نبي بعده صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 13967,
+    "last_hadith": 13967
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "باب فيما أوتي من العلم صلى الله عليه وسلم",
+    "hadith_count": 9,
+    "first_hadith": 13968,
+    "last_hadith": 13976
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "باب ما جاء في الخصائص",
+    "hadith_count": 15,
+    "first_hadith": 13977,
+    "last_hadith": 13991
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "باب ما جاء في دعائه واشتراطه فيه صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 13992,
+    "last_hadith": 13994
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "-[والله]-",
+    "hadith_count": 4,
+    "first_hadith": 13995,
+    "last_hadith": 13998
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "باب بركة دعائه صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 13999,
+    "last_hadith": 13999
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "باب فيمن دعا له صلى الله عليه وسلم",
+    "hadith_count": 5,
+    "first_hadith": 14000,
+    "last_hadith": 14004
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "باب فيما خص به عمن تقدمه صلى الله عليه وسلم",
+    "hadith_count": 2,
+    "first_hadith": 14005,
+    "last_hadith": 14006
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "باب صفته صلى الله عليه وسلم",
+    "hadith_count": 35,
+    "first_hadith": 14018,
+    "last_hadith": 14052
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "باب منه في صفته وطيب رائحته صلى الله عليه وسلم",
+    "hadith_count": 6,
+    "first_hadith": 14053,
+    "last_hadith": 14058
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "باب في سره وعلانيته صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 14059,
+    "last_hadith": 14059
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "باب في أسمائه صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 14060,
+    "last_hadith": 14062
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "باب إخباره صلى الله عليه وسلم بالمغيبات",
+    "hadith_count": 18,
+    "first_hadith": 14063,
+    "last_hadith": 14080
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "باب إخبار الذئب بنبوته صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 14081,
+    "last_hadith": 14083
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "باب سؤال الذئب القوت",
+    "hadith_count": 1,
+    "first_hadith": 14084,
+    "last_hadith": 14084
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "باب شهادة الشجر بنبوته صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 14085,
+    "last_hadith": 14085
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "باب شهادة الضب بنبوته صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 14086,
+    "last_hadith": 14086
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "باب حديث الظبية",
+    "hadith_count": 2,
+    "first_hadith": 14087,
+    "last_hadith": 14088
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "باب ما جاء في الشاة المسمومة",
+    "hadith_count": 6,
+    "first_hadith": 14089,
+    "last_hadith": 14094
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "باب حبس الشمس له صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 14095,
+    "last_hadith": 14097
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "باب رده البصر صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 14098,
+    "last_hadith": 14100
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "باب شفاء السلعة",
+    "hadith_count": 1,
+    "first_hadith": 14101,
+    "last_hadith": 14101
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "باب شفاء الجرح",
+    "hadith_count": 1,
+    "first_hadith": 14102,
+    "last_hadith": 14102
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "باب تسبيح الحصى",
+    "hadith_count": 1,
+    "first_hadith": 14103,
+    "last_hadith": 14103
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "باب معجزاته صلى الله عليه وسلم في الماء ونبعه من بين أصابعه",
+    "hadith_count": 5,
+    "first_hadith": 14104,
+    "last_hadith": 14108
+  },
+  {
+    "chapter_number": 50,
+    "title_ar": "باب معجزته صلى الله عليه وسلم في الطعام وبركته فيه",
+    "hadith_count": 24,
+    "first_hadith": 14109,
+    "last_hadith": 14132
+  },
+  {
+    "chapter_number": 51,
+    "title_ar": "باب قوله صلى الله عليه وسلم ناولني الذراع",
+    "hadith_count": 5,
+    "first_hadith": 14133,
+    "last_hadith": 14137
+  },
+  {
+    "chapter_number": 52,
+    "title_ar": "باب فيمن أكل من فيه شيئا",
+    "hadith_count": 1,
+    "first_hadith": 14138,
+    "last_hadith": 14138
+  },
+  {
+    "chapter_number": 53,
+    "title_ar": "باب بركته صلى الله عليه وسلم في اللبن وآيته فيه",
+    "hadith_count": 4,
+    "first_hadith": 14139,
+    "last_hadith": 14142
+  },
+  {
+    "chapter_number": 54,
+    "title_ar": "باب قدوم وفد الجن وطاعتهم له صلى الله عليه وسلم",
+    "hadith_count": 3,
+    "first_hadith": 14143,
+    "last_hadith": 14145
+  },
+  {
+    "chapter_number": 55,
+    "title_ar": "باب أدب الحيوانات معه صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 14152,
+    "last_hadith": 14152
+  },
+  {
+    "chapter_number": 56,
+    "title_ar": "باب في معجزاته صلى الله عليه وسلم في الحيوانات والشجر وغير ذلك",
+    "hadith_count": 22,
+    "first_hadith": 14153,
+    "last_hadith": 14174
+  },
+  {
+    "chapter_number": 57,
+    "title_ar": "باب في حديث جابر في قصة بعيره",
+    "hadith_count": 1,
+    "first_hadith": 14175,
+    "last_hadith": 14175
+  },
+  {
+    "chapter_number": 58,
+    "title_ar": "باب في شجاعته صلى الله عليه وسلم",
+    "hadith_count": 2,
+    "first_hadith": 14176,
+    "last_hadith": 14177
+  },
+  {
+    "chapter_number": 59,
+    "title_ar": "باب في جوده صلى الله عليه وسلم",
+    "hadith_count": 10,
+    "first_hadith": 14178,
+    "last_hadith": 14187
+  },
+  {
+    "chapter_number": 60,
+    "title_ar": "باب في حسن خلقه وحيائه وحسن معاشرته",
+    "hadith_count": 20,
+    "first_hadith": 14188,
+    "last_hadith": 14207
+  },
+  {
+    "chapter_number": 61,
+    "title_ar": "باب في تواضعه صلى الله عليه وسلم",
+    "hadith_count": 25,
+    "first_hadith": 14209,
+    "last_hadith": 14233
+  },
+  {
+    "chapter_number": 62,
+    "title_ar": "باب فيمن خدمه صلى الله عليه وسلم",
+    "hadith_count": 4,
+    "first_hadith": 14234,
+    "last_hadith": 14237
+  },
+  {
+    "chapter_number": 63,
+    "title_ar": "باب في مرضه ووفاته صلى الله عليه وسلم وما أطلعه الله تعالى عليه من ذلك",
+    "hadith_count": 8,
+    "first_hadith": 14238,
+    "last_hadith": 14245
+  },
+  {
+    "chapter_number": 64,
+    "title_ar": "باب في رؤيا العباس",
+    "hadith_count": 1,
+    "first_hadith": 14246,
+    "last_hadith": 14246
+  },
+  {
+    "chapter_number": 65,
+    "title_ar": "باب ما يحصل لأمته صلى الله عليه وسلم من استغفاره بعد وفاته",
+    "hadith_count": 1,
+    "first_hadith": 14250,
+    "last_hadith": 14250
+  },
+  {
+    "chapter_number": 66,
+    "title_ar": "باب في وداعه صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 14251,
+    "last_hadith": 14251
+  },
+  {
+    "chapter_number": 67,
+    "title_ar": "باب تمني رؤيته صلى الله عليه وسلم",
+    "hadith_count": 1,
+    "first_hadith": 14283,
+    "last_hadith": 14283
+  },
+  {
+    "chapter_number": 68,
+    "title_ar": "باب فيما تركه صلى الله عليه وسلم",
+    "hadith_count": 4,
+    "first_hadith": 14284,
+    "last_hadith": 14287
+  }
+]

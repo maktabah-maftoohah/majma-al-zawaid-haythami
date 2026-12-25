@@ -1,0 +1,947 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "باب كيف يفسر القرآن",
+    "hadith_count": 2,
+    "first_hadith": 10804,
+    "last_hadith": 10805
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب ما جاء في بسم الله الرحمن الرحيم وفاتحة الكتاب",
+    "hadith_count": 10,
+    "first_hadith": 10806,
+    "last_hadith": 10815
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب سورة البقرة",
+    "hadith_count": 6,
+    "first_hadith": 10816,
+    "last_hadith": 10821
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "....",
+    "hadith_count": 65,
+    "first_hadith": 10822,
+    "last_hadith": 10886
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب سورة آل عمران",
+    "hadith_count": 28,
+    "first_hadith": 10887,
+    "last_hadith": 10914
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "29 - 5 - 1 -",
+    "hadith_count": 46,
+    "first_hadith": 10915,
+    "last_hadith": 10960
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "29 - 5 - 2 -",
+    "hadith_count": 1,
+    "first_hadith": 10961,
+    "last_hadith": 10961
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "سورة المائدة",
+    "hadith_count": 29,
+    "first_hadith": 10962,
+    "last_hadith": 10990
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "سورة الأنعام",
+    "hadith_count": 20,
+    "first_hadith": 10991,
+    "last_hadith": 11010
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "سورة الأعراف",
+    "hadith_count": 12,
+    "first_hadith": 11011,
+    "last_hadith": 11023
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "سورة الأنفال",
+    "hadith_count": 11,
+    "first_hadith": 11024,
+    "last_hadith": 11034
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "سورة براءة",
+    "hadith_count": 30,
+    "first_hadith": 11035,
+    "last_hadith": 11064
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "سورة يونس عليه السلام",
+    "hadith_count": 6,
+    "first_hadith": 11065,
+    "last_hadith": 11071
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "سورة هود عليه السلام",
+    "hadith_count": 12,
+    "first_hadith": 11072,
+    "last_hadith": 11083
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "سورة يوسف عليه السلام",
+    "hadith_count": 6,
+    "first_hadith": 11084,
+    "last_hadith": 11089
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "سورة الرعد",
+    "hadith_count": 4,
+    "first_hadith": 11090,
+    "last_hadith": 11094
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "سورة إبراهيم عليه السلام",
+    "hadith_count": 9,
+    "first_hadith": 11095,
+    "last_hadith": 11103
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "سورة الحجر",
+    "hadith_count": 12,
+    "first_hadith": 11104,
+    "last_hadith": 11115
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "سورة النحل",
+    "hadith_count": 7,
+    "first_hadith": 11116,
+    "last_hadith": 11122
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "سورة الإسراء",
+    "hadith_count": 21,
+    "first_hadith": 11123,
+    "last_hadith": 11143
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "سورة الكهف",
+    "hadith_count": 11,
+    "first_hadith": 11144,
+    "last_hadith": 11154
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "سورة مريم عليها السلام",
+    "hadith_count": 8,
+    "first_hadith": 11155,
+    "last_hadith": 11162
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "سورة طه",
+    "hadith_count": 11,
+    "first_hadith": 11163,
+    "last_hadith": 11173
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "سورة الأنبياء عليهم السلام",
+    "hadith_count": 7,
+    "first_hadith": 11174,
+    "last_hadith": 11180
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "سورة الحج",
+    "hadith_count": 6,
+    "first_hadith": 11181,
+    "last_hadith": 11186
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "سورة المؤمنين",
+    "hadith_count": 6,
+    "first_hadith": 11187,
+    "last_hadith": 11192
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "سورة النور",
+    "hadith_count": 3,
+    "first_hadith": 11193,
+    "last_hadith": 11195
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "تفسير قصة الإفك",
+    "hadith_count": 42,
+    "first_hadith": 11196,
+    "last_hadith": 11239
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "سورة الفرقان",
+    "hadith_count": 2,
+    "first_hadith": 11240,
+    "last_hadith": 11241
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "سورة طسم الشعراء",
+    "hadith_count": 6,
+    "first_hadith": 11242,
+    "last_hadith": 11247
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "سورة النمل",
+    "hadith_count": 2,
+    "first_hadith": 11248,
+    "last_hadith": 11249
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "سورة القصص",
+    "hadith_count": 9,
+    "first_hadith": 11250,
+    "last_hadith": 11258
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "سورة العنكبوت",
+    "hadith_count": 1,
+    "first_hadith": 11259,
+    "last_hadith": 11259
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "سورة الروم",
+    "hadith_count": 4,
+    "first_hadith": 11260,
+    "last_hadith": 11263
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "سورة لقمان عليه السلام",
+    "hadith_count": 1,
+    "first_hadith": 11264,
+    "last_hadith": 11264
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "سورة السجدة",
+    "hadith_count": 6,
+    "first_hadith": 11265,
+    "last_hadith": 11270
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "سورة الأحزاب",
+    "hadith_count": 13,
+    "first_hadith": 11271,
+    "last_hadith": 11285
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "سورة سبأ",
+    "hadith_count": 3,
+    "first_hadith": 11286,
+    "last_hadith": 11288
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "سورة فاطر",
+    "hadith_count": 8,
+    "first_hadith": 11289,
+    "last_hadith": 11296
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "سورة يس",
+    "hadith_count": 4,
+    "first_hadith": 11297,
+    "last_hadith": 11300
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "سورة والصافات",
+    "hadith_count": 2,
+    "first_hadith": 11301,
+    "last_hadith": 11302
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "سورة ص",
+    "hadith_count": 6,
+    "first_hadith": 11304,
+    "last_hadith": 11309
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "سورة الزمر",
+    "hadith_count": 8,
+    "first_hadith": 11310,
+    "last_hadith": 11317
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "سورة غافر",
+    "hadith_count": 4,
+    "first_hadith": 11318,
+    "last_hadith": 11321
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "سورة حم السجدة",
+    "hadith_count": 1,
+    "first_hadith": 11322,
+    "last_hadith": 11322
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "سورة حم عسق",
+    "hadith_count": 6,
+    "first_hadith": 11323,
+    "last_hadith": 11329
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "سورة الزخرف",
+    "hadith_count": 2,
+    "first_hadith": 11330,
+    "last_hadith": 11331
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "سورة الدخان",
+    "hadith_count": 2,
+    "first_hadith": 11332,
+    "last_hadith": 11333
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "سورة الأحقاف",
+    "hadith_count": 9,
+    "first_hadith": 11334,
+    "last_hadith": 11343
+  },
+  {
+    "chapter_number": 50,
+    "title_ar": "سورة الفتح",
+    "hadith_count": 5,
+    "first_hadith": 11344,
+    "last_hadith": 11348
+  },
+  {
+    "chapter_number": 51,
+    "title_ar": "سورة الحجرات",
+    "hadith_count": 13,
+    "first_hadith": 11349,
+    "last_hadith": 11361
+  },
+  {
+    "chapter_number": 52,
+    "title_ar": "سورة ق",
+    "hadith_count": 3,
+    "first_hadith": 11362,
+    "last_hadith": 11364
+  },
+  {
+    "chapter_number": 53,
+    "title_ar": "سورة والذاريات",
+    "hadith_count": 3,
+    "first_hadith": 11365,
+    "last_hadith": 11367
+  },
+  {
+    "chapter_number": 54,
+    "title_ar": "سورة والطور",
+    "hadith_count": 3,
+    "first_hadith": 11368,
+    "last_hadith": 11370
+  },
+  {
+    "chapter_number": 55,
+    "title_ar": "سورة والنجم",
+    "hadith_count": 11,
+    "first_hadith": 11371,
+    "last_hadith": 11381
+  },
+  {
+    "chapter_number": 56,
+    "title_ar": "سورة اقتربت",
+    "hadith_count": 3,
+    "first_hadith": 11383,
+    "last_hadith": 11385
+  },
+  {
+    "chapter_number": 57,
+    "title_ar": "سورة الرحمن",
+    "hadith_count": 4,
+    "first_hadith": 11387,
+    "last_hadith": 11392
+  },
+  {
+    "chapter_number": 58,
+    "title_ar": "سورة الواقعة",
+    "hadith_count": 6,
+    "first_hadith": 11394,
+    "last_hadith": 11400
+  },
+  {
+    "chapter_number": 59,
+    "title_ar": "سورة الحديد",
+    "hadith_count": 4,
+    "first_hadith": 11401,
+    "last_hadith": 11404
+  },
+  {
+    "chapter_number": 60,
+    "title_ar": "سورة المجادلة",
+    "hadith_count": 4,
+    "first_hadith": 11405,
+    "last_hadith": 11408
+  },
+  {
+    "chapter_number": 61,
+    "title_ar": "سورة الحشر",
+    "hadith_count": 2,
+    "first_hadith": 11409,
+    "last_hadith": 11410
+  },
+  {
+    "chapter_number": 62,
+    "title_ar": "سورة الممتحنة",
+    "hadith_count": 6,
+    "first_hadith": 11411,
+    "last_hadith": 11416
+  },
+  {
+    "chapter_number": 63,
+    "title_ar": "سورة الجمعة",
+    "hadith_count": 3,
+    "first_hadith": 11417,
+    "last_hadith": 11419
+  },
+  {
+    "chapter_number": 64,
+    "title_ar": "سورة المنافقين",
+    "hadith_count": 1,
+    "first_hadith": 11420,
+    "last_hadith": 11420
+  },
+  {
+    "chapter_number": 65,
+    "title_ar": "سورة الطلاق",
+    "hadith_count": 3,
+    "first_hadith": 11421,
+    "last_hadith": 11423
+  },
+  {
+    "chapter_number": 66,
+    "title_ar": "سورة التحريم",
+    "hadith_count": 5,
+    "first_hadith": 11424,
+    "last_hadith": 11428
+  },
+  {
+    "chapter_number": 67,
+    "title_ar": "سورة تبارك",
+    "hadith_count": 5,
+    "first_hadith": 11429,
+    "last_hadith": 11433
+  },
+  {
+    "chapter_number": 68,
+    "title_ar": "سورة ن",
+    "hadith_count": 3,
+    "first_hadith": 11434,
+    "last_hadith": 11436
+  },
+  {
+    "chapter_number": 69,
+    "title_ar": "سورة الحاقة",
+    "hadith_count": 2,
+    "first_hadith": 11437,
+    "last_hadith": 11438
+  },
+  {
+    "chapter_number": 70,
+    "title_ar": "سورة سأل",
+    "hadith_count": 2,
+    "first_hadith": 11439,
+    "last_hadith": 11440
+  },
+  {
+    "chapter_number": 71,
+    "title_ar": "سورة قل أوحي إلي",
+    "hadith_count": 2,
+    "first_hadith": 11441,
+    "last_hadith": 11442
+  },
+  {
+    "chapter_number": 72,
+    "title_ar": "سورة المزمل",
+    "hadith_count": 5,
+    "first_hadith": 11443,
+    "last_hadith": 11447
+  },
+  {
+    "chapter_number": 73,
+    "title_ar": "باب سورة المدثر",
+    "hadith_count": 8,
+    "first_hadith": 11448,
+    "last_hadith": 11455
+  },
+  {
+    "chapter_number": 74,
+    "title_ar": "سورة القيامة",
+    "hadith_count": 2,
+    "first_hadith": 11456,
+    "last_hadith": 11457
+  },
+  {
+    "chapter_number": 75,
+    "title_ar": "سورة هل أتى على الإنسان",
+    "hadith_count": 1,
+    "first_hadith": 11458,
+    "last_hadith": 11458
+  },
+  {
+    "chapter_number": 76,
+    "title_ar": "سورة والمرسلات",
+    "hadith_count": 1,
+    "first_hadith": 11459,
+    "last_hadith": 11459
+  },
+  {
+    "chapter_number": 77,
+    "title_ar": "سورة عم يتساءلون",
+    "hadith_count": 4,
+    "first_hadith": 11460,
+    "last_hadith": 11463
+  },
+  {
+    "chapter_number": 78,
+    "title_ar": "سورة والنازعات",
+    "hadith_count": 3,
+    "first_hadith": 11464,
+    "last_hadith": 11466
+  },
+  {
+    "chapter_number": 79,
+    "title_ar": "سورة إذا الشمس كورت",
+    "hadith_count": 5,
+    "first_hadith": 11467,
+    "last_hadith": 11471
+  },
+  {
+    "chapter_number": 80,
+    "title_ar": "سورة إذا السماء انفطرت",
+    "hadith_count": 2,
+    "first_hadith": 11472,
+    "last_hadith": 11473
+  },
+  {
+    "chapter_number": 81,
+    "title_ar": "سورة ويل للمطففين",
+    "hadith_count": 3,
+    "first_hadith": 11474,
+    "last_hadith": 11476
+  },
+  {
+    "chapter_number": 82,
+    "title_ar": "سورة إذا السماء انشقت",
+    "hadith_count": 3,
+    "first_hadith": 11477,
+    "last_hadith": 11479
+  },
+  {
+    "chapter_number": 83,
+    "title_ar": "سورة البروج",
+    "hadith_count": 3,
+    "first_hadith": 11480,
+    "last_hadith": 11482
+  },
+  {
+    "chapter_number": 84,
+    "title_ar": "سورة والسماء والطارق",
+    "hadith_count": 1,
+    "first_hadith": 11483,
+    "last_hadith": 11483
+  },
+  {
+    "chapter_number": 85,
+    "title_ar": "سورة سبح",
+    "hadith_count": 6,
+    "first_hadith": 11484,
+    "last_hadith": 11489
+  },
+  {
+    "chapter_number": 86,
+    "title_ar": "سورة والفجر",
+    "hadith_count": 2,
+    "first_hadith": 11490,
+    "last_hadith": 11491
+  },
+  {
+    "chapter_number": 87,
+    "title_ar": "سورة لا أقسم",
+    "hadith_count": 3,
+    "first_hadith": 11492,
+    "last_hadith": 11494
+  },
+  {
+    "chapter_number": 88,
+    "title_ar": "سورة والشمس وضحاها",
+    "hadith_count": 1,
+    "first_hadith": 11495,
+    "last_hadith": 11495
+  },
+  {
+    "chapter_number": 89,
+    "title_ar": "سورة والليل",
+    "hadith_count": 1,
+    "first_hadith": 11496,
+    "last_hadith": 11496
+  },
+  {
+    "chapter_number": 90,
+    "title_ar": "سورة والضحى",
+    "hadith_count": 3,
+    "first_hadith": 11497,
+    "last_hadith": 11499
+  },
+  {
+    "chapter_number": 91,
+    "title_ar": "سورة ألم نشرح",
+    "hadith_count": 2,
+    "first_hadith": 11500,
+    "last_hadith": 11501
+  },
+  {
+    "chapter_number": 92,
+    "title_ar": "سورة اقرأ باسم ربك",
+    "hadith_count": 3,
+    "first_hadith": 11502,
+    "last_hadith": 11504
+  },
+  {
+    "chapter_number": 93,
+    "title_ar": "سورة إنا أنزلناه",
+    "hadith_count": 2,
+    "first_hadith": 11505,
+    "last_hadith": 11506
+  },
+  {
+    "chapter_number": 94,
+    "title_ar": "سورة لم يكن",
+    "hadith_count": 5,
+    "first_hadith": 11507,
+    "last_hadith": 11511
+  },
+  {
+    "chapter_number": 95,
+    "title_ar": "سورة إذا زلزلت",
+    "hadith_count": 3,
+    "first_hadith": 11512,
+    "last_hadith": 11514
+  },
+  {
+    "chapter_number": 96,
+    "title_ar": "سورة والعاديات",
+    "hadith_count": 2,
+    "first_hadith": 11515,
+    "last_hadith": 11516
+  },
+  {
+    "chapter_number": 97,
+    "title_ar": "سورة ألهاكم",
+    "hadith_count": 3,
+    "first_hadith": 11517,
+    "last_hadith": 11519
+  },
+  {
+    "chapter_number": 98,
+    "title_ar": "سورة لإيلاف قريش",
+    "hadith_count": 1,
+    "first_hadith": 11520,
+    "last_hadith": 11520
+  },
+  {
+    "chapter_number": 99,
+    "title_ar": "سورة أرأيت",
+    "hadith_count": 4,
+    "first_hadith": 11521,
+    "last_hadith": 11524
+  },
+  {
+    "chapter_number": 100,
+    "title_ar": "سورة إنا أعطيناك الكوثر",
+    "hadith_count": 3,
+    "first_hadith": 11525,
+    "last_hadith": 11527
+  },
+  {
+    "chapter_number": 101,
+    "title_ar": "سورة إذا جاء نصر الله",
+    "hadith_count": 1,
+    "first_hadith": 11528,
+    "last_hadith": 11528
+  },
+  {
+    "chapter_number": 102,
+    "title_ar": "سورة تبت",
+    "hadith_count": 1,
+    "first_hadith": 11529,
+    "last_hadith": 11529
+  },
+  {
+    "chapter_number": 103,
+    "title_ar": "سورة قل هو الله أحد وما ورد فيها من الفضل وما ضم إليها من الفضل",
+    "hadith_count": 26,
+    "first_hadith": 11530,
+    "last_hadith": 11555
+  },
+  {
+    "chapter_number": 104,
+    "title_ar": "باب ما جاء من المعوذتين",
+    "hadith_count": 9,
+    "first_hadith": 11556,
+    "last_hadith": 11564
+  },
+  {
+    "chapter_number": 105,
+    "title_ar": "باب القراءات",
+    "hadith_count": 49,
+    "first_hadith": 11565,
+    "last_hadith": 11613
+  },
+  {
+    "chapter_number": 106,
+    "title_ar": "باب ما جاء في المصحف",
+    "hadith_count": 1,
+    "first_hadith": 11614,
+    "last_hadith": 11614
+  },
+  {
+    "chapter_number": 107,
+    "title_ar": "باب فيما نسخ",
+    "hadith_count": 2,
+    "first_hadith": 11615,
+    "last_hadith": 11616
+  },
+  {
+    "chapter_number": 108,
+    "title_ar": "باب تسمية السور",
+    "hadith_count": 1,
+    "first_hadith": 11617,
+    "last_hadith": 11617
+  },
+  {
+    "chapter_number": 109,
+    "title_ar": "باب كيف نزل القرآن",
+    "hadith_count": 2,
+    "first_hadith": 11618,
+    "last_hadith": 11619
+  },
+  {
+    "chapter_number": 110,
+    "title_ar": "باب في أماكن نزوله",
+    "hadith_count": 2,
+    "first_hadith": 11620,
+    "last_hadith": 11621
+  },
+  {
+    "chapter_number": 111,
+    "title_ar": "باب في السور التي لا يقرؤها منافق",
+    "hadith_count": 1,
+    "first_hadith": 11622,
+    "last_hadith": 11622
+  },
+  {
+    "chapter_number": 112,
+    "title_ar": "باب لا يخلط مع القرآن غيره",
+    "hadith_count": 2,
+    "first_hadith": 11623,
+    "last_hadith": 11624
+  },
+  {
+    "chapter_number": 113,
+    "title_ar": "باب فضل القرآن",
+    "hadith_count": 8,
+    "first_hadith": 11625,
+    "last_hadith": 11632
+  },
+  {
+    "chapter_number": 114,
+    "title_ar": "باب منه في فضل القرآن ومن قرأه",
+    "hadith_count": 34,
+    "first_hadith": 11633,
+    "last_hadith": 11667
+  },
+  {
+    "chapter_number": 115,
+    "title_ar": "باب القراءة في المصحف وغيره",
+    "hadith_count": 3,
+    "first_hadith": 11668,
+    "last_hadith": 11670
+  },
+  {
+    "chapter_number": 116,
+    "title_ar": "باب فيمن علم ولده القرآن",
+    "hadith_count": 2,
+    "first_hadith": 11671,
+    "last_hadith": 11672
+  },
+  {
+    "chapter_number": 117,
+    "title_ar": "باب فيمن تعلم القرآن وعلمه",
+    "hadith_count": 8,
+    "first_hadith": 11673,
+    "last_hadith": 11680
+  },
+  {
+    "chapter_number": 118,
+    "title_ar": "باب فيمن قرأ القرآن من ذرية اليهود",
+    "hadith_count": 1,
+    "first_hadith": 11681,
+    "last_hadith": 11681
+  },
+  {
+    "chapter_number": 119,
+    "title_ar": "باب فيمن تعلم القرآن ثم نسيه",
+    "hadith_count": 1,
+    "first_hadith": 11682,
+    "last_hadith": 11682
+  },
+  {
+    "chapter_number": 120,
+    "title_ar": "باب اقرءوا القرآن ولا تغلوا فيه ولا تجفوا عنه",
+    "hadith_count": 2,
+    "first_hadith": 11683,
+    "last_hadith": 11684
+  },
+  {
+    "chapter_number": 121,
+    "title_ar": "باب مثل الذي يقرأ القرآن",
+    "hadith_count": 1,
+    "first_hadith": 11685,
+    "last_hadith": 11685
+  },
+  {
+    "chapter_number": 122,
+    "title_ar": "باب فيمن يقرأ القرآن منكوسا",
+    "hadith_count": 1,
+    "first_hadith": 11686,
+    "last_hadith": 11686
+  },
+  {
+    "chapter_number": 123,
+    "title_ar": "باب في القراء المرائين",
+    "hadith_count": 1,
+    "first_hadith": 11687,
+    "last_hadith": 11687
+  },
+  {
+    "chapter_number": 124,
+    "title_ar": "باب الفترة عن القرآن",
+    "hadith_count": 1,
+    "first_hadith": 11688,
+    "last_hadith": 11688
+  },
+  {
+    "chapter_number": 125,
+    "title_ar": "باب تعاهد القرآن",
+    "hadith_count": 3,
+    "first_hadith": 11689,
+    "last_hadith": 11691
+  },
+  {
+    "chapter_number": 126,
+    "title_ar": "باب المد في القراءة",
+    "hadith_count": 1,
+    "first_hadith": 11692,
+    "last_hadith": 11692
+  },
+  {
+    "chapter_number": 127,
+    "title_ar": "باب القراءة بلحون العرب",
+    "hadith_count": 1,
+    "first_hadith": 11693,
+    "last_hadith": 11693
+  },
+  {
+    "chapter_number": 128,
+    "title_ar": "باب القراءة بالحزن",
+    "hadith_count": 2,
+    "first_hadith": 11694,
+    "last_hadith": 11695
+  },
+  {
+    "chapter_number": 129,
+    "title_ar": "باب الترنم بالقرآن",
+    "hadith_count": 1,
+    "first_hadith": 11696,
+    "last_hadith": 11696
+  },
+  {
+    "chapter_number": 130,
+    "title_ar": "باب أي الناس أحسن قراءة",
+    "hadith_count": 1,
+    "first_hadith": 11697,
+    "last_hadith": 11697
+  },
+  {
+    "chapter_number": 131,
+    "title_ar": "باب التغني بالقرآن",
+    "hadith_count": 3,
+    "first_hadith": 11698,
+    "last_hadith": 11700
+  },
+  {
+    "chapter_number": 132,
+    "title_ar": "باب القراءة بالصوت الحسن",
+    "hadith_count": 9,
+    "first_hadith": 11701,
+    "last_hadith": 11709
+  },
+  {
+    "chapter_number": 133,
+    "title_ar": "باب قراءة القرآن في البيت",
+    "hadith_count": 1,
+    "first_hadith": 11710,
+    "last_hadith": 11710
+  },
+  {
+    "chapter_number": 134,
+    "title_ar": "باب في كم يقرأ القرآن",
+    "hadith_count": 1,
+    "first_hadith": 11711,
+    "last_hadith": 11711
+  },
+  {
+    "chapter_number": 135,
+    "title_ar": "باب الدعاء عند ختم القرآن",
+    "hadith_count": 2,
+    "first_hadith": 11712,
+    "last_hadith": 11713
+  }
+]

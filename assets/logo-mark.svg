@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#064e3b"/>
+  <rect x="12" y="12" width="488" height="488" fill="none" stroke="#d97706" stroke-width="3" rx="16"/>
+  <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#fef3c7" font-family="sans-serif" font-weight="700" font-size="56">MM</text>
+  <text x="50%" y="66%" dominant-baseline="middle" text-anchor="middle" fill="#a7f3d0" font-family="serif" font-size="64" dir="rtl">مجمع الزوائد</text>
+</svg>

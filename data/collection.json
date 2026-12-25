@@ -2,6 +2,11 @@
   "collection": "majma-al-zawaid-haythami",
   "title": "Maktabah Maftoohah — Majma' al-Zawa'id (Al-Haythami)",
   "title_ar": "مجمع الزوائد ومنبع الفوائد للحافظ الهيثمي",
-  "seeded": true,
-  "items": []
+  "author": "Al-Hafiz Nur ad-Din 'Ali ibn Abi Bakr al-Haythami (735–807 AH)",
+  "edition": "Maktabat al-Qudsi, Cairo (1414 AH / 1994 CE), ed. Husam ad-Din al-Qudsi",
+  "volumes": 10,
+  "total_books": 45,
+  "total_hadiths": 18690,
+  "numbered_hadiths": 18689,
+  "source": "OpenITI Shamela0000061-ara1 & Turath Book ID 61"
 }

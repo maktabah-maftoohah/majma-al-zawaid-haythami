@@ -1,0 +1,625 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "باب فرض الزكاة",
+    "hadith_count": 30,
+    "first_hadith": 4324,
+    "last_hadith": 4353
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب زكاة الحلي",
+    "hadith_count": 5,
+    "first_hadith": 4354,
+    "last_hadith": 4358
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب زكاة أموال الأيتام",
+    "hadith_count": 3,
+    "first_hadith": 4359,
+    "last_hadith": 4361
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "باب أخذ الزكاة من العطاء",
+    "hadith_count": 1,
+    "first_hadith": 4362,
+    "last_hadith": 4362
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب فيمن أدى الزكاة وقرى الضيف",
+    "hadith_count": 3,
+    "first_hadith": 4363,
+    "last_hadith": 4365
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "باب فيمن يتصدق بثلث ما يخرج من زرعه",
+    "hadith_count": 2,
+    "first_hadith": 4366,
+    "last_hadith": 4367
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "باب أفضل درجات الإسلام بعد الصلاة الزكاة",
+    "hadith_count": 1,
+    "first_hadith": 4368,
+    "last_hadith": 4368
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "باب ما لا زكاة فيه",
+    "hadith_count": 1,
+    "first_hadith": 4369,
+    "last_hadith": 4369
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "باب صدقة الخيل والرقيق وغير ذلك",
+    "hadith_count": 8,
+    "first_hadith": 4370,
+    "last_hadith": 4377
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "باب فيما كان دون النصاب وما تجب فيه الزكاة",
+    "hadith_count": 4,
+    "first_hadith": 4378,
+    "last_hadith": 4381
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "6 - 11 - 1 -",
+    "hadith_count": 2,
+    "first_hadith": 4382,
+    "last_hadith": 4383
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "باب منه في بيان الزكاة",
+    "hadith_count": 15,
+    "first_hadith": 4384,
+    "last_hadith": 4398
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "باب زكاة الحبوب",
+    "hadith_count": 1,
+    "first_hadith": 4399,
+    "last_hadith": 4399
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "باب الخرص",
+    "hadith_count": 6,
+    "first_hadith": 4400,
+    "last_hadith": 4405
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "باب النهي عن جداد النخل بالليل",
+    "hadith_count": 1,
+    "first_hadith": 4406,
+    "last_hadith": 4406
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "باب وضع الأقناء في المسجد",
+    "hadith_count": 1,
+    "first_hadith": 4407,
+    "last_hadith": 4407
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "باب زكاة العسل",
+    "hadith_count": 2,
+    "first_hadith": 4408,
+    "last_hadith": 4409
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "باب في الركاز والمعادن",
+    "hadith_count": 10,
+    "first_hadith": 4410,
+    "last_hadith": 4419
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "باب متى تجب الزكاة",
+    "hadith_count": 1,
+    "first_hadith": 4420,
+    "last_hadith": 4420
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "باب تعجيل الزكاة",
+    "hadith_count": 3,
+    "first_hadith": 4421,
+    "last_hadith": 4423
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "باب أين تؤخذ الصدقة",
+    "hadith_count": 1,
+    "first_hadith": 4424,
+    "last_hadith": 4424
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "باب رضاء المصدق",
+    "hadith_count": 2,
+    "first_hadith": 4425,
+    "last_hadith": 4426
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "باب دفع الصدقات إلى الأمراء",
+    "hadith_count": 2,
+    "first_hadith": 4427,
+    "last_hadith": 4428
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "باب صدقة الفطر",
+    "hadith_count": 14,
+    "first_hadith": 4429,
+    "last_hadith": 4442
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "باب التعدي في الصدقة",
+    "hadith_count": 6,
+    "first_hadith": 4443,
+    "last_hadith": 4448
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "باب العمال على الصدقة وما لهم منها",
+    "hadith_count": 5,
+    "first_hadith": 4449,
+    "last_hadith": 4453
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "باب",
+    "hadith_count": 19,
+    "first_hadith": 4454,
+    "last_hadith": 4569
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "باب ما يخاف على العمال",
+    "hadith_count": 11,
+    "first_hadith": 4455,
+    "last_hadith": 4465
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "باب تفرقة الصدقات",
+    "hadith_count": 3,
+    "first_hadith": 4466,
+    "last_hadith": 4468
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "باب في العشارين والعرفاء وأصحاب المكوس",
+    "hadith_count": 13,
+    "first_hadith": 4469,
+    "last_hadith": 4481
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "باب الصدقة لرسول الله صلى الله عليه وسلم ولآله ولمواليهم",
+    "hadith_count": 13,
+    "first_hadith": 4482,
+    "last_hadith": 4494
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "باب في الفقير يهدي للغني من الصدقة",
+    "hadith_count": 1,
+    "first_hadith": 4495,
+    "last_hadith": 4495
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "باب فيمن لا تحل له الزكاة",
+    "hadith_count": 5,
+    "first_hadith": 4496,
+    "last_hadith": 4500
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "باب في المسكين",
+    "hadith_count": 1,
+    "first_hadith": 4501,
+    "last_hadith": 4501
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "باب ما جاء في السؤال",
+    "hadith_count": 31,
+    "first_hadith": 4502,
+    "last_hadith": 4532
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "باب فيمن سأل فرد",
+    "hadith_count": 1,
+    "first_hadith": 4549,
+    "last_hadith": 4549
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "باب فيمن يحل له السؤال",
+    "hadith_count": 3,
+    "first_hadith": 4550,
+    "last_hadith": 4552
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "باب فيمن جاءه شيء من غير مسألة ولا إشراف",
+    "hadith_count": 8,
+    "first_hadith": 4553,
+    "last_hadith": 4560
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "باب فيمن جاءه شيء وهو محتاج إليه",
+    "hadith_count": 2,
+    "first_hadith": 4561,
+    "last_hadith": 4562
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "باب في حق السائل",
+    "hadith_count": 2,
+    "first_hadith": 4563,
+    "last_hadith": 4564
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "باب فيمن سأله محتاج فرده",
+    "hadith_count": 1,
+    "first_hadith": 4566,
+    "last_hadith": 4566
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "باب فيمن سأل بوجه الله عز وجل",
+    "hadith_count": 1,
+    "first_hadith": 4567,
+    "last_hadith": 4567
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "باب عرض الصدقة على أهلها",
+    "hadith_count": 1,
+    "first_hadith": 4570,
+    "last_hadith": 4570
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "باب تألف الناس بالعطية",
+    "hadith_count": 2,
+    "first_hadith": 4571,
+    "last_hadith": 4572
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "باب الصدقة التي على الإنسان كل يوم",
+    "hadith_count": 4,
+    "first_hadith": 4573,
+    "last_hadith": 4576
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "باب ما نقص مال من صدقة",
+    "hadith_count": 3,
+    "first_hadith": 4577,
+    "last_hadith": 4579
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "باب الحث على الصدقة بقوله اتقوا النار ولو بشق تمرة ونحو ذلك",
+    "hadith_count": 15,
+    "first_hadith": 4580,
+    "last_hadith": 4594
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "باب في حق المال",
+    "hadith_count": 3,
+    "first_hadith": 4595,
+    "last_hadith": 4597
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "باب لا حسد إلا في اثنتين",
+    "hadith_count": 3,
+    "first_hadith": 4598,
+    "last_hadith": 4600
+  },
+  {
+    "chapter_number": 50,
+    "title_ar": "باب إرغام الشيطان بالصدقة",
+    "hadith_count": 1,
+    "first_hadith": 4601,
+    "last_hadith": 4601
+  },
+  {
+    "chapter_number": 51,
+    "title_ar": "باب ما تصدقت فأبقيت",
+    "hadith_count": 1,
+    "first_hadith": 4602,
+    "last_hadith": 4602
+  },
+  {
+    "chapter_number": 52,
+    "title_ar": "باب فضل الصدقة",
+    "hadith_count": 16,
+    "first_hadith": 4603,
+    "last_hadith": 4618
+  },
+  {
+    "chapter_number": 53,
+    "title_ar": "باب أجر الصدقة",
+    "hadith_count": 5,
+    "first_hadith": 4619,
+    "last_hadith": 4623
+  },
+  {
+    "chapter_number": 54,
+    "title_ar": "باب مناولة المسكين",
+    "hadith_count": 1,
+    "first_hadith": 4624,
+    "last_hadith": 4624
+  },
+  {
+    "chapter_number": 55,
+    "title_ar": "باب لا يقبل الله إلا الطيب",
+    "hadith_count": 2,
+    "first_hadith": 4625,
+    "last_hadith": 4626
+  },
+  {
+    "chapter_number": 56,
+    "title_ar": "باب فيمن تصدق بما يكره",
+    "hadith_count": 2,
+    "first_hadith": 4627,
+    "last_hadith": 4628
+  },
+  {
+    "chapter_number": 57,
+    "title_ar": "باب الصدقة بجميع المال",
+    "hadith_count": 1,
+    "first_hadith": 4629,
+    "last_hadith": 4629
+  },
+  {
+    "chapter_number": 58,
+    "title_ar": "باب الهدية إلى الكعبة",
+    "hadith_count": 1,
+    "first_hadith": 4630,
+    "last_hadith": 4630
+  },
+  {
+    "chapter_number": 59,
+    "title_ar": "باب الصدقة بأفضل ما يجد",
+    "hadith_count": 2,
+    "first_hadith": 4631,
+    "last_hadith": 4632
+  },
+  {
+    "chapter_number": 60,
+    "title_ar": "باب فيمن تصدق بعرضه",
+    "hadith_count": 3,
+    "first_hadith": 4633,
+    "last_hadith": 4635
+  },
+  {
+    "chapter_number": 61,
+    "title_ar": "باب صدقة السر",
+    "hadith_count": 4,
+    "first_hadith": 4636,
+    "last_hadith": 4639
+  },
+  {
+    "chapter_number": 62,
+    "title_ar": "باب أي الصدقة أفضل",
+    "hadith_count": 7,
+    "first_hadith": 4640,
+    "last_hadith": 4646
+  },
+  {
+    "chapter_number": 63,
+    "title_ar": "باب الصدقة على الأقارب وصدقة المرأة على زوجها",
+    "hadith_count": 11,
+    "first_hadith": 4647,
+    "last_hadith": 4657
+  },
+  {
+    "chapter_number": 64,
+    "title_ar": "باب في نفقة الرجل على نفسه وأهله وغير ذلك",
+    "hadith_count": 9,
+    "first_hadith": 4658,
+    "last_hadith": 4667
+  },
+  {
+    "chapter_number": 65,
+    "title_ar": "باب في المكثرين",
+    "hadith_count": 4,
+    "first_hadith": 4668,
+    "last_hadith": 4671
+  },
+  {
+    "chapter_number": 66,
+    "title_ar": "باب فيمن تفتح عليهم الدنيا",
+    "hadith_count": 3,
+    "first_hadith": 4673,
+    "last_hadith": 4675
+  },
+  {
+    "chapter_number": 67,
+    "title_ar": "باب اللهم أعط منفقا خلفا",
+    "hadith_count": 3,
+    "first_hadith": 4676,
+    "last_hadith": 4678
+  },
+  {
+    "chapter_number": 68,
+    "title_ar": "باب في الإنفاق",
+    "hadith_count": 10,
+    "first_hadith": 4679,
+    "last_hadith": 4688
+  },
+  {
+    "chapter_number": 69,
+    "title_ar": "باب في الادخار",
+    "hadith_count": 12,
+    "first_hadith": 4689,
+    "last_hadith": 4701
+  },
+  {
+    "chapter_number": 70,
+    "title_ar": "باب في البخل",
+    "hadith_count": 4,
+    "first_hadith": 4702,
+    "last_hadith": 4705
+  },
+  {
+    "chapter_number": 71,
+    "title_ar": "باب في السخاء",
+    "hadith_count": 6,
+    "first_hadith": 4706,
+    "last_hadith": 4711
+  },
+  {
+    "chapter_number": 72,
+    "title_ar": "باب التجاوز عن ذنب السخي",
+    "hadith_count": 1,
+    "first_hadith": 4712,
+    "last_hadith": 4712
+  },
+  {
+    "chapter_number": 73,
+    "title_ar": "باب في الوقف",
+    "hadith_count": 3,
+    "first_hadith": 4713,
+    "last_hadith": 4715
+  },
+  {
+    "chapter_number": 74,
+    "title_ar": "باب الصدقة لا تورث",
+    "hadith_count": 1,
+    "first_hadith": 4716,
+    "last_hadith": 4716
+  },
+  {
+    "chapter_number": 75,
+    "title_ar": "باب الصدقة المجحفة",
+    "hadith_count": 1,
+    "first_hadith": 4717,
+    "last_hadith": 4717
+  },
+  {
+    "chapter_number": 76,
+    "title_ar": "باب الصدقة على المماليك",
+    "hadith_count": 1,
+    "first_hadith": 4718,
+    "last_hadith": 4718
+  },
+  {
+    "chapter_number": 77,
+    "title_ar": "باب فيمن أطعم مسلما أو سقاه",
+    "hadith_count": 5,
+    "first_hadith": 4719,
+    "last_hadith": 4723
+  },
+  {
+    "chapter_number": 78,
+    "title_ar": "باب سقي الماء",
+    "hadith_count": 8,
+    "first_hadith": 4724,
+    "last_hadith": 4731
+  },
+  {
+    "chapter_number": 79,
+    "title_ar": "باب أجر الماء والملح والنار",
+    "hadith_count": 2,
+    "first_hadith": 4732,
+    "last_hadith": 4733
+  },
+  {
+    "chapter_number": 80,
+    "title_ar": "باب ما جاء في المنحة",
+    "hadith_count": 5,
+    "first_hadith": 4734,
+    "last_hadith": 4738
+  },
+  {
+    "chapter_number": 81,
+    "title_ar": "باب فيمن غرس غرسا أو بنى بنيانا",
+    "hadith_count": 2,
+    "first_hadith": 4739,
+    "last_hadith": 4740
+  },
+  {
+    "chapter_number": 82,
+    "title_ar": "باب فيما يؤجر فيه المسلم",
+    "hadith_count": 4,
+    "first_hadith": 4741,
+    "last_hadith": 4744
+  },
+  {
+    "chapter_number": 83,
+    "title_ar": "باب عزل الأذى عن الطريق",
+    "hadith_count": 4,
+    "first_hadith": 4745,
+    "last_hadith": 4748
+  },
+  {
+    "chapter_number": 84,
+    "title_ar": "باب كل معروف صدقة",
+    "hadith_count": 9,
+    "first_hadith": 4749,
+    "last_hadith": 4757
+  },
+  {
+    "chapter_number": 85,
+    "title_ar": "باب فيمن يجري عليه أجره بعد موته",
+    "hadith_count": 1,
+    "first_hadith": 4758,
+    "last_hadith": 4758
+  },
+  {
+    "chapter_number": 86,
+    "title_ar": "باب فيمن دل على خير",
+    "hadith_count": 2,
+    "first_hadith": 4759,
+    "last_hadith": 4760
+  },
+  {
+    "chapter_number": 87,
+    "title_ar": "باب صدقة المرأة من بيت زوجها",
+    "hadith_count": 2,
+    "first_hadith": 4761,
+    "last_hadith": 4762
+  },
+  {
+    "chapter_number": 88,
+    "title_ar": "باب فيمن قاد أعمى",
+    "hadith_count": 3,
+    "first_hadith": 4763,
+    "last_hadith": 4765
+  },
+  {
+    "chapter_number": 89,
+    "title_ar": "باب الصدقة على الميت",
+    "hadith_count": 5,
+    "first_hadith": 4766,
+    "last_hadith": 4770
+  }
+]

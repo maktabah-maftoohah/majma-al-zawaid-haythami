@@ -1,0 +1,345 @@
+[
+  {
+    "chapter_number": 1,
+    "title_ar": "23 - 1 - 1 -",
+    "hadith_count": 45,
+    "first_hadith": 8907,
+    "last_hadith": 8951
+  },
+  {
+    "chapter_number": 2,
+    "title_ar": "باب إمرة معاوية",
+    "hadith_count": 1,
+    "first_hadith": 8952,
+    "last_hadith": 8952
+  },
+  {
+    "chapter_number": 3,
+    "title_ar": "باب إمرة بني العباس",
+    "hadith_count": 7,
+    "first_hadith": 8953,
+    "last_hadith": 8959
+  },
+  {
+    "chapter_number": 4,
+    "title_ar": "باب كيف بدأت الإمامة وما تصير إليه والخلافة والملك",
+    "hadith_count": 7,
+    "first_hadith": 8960,
+    "last_hadith": 8966
+  },
+  {
+    "chapter_number": 5,
+    "title_ar": "باب الخلفاء الاثني عشر",
+    "hadith_count": 6,
+    "first_hadith": 8967,
+    "last_hadith": 8972
+  },
+  {
+    "chapter_number": 6,
+    "title_ar": "باب الخلافة في قريش والناس تبع لهم",
+    "hadith_count": 24,
+    "first_hadith": 8973,
+    "last_hadith": 8996
+  },
+  {
+    "chapter_number": 7,
+    "title_ar": "باب في العدل والجور",
+    "hadith_count": 10,
+    "first_hadith": 8997,
+    "last_hadith": 9006
+  },
+  {
+    "chapter_number": 8,
+    "title_ar": "باب الاستخلاف ووصية المتولي",
+    "hadith_count": 3,
+    "first_hadith": 9007,
+    "last_hadith": 9009
+  },
+  {
+    "chapter_number": 9,
+    "title_ar": "باب النهي عن مبايعة خليفتين",
+    "hadith_count": 2,
+    "first_hadith": 9010,
+    "last_hadith": 9011
+  },
+  {
+    "chapter_number": 10,
+    "title_ar": "باب كيف يدعى الإمام",
+    "hadith_count": 2,
+    "first_hadith": 9012,
+    "last_hadith": 9013
+  },
+  {
+    "chapter_number": 11,
+    "title_ar": "باب كراهة الولاية ولمن تستحب",
+    "hadith_count": 19,
+    "first_hadith": 9014,
+    "last_hadith": 9032
+  },
+  {
+    "chapter_number": 12,
+    "title_ar": "باب فيمن ولي شيئا",
+    "hadith_count": 14,
+    "first_hadith": 9033,
+    "last_hadith": 9046
+  },
+  {
+    "chapter_number": 13,
+    "title_ar": "باب كلكم راع ومسؤول",
+    "hadith_count": 7,
+    "first_hadith": 9047,
+    "last_hadith": 9053
+  },
+  {
+    "chapter_number": 14,
+    "title_ar": "باب أخذ حق الضعيف من القوي",
+    "hadith_count": 5,
+    "first_hadith": 9054,
+    "last_hadith": 9058
+  },
+  {
+    "chapter_number": 15,
+    "title_ar": "باب الإمام الضعيف عن الحق",
+    "hadith_count": 1,
+    "first_hadith": 9059,
+    "last_hadith": 9059
+  },
+  {
+    "chapter_number": 16,
+    "title_ar": "باب ملك النساء",
+    "hadith_count": 2,
+    "first_hadith": 9060,
+    "last_hadith": 9061
+  },
+  {
+    "chapter_number": 17,
+    "title_ar": "باب بطانة الأمير",
+    "hadith_count": 1,
+    "first_hadith": 9062,
+    "last_hadith": 9062
+  },
+  {
+    "chapter_number": 18,
+    "title_ar": "باب الوزراء",
+    "hadith_count": 1,
+    "first_hadith": 9063,
+    "last_hadith": 9063
+  },
+  {
+    "chapter_number": 19,
+    "title_ar": "باب فيمن أبلغ حاجة إلى السلطان",
+    "hadith_count": 1,
+    "first_hadith": 9064,
+    "last_hadith": 9064
+  },
+  {
+    "chapter_number": 20,
+    "title_ar": "باب فيمن احتجب عن ذوي الحاجة",
+    "hadith_count": 3,
+    "first_hadith": 9065,
+    "last_hadith": 9067
+  },
+  {
+    "chapter_number": 21,
+    "title_ar": "باب حق الرعية والنصح لها",
+    "hadith_count": 12,
+    "first_hadith": 9068,
+    "last_hadith": 9079
+  },
+  {
+    "chapter_number": 22,
+    "title_ar": "باب عطية الإمام ومعرفته لحق الرعية",
+    "hadith_count": 1,
+    "first_hadith": 9080,
+    "last_hadith": 9080
+  },
+  {
+    "chapter_number": 23,
+    "title_ar": "باب فيمن يشق على الرعية",
+    "hadith_count": 1,
+    "first_hadith": 9081,
+    "last_hadith": 9081
+  },
+  {
+    "chapter_number": 24,
+    "title_ar": "باب الغض عن الرعية، وعن تتبع عوراتهم",
+    "hadith_count": 3,
+    "first_hadith": 9082,
+    "last_hadith": 9084
+  },
+  {
+    "chapter_number": 25,
+    "title_ar": "باب إكرام السلطان",
+    "hadith_count": 5,
+    "first_hadith": 9085,
+    "last_hadith": 9089
+  },
+  {
+    "chapter_number": 26,
+    "title_ar": "باب لزوم الجماعة وطاعة الأئمة والنهي عن قتالهم",
+    "hadith_count": 38,
+    "first_hadith": 9090,
+    "last_hadith": 9127
+  },
+  {
+    "chapter_number": 27,
+    "title_ar": "باب لزوم الجماعة والنهي عن الخروج عن الأمة وقتالهم",
+    "hadith_count": 13,
+    "first_hadith": 9128,
+    "last_hadith": 9140
+  },
+  {
+    "chapter_number": 28,
+    "title_ar": "باب لا طاعة في معصية",
+    "hadith_count": 20,
+    "first_hadith": 9141,
+    "last_hadith": 9160
+  },
+  {
+    "chapter_number": 29,
+    "title_ar": "باب النصيحة للأئمة وكيفيتها",
+    "hadith_count": 3,
+    "first_hadith": 9161,
+    "last_hadith": 9163
+  },
+  {
+    "chapter_number": 30,
+    "title_ar": "باب الكلام بالحق عند الأئمة",
+    "hadith_count": 4,
+    "first_hadith": 9164,
+    "last_hadith": 9167
+  },
+  {
+    "chapter_number": 31,
+    "title_ar": "باب فيما للإمام من بيت المال",
+    "hadith_count": 6,
+    "first_hadith": 9168,
+    "last_hadith": 9173
+  },
+  {
+    "chapter_number": 32,
+    "title_ar": "باب فيمن شد سلطانه بالمعصية",
+    "hadith_count": 1,
+    "first_hadith": 9174,
+    "last_hadith": 9174
+  },
+  {
+    "chapter_number": 33,
+    "title_ar": "باب فيمن استعمل على المسلمين أحدا محاباة",
+    "hadith_count": 1,
+    "first_hadith": 9175,
+    "last_hadith": 9175
+  },
+  {
+    "chapter_number": 34,
+    "title_ar": "باب فيمن يستعمل أهل الظلم على الناس",
+    "hadith_count": 1,
+    "first_hadith": 9176,
+    "last_hadith": 9176
+  },
+  {
+    "chapter_number": 35,
+    "title_ar": "باب في عمال السوء وأعوان الظلمة",
+    "hadith_count": 11,
+    "first_hadith": 9177,
+    "last_hadith": 9187
+  },
+  {
+    "chapter_number": 36,
+    "title_ar": "باب الزجر عن الظلم",
+    "hadith_count": 5,
+    "first_hadith": 9188,
+    "last_hadith": 9192
+  },
+  {
+    "chapter_number": 37,
+    "title_ar": "باب غضب السلطان",
+    "hadith_count": 1,
+    "first_hadith": 9193,
+    "last_hadith": 9193
+  },
+  {
+    "chapter_number": 38,
+    "title_ar": "باب في أئمة الظلم والجور وأئمة الضلالة",
+    "hadith_count": 58,
+    "first_hadith": 9194,
+    "last_hadith": 9251
+  },
+  {
+    "chapter_number": 39,
+    "title_ar": "باب ولاية المناصب غير أهلها",
+    "hadith_count": 1,
+    "first_hadith": 9252,
+    "last_hadith": 9252
+  },
+  {
+    "chapter_number": 40,
+    "title_ar": "باب إمارة السفهاء والصبيان",
+    "hadith_count": 2,
+    "first_hadith": 9253,
+    "last_hadith": 9254
+  },
+  {
+    "chapter_number": 41,
+    "title_ar": "باب ملك جهجاه",
+    "hadith_count": 1,
+    "first_hadith": 9255,
+    "last_hadith": 9255
+  },
+  {
+    "chapter_number": 42,
+    "title_ar": "باب في أبواب السلطان والتقرب منها",
+    "hadith_count": 3,
+    "first_hadith": 9256,
+    "last_hadith": 9258
+  },
+  {
+    "chapter_number": 43,
+    "title_ar": "باب الكلام عند الأئمة",
+    "hadith_count": 2,
+    "first_hadith": 9259,
+    "last_hadith": 9260
+  },
+  {
+    "chapter_number": 44,
+    "title_ar": "باب فيمن يصدق الأمراء بكذبهم ويعينهم على ظلمهم",
+    "hadith_count": 6,
+    "first_hadith": 9261,
+    "last_hadith": 9266
+  },
+  {
+    "chapter_number": 45,
+    "title_ar": "باب فيمن يرائي الأمراء",
+    "hadith_count": 2,
+    "first_hadith": 9267,
+    "last_hadith": 9268
+  },
+  {
+    "chapter_number": 46,
+    "title_ar": "باب في الإمام الكذاب",
+    "hadith_count": 1,
+    "first_hadith": 9269,
+    "last_hadith": 9269
+  },
+  {
+    "chapter_number": 47,
+    "title_ar": "باب النهي عن سب الأئمة",
+    "hadith_count": 2,
+    "first_hadith": 9270,
+    "last_hadith": 9271
+  },
+  {
+    "chapter_number": 48,
+    "title_ar": "باب قلوب الملوك بيد الله تعالى فلا تسبوهم",
+    "hadith_count": 1,
+    "first_hadith": 9272,
+    "last_hadith": 9272
+  },
+  {
+    "chapter_number": 49,
+    "title_ar": "باب هدايا الأمراء",
+    "hadith_count": 1,
+    "first_hadith": 9273,
+    "last_hadith": 9273
+  }
+]
