@@ -4,545 +4,701 @@
     "title_ar": "باب إطعام الطعام",
     "hadith_count": 10,
     "first_hadith": 7864,
-    "last_hadith": 7873
+    "last_hadith": 7873,
+    "title_ms": "Bab memberi makan kepada orang yang memerlukan",
+    "title_en": "Bab memberi makan kepada orang yang memerlukan"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب فيمن وافق من أخيه شهوة",
     "hadith_count": 1,
     "first_hadith": 7874,
-    "last_hadith": 7874
+    "last_hadith": 7874,
+    "title_ms": "Bab dalam orang yang menyertai saudara laki-lakinya dalam hasutan",
+    "title_en": "Bab dalam orang yang menyertai saudara laki-lakinya dalam hasutan"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب فيمن يشتهي الشيء وهو عاجز عنه",
     "hadith_count": 1,
     "first_hadith": 7875,
-    "last_hadith": 7875
+    "last_hadith": 7875,
+    "title_ms": "Bab dalam orang yang mengingini sesuatu tetapi tidak mampu",
+    "title_en": "Bab dalam orang yang mengingini sesuatu tetapi tidak mampu"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب فيمن دخل عليه صغار وهو يأكل",
     "hadith_count": 1,
     "first_hadith": 7876,
-    "last_hadith": 7876
+    "last_hadith": 7876,
+    "title_ms": "Bab dalam orang yang menyentuh orang kecil ketika ia memakan sesuatu",
+    "title_en": "Bab dalam orang yang menyentuh orang kecil ketika ia memakan sesuatu"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب ما جاء في الثريد",
     "hadith_count": 4,
     "first_hadith": 7877,
-    "last_hadith": 7880
+    "last_hadith": 7880,
+    "title_ms": "Bab apa yang datang mengenai thariid",
+    "title_en": "Bab apa yang datang mengenai thariid"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب إكثار المرق",
     "hadith_count": 1,
     "first_hadith": 7881,
-    "last_hadith": 7881
+    "last_hadith": 7881,
+    "title_ms": "Bab mengisakan air rebus",
+    "title_en": "Bab mengisakan air rebus"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب الطعام الحار",
     "hadith_count": 6,
     "first_hadith": 7882,
-    "last_hadith": 7887
+    "last_hadith": 7887,
+    "title_ms": "Bab makanan yang panas",
+    "title_en": "Bab makanan yang panas"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب النهي عن النفخ في الطعام والشراب",
     "hadith_count": 3,
     "first_hadith": 7888,
-    "last_hadith": 7890
+    "last_hadith": 7890,
+    "title_ms": "Menangis makanan dan minuman",
+    "title_en": "Prohibiting the blowing of food and drink"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب الشم في الطعام",
     "hadith_count": 1,
     "first_hadith": 7891,
-    "last_hadith": 7891
+    "last_hadith": 7891,
+    "title_ms": "Membusukkan makanan",
+    "title_en": "Smelling food"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب الاجتماع على الطعام",
     "hadith_count": 8,
     "first_hadith": 7892,
-    "last_hadith": 7899
+    "last_hadith": 7899,
+    "title_ms": "Majlis atas makanan",
+    "title_en": "Sitting together over food"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب فيمن لا يأكل طعاما حتى يأمر من جاء به أن يأكل منه",
     "hadith_count": 1,
     "first_hadith": 7900,
-    "last_hadith": 7900
+    "last_hadith": 7900,
+    "title_ms": "Tentang sesiapa yang tidak makan sehingga diperintahkan oleh yang membawa makanan itu untuk memakan daripada makanan tersebut",
+    "title_en": "On one who does not eat until he is commanded by the one who brought him to eat from it"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب ما يقول قبل الأكل وبعده من التسمية والحمد.",
     "hadith_count": 10,
     "first_hadith": 7901,
-    "last_hadith": 7910
+    "last_hadith": 7910,
+    "title_ms": "Tentang apa yang dibaca sebelum dan selepas makan tentang menamakan dan memuji.",
+    "title_en": "What is said before and after eating regarding the invocation and praise."
   },
   {
     "chapter_number": 13,
     "title_ar": "باب خلع النعل عند الأكل",
     "hadith_count": 2,
     "first_hadith": 7911,
-    "last_hadith": 7912
+    "last_hadith": 7912,
+    "title_ms": "Menanggalkan kasut semasa makan",
+    "title_en": "Removing the shoes while eating"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب الوضوء قبل الطعام وبعده",
     "hadith_count": 1,
     "first_hadith": 7913,
-    "last_hadith": 7913
+    "last_hadith": 7913,
+    "title_ms": "Memandhu sebelum makan dan selepas makan",
+    "title_en": "Performing ablution before and after eating"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب ما جاء في المائدة",
     "hadith_count": 1,
     "first_hadith": 7914,
-    "last_hadith": 7914
+    "last_hadith": 7914,
+    "title_ms": "Tentang apa yang dibawa di atas piring",
+    "title_en": "What is brought on the tray"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب الأكل على الترس",
     "hadith_count": 1,
     "first_hadith": 7915,
-    "last_hadith": 7915
+    "last_hadith": 7915,
+    "title_ms": "Makan di atas mangkuk",
+    "title_en": "Sitting on the edge of the dish"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب الأكل على الأرض",
     "hadith_count": 1,
     "first_hadith": 7916,
-    "last_hadith": 7916
+    "last_hadith": 7916,
+    "title_ms": "Makan di atas tanah",
+    "title_en": "Eating on the ground"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب الأكل متكئا",
     "hadith_count": 3,
     "first_hadith": 7917,
-    "last_hadith": 7919
+    "last_hadith": 7919,
+    "title_ms": "Makan dalam keadaan berbangku",
+    "title_en": "Eating while reclining"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب الأكل في السوق",
     "hadith_count": 1,
     "first_hadith": 7920,
-    "last_hadith": 7920
+    "last_hadith": 7920,
+    "title_ms": "Makan di pasaran",
+    "title_en": "Eating in the market"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب الأكل قائما",
     "hadith_count": 1,
     "first_hadith": 7921,
-    "last_hadith": 7921
+    "last_hadith": 7921,
+    "title_ms": "Makan sambil berdiri",
+    "title_en": "Eating while standing"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب الأكل بثلاث أصابع، والأكل وهو يمشي",
     "hadith_count": 2,
     "first_hadith": 7922,
-    "last_hadith": 7923
+    "last_hadith": 7923,
+    "title_ms": "Makan dengan tiga jari dan makan sambil berjalan",
+    "title_en": "Eating with three fingers and eating while walking"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب الأكل باليمين",
     "hadith_count": 8,
     "first_hadith": 7924,
-    "last_hadith": 7931
+    "last_hadith": 7931,
+    "title_ms": "Makan dengan tangan kanan",
+    "title_en": "Eating with the right hand"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب الأكل مما يليه",
     "hadith_count": 3,
     "first_hadith": 7932,
-    "last_hadith": 7934
+    "last_hadith": 7934,
+    "title_ms": "Makan daripada apa yang berada di belakan makanannya",
+    "title_en": "Eating from that which is beside his food"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب الأكل من وسط الإناء",
     "hadith_count": 2,
     "first_hadith": 7935,
-    "last_hadith": 7936
+    "last_hadith": 7936,
+    "title_ms": "Makan dari tengah-tengah bekas",
+    "title_en": "Moving food from the middle of the dish"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب لعق الصحفة والأصابع",
     "hadith_count": 8,
     "first_hadith": 7937,
-    "last_hadith": 7944
+    "last_hadith": 7944,
+    "title_ms": "Mengeluarkan ludah dan jari-jari",
+    "title_en": "mouth and fingers"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب ما يقول بعد الطعام",
     "hadith_count": 6,
     "first_hadith": 7945,
-    "last_hadith": 7950
+    "last_hadith": 7950,
+    "title_ms": "Tentang apa yang dibaca selepas makanan",
+    "title_en": "What is said after food"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب تخليل الأسنان",
     "hadith_count": 2,
     "first_hadith": 7951,
-    "last_hadith": 7952
+    "last_hadith": 7952,
+    "title_ms": "Memasak gigi",
+    "title_en": "Brushing teeth"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب غسل اليد من الطعام",
     "hadith_count": 3,
     "first_hadith": 7953,
-    "last_hadith": 7955
+    "last_hadith": 7955,
+    "title_ms": "Mencuci tangan daripada makanan",
+    "title_en": "Washing hands from food"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب مسح اليدين بالمنديل",
     "hadith_count": 2,
     "first_hadith": 7956,
-    "last_hadith": 7957
+    "last_hadith": 7957,
+    "title_ms": "Menampar tangan dengan lap",
+    "title_en": "Patting hands with napkin"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب الذكر والصلاة بعد الطعام",
     "hadith_count": 1,
     "first_hadith": 7958,
-    "last_hadith": 7958
+    "last_hadith": 7958,
+    "title_ms": "Shahada dan solat selepas makan",
+    "title_en": "Shahada and prayer after eating"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب قلة الأكل",
     "hadith_count": 4,
     "first_hadith": 7959,
-    "last_hadith": 7962
+    "last_hadith": 7962,
+    "title_ms": "Kekurangan makanan",
+    "title_en": "Eating little"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب المؤمن يأكل في معاء واحد",
     "hadith_count": 10,
     "first_hadith": 7963,
-    "last_hadith": 7972
+    "last_hadith": 7972,
+    "title_ms": "Umat Islam makan dalam satu bekas",
+    "title_en": "Ummah eats in one dish"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب في الإدامين",
     "hadith_count": 1,
     "first_hadith": 7973,
-    "last_hadith": 7973
+    "last_hadith": 7973,
+    "title_ms": "Tentang makanan kedua",
+    "title_en": "About the second meal"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب كيل الطعام",
     "hadith_count": 1,
     "first_hadith": 7974,
-    "last_hadith": 7974
+    "last_hadith": 7974,
+    "title_ms": "Mengukur makanan",
+    "title_en": "Measuring the food"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب إكرام الخبز وأكل ما يسقط",
     "hadith_count": 2,
     "first_hadith": 7976,
-    "last_hadith": 7977
+    "last_hadith": 7977,
+    "title_ms": "Memuliakan roti dan memakan apa yang jatuh",
+    "title_en": "Praising bread and eating what falls"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب قوتوا طعامكم يبارك لكم فيه",
     "hadith_count": 1,
     "first_hadith": 7978,
-    "last_hadith": 7978
+    "last_hadith": 7978,
+    "title_ms": "Penuhi makanan anda agar dianugerahkan keberkatan di dalamnya",
+    "title_en": "Fill your food so that blessings be upon it"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب ادخار القوت",
     "hadith_count": 2,
     "first_hadith": 7979,
-    "last_hadith": 7980
+    "last_hadith": 7980,
+    "title_ms": "Penyimpanan makanan",
+    "title_en": "Storing the food"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب ليس السنة بأن لا يكون فيها مطر",
     "hadith_count": 1,
     "first_hadith": 7981,
-    "last_hadith": 7981
+    "last_hadith": 7981,
+    "title_ms": "Bukan amalan biasa bahawa dalam satu tahun tidak boleh ada hujan",
+    "title_en": "It is not Sunnah that in a year there should be no rain"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب الإدام",
     "hadith_count": 1,
     "first_hadith": 7982,
-    "last_hadith": 7982
+    "last_hadith": 7982,
+    "title_ms": "Makan kedua",
+    "title_en": "Second meal"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب سيد الإدام وسيد الشراب",
     "hadith_count": 1,
     "first_hadith": 7983,
-    "last_hadith": 7983
+    "last_hadith": 7983,
+    "title_ms": "Sesuatu makanan utama dan Sesuatu minuman utama",
+    "title_en": "The best of food and the best of drink"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب أكل الطيبات",
     "hadith_count": 1,
     "first_hadith": 7984,
-    "last_hadith": 7984
+    "last_hadith": 7984,
+    "title_ms": "Makan makanan yang baik",
+    "title_en": "Moving the good food"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب ما جاء في اللحم",
     "hadith_count": 4,
     "first_hadith": 7985,
-    "last_hadith": 7988
+    "last_hadith": 7988,
+    "title_ms": "Tentang apa yang dibawa di atas piring",
+    "title_en": "What is brought on the meat"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب قطع الخبز واللحم بالسكين",
     "hadith_count": 1,
     "first_hadith": 7989,
-    "last_hadith": 7989
+    "last_hadith": 7989,
+    "title_ms": "Papahadispengpotongsakanbiskutanberusak",
+    "title_en": "Chapter on cutting bread and meat with a knife"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب في اللحم المنتن",
     "hadith_count": 1,
     "first_hadith": 7990,
-    "last_hadith": 7990
+    "last_hadith": 7990,
+    "title_ms": "Papahaditentanglaimenye busuk",
+    "title_en": "Chapter on rotting meat"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب في الحلوى",
     "hadith_count": 2,
     "first_hadith": 7991,
-    "last_hadith": 7992
+    "last_hadith": 7992,
+    "title_ms": "Papahaditentangmadu",
+    "title_en": "Chapter on honey"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب في الهريسة",
     "hadith_count": 1,
     "first_hadith": 7993,
-    "last_hadith": 7993
+    "last_hadith": 7993,
+    "title_ms": "Papahaditentangbububahan",
+    "title_en": "Chapter on puree"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب في الذباب يقع في الإناء",
     "hadith_count": 1,
     "first_hadith": 7994,
-    "last_hadith": 7994
+    "last_hadith": 7994,
+    "title_ms": "Papahaditentanglebahyangmasukemas",
+    "title_en": "Chapter on a fly falling into a container"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب القثاء والرطب",
     "hadith_count": 2,
     "first_hadith": 7995,
-    "last_hadith": 7996
+    "last_hadith": 7996,
+    "title_ms": "Papahaditentangqisamdanrasap",
+    "title_en": "Chapter on dates and fresh dates"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب في البطيخ والرطب",
     "hadith_count": 1,
     "first_hadith": 7997,
-    "last_hadith": 7997
+    "last_hadith": 7997,
+    "title_ms": "Papahaditentangwairandanrasap",
+    "title_en": "Chapter on watermelon and fresh dates"
   },
   {
     "chapter_number": 50,
     "title_ar": "باب في العنب",
     "hadith_count": 3,
     "first_hadith": 7998,
-    "last_hadith": 8000
+    "last_hadith": 8000,
+    "title_ms": "Papahaditentanganggur",
+    "title_en": "Chapter on grapes"
   },
   {
     "chapter_number": 51,
     "title_ar": "باب في الباكورة من الثمرة",
     "hadith_count": 2,
     "first_hadith": 8001,
-    "last_hadith": 8002
+    "last_hadith": 8002,
+    "title_ms": "Papahaditentangbakuranbendera",
+    "title_en": "Chapter on the first part of the fruit"
   },
   {
     "chapter_number": 52,
     "title_ar": "باب ما جاء في الرطب",
     "hadith_count": 4,
     "first_hadith": 8003,
-    "last_hadith": 8006
+    "last_hadith": 8006,
+    "title_ms": "Papahadimenghadapirasap",
+    "title_en": "Chapter on what is reported regarding fresh dates"
   },
   {
     "chapter_number": 53,
     "title_ar": "باب ما جاء في التمر",
     "hadith_count": 5,
     "first_hadith": 8007,
-    "last_hadith": 8011
+    "last_hadith": 8011,
+    "title_ms": "Papahadimenghadapalmu",
+    "title_en": "Chapter on what is reported regarding dried dates"
   },
   {
     "chapter_number": 54,
     "title_ar": "باب أكل الخبز بالتمر",
     "hadith_count": 3,
     "first_hadith": 8012,
-    "last_hadith": 8014
+    "last_hadith": 8014,
+    "title_ms": "Papahadimenghadapmakanbiskitandenganalmu",
+    "title_en": "Chapter on eating bread with dates"
   },
   {
     "chapter_number": 55,
     "title_ar": "باب عجوة المدينة",
     "hadith_count": 2,
     "first_hadith": 8015,
-    "last_hadith": 8016
+    "last_hadith": 8016,
+    "title_ms": "Papahadimenghadapejwudumadin",
+    "title_en": "Chapter on Ajwud fruit"
   },
   {
     "chapter_number": 56,
     "title_ar": "باب التمر واللبن",
     "hadith_count": 1,
     "first_hadith": 8017,
-    "last_hadith": 8017
+    "last_hadith": 8017,
+    "title_ms": "Papahadimenghadapalmudansusu",
+    "title_en": "Chapter on dates and milk"
   },
   {
     "chapter_number": 57,
     "title_ar": "باب القران في التمر",
     "hadith_count": 3,
     "first_hadith": 8018,
-    "last_hadith": 8020
+    "last_hadith": 8020,
+    "title_ms": "Papahadimenghadapalquranindalamalmu",
+    "title_en": "Chapter on reading the Quran in dates"
   },
   {
     "chapter_number": 58,
     "title_ar": "باب تفتيش التمر",
     "hadith_count": 1,
     "first_hadith": 8021,
-    "last_hadith": 8021
+    "last_hadith": 8021,
+    "title_ms": "Papahadimenghadapinspeksialmu",
+    "title_en": "Chapter on inspecting dates"
   },
   {
     "chapter_number": 59,
     "title_ar": "باب ما جاء في اللبن",
     "hadith_count": 2,
     "first_hadith": 8022,
-    "last_hadith": 8023
+    "last_hadith": 8023,
+    "title_ms": "Papahadimenghadapmenguhasusu",
+    "title_en": "Chapter on what is reported regarding milk"
   },
   {
     "chapter_number": 60,
     "title_ar": "باب ما جاء في الجبن",
     "hadith_count": 6,
     "first_hadith": 8024,
-    "last_hadith": 8029
+    "last_hadith": 8029,
+    "title_ms": "Papahadimenghadapmenguhasaj",
+    "title_en": "Chapter on what is reported regarding cheese"
   },
   {
     "chapter_number": 61,
     "title_ar": "باب ما جاء في الزيت",
     "hadith_count": 1,
     "first_hadith": 8030,
-    "last_hadith": 8030
+    "last_hadith": 8030,
+    "title_ms": "Papahadimenghadapmenguhaselai",
+    "title_en": "Chapter on what is reported regarding oil"
   },
   {
     "chapter_number": 62,
     "title_ar": "باب ما جاء في الخل",
     "hadith_count": 2,
     "first_hadith": 8031,
-    "last_hadith": 8032
+    "last_hadith": 8032,
+    "title_ms": "Papahadimenghadapmenguhasulur",
+    "title_en": "Chapter on what is reported regarding vinegar"
   },
   {
     "chapter_number": 63,
     "title_ar": "باب في الهندباء",
     "hadith_count": 1,
     "first_hadith": 8033,
-    "last_hadith": 8033
+    "last_hadith": 8033,
+    "title_ms": "Papahadimenghadapdewabun",
+    "title_en": "Chapter on dill"
   },
   {
     "chapter_number": 64,
     "title_ar": "باب في القرع والعدس",
     "hadith_count": 1,
     "first_hadith": 8034,
-    "last_hadith": 8034
+    "last_hadith": 8034,
+    "title_ms": "Papahadimenghadappempotandankedas",
+    "title_en": "Chapter on pumpkin and lentils"
   },
   {
     "chapter_number": 65,
     "title_ar": "باب ما جاء في الحلبة",
     "hadith_count": 1,
     "first_hadith": 8035,
-    "last_hadith": 8035
+    "last_hadith": 8035,
+    "title_ms": "Papahadimenghadapmenguhashabatu",
+    "title_en": "Chapter on what is reported regarding cumin"
   },
   {
     "chapter_number": 66,
     "title_ar": "باب ما جاء في الكمأة",
     "hadith_count": 2,
     "first_hadith": 8036,
-    "last_hadith": 8037
+    "last_hadith": 8037,
+    "title_ms": "Papahadimenghadapmenguhasambal",
+    "title_en": "Chapter on what is reported regarding mushrooms"
   },
   {
     "chapter_number": 67,
     "title_ar": "باب ما جاء في المن",
     "hadith_count": 1,
     "first_hadith": 8038,
-    "last_hadith": 8038
+    "last_hadith": 8038,
+    "title_ms": "Papahadimenghadapmenguhasampan",
+    "title_en": "Chapter on what is reported regarding mint"
   },
   {
     "chapter_number": 68,
     "title_ar": "باب في الزنجبيل",
     "hadith_count": 1,
     "first_hadith": 8039,
-    "last_hadith": 8039
+    "last_hadith": 8039,
+    "title_ms": "Papahadimenghadapmenguhasenjambil",
+    "title_en": "Chapter on what is reported regarding ginger"
   },
   {
     "chapter_number": 69,
     "title_ar": "باب في الرمان",
     "hadith_count": 2,
     "first_hadith": 8040,
-    "last_hadith": 8041
+    "last_hadith": 8041,
+    "title_ms": "Papahadimenghadapmenguhasaruman",
+    "title_en": "Chapter on what is reported regarding pomegranate"
   },
   {
     "chapter_number": 70,
     "title_ar": "باب في السفرجل",
     "hadith_count": 1,
     "first_hadith": 8042,
-    "last_hadith": 8042
+    "last_hadith": 8042,
+    "title_ms": "Papahadimenghadapmenguhasangergel",
+    "title_en": "Chapter on what is reported regarding water spinach"
   },
   {
     "chapter_number": 71,
     "title_ar": "باب فيمن قدم إليه طعام لا يعرف أصله",
     "hadith_count": 1,
     "first_hadith": 8043,
-    "last_hadith": 8043
+    "last_hadith": 8043,
+    "title_ms": "Papahadimenghadapmanakansuatupepanyangtiadaperkenalasalnya",
+    "title_en": "Chapter on eating food whose origin is unknown"
   },
   {
     "chapter_number": 72,
     "title_ar": "باب أكل الطين",
     "hadith_count": 1,
     "first_hadith": 8044,
-    "last_hadith": 8044
+    "last_hadith": 8044,
+    "title_ms": "Papahadimenghadapmakanpasir",
+    "title_en": "Chapter on eating clay"
   },
   {
     "chapter_number": 73,
     "title_ar": "باب مضغ العلك",
     "hadith_count": 1,
     "first_hadith": 8045,
-    "last_hadith": 8045
+    "last_hadith": 8045,
+    "title_ms": "Papahadimenghadapmengunghalinting",
+    "title_en": "Chapter on chewing chewing gum"
   },
   {
     "chapter_number": 74,
     "title_ar": "باب أكل الثوم والبصل",
     "hadith_count": 4,
     "first_hadith": 8046,
-    "last_hadith": 8049
+    "last_hadith": 8049,
+    "title_ms": "Papahadimenghadapmakanpawandalumbung",
+    "title_en": "Chapter on eating garlic and onions"
   },
   {
     "chapter_number": 75,
     "title_ar": "باب لحم الخيل",
     "hadith_count": 4,
     "first_hadith": 8050,
-    "last_hadith": 8053
+    "last_hadith": 8053,
+    "title_ms": "Papahadimenghadaplamakhil",
+    "title_en": "Chapter on horse meat"
   },
   {
     "chapter_number": 76,
     "title_ar": "باب في الحمر الأهلية",
     "hadith_count": 16,
     "first_hadith": 8054,
-    "last_hadith": 8069
+    "last_hadith": 8069,
+    "title_ms": "Papahadimenghadapmenguhasaimat",
+    "title_en": "Chapter on domestic cattle"
   },
   {
     "chapter_number": 77,
     "title_ar": "باب في الجلالة",
     "hadith_count": 4,
     "first_hadith": 8070,
-    "last_hadith": 8073
+    "last_hadith": 8073,
+    "title_ms": "Papahadimenghadapmenguhasalajat",
+    "title_en": "Chapter on what is reported regarding the great"
   },
   {
     "chapter_number": 78,
     "title_ar": "باب فيمن تحل له الميتة",
     "hadith_count": 1,
     "first_hadith": 8074,
-    "last_hadith": 8074
+    "last_hadith": 8074,
+    "title_ms": "Tentang kematian yang boleh sahkan orang mati",
+    "title_en": "Bab mengenai mati yang boleh sahkan oleh orang"
   }
 ]

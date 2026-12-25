@@ -4,405 +4,521 @@
     "title_ar": "باب خلق الداء والدواء بسم الله الرحمن الرحيم",
     "hadith_count": 11,
     "first_hadith": 8275,
-    "last_hadith": 8285
+    "last_hadith": 8285,
+    "title_ms": "Tentang penciptaan penyakit dan penawar dengan nama Allah Rahman ar-Rahim",
+    "title_en": "Bab mengenai penciptaan penyakit dan penawar dengan nama Allah Rahman ar-Rahim"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب دع الدواء ما احتمل جسدك الداء",
     "hadith_count": 1,
     "first_hadith": 8286,
-    "last_hadith": 8286
+    "last_hadith": 8286,
+    "title_ms": "Tentang berdoa untuk penawar yang boleh tahan penyakit awak",
+    "title_en": "Bab mengenai berdoa untuk penawar yang boleh tahan penyakit awak"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب النهي عن التداوي بالحرام",
     "hadith_count": 3,
     "first_hadith": 8287,
-    "last_hadith": 8289
+    "last_hadith": 8289,
+    "title_ms": "Tentang melarang pengubatan dengan yang haram",
+    "title_en": "Bab mengenai melarang pengubatan dengan yang haram"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب لا تكرهوا مرضاكم على الطعام",
     "hadith_count": 1,
     "first_hadith": 8290,
-    "last_hadith": 8290
+    "last_hadith": 8290,
+    "title_ms": "Tentang jangan engganlah penyakit anda untuk makan",
+    "title_en": "Bab mengenai jangan engganlah penyakit anda untuk makan"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب في المعدة",
     "hadith_count": 1,
     "first_hadith": 8291,
-    "last_hadith": 8291
+    "last_hadith": 8291,
+    "title_ms": "Tentang perut",
+    "title_en": "Bab mengenai perut"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب شرب الماء على الريق",
     "hadith_count": 2,
     "first_hadith": 8292,
-    "last_hadith": 8293
+    "last_hadith": 8293,
+    "title_ms": "Tentang minum air perut kosong",
+    "title_en": "Bab mengenai minum air perut kosong"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب عرق الكلية",
     "hadith_count": 1,
     "first_hadith": 8294,
-    "last_hadith": 8294
+    "last_hadith": 8294,
+    "title_ms": "Bab Al-'Araq al-Kulliyah",
+    "title_en": "Bab Pelembapan Gulaan"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب في الشونيز والعسل والكمأة وغير ذلك",
     "hadith_count": 4,
     "first_hadith": 8295,
-    "last_hadith": 8298
+    "last_hadith": 8298,
+    "title_ms": "Bab Fi As-Sunna, al-'Asal, al-Kumata, wa Ghayr Dhaika",
+    "title_en": "Bab Tentang Sunna, Madu, Cili Buluh, dan lain-lainnya"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب دواء الفؤاد بألبان الإبل وغير ذلك",
     "hadith_count": 2,
     "first_hadith": 8299,
-    "last_hadith": 8300
+    "last_hadith": 8300,
+    "title_ms": "Bab Daw'A fauda bial-Balaa' al-Ibla wa Ghayr Dhaika",
+    "title_en": "Bab Penawar Jerat Hati dengan Susu Kerbau dan lain-lainnya"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب في عرق النسا",
     "hadith_count": 4,
     "first_hadith": 8301,
-    "last_hadith": 8304
+    "last_hadith": 8304,
+    "title_ms": "Bab Fi 'Araq an-Nasa",
+    "title_en": "Bab Tentang Pelembapan Sakit Kaki Kiri (Hemorrhoid)"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب في العجوة",
     "hadith_count": 1,
     "first_hadith": 8305,
-    "last_hadith": 8305
+    "last_hadith": 8305,
+    "title_ms": "Bab Fi al-'Ajwa",
+    "title_en": "Bab Tentang Kurma (Ajwa)"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب في الرطب",
     "hadith_count": 1,
     "first_hadith": 8306,
-    "last_hadith": 8306
+    "last_hadith": 8306,
+    "title_ms": "Bab Fi al-Rutab",
+    "title_en": "Bab Tentang Karet Nangka"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب في القسط",
     "hadith_count": 2,
     "first_hadith": 8307,
-    "last_hadith": 8308
+    "last_hadith": 8308,
+    "title_ms": "Bab Fi al-Qist",
+    "title_en": "Bab Tentang Cengkeh"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب في السنا والسنوت",
     "hadith_count": 1,
     "first_hadith": 8309,
-    "last_hadith": 8309
+    "last_hadith": 8309,
+    "title_ms": "Bab Fi as-Sanna wa as-Sanut",
+    "title_en": "Bab Tentang Gigi dan Akar Gigi"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب ما يستسقى به",
     "hadith_count": 1,
     "first_hadith": 8310,
-    "last_hadith": 8310
+    "last_hadith": 8310,
+    "title_ms": "Bab Ma Yastaqqa Biha",
+    "title_en": "Bab Apa yang Digunakan untuk Menyiram (Istiq)"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب التداوي بسمن البقر",
     "hadith_count": 1,
     "first_hadith": 8311,
-    "last_hadith": 8311
+    "last_hadith": 8311,
+    "title_ms": "Bab at-Tadawi BAsimn al-Baqar",
+    "title_en": "Bab Penawaran dengan Mentega lembu"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب التداوي بالعسل والحجامة وغير ذلك",
     "hadith_count": 15,
     "first_hadith": 8312,
-    "last_hadith": 8326
+    "last_hadith": 8326,
+    "title_ms": "Bab at-Tadawi bial-'Asal wal-Adzama wa Ghayr Dhaika",
+    "title_en": "Bab Penawaran dengan Madu dan Jarum (Hijamah) dan lain-lainnya"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب أوقات الحجامة",
     "hadith_count": 8,
     "first_hadith": 8327,
-    "last_hadith": 8334
+    "last_hadith": 8334,
+    "title_ms": "Bab Awaqi't al-Adzama",
+    "title_en": "Bab Waktu untuk Hijamah (Jarum)"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب موضع الحجامة",
     "hadith_count": 5,
     "first_hadith": 8335,
-    "last_hadith": 8340
+    "last_hadith": 8340,
+    "title_ms": "Bab Muwazin al-Adzama",
+    "title_en": "Bab Tempat untuk Hijamah (Jarum)"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب دفن الدم",
     "hadith_count": 1,
     "first_hadith": 8341,
-    "last_hadith": 8341
+    "last_hadith": 8341,
+    "title_ms": "Bab Dafn ad-Dam",
+    "title_en": "Bab Penguburan Darah"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب ما جاء في الحمى وإبرادها بالماء",
     "hadith_count": 6,
     "first_hadith": 8342,
-    "last_hadith": 8347
+    "last_hadith": 8347,
+    "title_ms": "Bab Ma Jaa fi al-Hamsa wa Ibraadha bial-Ma'a",
+    "title_en": "Bab Tentang Demam dan Penyebitannya dengan Air"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب دواء الصداع وغيره بالحناء",
     "hadith_count": 2,
     "first_hadith": 8348,
-    "last_hadith": 8349
+    "last_hadith": 8349,
+    "title_ms": "Bab Daw'a ash-SDa'aa waghayra bial-Hana'a",
+    "title_en": "Bab Penawaran Sakit Kepala dan lain-lain dengan Kunyit"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب دواء البثرة",
     "hadith_count": 1,
     "first_hadith": 8350,
-    "last_hadith": 8350
+    "last_hadith": 8350,
+    "title_ms": "Bab Daw'a al-Bathara",
+    "title_en": "Bab Penawaran Leher"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب أكل الرمان بشحمه",
     "hadith_count": 1,
     "first_hadith": 8351,
-    "last_hadith": 8351
+    "last_hadith": 8351,
+    "title_ms": "Bab Aklu ar-Ruman biSahamiha",
+    "title_en": "Bab Tentang Mengunyah Rambu dengan Minyak"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب ما جاء في الإثمد والاكتحال",
     "hadith_count": 5,
     "first_hadith": 8352,
-    "last_hadith": 8356
+    "last_hadith": 8356,
+    "title_ms": "Bab Ma Jaa Fi al-Ithmad wa al-Ikta'al",
+    "title_en": "Bab Tentang Emas dan Garam"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب كحل الشيطان",
     "hadith_count": 1,
     "first_hadith": 8357,
-    "last_hadith": 8357
+    "last_hadith": 8357,
+    "title_ms": "Bab Kahila as-Syaitan",
+    "title_en": "Bab Wudhu bagi Setan"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب غمز الظهر من الألم",
     "hadith_count": 1,
     "first_hadith": 8358,
-    "last_hadith": 8358
+    "last_hadith": 8358,
+    "title_ms": "Bab Ghamz ad-Dharr min al-'Aalam",
+    "title_en": "Bab Gigitan Belakang Punggung dari Nyeri"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب فيما يشتهيه المريض",
     "hadith_count": 1,
     "first_hadith": 8359,
-    "last_hadith": 8359
+    "last_hadith": 8359,
+    "title_ms": "Bab Fi Ma Yasythi'ihuhum-Muridun",
+    "title_en": "Bab Tentang Apa yang Diingini oleh Para Pengidap"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب ما جاء في الغيظ",
     "hadith_count": 1,
     "first_hadith": 8360,
-    "last_hadith": 8360
+    "last_hadith": 8360,
+    "title_ms": "Bab Ma Jaa Fi al-Ghizh",
+    "title_en": "Bab Tentang Kasar"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب ما جاء في الكي",
     "hadith_count": 15,
     "first_hadith": 8361,
-    "last_hadith": 8375
+    "last_hadith": 8375,
+    "title_ms": "Bab Ma Jaa Fi al-Ki",
+    "title_en": "Bab Tentang Pengakaran"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب بط الورم",
     "hadith_count": 4,
     "first_hadith": 8376,
-    "last_hadith": 8379
+    "last_hadith": 8379,
+    "title_ms": "Bab Ba'th ad-Darun",
+    "title_en": "Bab Pemudaran (Penghilangan) Pembengkakan"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب نبات الشعر في الأنف",
     "hadith_count": 1,
     "first_hadith": 8380,
-    "last_hadith": 8380
+    "last_hadith": 8380,
+    "title_ms": "Bab Nabata'sh-Shara' fi an-Nasa",
+    "title_en": "Bab Tentang Tanaman Rambut di Hidung"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب دواء الباسور",
     "hadith_count": 2,
     "first_hadith": 8381,
-    "last_hadith": 8382
+    "last_hadith": 8382,
+    "title_ms": "Bab Daw'a al-Basur",
+    "title_en": "Bab Penawaran Sakit Kaki"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب في النقرس",
     "hadith_count": 1,
     "first_hadith": 8383,
-    "last_hadith": 8383
+    "last_hadith": 8383,
+    "title_ms": "Bab Fi an-Nawqa's",
+    "title_en": "Bab Tentang Gigitan (Arthritis)"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب دواء الخنازير",
     "hadith_count": 1,
     "first_hadith": 8384,
-    "last_hadith": 8384
+    "last_hadith": 8384,
+    "title_ms": "Bab Daw'a as-Sinara'",
+    "title_en": "Bab Penawaran Sotong"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب في المجذمين",
     "hadith_count": 5,
     "first_hadith": 8385,
-    "last_hadith": 8389
+    "last_hadith": 8389,
+    "title_ms": "Bab Fi al-Mudzhajmin",
+    "title_en": "Bab Tentang Penghisap (Kadal)"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب في العدوى والهام والطيرة وغير ذلك",
     "hadith_count": 7,
     "first_hadith": 8390,
-    "last_hadith": 8396
+    "last_hadith": 8396,
+    "title_ms": "Bab Fi ad-Daw'a wal-Aham wal-Fayra wa Ghayr Dhaika",
+    "title_en": "Bab Tentang Gigitan, Kelinci, dan Binatang Buas dan lain-lainnya"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب النشرة",
     "hadith_count": 1,
     "first_hadith": 8397,
-    "last_hadith": 8397
+    "last_hadith": 8397,
+    "title_ms": "Bab an-Nushura",
+    "title_en": "Bab Tentang Pengusiran (Penghujanan)"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب فيمن يعلق تميمة أو نحوها",
     "hadith_count": 6,
     "first_hadith": 8398,
-    "last_hadith": 8403
+    "last_hadith": 8403,
+    "title_ms": "Bab Fimam Yulaqaa Tamaama aw Nashroha",
+    "title_en": "Bab Tentang Orang yang Menggantung Talism atau semacamnya"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب ما جاء في الدار والمرأة والفرس والطيرة من ذلك ونحوه",
     "hadith_count": 8,
     "first_hadith": 8404,
-    "last_hadith": 8411
+    "last_hadith": 8411,
+    "title_ms": "Bab Ma Jaa Fi ad-Dar wal-Mar'a wal-Firs wal-Fayra min Dhaika wan Nashroha",
+    "title_en": "Bab Tentang Rumah, Perempuan, Kuda, Binatang Buas, dan lain-lainnya"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب ما يقول إذا تطير",
     "hadith_count": 3,
     "first_hadith": 8412,
-    "last_hadith": 8414
+    "last_hadith": 8414,
+    "title_ms": "Bab Ma Yqulu Idha Yatira",
+    "title_en": "Bab Apa Yang Dia Katakan Jika Ditemuni"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب فيمن يتطير",
     "hadith_count": 1,
     "first_hadith": 8415,
-    "last_hadith": 8415
+    "last_hadith": 8415,
+    "title_ms": "Bab tentang burung yang terbang",
+    "title_en": "Surah burung yang terbang"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب أصدق الطير الفأل",
     "hadith_count": 2,
     "first_hadith": 8416,
-    "last_hadith": 8417
+    "last_hadith": 8417,
+    "title_ms": "Bab tentang kebenaran ramalan burung",
+    "title_en": "Lelihat burung yang paling sahih"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب التفاؤل بالاسم الحسن",
     "hadith_count": 2,
     "first_hadith": 8418,
-    "last_hadith": 8419
+    "last_hadith": 8419,
+    "title_ms": "Bab tentang optimisme dengan nama yang mulia",
+    "title_en": "Bab tentang optimisme dengan nama yang mulia"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب أقروا الطير على مكناتها",
     "hadith_count": 1,
     "first_hadith": 8420,
-    "last_hadith": 8420
+    "last_hadith": 8420,
+    "title_ms": "Bab tentang menyebut nama-nama burung pada tempatnya",
+    "title_en": "Bab menyebut nama-nama burung pada tempatnya"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب ما جاء في العين",
     "hadith_count": 11,
     "first_hadith": 8421,
-    "last_hadith": 8431
+    "last_hadith": 8431,
+    "title_ms": "Bab tentang yang datang mengenai mata",
+    "title_en": "Adab tentang mata"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب ما يقول إذا رأى ما يعجبه",
     "hadith_count": 1,
     "first_hadith": 8432,
-    "last_hadith": 8432
+    "last_hadith": 8432,
+    "title_ms": "Bab tentang perkataan yang dilakukan bila melihat sesuatu yang diinginkannya",
+    "title_en": "Pertanyaan dilakukan ketika melihat sesuatu yang diinginkannya"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب نصب الجماجم في الزرع من أجل العين",
     "hadith_count": 1,
     "first_hadith": 8433,
-    "last_hadith": 8433
+    "last_hadith": 8433,
+    "title_ms": "Bab tentang penempatan tulang tengkorak dalam penanaman tanaman untuk memadamkan mata",
+    "title_en": "Bab tentang menempatkan tulang tengkorak dalam penanaman tanaman untuk memadamkan mata"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب ما جاء في الرقى للعين والمرض وغير ذلك",
     "hadith_count": 32,
     "first_hadith": 8434,
-    "last_hadith": 8465
+    "last_hadith": 8465,
+    "title_ms": "Bab tentang yang datang mengenai rakan mata dan penyakit serta lain-lain",
+    "title_en": "Bab tentang ramalan mata dan penyakit serta lain-lain"
   },
   {
     "chapter_number": 50,
     "title_ar": "باب رقية الألم",
     "hadith_count": 1,
     "first_hadith": 8466,
-    "last_hadith": 8466
+    "last_hadith": 8466,
+    "title_ms": "Bab tentang ramalan sakit",
+    "title_en": "Surah ramalan sakit"
   },
   {
     "chapter_number": 51,
     "title_ar": "باب رقية الجنون",
     "hadith_count": 3,
     "first_hadith": 8467,
-    "last_hadith": 8469
+    "last_hadith": 8469,
+    "title_ms": "Bab tentang ramalan jujukan",
+    "title_en": "Bab tentang ramalan jujukan"
   },
   {
     "chapter_number": 52,
     "title_ar": "باب فيمن صبر على اللمم",
     "hadith_count": 1,
     "first_hadith": 8470,
-    "last_hadith": 8470
+    "last_hadith": 8470,
+    "title_ms": "Bab tentang siapa yang sabar menghadapi penyakit yang datang",
+    "title_en": "Bab tentang siapa yang sabar menghadapi penyakit yang datang"
   },
   {
     "chapter_number": 53,
     "title_ar": "باب ما يخشى على الإنسان في نومه بعد العصر وغير ذلك",
     "hadith_count": 2,
     "first_hadith": 8471,
-    "last_hadith": 8472
+    "last_hadith": 8472,
+    "title_ms": "Bab tentang apa yang dikhawatirkan oleh manusia dalam tidur selepas asar dan lain-lain",
+    "title_en": "Bab tentang apa yang dikhawatirkan manusia dalam tidur selepas asar dan lain-lain"
   },
   {
     "chapter_number": 54,
     "title_ar": "باب ما جاء في الخط",
     "hadith_count": 1,
     "first_hadith": 8473,
-    "last_hadith": 8473
+    "last_hadith": 8473,
+    "title_ms": "Bab tentang yang datang mengenai tulisan",
+    "title_en": "Bab tentang yang datang mengenai tulisan"
   },
   {
     "chapter_number": 55,
     "title_ar": "باب ما جاء في النجوم والحروف",
     "hadith_count": 5,
     "first_hadith": 8474,
-    "last_hadith": 8478
+    "last_hadith": 8478,
+    "title_ms": "Bab tentang yang datang mengenai bintang-bintang dan huruf",
+    "title_en": "Bab tentang yang datang mengenai bintang-bintang dan huruf"
   },
   {
     "chapter_number": 56,
     "title_ar": "باب في السحر والكهانة والطيرة وغير ذلك",
     "hadith_count": 2,
     "first_hadith": 8479,
-    "last_hadith": 8480
+    "last_hadith": 8480,
+    "title_ms": "Bab tentang sihir dan ramalan dan burung terbang dan lain-lain",
+    "title_en": "Bab tentang sihir, ramalan dan burung terbang dan lain-lain"
   },
   {
     "chapter_number": 57,
     "title_ar": "باب نفع الديك الأبيض لدفع السحر",
     "hadith_count": 1,
     "first_hadith": 8481,
-    "last_hadith": 8481
+    "last_hadith": 8481,
+    "title_ms": "Bab tentang manfaat ayam putih untuk memadamkan sihir",
+    "title_en": "Bab tentang manfaat ayam putih untuk memadamkan sihir"
   },
   {
     "chapter_number": 58,
     "title_ar": "باب فيمن أتى كاهنا أو عرافا",
     "hadith_count": 9,
     "first_hadith": 8482,
-    "last_hadith": 8490
+    "last_hadith": 8490,
+    "title_ms": "Bab tentang siapa yang datang kepada ahli ramalan atau orang melihat masa depan",
+    "title_en": "Bab tentang siapa yang datang kepada ahli ramalan atau orang melihat masa depan"
   }
 ]

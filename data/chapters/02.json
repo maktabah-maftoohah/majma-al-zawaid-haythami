@@ -4,748 +4,962 @@
     "title_ar": "باب في طلب العلم",
     "hadith_count": 5,
     "first_hadith": 472,
-    "last_hadith": 476
+    "last_hadith": 476,
+    "title_ms": "Mengenai tentang menuntut ilmu",
+    "title_en": "Mengenai tentang menuntut ilmu"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب في فضل العلم",
     "hadith_count": 7,
     "first_hadith": 477,
-    "last_hadith": 483
+    "last_hadith": 483,
+    "title_ms": "باب در العِلْم",
+    "title_en": "Chapter on the Merit of Knowledge"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب منه",
     "hadith_count": 13,
     "first_hadith": 484,
-    "last_hadith": 899
+    "last_hadith": 899,
+    "title_ms": "Bab Berkaitan (Sambungan)",
+    "title_en": "Related Chapter (Continuation)"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب في فضل العالم والمتعلم",
     "hadith_count": 18,
     "first_hadith": 489,
-    "last_hadith": 506
+    "last_hadith": 506,
+    "title_ms": "باب فضل العالم والمتعلم",
+    "title_en": "Chapter on the Merit of the Learned and the Learner"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب",
     "hadith_count": 27,
     "first_hadith": 514,
-    "last_hadith": 924
+    "last_hadith": 924,
+    "title_ms": "Bab (Berkaitan)",
+    "title_en": "Chapter (Related)"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب حث الشباب على طلب العلم",
     "hadith_count": 3,
     "first_hadith": 515,
-    "last_hadith": 517
+    "last_hadith": 517,
+    "title_ms": "باب حث الشباب على طلب العِلْم",
+    "title_en": "Chapter Encouraging the Youth to Seek Knowledge"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب في فضل العلماء ومجالستهم",
     "hadith_count": 11,
     "first_hadith": 518,
-    "last_hadith": 528
+    "last_hadith": 528,
+    "title_ms": "باب فضل العلماء ومجالستهم",
+    "title_en": "Chapter on the Merit of the Scholars and Their Company"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب في معرفة حق العالم",
     "hadith_count": 4,
     "first_hadith": 532,
-    "last_hadith": 535
+    "last_hadith": 535,
+    "title_ms": "باب في معرفة حق العالِم",
+    "title_en": "Chapter on Knowing the Rights of the Scholar"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب فيمن سمع شيئا فحدث بشره",
     "hadith_count": 1,
     "first_hadith": 536,
-    "last_hadith": 536
+    "last_hadith": 536,
+    "title_ms": "باب فيمن سمع شيئاً فحدث به",
+    "title_en": "Chapter on He Who Heard Something and Relates It"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب العلم بالتعلم",
     "hadith_count": 3,
     "first_hadith": 537,
-    "last_hadith": 539
+    "last_hadith": 539,
+    "title_ms": "باب العلم بالتعَلُّم",
+    "title_en": "Chapter on Knowledge through Learning"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب المجالس ثلاثة",
     "hadith_count": 2,
     "first_hadith": 540,
-    "last_hadith": 541
+    "last_hadith": 541,
+    "title_ms": "باب المجالس ثلاثة",
+    "title_en": "Chapter on the Three Types of Gatherings"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب في أدب العالم",
     "hadith_count": 3,
     "first_hadith": 542,
-    "last_hadith": 544
+    "last_hadith": 544,
+    "title_ms": "باب في أدب العالِم",
+    "title_en": "Chapter on the Manners of the Scholar"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب أدب الطالب",
     "hadith_count": 2,
     "first_hadith": 545,
-    "last_hadith": 546
+    "last_hadith": 546,
+    "title_ms": "باب أدب الطالِب",
+    "title_en": "Chapter on the Manners of the Student"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب وصية أهل العلم",
     "hadith_count": 1,
     "first_hadith": 547,
-    "last_hadith": 547
+    "last_hadith": 547,
+    "title_ms": "باب وصية أهل العِلْم",
+    "title_en": "Chapter on the Advice of the People of Knowledge"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب في قوله علموا ويسروا",
     "hadith_count": 1,
     "first_hadith": 548,
-    "last_hadith": 548
+    "last_hadith": 548,
+    "title_ms": "باب في قوله علموا ويسروا",
+    "title_en": "Chapter on the Verse: \"So teach them and make it easy for them\""
   },
   {
     "chapter_number": 16,
     "title_ar": "باب في طالب العلم وإظهار البشر له",
     "hadith_count": 3,
     "first_hadith": 549,
-    "last_hadith": 551
+    "last_hadith": 551,
+    "title_ms": "باب في طالب العِلْم وإظهار البَشَر له",
+    "title_en": "Chapter on the Student of Knowledge and the Display of the People Towards Him"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب البكور في طلب العلم",
     "hadith_count": 1,
     "first_hadith": 552,
-    "last_hadith": 552
+    "last_hadith": 552,
+    "title_ms": "باب البكور في طلب العِلْم",
+    "title_en": "Chapter on Seeking Knowledge from the Early Age"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب الجلوس عند العالم",
     "hadith_count": 2,
     "first_hadith": 553,
-    "last_hadith": 554
+    "last_hadith": 554,
+    "title_ms": "باب الجلوس عند العالِم",
+    "title_en": "Chapter on Sitting with the Scholar"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب فيمن يخرج في طلب العلم والخير",
     "hadith_count": 4,
     "first_hadith": 555,
-    "last_hadith": 558
+    "last_hadith": 558,
+    "title_ms": "باب في من يخرج في طلب العِلْم والخير",
+    "title_en": "Chapter on He Who Goes Out in Search of Knowledge and the Good"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب المشي في الطاعة",
     "hadith_count": 2,
     "first_hadith": 559,
-    "last_hadith": 560
+    "last_hadith": 560,
+    "title_ms": "باب المشي في الطاعة",
+    "title_en": "Chapter on Walking in Obedience"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب الرحلة في طلب العلم",
     "hadith_count": 3,
     "first_hadith": 561,
-    "last_hadith": 563
+    "last_hadith": 563,
+    "title_ms": "باب الرحلة في طلب العِلْم",
+    "title_en": "Chapter on the Journey for the Purpose of Seeking Knowledge"
   },
   {
     "chapter_number": 22,
     "title_ar": "-[عن رجل من أصحاب النبي - صلى الله عليه وسلم]-",
     "hadith_count": 3,
     "first_hadith": 564,
-    "last_hadith": 566
+    "last_hadith": 566,
+    "title_ms": "باب من صاحب النبي صلى الله عليه وسلم",
+    "title_en": "Chapter on the Companion of the Messenger of Allah (ﷺ)"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب أخذ كل علم من أهله",
     "hadith_count": 3,
     "first_hadith": 567,
-    "last_hadith": 569
+    "last_hadith": 569,
+    "title_ms": "باب أخذ كل عِلْم من أهله",
+    "title_en": "Chapter on Taking Every Form of Knowledge from One's Family"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب معرفة معنى الحديث بلغة قريش",
     "hadith_count": 1,
     "first_hadith": 570,
-    "last_hadith": 570
+    "last_hadith": 570,
+    "title_ms": "باب معرفة معنى الحديث بلغة قُرَيْش",
+    "title_en": "Chapter on Knowing the Meaning of the Hadith in the Dialect of Quraysh"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب منهومان لا يشبعان طالب علم وطالب دنيا",
     "hadith_count": 3,
     "first_hadith": 571,
-    "last_hadith": 573
+    "last_hadith": 573,
+    "title_ms": "باب منومان لا يَشبعان طالب عِلْم وطالب دُنْيَا",
+    "title_en": "Chapter on Two Thirsts That Do Not Satisfy the Student of Knowledge and the Seeker of the Worldly Life"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب الزيادة من العلم والعمل به",
     "hadith_count": 1,
     "first_hadith": 574,
-    "last_hadith": 574
+    "last_hadith": 574,
+    "title_ms": "باب الزيادة من العِلْم والعمل به",
+    "title_en": "Chapter on the Increase of Knowledge and Acting Thereon"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب فيمن مر عليه يوم لا يزداد فيه من العلم",
     "hadith_count": 1,
     "first_hadith": 575,
-    "last_hadith": 575
+    "last_hadith": 575,
+    "title_ms": "باب فيمن مر عليه يوم لا يزيد فيه من العِلْم",
+    "title_en": "Chapter on The Day Wherein Knowledge Does Not Increase"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب في من كتب بقلمه خيرا أو غيره",
     "hadith_count": 1,
     "first_hadith": 576,
-    "last_hadith": 576
+    "last_hadith": 576,
+    "title_ms": "باب في من كتب بقلمه خيراً أو غيرهُ",
+    "title_en": "Chapter on He Who Writes Good or Anything Else with His Pen"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب كتابة الصلاة على النبي صلى الله عليه وسلم لمن ذكره أو ذكر عنده",
     "hadith_count": 4,
     "first_hadith": 577,
-    "last_hadith": 580
+    "last_hadith": 580,
+    "title_ms": "باب كتابة الصلوة على النبي صلى الله عليه وسلم لمن ذكرهُ أو ذكر عنده",
+    "title_en": "Chapter on Writing the Prayer upon the Prophet (ﷺ) for Anyone Who Mentions Him or Mentions Him with Him"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب في سماع الحديث وتبليغه",
     "hadith_count": 18,
     "first_hadith": 581,
-    "last_hadith": 598
+    "last_hadith": 598,
+    "title_ms": "باب في سماع الحديث وتبليغه",
+    "title_en": "Chapter on Listening to the Hadith and Relaying It"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب أخذ الحديث من الثقات",
     "hadith_count": 6,
     "first_hadith": 599,
-    "last_hadith": 604
+    "last_hadith": 604,
+    "title_ms": "باب أخذ الحديث من الثقات",
+    "title_en": "Chapter on Acquiring the Hadith from the Trustworthy Narrators"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب النصح في العلم",
     "hadith_count": 1,
     "first_hadith": 605,
-    "last_hadith": 605
+    "last_hadith": 605,
+    "title_ms": "باب النصح في العِلْم",
+    "title_en": "Chapter on Sincerity in Knowledge"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب الاحتراز في رواية الحديث",
     "hadith_count": 3,
     "first_hadith": 606,
-    "last_hadith": 608
+    "last_hadith": 608,
+    "title_ms": "باب الاحتراز في رواية الحديث",
+    "title_en": "Chapter on Being Cautious in Narrating the Hadith"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب في ذم الكذب",
     "hadith_count": 6,
     "first_hadith": 609,
-    "last_hadith": 614
+    "last_hadith": 614,
+    "title_ms": "باب في ذم الكذِب",
+    "title_en": "Chapter On Condemning Lying"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب فيمن كذب على رسول الله صلى الله عليه وسلم",
     "hadith_count": 45,
     "first_hadith": 615,
-    "last_hadith": 659
+    "last_hadith": 659,
+    "title_ms": "باب فيمن كذب على رسول الله صلى الله عليه وسلم",
+    "title_en": "Chapter on He Who Lies Against the Messenger of Allah (ﷺ)"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب فيمن كذب بما صح من الحديث",
     "hadith_count": 2,
     "first_hadith": 660,
-    "last_hadith": 661
+    "last_hadith": 661,
+    "title_ms": "باب فيمن كذب بما صح من الحديث",
+    "title_en": "Chapter on He Who Lies About Matters Which Are Authenticated in the Hadith"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب في الكلام في الرواة",
     "hadith_count": 4,
     "first_hadith": 662,
-    "last_hadith": 665
+    "last_hadith": 665,
+    "title_ms": "باب في الكلام في الرواة",
+    "title_en": "Chapter on Talking About the Narrators"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب الإمساك عن بعض الحديث",
     "hadith_count": 1,
     "first_hadith": 666,
-    "last_hadith": 666
+    "last_hadith": 666,
+    "title_ms": "باب الإمساك عن بعض الحديث",
+    "title_en": "Chapter on Refraining from Certain Hadith"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب معرفة أهل الحديث بصحيحه وضعيفه",
     "hadith_count": 2,
     "first_hadith": 667,
-    "last_hadith": 668
+    "last_hadith": 668,
+    "title_ms": "Mengetahui orang-orang ahli hadis yang sahih dan yang lemah",
+    "title_en": "Identify people of hadith who are authentic and weak"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب طلب الإسناد ممن أرسل",
     "hadith_count": 1,
     "first_hadith": 669,
-    "last_hadith": 669
+    "last_hadith": 669,
+    "title_ms": "Menghantar hadis kepada sanadnya",
+    "title_en": "Send hadith to its sanad"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب كتابة العلم",
     "hadith_count": 14,
     "first_hadith": 670,
-    "last_hadith": 683
+    "last_hadith": 683,
+    "title_ms": "Menulis ilmu",
+    "title_en": "Write knowledge"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب عرض الكتاب بعد إملائه",
     "hadith_count": 1,
     "first_hadith": 684,
-    "last_hadith": 684
+    "last_hadith": 684,
+    "title_ms": "Menulis kitab setelah dituliskan Menulis kitab setelah ditulis",
+    "title_en": "Memulsa kitab setelah ditulis"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب عرض الكتاب على من أمر به",
     "hadith_count": 1,
     "first_hadith": 685,
-    "last_hadith": 685
+    "last_hadith": 685,
+    "title_ms": "Mengemukakan kitab kepada yang memerintahkannya",
+    "title_en": "Present the book to the one who ordered it"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب في كتاب الوحي",
     "hadith_count": 1,
     "first_hadith": 686,
-    "last_hadith": 686
+    "last_hadith": 686,
+    "title_ms": "Apakah yang terkandung dalam kitab wahyu",
+    "title_en": "What is in the book of revelation"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب في الخبر والمعاينة",
     "hadith_count": 2,
     "first_hadith": 687,
-    "last_hadith": 688
+    "last_hadith": 688,
+    "title_ms": "Apakah yang terkandung dalam perkara dan pemerhatian",
+    "title_en": "What is in the matter and observation"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب في الأمر يشهده أربعون",
     "hadith_count": 1,
     "first_hadith": 689,
-    "last_hadith": 689
+    "last_hadith": 689,
+    "title_ms": "Hadis yang dilakuan oleh empat puluh orang",
+    "title_en": "Hadith that is witnessed by forty people"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب لا تضر الجهالة بالصحابة لأنهم عدول",
     "hadith_count": 2,
     "first_hadith": 690,
-    "last_hadith": 691
+    "last_hadith": 691,
+    "title_ms": "Tidaklah pengetahuan mengenai Sahabah menjadi kesalahan kerana mereka adil",
+    "title_en": "Totally ignorance of the Companions is not an error because they are just"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب فيمن حدث حديثا كذب فيه غيره",
     "hadith_count": 1,
     "first_hadith": 692,
-    "last_hadith": 692
+    "last_hadith": 692,
+    "title_ms": "Apakah yang terkandung dalam hadis yang bohong",
+    "title_en": "What is contained in a lie hadith"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب رواية الحديث بالمعنى",
     "hadith_count": 1,
     "first_hadith": 693,
-    "last_hadith": 693
+    "last_hadith": 693,
+    "title_ms": "Merwawi hadis dengan makna",
+    "title_en": "Retell hadith by meaning"
   },
   {
     "chapter_number": 50,
     "title_ar": "باب في الناسخ والمنسوخ",
     "hadith_count": 2,
     "first_hadith": 694,
-    "last_hadith": 695
+    "last_hadith": 695,
+    "title_ms": "Apakah yang terkandung dalam perkara yang menyingkirkan dan perkara yang disingkirkan",
+    "title_en": "What is in the matter that abolishes and the matter that is abolished"
   },
   {
     "chapter_number": 51,
     "title_ar": "باب الأدب مع الحديث",
     "hadith_count": 4,
     "first_hadith": 696,
-    "last_hadith": 699
+    "last_hadith": 699,
+    "title_ms": "Adab dengan hadis",
+    "title_en": "Etiquette with hadith"
   },
   {
     "chapter_number": 52,
     "title_ar": "باب في المعضلات والمشكلات",
     "hadith_count": 3,
     "first_hadith": 700,
-    "last_hadith": 702
+    "last_hadith": 702,
+    "title_ms": "Apakah yang terkandung dalam perkara yang membingungkan dan perkara yang sukar diselesaikan",
+    "title_en": "What is in the confusing matters and difficult problems"
   },
   {
     "chapter_number": 53,
     "title_ar": "باب السؤال عما يشك فيه",
     "hadith_count": 1,
     "first_hadith": 703,
-    "last_hadith": 703
+    "last_hadith": 703,
+    "title_ms": "Mengtanya perkara yang tidak jelas",
+    "title_en": "Making a question about that which is doubtful"
   },
   {
     "chapter_number": 54,
     "title_ar": "باب ما جاء في المراء",
     "hadith_count": 7,
     "first_hadith": 704,
-    "last_hadith": 710
+    "last_hadith": 710,
+    "title_ms": "Apakah yang terkandung dalam perdebatan",
+    "title_en": "What is in the controversy"
   },
   {
     "chapter_number": 55,
     "title_ar": "باب في الاختلاف",
     "hadith_count": 1,
     "first_hadith": 711,
-    "last_hadith": 711
+    "last_hadith": 711,
+    "title_ms": "Apakah yang terkandung dalam perbezaan pendapat",
+    "title_en": "What is in the difference of opinion"
   },
   {
     "chapter_number": 56,
     "title_ar": "باب الأمور ثلاثة",
     "hadith_count": 1,
     "first_hadith": 712,
-    "last_hadith": 712
+    "last_hadith": 712,
+    "title_ms": "Perkara adalah tiga",
+    "title_en": "Utters are three"
   },
   {
     "chapter_number": 57,
     "title_ar": "باب في كثرة السؤال",
     "hadith_count": 6,
     "first_hadith": 713,
-    "last_hadith": 718
+    "last_hadith": 718,
+    "title_ms": "Apakah yang terkandung dalam kepelbagaian dalam bertanyaan",
+    "title_en": "What is contained in abundance in asking"
   },
   {
     "chapter_number": 58,
     "title_ar": "باب سبب النهي عن كثرة السؤال",
     "hadith_count": 4,
     "first_hadith": 719,
-    "last_hadith": 722
+    "last_hadith": 722,
+    "title_ms": "Punca larangan kepelbagaian dalam bertanyaan",
+    "title_en": "Cause the prohibition of abundance in asking"
   },
   {
     "chapter_number": 59,
     "title_ar": "باب السؤال للانتفاع وإن كثر",
     "hadith_count": 4,
     "first_hadith": 723,
-    "last_hadith": 726
+    "last_hadith": 726,
+    "title_ms": "Mengtanya untuk kebaikan walaupun dalam kepelbagaian",
+    "title_en": "Making a question for benefit even if in abundance"
   },
   {
     "chapter_number": 60,
     "title_ar": "باب في حسن السؤال والتودد",
     "hadith_count": 3,
     "first_hadith": 727,
-    "last_hadith": 729
+    "last_hadith": 729,
+    "title_ms": "Apakah yang terkandung dalam kebaikan bertanyaan dan keintiman",
+    "title_en": "What is contained in good asking and intimacy"
   },
   {
     "chapter_number": 61,
     "title_ar": "باب فعل العالم إذا اهتم",
     "hadith_count": 1,
     "first_hadith": 730,
-    "last_hadith": 730
+    "last_hadith": 730,
+    "title_ms": "Pelaksanaan ilmuwan jika terlibat",
+    "title_en": "The practice of a scholar when engaged"
   },
   {
     "chapter_number": 62,
     "title_ar": "باب في خلوة العالم",
     "hadith_count": 2,
     "first_hadith": 731,
-    "last_hadith": 732
+    "last_hadith": 732,
+    "title_ms": "Apakah yang terkandung dalam keasingan ilmuwan",
+    "title_en": "What is contained in the privacy of a scholar"
   },
   {
     "chapter_number": 63,
     "title_ar": "باب قول العالم سلوني",
     "hadith_count": 1,
     "first_hadith": 733,
-    "last_hadith": 733
+    "last_hadith": 733,
+    "title_ms": "Pelajaran ilmuwan berlakukan kepada saya",
+    "title_en": "Let the scholar say to me"
   },
   {
     "chapter_number": 64,
     "title_ar": "باب في مدارسة العلم ومذاكرته",
     "hadith_count": 3,
     "first_hadith": 734,
-    "last_hadith": 736
+    "last_hadith": 736,
+    "title_ms": "Apakah yang terkandung dalam kajian ilmu dan memakainya",
+    "title_en": "What is contained in the study of science and its usage"
   },
   {
     "chapter_number": 65,
     "title_ar": "باب تفصيل المسائل",
     "hadith_count": 1,
     "first_hadith": 737,
-    "last_hadith": 737
+    "last_hadith": 737,
+    "title_ms": "Pembincangan perkara",
+    "title_en": "Perspective of matters"
   },
   {
     "chapter_number": 66,
     "title_ar": "باب سؤال العالم عن ما لا يعلم",
     "hadith_count": 1,
     "first_hadith": 738,
-    "last_hadith": 738
+    "last_hadith": 738,
+    "title_ms": "Mengtanya ilmuwan tentang apa yang tidak dia fahami",
+    "title_en": "Asking the scholar about what he does not know"
   },
   {
     "chapter_number": 67,
     "title_ar": "باب أي الناس أعلم",
     "hadith_count": 2,
     "first_hadith": 739,
-    "last_hadith": 740
+    "last_hadith": 740,
+    "title_ms": "Menanyakan siapa yang paling berilmu",
+    "title_en": "Making a question who is most knowledgeable"
   },
   {
     "chapter_number": 68,
     "title_ar": "باب فيمن كتم علما",
     "hadith_count": 7,
     "first_hadith": 741,
-    "last_hadith": 747
+    "last_hadith": 747,
+    "title_ms": "Apakah yang terkandung dalam menghemat ilmu",
+    "title_en": "What is contained in keeping knowledge"
   },
   {
     "chapter_number": 69,
     "title_ar": "باب في تعليم من لا يعلم",
     "hadith_count": 1,
     "first_hadith": 748,
-    "last_hadith": 748
+    "last_hadith": 748,
+    "title_ms": "Apakah yang terkandung dalam mengajar yang tidak berilmu",
+    "title_en": "What is contained in teaching who is not knowledgeable"
   },
   {
     "chapter_number": 70,
     "title_ar": "باب من علم فليعمل",
     "hadith_count": 2,
     "first_hadith": 749,
-    "last_hadith": 750
+    "last_hadith": 750,
+    "title_ms": "Siapa yang mempunyai ilmu hendaklah melakukan",
+    "title_en": "Siapa yang mempunyai ilmu hendaklah melakukan"
   },
   {
     "chapter_number": 71,
     "title_ar": "باب فيما ينبغي للعالم والجاهل",
     "hadith_count": 1,
     "first_hadith": 751,
-    "last_hadith": 751
+    "last_hadith": 751,
+    "title_ms": "Mengenai yang perlu dilakukan oleh yang berilmu dan yang tidak berilmu",
+    "title_en": "What is needed by the scholar and the ignorant"
   },
   {
     "chapter_number": 72,
     "title_ar": "باب فيمن ترك الصلاة لطلب العلم",
     "hadith_count": 1,
     "first_hadith": 752,
-    "last_hadith": 752
+    "last_hadith": 752,
+    "title_ms": "Apakah yang terkandung dalam meninggalkan solat demi mengumpul ilmu",
+    "title_en": "What is contained in leaving prayer for the purpose of seeking knowledge"
   },
   {
     "chapter_number": 73,
     "title_ar": "باب السؤال عن الفقه",
     "hadith_count": 4,
     "first_hadith": 753,
-    "last_hadith": 756
+    "last_hadith": 756,
+    "title_ms": "Mengtanya perkara yang berkaitan dengan fikih",
+    "title_en": "Asking matters pertaining to fiqh"
   },
   {
     "chapter_number": 74,
     "title_ar": "باب فيمن يربط الشيء يستذكر به",
     "hadith_count": 2,
     "first_hadith": 757,
-    "last_hadith": 758
+    "last_hadith": 758,
+    "title_ms": "In dalam mengenai barang yang dijadikan pengingat",
+    "title_en": "Dalam bab yang mengandungi perkara yang dijadikan pengingat"
   },
   {
     "chapter_number": 75,
     "title_ar": "باب فيمن نشر علما أو دل على خير أو علم القرآن",
     "hadith_count": 8,
     "first_hadith": 759,
-    "last_hadith": 766
+    "last_hadith": 766,
+    "title_ms": "Dalam bab mengenai seseorang yang memperbanyak ilmu atau memberi petunjuk kepada kebaikan atau ilmu Al-Quran",
+    "title_en": "Dalam bab yang mengandungi sesuatu yang diperbanyakkan oleh seseorang atau petunjuk kepada kebaikan atau ilmu Al-Quran"
   },
   {
     "chapter_number": 76,
     "title_ar": "باب فيمن سن خيرا أو غيره أو دعا إلى هدى",
     "hadith_count": 9,
     "first_hadith": 767,
-    "last_hadith": 775
+    "last_hadith": 775,
+    "title_ms": "Dalam bab mengenai sesuatu kebaikan yang ditetapkan oleh seseorang atau kebaikan lain atau menyeru kepada petanan",
+    "title_en": "Dalam bab mengenai kebaikan yang ditetapkan oleh seseorang atau kebaikan yang lain atau menyeru kepada petunjuk"
   },
   {
     "chapter_number": 77,
     "title_ar": "باب حفظ العلم",
     "hadith_count": 1,
     "first_hadith": 776,
-    "last_hadith": 776
+    "last_hadith": 776,
+    "title_ms": "Dalam bab penjagaan ilmu",
+    "title_en": "Dalam bab penjagaan ilmu"
   },
   {
     "chapter_number": 78,
     "title_ar": "باب الطيب عند التحديث",
     "hadith_count": 1,
     "first_hadith": 777,
-    "last_hadith": 777
+    "last_hadith": 777,
+    "title_ms": "Dalam bab bau yang enak ketika sesuatu diperbaharui",
+    "title_en": "Dalam bab bau yang enak ketika sesuatu diperbaharui"
   },
   {
     "chapter_number": 79,
     "title_ar": "باب في العمل بالكتاب والسنة",
     "hadith_count": 16,
     "first_hadith": 778,
-    "last_hadith": 793
+    "last_hadith": 793,
+    "title_ms": "Dalam bab mengenai melaksanakan Alkitab dan Al-Sunnah",
+    "title_en": "Dalam bab mengenai melaksanakan Al-Kitab dan Al-Sunnah"
   },
   {
     "chapter_number": 80,
     "title_ar": "باب ثان منه في اتباع الكتاب والسنة ومعرفة الحلال من الحرام",
     "hadith_count": 11,
     "first_hadith": 794,
-    "last_hadith": 804
+    "last_hadith": 804,
+    "title_ms": "Ketiga dalam bab ini mengenai mengikuti Al-Kitab dan Al-Sunnah dan mengetahui hal yang halal daripada hal yang haram",
+    "title_en": "Bagian ketiga dalam bab mengenai mengikuti Al-Kitab dan Al-Sunnah dan mengetahui hal yang halal daripada hal yang haram"
   },
   {
     "chapter_number": 81,
     "title_ar": "باب ليس لأحد قول مع رسول الله صلى الله عليه وسلم",
     "hadith_count": 6,
     "first_hadith": 805,
-    "last_hadith": 810
+    "last_hadith": 810,
+    "title_ms": "Dalam bab bahawa tiada siapa yang berspekulasi berhadapan dengan Nabi Allah s.a.w.",
+    "title_en": "Dalam bab bahawa tiada siapa yang berspekulasi berhadapan dengan Nabi Allah s.a.w."
   },
   {
     "chapter_number": 82,
     "title_ar": "باب اتباعه في كل شيء",
     "hadith_count": 4,
     "first_hadith": 811,
-    "last_hadith": 814
+    "last_hadith": 814,
+    "title_ms": "Dalam bab mengikuti beliau dalam segala perkara",
+    "title_en": "Dalam bab mengikuti beliau dalam segala perkara"
   },
   {
     "chapter_number": 83,
     "title_ar": "باب في البر والإثم",
     "hadith_count": 5,
     "first_hadith": 815,
-    "last_hadith": 819
+    "last_hadith": 819,
+    "title_ms": "Dalam bab mengenai baik dan kesalahan",
+    "title_en": "Dalam bab mengenai kebajikan dan kesalahan"
   },
   {
     "chapter_number": 84,
     "title_ar": "باب فيمن يستحل الحرام أو يحرم الحلال أو يترك السنة",
     "hadith_count": 9,
     "first_hadith": 820,
-    "last_hadith": 828
+    "last_hadith": 828,
+    "title_ms": "Dalam bab mengenai seseorang yang menyenakan hal yang haram atau menyenakan hal yang halal atau meninggalkan Al-Sunnah",
+    "title_en": "Dalam bab mengenai seseorang yang menyenakan hal yang haram atau menyenakan hal yang halal atau meninggalkan Al-Sunnah"
   },
   {
     "chapter_number": 85,
     "title_ar": "باب فيما نهى عنه النبي صلى الله عليه وسلم",
     "hadith_count": 1,
     "first_hadith": 829,
-    "last_hadith": 829
+    "last_hadith": 829,
+    "title_ms": "Dalam bab sesuatu yang dilarang oleh Nabi Allah s.a.w.",
+    "title_en": "Dalam bab sesuatu yang dilarang oleh Nabi Allah s.a.w."
   },
   {
     "chapter_number": 86,
     "title_ar": "باب في الإجماع",
     "hadith_count": 5,
     "first_hadith": 830,
-    "last_hadith": 834
+    "last_hadith": 834,
+    "title_ms": "Dalam bab mengenai ijma'",
+    "title_en": "Dalam bab mengenai ijma'"
   },
   {
     "chapter_number": 87,
     "title_ar": "باب الاجتهاد",
     "hadith_count": 6,
     "first_hadith": 835,
-    "last_hadith": 840
+    "last_hadith": 840,
+    "title_ms": "Dalam bab usaha pemikiran",
+    "title_en": "Dalam bab usaha pemikiran"
   },
   {
     "chapter_number": 88,
     "title_ar": "باب الاقتداء بالسلف",
     "hadith_count": 5,
     "first_hadith": 853,
-    "last_hadith": 857
+    "last_hadith": 857,
+    "title_ms": "Dalam bab mengikuti para salaf",
+    "title_en": "Dalam bab mengikuti para salaf"
   },
   {
     "chapter_number": 89,
     "title_ar": "باب التثبت والإمساك عن بعض الحديث وبعض الفتيا",
     "hadith_count": 2,
     "first_hadith": 858,
-    "last_hadith": 859
+    "last_hadith": 859,
+    "title_ms": "Dalam bab memastikannya dan meninggalkan sebahagian daripada hadis dan sebahagian daripada fatwa",
+    "title_en": "Dalam bab memastikannya dan meninggalkan sebahagian daripada hadis dan sebahagian daripada fatwa"
   },
   {
     "chapter_number": 90,
     "title_ar": "باب فيمن لم يطلب العلم",
     "hadith_count": 1,
     "first_hadith": 860,
-    "last_hadith": 860
+    "last_hadith": 860,
+    "title_ms": "Dalam bab mengenai seseorang yang tidak meminta ilmu",
+    "title_en": "Dalam bab mengenai seseorang yang tidak meminta ilmu"
   },
   {
     "chapter_number": 91,
     "title_ar": "باب فيمن لا يتبع أهل العلم",
     "hadith_count": 1,
     "first_hadith": 861,
-    "last_hadith": 861
+    "last_hadith": 861,
+    "title_ms": "Dalam bab mengenai seseorang yang tidak mengikuti ahli ilmu",
+    "title_en": "Dalam bab mengenai seseorang yang tidak mengikuti ahli ilmu"
   },
   {
     "chapter_number": 92,
     "title_ar": "باب علو السفيه على العليم",
     "hadith_count": 1,
     "first_hadith": 862,
-    "last_hadith": 862
+    "last_hadith": 862,
+    "title_ms": "Dalam bab seorang bodoh berbicara dengan seorang yang mengetahui",
+    "title_en": "Dalam bab seorang bodoh berbicara dengan seorang yang mengetahui"
   },
   {
     "chapter_number": 93,
     "title_ar": "باب فيمن لم يكن فيهم من يهاب في الله عز وجل",
     "hadith_count": 1,
     "first_hadith": 863,
-    "last_hadith": 863
+    "last_hadith": 863,
+    "title_ms": "Dalam bab mengenai seseorang yang tidak ada di antara mereka yang menundukkan diri kepada Allah Al-Azha",
+    "title_en": "Dalam bab mengenai seseorang yang tidak ada di antara mereka yang menundukkan diri kepada Allah Al-Azha"
   },
   {
     "chapter_number": 94,
     "title_ar": "باب فيمن طلب العلم لغير الله",
     "hadith_count": 4,
     "first_hadith": 864,
-    "last_hadith": 867
+    "last_hadith": 867,
+    "title_ms": "Dalam bab mengenai seseorang yang meminta ilmu untuk selain Allah",
+    "title_en": "Dalam bab mengenai seseorang yang meminta ilmu untuk selain Allah"
   },
   {
     "chapter_number": 95,
     "title_ar": "باب في علم لا ينفع",
     "hadith_count": 1,
     "first_hadith": 868,
-    "last_hadith": 868
+    "last_hadith": 868,
+    "title_ms": "Dalam bab ilmu yang tidak memberi faedah",
+    "title_en": "Dalam bab ilmu yang tidak memberi faedah"
   },
   {
     "chapter_number": 96,
     "title_ar": "باب فيمن لم ينتفع بعلمه",
     "hadith_count": 7,
     "first_hadith": 869,
-    "last_hadith": 875
+    "last_hadith": 875,
+    "title_ms": "Dalam bab mengenai seseorang yang tidak mengambil faedah dari ilmunya",
+    "title_en": "Dalam bab mengenai seseorang yang tidak mengambil faedah dari ilmunya"
   },
   {
     "chapter_number": 97,
     "title_ar": "باب كراهية الدعوى",
     "hadith_count": 5,
     "first_hadith": 876,
-    "last_hadith": 880
+    "last_hadith": 880,
+    "title_ms": "Dalam bab membenci dakwaan",
+    "title_en": "Dalam bab membenci dakwaan"
   },
   {
     "chapter_number": 98,
     "title_ar": "باب في البدع والأهواء",
     "hadith_count": 8,
     "first_hadith": 891,
-    "last_hadith": 898
+    "last_hadith": 898,
+    "title_ms": "Dalam bab mengenai perbezaan dan pemikiran",
+    "title_en": "Dalam bab mengenai perbezaan dan pemikiran"
   },
   {
     "chapter_number": 99,
     "title_ar": "باب في القصص",
     "hadith_count": 19,
     "first_hadith": 900,
-    "last_hadith": 918
+    "last_hadith": 918,
+    "title_ms": "Dalam bab mengenai kisah-kisah",
+    "title_en": "Dalam bab mengenai kisah-kisah"
   },
   {
     "chapter_number": 100,
     "title_ar": "باب الحديث عن بني إسرائيل",
     "hadith_count": 4,
     "first_hadith": 919,
-    "last_hadith": 922
+    "last_hadith": 922,
+    "title_ms": "Dalam bab hadis mengenai Bani Israel",
+    "title_en": "Dalam bab hadis mengenai Bani Israel"
   },
   {
     "chapter_number": 101,
     "title_ar": "باب النهي عن سؤال أهل الكتاب",
     "hadith_count": 1,
     "first_hadith": 923,
-    "last_hadith": 923
+    "last_hadith": 923,
+    "title_ms": "Dalam bab melarang menanya ahli kitab",
+    "title_en": "Dalam bab melarang menanya ahli kitab"
   },
   {
     "chapter_number": 102,
     "title_ar": "باب في علم الخط",
     "hadith_count": 4,
     "first_hadith": 925,
-    "last_hadith": 928
+    "last_hadith": 928,
+    "title_ms": "Dalam bab mengenai ilmu menulis",
+    "title_en": "Dalam bab mengenai ilmu menulis"
   },
   {
     "chapter_number": 103,
     "title_ar": "باب في علم النسب",
     "hadith_count": 13,
     "first_hadith": 929,
-    "last_hadith": 941
+    "last_hadith": 941,
+    "title_ms": "Dalam bab mengenai ilmu nisab",
+    "title_en": "Dalam bab mengenai ilmu nisab"
   },
   {
     "chapter_number": 104,
     "title_ar": "باب في ابن الأخت والحليف والمولى",
     "hadith_count": 6,
     "first_hadith": 942,
-    "last_hadith": 947
+    "last_hadith": 947,
+    "title_ms": "Dalam bab mengenai anak adik perempuan dan kawan serta orang yang diperolehi kesetiaan",
+    "title_en": "Dalam bab mengenai anak adik perempuan dan kawan serta orang yang diperolehi kesetiaan"
   },
   {
     "chapter_number": 105,
     "title_ar": "باب التاريخ",
     "hadith_count": 26,
     "first_hadith": 948,
-    "last_hadith": 974
+    "last_hadith": 974,
+    "title_ms": "Dalam bab sejarah",
+    "title_en": "Dalam bab sejarah"
   },
   {
     "chapter_number": 106,
     "title_ar": "باب نسيان العلم",
     "hadith_count": 1,
     "first_hadith": 975,
-    "last_hadith": 975
+    "last_hadith": 975,
+    "title_ms": "Dalam bab lalai ilmu",
+    "title_en": "Dalam bab lalai ilmu"
   },
   {
     "chapter_number": 107,
     "title_ar": "باب ذهاب العلم",
     "hadith_count": 17,
     "first_hadith": 976,
-    "last_hadith": 992
+    "last_hadith": 992,
+    "title_ms": "Dalam bab ilmu telah pergi",
+    "title_en": "Dalam bab ilmu telah pergi"
   }
 ]

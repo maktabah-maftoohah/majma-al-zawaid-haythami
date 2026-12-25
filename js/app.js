@@ -47,6 +47,8 @@ function applyLang(lang) {
   document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
   const hero = document.getElementById('heroDesc');
   if (hero) hero.textContent = t('hero');
+  const fbBtn = document.getElementById('flipbookNavBtn');
+  if (fbBtn) fbBtn.textContent = t('flipbookNav');
   renderStats();
 }
 
@@ -65,17 +67,27 @@ function bookTitle(b) {
   return (b.title && (b.title[state.lang] || b.title.en || b.title.ar)) || `Book ${b.book_number}`;
 }
 
+function chapterLabel(c) {
+  if (state.lang === 'ms') return c.title_ms || c.title_ar || '';
+  if (state.lang === 'en') return c.title_en || c.title_ar || '';
+  return c.title_ar || '';
+}
+
 function renderBooks() {
   const view = document.getElementById('contentView');
   if (!view) return;
-  const cards = state.books.map((b) => `
-    <article class="book-card" data-book="${b.book_number}">
-      <div class="book-num">${t('books')} ${b.book_number} • ${t('vol')} ${b.volume_start || 1}</div>
-      <h2 class="book-title">${escapeHtml(bookTitle(b))}</h2>
-      <p class="book-ar" dir="rtl">${escapeHtml(b.title?.ar || '')}</p>
-      <div class="book-count">${Number(b.hadith_count || 0).toLocaleString()} ${t('hadiths')}</div>
-    </article>
-  `).join('');
+  const cards = state.books.map((b) => {
+    const summary = state.lang === 'en' ? (b.summary_en || '') : (state.lang === 'ms' ? (b.summary_ms || '') : '');
+    return `
+      <article class="book-card" data-book="${b.book_number}">
+        <div class="book-num">${t('books')} ${b.book_number} • ${t('vol')} ${b.volume_start || 1}</div>
+        <h2 class="book-title">${escapeHtml(bookTitle(b))}</h2>
+        <p class="book-ar" dir="rtl">${escapeHtml(b.title?.ar || '')}</p>
+        ${summary ? `<p class="book-summary">${escapeHtml(summary)}</p>` : ''}
+        <div class="book-count">${Number(b.hadith_count || 0).toLocaleString()} ${t('hadiths')}</div>
+      </article>
+    `;
+  }).join('');
   view.innerHTML = `<div class="books-grid">${cards}</div>`;
   view.querySelectorAll('.book-card').forEach((card) => {
     card.addEventListener('click', () => openBook(Number(card.dataset.book)));
@@ -120,27 +132,48 @@ function renderBookView() {
     `<option value="all">${escapeHtml(t('allChapters'))} (${state.hadiths.length})</option>`,
     ...state.chapters.map((c) => {
       const sel = state.selectedChapter === c.title_ar ? 'selected' : '';
-      return `<option value="${escapeHtml(c.title_ar)}" ${sel}>${escapeHtml(c.title_ar)} (${c.hadith_count})</option>`;
+      return `<option value="${escapeHtml(c.title_ar)}" ${sel}>${escapeHtml(chapterLabel(c))} (${c.hadith_count})</option>`;
     })
   ].join('');
 
   const cards = slice.map((h) => {
     const isHi = state.highlightNum !== null && Number(h.hadith_number) === Number(state.highlightNum);
     const arHtml = escapeHtml(h.arabic || '').replace(/\n/g, '<br>');
-    const takhrijHtml = h.takhrij
-      ? `<div class="takhrij-box"><strong>${escapeHtml(t('takhrij'))}:</strong><div class="takhrij-text" dir="rtl">${escapeHtml(h.takhrij).replace(/\n/g, '<br>')}</div></div>`
+    const chapLocal = (h.chapter_title && h.chapter_title[state.lang]) || h.chapter_title?.ar || '';
+    const chapAr = h.chapter_title?.ar || '';
+    const chapHtml = state.lang !== 'ar' && chapLocal && chapLocal !== chapAr
+      ? `<div class="hadith-chapter">${escapeHtml(chapLocal)}</div><div class="hadith-chapter" dir="rtl">${escapeHtml(chapAr)}</div>`
+      : `<div class="hadith-chapter" dir="rtl">${escapeHtml(chapAr)}</div>`;
+
+    const transText = h.translations && (h.translations[state.lang] || h.translations.ms || h.translations.en);
+    const transHtml = (state.lang !== 'ar' && transText)
+      ? `<div class="translation-box"><strong>${escapeHtml(t('transLabel'))}:</strong><div>${escapeHtml(transText).replace(/\n/g, '<br>')}</div><div class="trans-note">${escapeHtml(t('transNote'))}</div></div>`
       : '';
+
+    const takLocal = state.lang === 'ms' ? (h.takhrij_ms || '') : (state.lang === 'en' ? (h.takhrij_en || '') : '');
+    const takhrijHtml = h.takhrij
+      ? `<div class="takhrij-box"><strong>${escapeHtml(t('takhrij'))}:</strong>${takLocal ? `<div class="takhrij-i18n">${escapeHtml(takLocal)}</div>` : ''}<div class="takhrij-text" dir="rtl">${escapeHtml(h.takhrij).replace(/\n/g, '<br>')}</div></div>`
+      : '';
+
+    const vol = h.volume || 1;
+    const pg = h.page || 7;
+    const scanHref = `./flipbook.html?vol=${vol}&page=${pg}&hadith=${h.hadith_number}&lang=${state.lang}`;
+
     return `
       <article class="hadith-card${isHi ? ' highlighted' : ''}" id="h-${h.hadith_number}">
         <div class="hadith-meta">
           <div class="citation-info">
             <span><strong>#${h.hadith_number}</strong></span>
-            <span>${escapeHtml(t('vol'))} ${h.volume || 1} / ${escapeHtml(t('pg'))} ${h.page ?? '-'}</span>
+            <span>${escapeHtml(t('vol'))} ${vol} / ${escapeHtml(t('pg'))} ${pg}</span>
           </div>
-          <button class="copy-btn" type="button" data-num="${h.hadith_number}" data-vol="${h.volume || 1}" data-pg="${h.page ?? '-'}" data-book="${escapeHtml(h.book_title?.ar || '')}">${escapeHtml(t('copy'))}</button>
+          <div class="hadith-actions">
+            <a class="evidence-btn" href="${scanHref}">${escapeHtml(t('viewScan'))}</a>
+            <button class="copy-btn" type="button" data-num="${h.hadith_number}" data-vol="${vol}" data-pg="${pg}" data-book="${escapeHtml(h.book_title?.ar || '')}">${escapeHtml(t('copy'))}</button>
+          </div>
         </div>
-        <div class="hadith-chapter" dir="rtl">${escapeHtml(h.chapter_title?.ar || '')}</div>
+        ${chapHtml}
         <div class="hadith-ar" dir="rtl">${arHtml}</div>
+        ${transHtml}
         ${takhrijHtml}
       </article>
     `;
@@ -163,6 +196,7 @@ function renderBookView() {
 
   document.getElementById('backBtn')?.addEventListener('click', () => {
     state.highlightNum = null;
+    state.hadiths = [];
     renderBooks();
   });
   document.getElementById('chapterFilter')?.addEventListener('change', (e) => {
@@ -205,32 +239,44 @@ async function handleSearch(rawQuery) {
     const res = await fetch('./data/search-index.json');
     state.searchIndex = await res.json();
   }
-  const nq = stripDiacritics(q.toLowerCase());
+  const qLow = q.toLowerCase();
+  const nq = stripDiacritics(qLow);
   const hits = state.searchIndex.filter((item) =>
     String(item.hadith_number) === q ||
     String(item.hadith_number).includes(q) ||
     (item.arabic_plain || '').includes(nq) ||
     (item.book_title_ar || '').includes(q) ||
+    (item.book_title_ms || '').toLowerCase().includes(qLow) ||
+    (item.book_title_en || '').toLowerCase().includes(qLow) ||
     (item.chapter_ar || '').includes(q) ||
+    (item.chapter_ms || '').toLowerCase().includes(qLow) ||
+    (item.chapter_en || '').toLowerCase().includes(qLow) ||
+    (item.takhrij_ms || '').toLowerCase().includes(qLow) ||
+    (item.takhrij_en || '').toLowerCase().includes(qLow) ||
     (item.takhrij_preview || '').includes(q)
   ).slice(0, 60);
 
   if (statusEl) statusEl.textContent = `${hits.length}`;
   const view = document.getElementById('contentView');
   if (!view) return;
-  const cards = hits.map((h) => `
-    <article class="hadith-card" style="cursor:pointer" data-book="${h.book_number}" data-num="${h.hadith_number}">
-      <div class="hadith-meta">
-        <div class="citation-info">
-          <span><strong>#${h.hadith_number}</strong></span>
-          <span>${escapeHtml(t('vol'))} ${h.volume || 1} / ${escapeHtml(t('pg'))} ${h.page ?? '-'}</span>
+  const cards = hits.map((h) => {
+    const chLocal = state.lang === 'ms' ? (h.chapter_ms || h.chapter_ar) : (state.lang === 'en' ? (h.chapter_en || h.chapter_ar) : h.chapter_ar);
+    const takLocal = state.lang === 'ms' ? h.takhrij_ms : (state.lang === 'en' ? h.takhrij_en : '');
+    return `
+      <article class="hadith-card" style="cursor:pointer" data-book="${h.book_number}" data-num="${h.hadith_number}">
+        <div class="hadith-meta">
+          <div class="citation-info">
+            <span><strong>#${h.hadith_number}</strong></span>
+            <span>${escapeHtml(t('vol'))} ${h.volume || 1} / ${escapeHtml(t('pg'))} ${h.page ?? '-'}</span>
+          </div>
+          <span>${escapeHtml(h[`book_title_${state.lang}`] || h.book_title_ar || '')}</span>
         </div>
-        <span>${escapeHtml(h.book_title_ar || '')}</span>
-      </div>
-      <div class="hadith-chapter" dir="rtl">${escapeHtml(h.chapter_ar || '')}</div>
-      <div class="hadith-ar" dir="rtl">${escapeHtml(h.arabic_preview || '')}...</div>
-    </article>
-  `).join('');
+        <div class="hadith-chapter">${escapeHtml(chLocal || '')}</div>
+        <div class="hadith-ar" dir="rtl">${escapeHtml(h.arabic_preview || '')}...</div>
+        ${takLocal ? `<div class="takhrij-i18n">${escapeHtml(takLocal)}</div>` : ''}
+      </article>
+    `;
+  }).join('');
   view.innerHTML = `<div class="hadiths-list">${cards || `<p class="loading-state">${t('noResults')}</p>`}</div>`;
   view.querySelectorAll('.hadith-card').forEach((card) => {
     card.addEventListener('click', () => openBook(Number(card.dataset.book), Number(card.dataset.num)));
@@ -244,12 +290,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   applyTheme(themeParam || localStorage.getItem('mm_theme') || 'light');
   applyLang(langParam || localStorage.getItem('mm_lang') || 'ms');
 
+  const rerenderCurrent = () => {
+    if (state.hadiths.length) renderBookView();
+    else renderBooks();
+  };
+
   document.getElementById('themeToggle')?.addEventListener('click', () => {
     applyTheme(state.theme === 'dark' ? 'light' : 'dark');
   });
-  document.getElementById('langBtnMs')?.addEventListener('click', () => { applyLang('ms'); renderBooks(); });
-  document.getElementById('langBtnEn')?.addEventListener('click', () => { applyLang('en'); renderBooks(); });
-  document.getElementById('langBtnAr')?.addEventListener('click', () => { applyLang('ar'); renderBooks(); });
+  document.getElementById('langBtnMs')?.addEventListener('click', () => { applyLang('ms'); rerenderCurrent(); });
+  document.getElementById('langBtnEn')?.addEventListener('click', () => { applyLang('en'); rerenderCurrent(); });
+  document.getElementById('langBtnAr')?.addEventListener('click', () => { applyLang('ar'); rerenderCurrent(); });
 
   let searchTimer = null;
   document.getElementById('searchInput')?.addEventListener('input', (e) => {

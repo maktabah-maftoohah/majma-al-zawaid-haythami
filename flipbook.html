@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ms" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flipbook Bukti Digital — Majma' al-Zawa'id (Al-Haythami) | Maktabah Maftoohah</title>
+  <link rel="canonical" href="https://maktabah-maftoohah.github.io/majma-al-zawaid-haythami/flipbook.html">
+  <meta property="og:image" content="./assets/og-banner.jpg">
+  <link rel="icon" href="./icon.svg">
+  <link rel="icon" href="./assets/icon-192.png" type="image/png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Scheherazade+New:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/flipbook.css">
+</head>
+<body>
+  <header class="fb-header">
+    <div class="fb-header-left">
+      <a href="./index.html" class="fb-back-link" id="fbBackLink">
+        <img src="./icon.svg" alt="Logo" class="fb-logo">
+        <span id="fbBrandText">← Pembaca</span>
+      </a>
+      <div class="fb-title-group">
+        <h1 class="fb-title fb-title" id="fbTitle">Flipbook Majma' al-Zawa'id</h1>
+        <span class="fb-subtitle fb-subtitle" id="fbPageIndicator">Jilid 1 · Halaman 7</span>
+      </div>
+    </div>
+    <div class="fb-toolbar">
+      <select id="fbVolSelect" class="fb-select" aria-label="Jilid">
+        <option value="1">Jilid 1</option>
+        <option value="2">Jilid 2</option>
+        <option value="3">Jilid 3</option>
+        <option value="4">Jilid 4</option>
+        <option value="5">Jilid 5</option>
+        <option value="6">Jilid 6</option>
+        <option value="7">Jilid 7</option>
+        <option value="8">Jilid 8</option>
+        <option value="9">Jilid 9</option>
+        <option value="10">Jilid 10</option>
+      </select>
+      <select id="fbBookSelect" class="fb-select" aria-label="Pilih Kitab"></select>
+      <div class="fb-jump-box">
+        <input type="number" id="fbJumpInput" class="fb-jump-input" min="1" max="500" placeholder="Hlm">
+        <button type="button" class="fb-btn" id="fbJumpBtn">Pergi</button>
+      </div>
+      <button type="button" class="fb-btn" id="fbSpreadToggleBtn">📖 2 Hlm</button>
+      <button type="button" class="fb-btn" id="fbZoomOutBtn">−</button>
+      <button type="button" class="fb-btn" id="fbZoomResetBtn">100%</button>
+      <button type="button" class="fb-btn" id="fbZoomInBtn">+</button>
+      <button type="button" class="fb-btn fb-btn-primary" id="fbCopyLinkBtn">🔗 Salin Pautan Bukti</button>
+      <button type="button" class="fb-btn" id="fbEvidenceBtn">📜 Teks &amp; Terjemahan</button>
+      <button type="button" class="fb-btn" id="fbFullscreenBtn">⛶</button>
+      <button type="button" class="fb-btn" id="fbThemeBtn">🌙</button>
+      <button type="button" class="fb-btn" id="fbLangBtn">MS</button>
+    </div>
+  </header>
+  <main class="fb-workspace" id="fbWorkspace">
+    <div class="fb-stage-wrap">
+      <button type="button" class="fb-nav-arrow fb-nav-left" id="fbNextBtn">‹</button>
+      <div class="fb-book-viewport" id="fbViewport">
+        <div class="fb-book" id="fbBook">
+          <figure class="fb-page fb-page-left" id="fbPageLeft">
+            <div class="fb-page-inner">
+              <div class="fb-target-tag" id="fbTargetLeft" hidden>★ Rujukan Sasaran</div>
+              <img id="fbImgLeft" alt="Halaman Kiri" draggable="false">
+              <figcaption class="fb-page-caption" id="fbCapLeft"></figcaption>
+            </div>
+          </figure>
+          <div class="fb-spine" id="fbSpine" aria-hidden="true"></div>
+          <figure class="fb-page fb-page-right" id="fbPageRight">
+            <div class="fb-page-inner">
+              <div class="fb-target-tag" id="fbTargetRight" hidden>★ Rujukan Sasaran</div>
+              <img id="fbImgRight" alt="Halaman Kanan" draggable="false">
+              <figcaption class="fb-page-caption" id="fbCapRight"></figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+      <button type="button" class="fb-nav-arrow fb-nav-right" id="fbPrevBtn">›</button>
+    </div>
+    <footer class="fb-scrubber-bar">
+      <span class="fb-scrubber-label" id="fbScrubberStart">1</span>
+      <input type="range" id="fbScrubber" class="fb-scrubber" min="0" max="340" value="0" dir="rtl">
+      <span class="fb-scrubber-label" id="fbScrubberEnd">341</span>
+      <span class="fb-scrubber-status" id="fbScrubberStatus"></span>
+    </footer>
+    <aside class="fb-evidence-drawer" id="fbEvidenceDrawer" hidden>
+      <div class="fb-evidence-header">
+        <h2 id="fbEvidenceTitle">Teks Rujukan &amp; Terjemahan</h2>
+        <button type="button" class="fb-btn" id="fbEvidenceCloseBtn">✕</button>
+      </div>
+      <div class="fb-evidence-body" id="fbEvidenceBody"></div>
+    </aside>
+  </main>
+  <div class="fb-toast" id="fbToast" role="status" aria-live="polite"></div>
+  <script type="module" src="./js/flipbook.js"></script>
+</body>
+</html>

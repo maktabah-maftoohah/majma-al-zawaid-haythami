@@ -4,342 +4,440 @@
     "title_ar": "باب ما جاء في الصيد",
     "hadith_count": 1,
     "first_hadith": 6009,
-    "last_hadith": 6009
+    "last_hadith": 6009,
+    "title_ms": "TABBADAN YANG DATANG DALAM BERIKAN",
+    "title_en": "TABWHAT IS MENTIONED IN HUNT"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب ما جاء في الخذف",
     "hadith_count": 2,
     "first_hadith": 6010,
-    "last_hadith": 6011
+    "last_hadith": 6011,
+    "title_ms": "TABBADAN YANG DATANG DALAM MENURUNKAN",
+    "title_en": "TABWHAT IS MENTIONED IN THROWING"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب النهي عن طرق الطير بالليل",
     "hadith_count": 1,
     "first_hadith": 6012,
-    "last_hadith": 6012
+    "last_hadith": 6012,
+    "title_ms": "TABNAHI MENURUNKAN AYAT DALAM MALAM",
+    "title_en": "TABPROHIBITION OF KILLING BIRDS AT NIGHT"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب فيمن قتل حيوانا بغير منفعة",
     "hadith_count": 1,
     "first_hadith": 6013,
-    "last_hadith": 6013
+    "last_hadith": 6013,
+    "title_ms": "TABBBADAN YANG MELAHAR HAYAWAN TANGAN TANPA MANFAAT",
+    "title_en": "TABWHOM KILLS AN ANIMAL WITHOUT BENEFIT"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب التسمية عند رمي الصيد والذبح",
     "hadith_count": 3,
     "first_hadith": 6014,
-    "last_hadith": 6016
+    "last_hadith": 6016,
+    "title_ms": "TABMAKAN DANAYAHAN BERIKAN BERIKAN BERIKAN DAN BAYAHAN",
+    "title_en": "TABSAYING WHEN THROWING HUNT AND KILLING"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب صيد القوس وقوله كل ما أصميت ودع ما أنميت",
     "hadith_count": 2,
     "first_hadith": 6017,
-    "last_hadith": 6018
+    "last_hadith": 6018,
+    "title_ms": "TABBERIKAN BERAYAT DAN SAYA YANG ASIMASIT DAN DACA YANG ANAMIS",
+    "title_en": "TABHUNT WITH THE ARROW AND THE SAYING EVERYTHING I AIMED AT AND LEAVE THAT WHICH I DID NOT AIM AT"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب فيمن رمى الصيد فبان عنه",
     "hadith_count": 1,
     "first_hadith": 6019,
-    "last_hadith": 6019
+    "last_hadith": 6019,
+    "title_ms": "TABBBADAN YANG BERAYAN BERAYAHAN BERIKAN BERIKAN TANPA BAYAHAN",
+    "title_en": "TABWHOM THREW THE HUNT AND IT APPEARED FROM IT"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب صيد الكلب",
     "hadith_count": 2,
     "first_hadith": 6020,
-    "last_hadith": 6021
+    "last_hadith": 6021,
+    "title_ms": "TABBAYAH BERIKAN BERAYAHAN",
+    "title_en": "TABHUNT WITH THE DOG"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب النهي عن صبر الدواب والتمثيل بها",
     "hadith_count": 6,
     "first_hadith": 6022,
-    "last_hadith": 6027
+    "last_hadith": 6027,
+    "title_ms": "TABNAHI MENYALIN BERAYAHAN DAN MENYALINKAN BERAYAHAN",
+    "title_en": "TABPROHIBITION OF WAITING FOR ANIMALS AND REPREHENDING THEM"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب فيما قطع من البهيمة وهي حية",
     "hadith_count": 1,
     "first_hadith": 6028,
-    "last_hadith": 6028
+    "last_hadith": 6028,
+    "title_ms": "TABBADAN YANG PAKAI DALAM BERAYAHAN YANG HIDUP",
+    "title_en": "TABWHAT IS CUT FROM THE ANIMAL WHILE IT IS ALIVE"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب رحمة البهائم لذبحها",
     "hadith_count": 4,
     "first_hadith": 6029,
-    "last_hadith": 6032
+    "last_hadith": 6032,
+    "title_ms": "TABBADAN YANG MENYALIN BERAYAHAN UNTUK MENYALINKANNYA",
+    "title_en": "TABTHE MERCY OF ANIMALS FOR SACRIFICE"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب إحداد الشفرة",
     "hadith_count": 1,
     "first_hadith": 6033,
-    "last_hadith": 6033
+    "last_hadith": 6033,
+    "title_ms": "TABBADAN YANG MENGAMBIL PUNCAH",
+    "title_en": "SHARPENING THE KNIFE"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب ما تجوز به الذكاة",
     "hadith_count": 7,
     "first_hadith": 6034,
-    "last_hadith": 6040
+    "last_hadith": 6040,
+    "title_ms": "TABMASA YANG MENYALIN BERAYAHAN",
+    "title_en": "TABWHAT IS PERMITTED FOR ZAKAR"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب ذكاة المتردي ونحوه",
     "hadith_count": 4,
     "first_hadith": 6041,
-    "last_hadith": 6044
+    "last_hadith": 6044,
+    "title_ms": "TABBAHYUQ ALMATATATATATATATATATATAN DAN ALMATATATATATATAN",
+    "title_en": "TABSAYING THE WHEEZE AND SIMILAR"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب: النعم كلها ظالمة",
     "hadith_count": 1,
     "first_hadith": 6045,
-    "last_hadith": 6045
+    "last_hadith": 6045,
+    "title_ms": "TABBADAN YANG SEMUA BERAYAHAN TANGKAP",
+    "title_en": "TABALL ANIMALS ARE ALL WRONG"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب ذكاة الجنين",
     "hadith_count": 6,
     "first_hadith": 6046,
-    "last_hadith": 6051
+    "last_hadith": 6051,
+    "title_ms": "TABBAHYUQ ALMATATATATAN",
+    "title_en": "TABSAYING THE FETUS"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب الحيوانات التي لا دم لها",
     "hadith_count": 1,
     "first_hadith": 6052,
-    "last_hadith": 6052
+    "last_hadith": 6052,
+    "title_ms": "TABHAYAWAN YANG TIDAK BERAYAHAN",
+    "title_en": "TABANIMALS WITHOUT BLOOD"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب فيمن أتي بلحم فشك في ذكاته",
     "hadith_count": 1,
     "first_hadith": 6053,
-    "last_hadith": 6053
+    "last_hadith": 6053,
+    "title_ms": "TABBBADAN YANG BERAYA BERAYAHAN TANPA MENYALINKANNYA",
+    "title_en": "TABWHOM COMES WITH MEAT AND IS UNCERTAIN ABOUT ITS ZAKAR"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب ذبائح أهل الكتاب",
     "hadith_count": 2,
     "first_hadith": 6054,
-    "last_hadith": 6055
+    "last_hadith": 6055,
+    "title_ms": "bab Qurban orang Yahudi dan Nasrani",
+    "title_en": "Chapter on Qurbani of People of the Book"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب في الأرنب",
     "hadith_count": 2,
     "first_hadith": 6056,
-    "last_hadith": 6057
+    "last_hadith": 6057,
+    "title_ms": "bab tentang tupai",
+    "title_en": "Chapter on the Squirrel"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب ما جاء في الضب",
     "hadith_count": 15,
     "first_hadith": 6058,
-    "last_hadith": 6072
+    "last_hadith": 6072,
+    "title_ms": "bab tentang belalang air",
+    "title_en": "Chapter on the Crayfish"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب ما جاء في الجراد",
     "hadith_count": 4,
     "first_hadith": 6073,
-    "last_hadith": 6076
+    "last_hadith": 6076,
+    "title_ms": "bab tentang belalang",
+    "title_en": "Chapter on the Locust"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب في كل ذي ناب أو ظفر وما نهي عنه",
     "hadith_count": 5,
     "first_hadith": 6077,
-    "last_hadith": 6081
+    "last_hadith": 6081,
+    "title_ms": "bab tentang semua haiwan berkuku atau bertanduk dan yang diharamkan",
+    "title_en": "Chapter on all Hoofed or Clawed Beasts and what is Prohibited"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب في الغراب",
     "hadith_count": 2,
     "first_hadith": 6082,
-    "last_hadith": 6083
+    "last_hadith": 6083,
+    "title_ms": "bab tentang burung gagak",
+    "title_en": "Chapter on the Crow"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب في ذبح ذوات الدر",
     "hadith_count": 1,
     "first_hadith": 6084,
-    "last_hadith": 6084
+    "last_hadith": 6084,
+    "title_ms": "bab tentang memabuhkan haiwan yang mempunyai kelenjar",
+    "title_en": "Chapter on Slaying Beasts having Glands"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب ما نهي عن قتله من النمل والضفدع والنحل وغير ذلك",
     "hadith_count": 7,
     "first_hadith": 6085,
-    "last_hadith": 6091
+    "last_hadith": 6091,
+    "title_ms": "bab tentang yang diharamkan membunuhnya iaitu semut, katak, lebah dan yang lain",
+    "title_en": "Chapter on Prohibition of Killing Bees, Frogs, Ants, etc."
   },
   {
     "chapter_number": 27,
     "title_ar": "باب النهي عن قتل الحيوانات إلا المؤذي",
     "hadith_count": 1,
     "first_hadith": 6092,
-    "last_hadith": 6092
+    "last_hadith": 6092,
+    "title_ms": "bab larangan membunuh haiwan kecuali yang menzalimi",
+    "title_en": "Chapter on Prohibition of Killing Animals except the Offender"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب ذبح حمام القمار",
     "hadith_count": 1,
     "first_hadith": 6093,
-    "last_hadith": 6093
+    "last_hadith": 6093,
+    "title_ms": "bab memabuhkan burung petelingan",
+    "title_en": "Chapter on Qurbani of the Game Fowl"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب ما جاء في الكلاب",
     "hadith_count": 19,
     "first_hadith": 6094,
-    "last_hadith": 6112
+    "last_hadith": 6112,
+    "title_ms": "bab tentang keutamaan anjing",
+    "title_en": "Chapter on Dogs' Preference"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب ما جاء في الهر",
     "hadith_count": 1,
     "first_hadith": 6113,
-    "last_hadith": 6113
+    "last_hadith": 6113,
+    "title_ms": "bab tentang jerapah",
+    "title_en": "Chapter on The Giraffe"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب قتل الحيات والحشرات",
     "hadith_count": 18,
     "first_hadith": 6114,
-    "last_hadith": 6131
+    "last_hadith": 6131,
+    "title_ms": "bab membunuh ular dan serangga",
+    "title_en": "Chapter on Killing Snakes and Insects"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب النهي عن قتل عوامر البيوت",
     "hadith_count": 5,
     "first_hadith": 6132,
-    "last_hadith": 6136
+    "last_hadith": 6136,
+    "title_ms": "bab larangan membunuh nyamuk",
+    "title_en": "Chapter on Prohibition of Killing Mosquitoes"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب الولائم والعقيقة وغير ذلك",
     "hadith_count": 5,
     "first_hadith": 6137,
-    "last_hadith": 6141
+    "last_hadith": 6141,
+    "title_ms": "bab mengenai majlis makanan dan korban serta yang lain",
+    "title_en": "Chapter on Banquets, Qurban, etc."
   },
   {
     "chapter_number": 34,
     "title_ar": "باب ما يجري في الوليمة",
     "hadith_count": 13,
     "first_hadith": 6142,
-    "last_hadith": 6154
+    "last_hadith": 6154,
+    "title_ms": "bab yang berlaku ketika majlis makan",
+    "title_en": "Chapter on that which occurs during Banquets"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب الدعوة في الوليمة والإجابة",
     "hadith_count": 9,
     "first_hadith": 6155,
-    "last_hadith": 6163
+    "last_hadith": 6163,
+    "title_ms": "bab tentang mengundurkan majlis makan dan menjawabnya",
+    "title_en": "Chapter on Inviting to Banquets and Acceptance"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب فيمن يدعو الشبعان ويترك الجيعان",
     "hadith_count": 2,
     "first_hadith": 6164,
-    "last_hadith": 6165
+    "last_hadith": 6165,
+    "title_ms": "bab mengenai orang yang memanjatkan doa ketika penuh lapar dan meninggalkan orang lapar",
+    "title_en": "Chapter on Inviting to Banquets and Acceptance"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب دعوة الفاسق",
     "hadith_count": 1,
     "first_hadith": 6166,
-    "last_hadith": 6166
+    "last_hadith": 6166,
+    "title_ms": "bab mengenai mengundurkan majlis makan orang fasik",
+    "title_en": "Chapter on Inviting to Banquets and Acceptance"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب من دعا أخاه فليقم معه حتى يخرج",
     "hadith_count": 1,
     "first_hadith": 6167,
-    "last_hadith": 6167
+    "last_hadith": 6167,
+    "title_ms": "bab tentang orang yang mengundang saudaranya hendaklah ia bersembahyang dengan dia sehingga keluar",
+    "title_en": "Chapter on Inviting a Brother and Praying with him until he leaves"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب فيمن دعي فرأى ما يكره",
     "hadith_count": 1,
     "first_hadith": 6168,
-    "last_hadith": 6168
+    "last_hadith": 6168,
+    "title_ms": "bab tentang orang yang diundang lalu melihat yang dibencinya",
+    "title_en": "Chapter on the Invited Seeing that which is Disliked"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب فيمن دعي فاشترط حضور أصحابه",
     "hadith_count": 1,
     "first_hadith": 6169,
-    "last_hadith": 6169
+    "last_hadith": 6169,
+    "title_ms": "bab mengenai orang yang diundang lalu mengundi kehadiran orang-orang dia",
+    "title_en": "Chapter on the Invited Restricting Attendance"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب فيمن دعي فدعا غيره من غير إذن",
     "hadith_count": 1,
     "first_hadith": 6170,
-    "last_hadith": 6170
+    "last_hadith": 6170,
+    "title_ms": "bab tentang orang yang diundang lalu mengundang orang lain tanpa kebenaran",
+    "title_en": "Chapter on the Invited Summoning Others Without Permission"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب فيمن أتى طعاما من غير دعوة",
     "hadith_count": 5,
     "first_hadith": 6171,
-    "last_hadith": 6175
+    "last_hadith": 6175,
+    "title_ms": "bab tentang orang yang membawa makanan tanpa undangan",
+    "title_en": "Chapter on Bringing Food Without Invitation"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب النهبة في العرس",
     "hadith_count": 2,
     "first_hadith": 6176,
-    "last_hadith": 6177
+    "last_hadith": 6177,
+    "title_ms": "bab mengenai pencurian pada majlis perkahwinan",
+    "title_en": "Chapter on Theft at the Wedding"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب أيام الوليمة",
     "hadith_count": 2,
     "first_hadith": 6178,
-    "last_hadith": 6179
+    "last_hadith": 6179,
+    "title_ms": "bab mengenai hari raya makan",
+    "title_en": "Chapter on the Days of Banquets"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب العقيقة",
     "hadith_count": 22,
     "first_hadith": 6180,
-    "last_hadith": 6201
+    "last_hadith": 6201,
+    "title_ms": "bab mengenai korban",
+    "title_en": "Chapter on Qurban"
   },
   {
     "chapter_number": 46,
     "title_ar": "10 - 33 - 2 -",
     "hadith_count": 2,
     "first_hadith": 6202,
-    "last_hadith": 6203
+    "last_hadith": 6203,
+    "title_ms": "10 - 33 - 2",
+    "title_en": "10 - 33 - 2"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب ما يفعل بالمولود",
     "hadith_count": 2,
     "first_hadith": 6204,
-    "last_hadith": 6205
+    "last_hadith": 6205,
+    "title_ms": "bab mengenai apa yang dilakukan kepada yang baru lahir",
+    "title_en": "Chapter on the Newly-Born Child"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب الأذان في أذن المولود",
     "hadith_count": 2,
     "first_hadith": 6206,
-    "last_hadith": 6207
+    "last_hadith": 6207,
+    "title_ms": "bab tentang azan dalam telinga orang yang baru lahir",
+    "title_en": "Chapter on Adhan into the Ear of the Newly-Born Child"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب في الختان",
     "hadith_count": 2,
     "first_hadith": 6208,
-    "last_hadith": 6209
+    "last_hadith": 6209,
+    "title_ms": "bab mengenai sunat",
+    "title_en": "Chapter on Circumcision"
   }
 ]

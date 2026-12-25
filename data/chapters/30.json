@@ -4,48 +4,62 @@
     "title_ar": "باب الرؤيا الصالحة",
     "hadith_count": 15,
     "first_hadith": 11714,
-    "last_hadith": 11728
+    "last_hadith": 11728,
+    "title_ms": "Bab mimpi yang baik",
+    "title_en": "Chapter on good dreams"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب فيمن كذب في حلمه",
     "hadith_count": 3,
     "first_hadith": 11729,
-    "last_hadith": 11731
+    "last_hadith": 11731,
+    "title_ms": "Bab tentang orang yang dusta dalam mimpi",
+    "title_en": "Chapter on the one who lies in a dream"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب فيمن رأى ما يحب أو غيره",
     "hadith_count": 4,
     "first_hadith": 11732,
-    "last_hadith": 11735
+    "last_hadith": 11735,
+    "title_ms": "Bab tentang orang yang melihat apa yang dia inginkan atau yang lain",
+    "title_en": "Chapter on the one who sees what he desires or others"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب ما يدل على صدق الرؤيا",
     "hadith_count": 1,
     "first_hadith": 11736,
-    "last_hadith": 11736
+    "last_hadith": 11736,
+    "title_ms": "Bab yang menunjukkan keaslian mimpi",
+    "title_en": "Chapter indicating the authenticity of dreams"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
     "hadith_count": 17,
     "first_hadith": 11737,
-    "last_hadith": 11753
+    "last_hadith": 11753,
+    "title_ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+    "title_en": "Chapter on what the Prophet saw in a dream"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
     "hadith_count": 13,
     "first_hadith": 11754,
-    "last_hadith": 11766
+    "last_hadith": 11766,
+    "title_ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+    "title_en": "Chapter on the Prophet appearing in sleep"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب تعبير الرؤيا",
     "hadith_count": 10,
     "first_hadith": 11767,
-    "last_hadith": 11776
+    "last_hadith": 11776,
+    "title_ms": "Bab menjelaskan mimpi",
+    "title_en": "Chapter on interpreting dreams"
   }
 ]

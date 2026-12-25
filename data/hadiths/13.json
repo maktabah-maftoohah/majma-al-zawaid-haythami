@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «الملك في قريش، والقضاء في الأنصار، والأذان في الحبشة، والشرعة في اليمن، والأمانة في الأزد» \".\nقلت: رواه الترمذي خلا قوله: \" «والشرعة في اليمن» \".\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "قلت: رواه الترمذي خلا قوله: \" «والشرعة في اليمن» \".\nرواه أحمد، ورجاله ثقات.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه الترمذي خلا قوله: \" «والشرعة في اليمن» \".\nرواه أحمد، ورجاله ثقات.",
-        "grade_ar": "قلت: رواه الترمذي خلا قوله: \" «والشرعة في اليمن» \".\nرواه أحمد، ورجاله ثقات."
+        "grade_ar": "قلت: رواه الترمذي خلا قوله: \" «والشرعة في اليمن» \".\nرواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6985,
       "qudsi": 6985
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -42,8 +46,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن عمران بن حطان قال: دخلت على عائشة فذاكرتها حتى ذكرنا القاضي، فقالت عائشة: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «ليأتين على القاضي العدل يوم القيامة ساعة يتمنى أنه لم يقض بين اثنين في تمرة قط» \".\nرواه أحمد وإسناده حسن، ورواه الطبراني في الأوسط.",
     "takhrij": "رواه أحمد وإسناده حسن، ورواه الطبراني في الأوسط.",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد وإسناده حسن، ورواه الطبراني في الأوسط.",
-        "grade_ar": "رواه أحمد وإسناده حسن، ورواه الطبراني في الأوسط."
+        "grade_ar": "رواه أحمد وإسناده حسن، ورواه الطبراني في الأوسط.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 6986,
       "qudsi": 6986
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -73,8 +81,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن أبي هريرة عن النبي - صلى الله عليه وسلم - قال: \" «ما من أمير عشيرة إلا يؤتى به\nيوم القيامة مغلولا لا يفكه إلا العدل» \".\nرواه أحمد، ورجاله رجال الصحيح، ورواه أبو يعلى إلا أنه قال: \" «حتى يفك عنه العدل أو يوبقه الجور» \".\nولهذا الحديث طرق في الخلافة.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح، ورواه أبو يعلى إلا أنه قال: \" «حتى يفك عنه العدل أو يوبقه الجور» \".",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح، ورواه أبو يعلى إلا أنه قال: \" «حتى يفك عنه العدل أو يوبقه الجور» \".",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح، ورواه أبو يعلى إلا أنه قال: \" «حتى يفك عنه العدل أو يوبقه الجور» \"."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح، ورواه أبو يعلى إلا أنه قال: \" «حتى يفك عنه العدل أو يوبقه الجور» \".",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6987,
       "qudsi": 6987
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -104,8 +116,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن عبد الله بن موهب «أن عثمان قال لابن عمر: اذهب فاقض بين الناس. قال: أوتعفيني يا أمير المؤمنين؟ قال: لا عزمت عليك إلا ذهبت فقضيت. قال: لا تعجل. سمعت رسول الله - صلى الله عليه وسلم - يقول: \" من عاذ بالله، فقد عاذ بمعاذ \". قال: نعم. قال: فإني أعوذ بالله أن أكون قاضيا. قال: وما يمنعك، وقد كان أبوك يقضي. قال: إني سمعت رسول الله - صلى الله عليه وسلم - يقول: \" من كان قاضيا فقضى بجهل كان من أهل النار، ومن كان قاضيا عالما فقضى بحق أو بعدل سأل التقلب كفافا \". فما أرجو بعد هذا؟» قلت: له حديث رواه الترمذي بغير هذا السياق.\nرواه الطبراني في الكبير والأوسط، والبزار، وأحمد كلاهما باختصار، ورجاله ثقات، وزاد أحمد: فأعفاه وقال: لا تجبرن أحدا.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، والبزار، وأحمد كلاهما باختصار، ورجاله ثقات، وزاد أحمد: فأعفاه وقال: لا تجبرن أحدا.",
@@ -115,13 +127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، والبزار، وأحمد كلاهما باختصار، ورجاله ثقات، وزاد أحمد: فأعفاه وقال: لا تجبرن أحدا.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، والبزار، وأحمد كلاهما باختصار، ورجاله ثقات، وزاد أحمد: فأعفاه وقال: لا تجبرن أحدا."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، والبزار، وأحمد كلاهما باختصار، ورجاله ثقات، وزاد أحمد: فأعفاه وقال: لا تجبرن أحدا.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6988,
       "qudsi": 6988
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -135,8 +151,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن ابن عمر - رضي الله عنهما - قال: «أراده عثمان على القضاء فأبى وقال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" القضاة ثلاثة: واحد ناج، واثنان في النار. من قضى بالجور أو بالهوى هلك. ومن قضى بالحق نجا» \".\nرواه الطبراني في الأوسط والكبير، ولفظه: \" «قاض قضى بالهوى فهو في النار. وقاض قضى بغير علم فهو في النار. وقاض قضى بالحق فهو في الجنة» \".\nورجال الكبير ثقات. ورواه أبو يعلى بنحوه.",
     "takhrij": "رواه الطبراني في الأوسط والكبير، ولفظه: \" «قاض قضى بالهوى فهو في النار. وقاض قضى بغير علم فهو في النار. وقاض قضى بالحق فهو في الجنة» \".",
@@ -146,13 +162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والكبير، ولفظه: \" «قاض قضى بالهوى فهو في النار. وقاض قضى بغير علم فهو في النار. وقاض قضى بالحق فهو في الجنة» \".",
-        "grade_ar": "رواه الطبراني في الأوسط والكبير، ولفظه: \" «قاض قضى بالهوى فهو في النار. وقاض قضى بغير علم فهو في النار. وقاض قضى بالحق فهو في الجنة» \"."
+        "grade_ar": "رواه الطبراني في الأوسط والكبير، ولفظه: \" «قاض قضى بالهوى فهو في النار. وقاض قضى بغير علم فهو في النار. وقاض قضى بالحق فهو في الجنة» \".",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6989,
       "qudsi": 6989
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -166,8 +186,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن أبي أيوب، قال: قال رسول الله - صلى الله عليه وسلم -: \" «يد الله مع القاضي حين يقضي ويد الله مع القاسم حين يقسم» \".\nرواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف.",
     "takhrij": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف.",
@@ -177,13 +197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف.",
-        "grade_ar": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف."
+        "grade_ar": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6990,
       "qudsi": 6990
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -197,8 +221,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - يرفعه قال: \" «يؤتى بالقاضي يوم القيامة فيوقف على شفير جهنم، فإن أمر به ودفع فهوى فيها سبعين خريفا» \".\nقلت: رواه ابن ماجه إلا أنه قال: \" «أربعين خريفا» \".\nرواه البزار، وفيه مجالد بن سعيد وثقه النسائي، وضعفه جماعة.",
     "takhrij": "قلت: رواه ابن ماجه إلا أنه قال: \" «أربعين خريفا» \".\nرواه البزار، وفيه مجالد بن سعيد وثقه النسائي، وضعفه جماعة.",
@@ -208,13 +232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه ابن ماجه إلا أنه قال: \" «أربعين خريفا» \".\nرواه البزار، وفيه مجالد بن سعيد وثقه النسائي، وضعفه جماعة.",
-        "grade_ar": "قلت: رواه ابن ماجه إلا أنه قال: \" «أربعين خريفا» \".\nرواه البزار، وفيه مجالد بن سعيد وثقه النسائي، وضعفه جماعة."
+        "grade_ar": "قلت: رواه ابن ماجه إلا أنه قال: \" «أربعين خريفا» \".\nرواه البزار، وفيه مجالد بن سعيد وثقه النسائي، وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 6991,
       "qudsi": 6991
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -228,8 +256,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن معقل بن يسار المزني قال: «أمرني رسول الله - صلى الله عليه وسلم - أن أقضي بين قوم، فقلت: ما أحسن أن أقضي يا رسول الله؟ قال: \" يد الله مع القاضي ما لم يحف عمدا» \".\nرواه أحمد، والطبراني في الكبير والأوسط، وفيه أبو داود الأعمى، وهو كذاب.",
     "takhrij": "رواه أحمد، والطبراني في الكبير والأوسط، وفيه أبو داود الأعمى، وهو كذاب.",
@@ -239,13 +267,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير والأوسط، وفيه أبو داود الأعمى، وهو كذاب.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير والأوسط، وفيه أبو داود الأعمى، وهو كذاب."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير والأوسط، وفيه أبو داود الأعمى، وهو كذاب.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 6992,
       "qudsi": 6992
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -259,8 +291,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن\nعبد الله بن مسعود عن النبي - صلى الله عليه وسلم -: \" «أن الله مع القاضي ما لم يحف عمدا» \".\nرواه الطبراني في الكبير، وفيه حفص بن سليمان القارئ وثقه أحمد، وضعفه الأئمة ونسبوه إلى الكذب والوضع.",
     "takhrij": "رواه الطبراني في الكبير، وفيه حفص بن سليمان القارئ وثقه أحمد، وضعفه الأئمة ونسبوه إلى الكذب والوضع.",
@@ -270,13 +302,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه حفص بن سليمان القارئ وثقه أحمد، وضعفه الأئمة ونسبوه إلى الكذب والوضع.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه حفص بن سليمان القارئ وثقه أحمد، وضعفه الأئمة ونسبوه إلى الكذب والوضع."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه حفص بن سليمان القارئ وثقه أحمد، وضعفه الأئمة ونسبوه إلى الكذب والوضع.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6993,
       "qudsi": 6993
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -290,8 +326,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن أبي هريرة رضي الله عنه قال: قال رسول الله - صلى الله عليه وسلم -: \" «من ولي من أمر المسلمين ولاية، وكانت بنية الحق، وكل الله به ملكين يوفقانه ويرشدانه، ومن ولي من أمر المسلمين شيئا، وكانت نيته غير الحق، وكله الله إلى نفسه» \".\nرواه الطبراني في الأوسط، والبزار إلا أنه قال: \" «يوفقانه ويسددانه إذا أريد به الخير» \".\nوفيه إبراهيم بن خثيم بن عراك، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، والبزار إلا أنه قال: \" «يوفقانه ويسددانه إذا أريد به الخير» \".",
@@ -301,13 +337,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، والبزار إلا أنه قال: \" «يوفقانه ويسددانه إذا أريد به الخير» \".",
-        "grade_ar": "رواه الطبراني في الأوسط، والبزار إلا أنه قال: \" «يوفقانه ويسددانه إذا أريد به الخير» \"."
+        "grade_ar": "رواه الطبراني في الأوسط، والبزار إلا أنه قال: \" «يوفقانه ويسددانه إذا أريد به الخير» \".",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6994,
       "qudsi": 6994
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -321,8 +361,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن واثلة بن الأسقع قال: قال رسول الله - صلى الله عليه وسلم -: \" «ما من مسلم ولي من أمر المسلمين شيئا إلا بعث الله إليه ملكين يسددانه ما نوى الحق، فإذا نوى الحيف على عمد وكلاه إلى نفسه» \".\nرواه الطبراني في الكبير، وفيه جناح مولى الوليد ضعفه الأزدي.",
     "takhrij": "رواه الطبراني في الكبير، وفيه جناح مولى الوليد ضعفه الأزدي.",
@@ -332,13 +372,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه جناح مولى الوليد ضعفه الأزدي.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه جناح مولى الوليد ضعفه الأزدي."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه جناح مولى الوليد ضعفه الأزدي.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6995,
       "qudsi": 6995
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -352,8 +396,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن زيد بن أرقم رضي الله عنه عن النبي - صلى الله عليه وسلم - قال: \" «إن الله عز وجل مع القاضي ما لم يحف عمدا يسدده إلى الخير ما لم يرد غيره» \".\nرواه الطبراني في الكبير، وفيه أبو داود الأعمى ونسب إلى الكذب.",
     "takhrij": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى ونسب إلى الكذب.",
@@ -363,13 +407,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى ونسب إلى الكذب.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى ونسب إلى الكذب."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى ونسب إلى الكذب.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6996,
       "qudsi": 6996
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -383,8 +431,8 @@
     },
     "chapter_title": {
       "ar": "باب في القضاء",
-      "ms": "باب في القضاء",
-      "en": "باب في القضاء"
+      "ms": "Bab fil-Qada",
+      "en": "Regarding Fiqh (Legal Decision Making)"
     },
     "arabic": "وعن عمران بن حصين قال: قال رسول الله - صلى الله عليه وسلم -: \" «ما من قاض من قضاة المسلمين إلا ومعه ملكان يسددانه إلى الحق ما لم يرد غيره، فإذا أراد غيره وجار متعمدا؛ تبرأ منه الملكان ووكلاه إلى نفسه» \".\nرواه الطبراني في الكبير، وفيه أبو داود الأعمى، وهو كذاب.",
     "takhrij": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى، وهو كذاب.",
@@ -394,13 +442,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى، وهو كذاب.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى، وهو كذاب."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو داود الأعمى، وهو كذاب.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 6997,
       "qudsi": 6997
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -414,8 +466,8 @@
     },
     "chapter_title": {
       "ar": "باب في غضب الحاكم",
-      "ms": "باب في غضب الحاكم",
-      "en": "باب في غضب الحاكم"
+      "ms": "Bab fil-Ghazabin-haakim",
+      "en": "Regarding the Anger of the Ruler"
     },
     "arabic": "عن أم سلمة أن النبي - صلى الله عليه وسلم - قال: \" «من ابتلي بالقضاء بين المسلمين فلا يقضين وهو غضبان» \".\nرواه الطبراني في الكبير، وأبو يعلى، وفيه عباد بن كثير الثقفي، وهو متروك.",
     "takhrij": "رواه الطبراني في الكبير، وأبو يعلى، وفيه عباد بن كثير الثقفي، وهو متروك.",
@@ -425,13 +477,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وأبو يعلى، وفيه عباد بن كثير الثقفي، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الكبير، وأبو يعلى، وفيه عباد بن كثير الثقفي، وهو متروك."
+        "grade_ar": "رواه الطبراني في الكبير، وأبو يعلى، وفيه عباد بن كثير الثقفي، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 6998,
       "qudsi": 6998
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -445,8 +501,8 @@
     },
     "chapter_title": {
       "ar": "باب في غضب الحاكم",
-      "ms": "باب في غضب الحاكم",
-      "en": "باب في غضب الحاكم"
+      "ms": "Bab fil-Ghazabin-haakim",
+      "en": "Regarding the Anger of the Ruler"
     },
     "arabic": "وعن عروة بن محمد بن عطية - يعني عطية بن سعد - قال: حدثني أبي، عن جدي قال: قال رسول الله - صلى الله عليه وسلم -: \" «إذا استشاط السلطان تسلط الشيطان» \".\nرواه أحمد، والطبراني في الكبير، وفي إسناده من لم أعرفه.\nباب: لا يقضي القاضي إلا وهو شبعان ريان.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، وفي إسناده من لم أعرفه.",
@@ -456,13 +512,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، وفي إسناده من لم أعرفه.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفي إسناده من لم أعرفه."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفي إسناده من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 6999,
       "qudsi": 6999
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -476,8 +536,8 @@
     },
     "chapter_title": {
       "ar": "باب لا يقضي القاضي إلا وهو شبعان ريان",
-      "ms": "باب لا يقضي القاضي إلا وهو شبعان ريان",
-      "en": "باب لا يقضي القاضي إلا وهو شبعان ريان"
+      "ms": "Bab la-yaqadi-al-Qadi'ilalahushaban-rayan",
+      "en": "Regarding the Judge Only Being Decided When Well-Fed"
     },
     "arabic": "وعن أبي سعيد الخدري قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا يقضي القاضي بين اثنين إلا وهو شبعان ريان» \".\nرواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك كذاب. وقال: لا يروى عن النبي - صلى الله عليه وسلم - إلا بهذا الإسناد.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك كذاب. وقال: لا يروى عن النبي - صلى الله عليه وسلم - إلا بهذا الإسناد.",
@@ -487,13 +547,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك كذاب. وقال: لا يروى عن النبي - صلى الله عليه وسلم - إلا بهذا الإسناد.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك كذاب. وقال: لا يروى عن النبي - صلى الله عليه وسلم - إلا بهذا الإسناد."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك كذاب. وقال: لا يروى عن النبي - صلى الله عليه وسلم - إلا بهذا الإسناد.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 7000,
       "qudsi": 7000
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -507,8 +571,8 @@
     },
     "chapter_title": {
       "ar": "باب اجتهاد الحاكم",
-      "ms": "باب اجتهاد الحاكم",
-      "en": "باب اجتهاد الحاكم"
+      "ms": "Bab Ijtimadul Hukam",
+      "en": "Solusi yang dicetuskan oleh hakim"
     },
     "arabic": "وعن عبد الله بن عمر «أن خصمين اختصما إلى عمرو بن العاص فقضى بينهما فسخط المقضي عليه فأتى النبي - صلى الله عليه وسلم - فأخبره، فقال رسول الله - صلى الله عليه وسلم -: \" إذ قضى القاضي فاجتهد وأصاب فله عشرة أجور، وإذا اجتهد وأخطأ فله أجر أو أجران» \".\nرواه أحمد، والطبراني في الأوسط، وفيه سلمة بن أكسوم، ولم أجد من ترجمه بعلم.",
     "takhrij": "رواه أحمد، والطبراني في الأوسط، وفيه سلمة بن أكسوم، ولم أجد من ترجمه بعلم.",
@@ -518,13 +582,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الأوسط، وفيه سلمة بن أكسوم، ولم أجد من ترجمه بعلم.",
-        "grade_ar": "رواه أحمد، والطبراني في الأوسط، وفيه سلمة بن أكسوم، ولم أجد من ترجمه بعلم."
+        "grade_ar": "رواه أحمد، والطبراني في الأوسط، وفيه سلمة بن أكسوم، ولم أجد من ترجمه بعلم.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7001,
       "qudsi": 7001
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -538,8 +606,8 @@
     },
     "chapter_title": {
       "ar": "باب اجتهاد الحاكم",
-      "ms": "باب اجتهاد الحاكم",
-      "en": "باب اجتهاد الحاكم"
+      "ms": "Bab Ijtimadul Hukam",
+      "en": "Solusi yang dicetuskan oleh hakim"
     },
     "arabic": "وعن عمرو بن العاص قال: «جاء رسول الله - صلى الله عليه وسلم - خصمان [يختصمان] قال لعمرو: \" اقض بينهما [يا عمرو] \". قال: أنت أولى بذلك مني يا رسول الله. قال: \" وإن كان \". قال: فإذا قضيت بينهما فما لي؟ قال: \" إن أنت قضيت بينهما فأصبت القضاء فلك عشر حسنات، وإن أنت اجتهدت فأخطأت فلك حسنة» \".\nقلت: له في الصحيح: \" «إن أصبت فلك أجران، وإن أخطأت فلك أجر» \".\nرواه أحمد، والطبراني في الكبير، وفيه من لم أعرفه.",
     "takhrij": "قلت: له في الصحيح: \" «إن أصبت فلك أجران، وإن أخطأت فلك أجر» \".\nرواه أحمد، والطبراني في الكبير، وفيه من لم أعرفه.",
@@ -549,13 +617,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له في الصحيح: \" «إن أصبت فلك أجران، وإن أخطأت فلك أجر» \".\nرواه أحمد، والطبراني في الكبير، وفيه من لم أعرفه.",
-        "grade_ar": "قلت: له في الصحيح: \" «إن أصبت فلك أجران، وإن أخطأت فلك أجر» \".\nرواه أحمد، والطبراني في الكبير، وفيه من لم أعرفه."
+        "grade_ar": "قلت: له في الصحيح: \" «إن أصبت فلك أجران، وإن أخطأت فلك أجر» \".\nرواه أحمد، والطبراني في الكبير، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7002,
       "qudsi": 7002
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -569,8 +641,8 @@
     },
     "chapter_title": {
       "ar": "باب اجتهاد الحاكم",
-      "ms": "باب اجتهاد الحاكم",
-      "en": "باب اجتهاد الحاكم"
+      "ms": "Bab Ijtimadul Hukam",
+      "en": "Solusi yang dicetuskan oleh hakim"
     },
     "arabic": "وروى الإمام أحمد بإسناد رجاله رجال الصحيح إلى عقبة بن عامر، عن النبي - صلى الله عليه وسلم - قال مثله غير أنه قال: \" «إن اجتهدت فأصبت فلك عشرة أجور، وإن اجتهدت فأخطأت فلك أجر واحد» \".",
     "takhrij": "",
@@ -594,8 +666,8 @@
     },
     "chapter_title": {
       "ar": "باب اجتهاد الحاكم",
-      "ms": "باب اجتهاد الحاكم",
-      "en": "باب اجتهاد الحاكم"
+      "ms": "Bab Ijtimadul Hukam",
+      "en": "Solusi yang dicetuskan oleh hakim"
     },
     "arabic": "وعن عقبة بن عامر الجهني قال: «جئت إلى رسول الله - صلى الله عليه وسلم - وعنده خصمان يختصمان، فقال لي: \" اقض بينهما \". فقلت: بأبي وأمي، أنت أولى بذلك مني! فقال: \" اقض بينهما \". فقلت: على ماذا؟ قال: \" اجتهد، فإن أصبت فلك عشر حسنات، وإن لم تصب فلك حسنة» \".\nرواه الطبراني في الصغير والأوسط، وفيه حفص بن سليمان الأسدي، وهو متروك، وقد تقدم قبل هذا أن أحمد رواه بإسناد رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الصغير والأوسط، وفيه حفص بن سليمان الأسدي، وهو متروك، وقد تقدم قبل هذا أن أحمد رواه بإسناد رجاله رجال الصحيح.",
@@ -605,13 +677,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط، وفيه حفص بن سليمان الأسدي، وهو متروك، وقد تقدم قبل هذا أن أحمد رواه بإسناد رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه حفص بن سليمان الأسدي، وهو متروك، وقد تقدم قبل هذا أن أحمد رواه بإسناد رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه حفص بن سليمان الأسدي، وهو متروك، وقد تقدم قبل هذا أن أحمد رواه بإسناد رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are those of the Sahih. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7004,
       "qudsi": 7004
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are those of the Sahih. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -625,8 +701,8 @@
     },
     "chapter_title": {
       "ar": "باب اجتهاد الحاكم",
-      "ms": "باب اجتهاد الحاكم",
-      "en": "باب اجتهاد الحاكم"
+      "ms": "Bab Ijtimadul Hukam",
+      "en": "Solusi yang dicetuskan oleh hakim"
     },
     "arabic": "وعن بريدة عن النبي - صلى الله عليه وسلم - قال: \" «القضاة ثلاثة: فرجل قضى فاجتهد فأصاب فله الجنة، ورجل قضى فاجتهد\nفأخطأ فله الجنة، ورجل قضى بجور ففي النار» \".\nقلت: روى له أبو داود: \" «القضاة ثلاثة: قاض في الجنة وقاضيان في النار» \" فقط.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
     "takhrij": "قلت: روى له أبو داود: \" «القضاة ثلاثة: قاض في الجنة وقاضيان في النار» \" فقط.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
@@ -636,13 +712,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى له أبو داود: \" «القضاة ثلاثة: قاض في الجنة وقاضيان في النار» \" فقط.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: روى له أبو داود: \" «القضاة ثلاثة: قاض في الجنة وقاضيان في النار» \" فقط.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: روى له أبو داود: \" «القضاة ثلاثة: قاض في الجنة وقاضيان في النار» \" فقط.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7005,
       "qudsi": 7005
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -656,8 +736,8 @@
     },
     "chapter_title": {
       "ar": "باب لا يقضي الحاكم في أمر قضاءين",
-      "ms": "باب لا يقضي الحاكم في أمر قضاءين",
-      "en": "باب لا يقضي الحاكم في أمر قضاءين"
+      "ms": "Bab Lataqadail Hukam Fiamri Qaidhayne",
+      "en": "Hakim tidak boleh membiara dalam perkara yang sedang dibicarakan hakim"
     },
     "arabic": "وعن عبد الرحمن بن جوشن قال: كتب أبو بكرة إلى ابنه، وهو عامل على سجستان: إني سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «لا يقضين أحد في أمر قضاءين» \".\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -667,13 +747,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7006,
       "qudsi": 7006
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -687,8 +771,8 @@
     },
     "chapter_title": {
       "ar": "باب التحكيم",
-      "ms": "باب التحكيم",
-      "en": "باب التحكيم"
+      "ms": "Babat Tahkim",
+      "en": "Hukum yang dijatuhkan secara berganding"
     },
     "arabic": "عن عائشة رضي الله عنها قالت: «كان بيني وبين النبي - صلى الله عليه وسلم - كلام، فقال: \" أجعل بيني وبينك عمر؟ \". فقلت: لا. قال: \" أجعل بيني وبينك أباك؟ \". قلت: نعم».\nرواه الطبراني في الأوسط، وفيه صالح بن أبي الأسود، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه صالح بن أبي الأسود، وهو ضعيف.",
@@ -698,13 +782,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه صالح بن أبي الأسود، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه صالح بن أبي الأسود، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه صالح بن أبي الأسود، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7007,
       "qudsi": 7007
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -718,8 +806,8 @@
     },
     "chapter_title": {
       "ar": "باب استنابة الحاكم",
-      "ms": "باب استنابة الحاكم",
-      "en": "باب استنابة الحاكم"
+      "ms": "Bab Istina'bal Hukam",
+      "en": "Hukum diambil oleh pihak yang lain"
     },
     "arabic": "عن ابن عمر قال: وما اتخذ النبي - صلى الله عليه وسلم - قاضيا، ولا أبو بكر، ولا عمر حتى كان في آخر زمانه قال ليزيد ابن أخت يمن: \" اكفني بعض الأمور \" يعني صغارها.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، ورجاله رجال الصحيح.",
@@ -729,13 +817,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7008,
       "qudsi": 7008
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -749,8 +841,8 @@
     },
     "chapter_title": {
       "ar": "باب استنابة الحاكم",
-      "ms": "باب استنابة الحاكم",
-      "en": "باب استنابة الحاكم"
+      "ms": "Bab Istina'bal Hukam",
+      "en": "Hukum diambil oleh pihak yang lain"
     },
     "arabic": "وعن السائب بن يزيد أن النبي - صلى الله عليه وسلم - وأبا بكر لم يتخذا قاضيا. وأول من استقضى عمر قال: رد عني الناس في الدرهم والدرهمين.\nرواه الطبراني في الكبير والأوسط، وفيه ابن لهيعة، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.\nقلت: قد تقدم: أن النبي - صلى الله عليه وسلم - أمر عقبة بن عامر أن يقضي بحضرته، وورد عن عمرو بن العاص كذلك.\nباب استخلاف الأعمى.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، وفيه ابن لهيعة، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.\nقلت: قد تقدم: أن النبي - صلى الله عليه وسلم - أمر عقبة بن عامر أن يقضي بحضرته، وورد عن عمرو بن العاص كذلك.",
@@ -760,13 +852,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، وفيه ابن لهيعة، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.\nقلت: قد تقدم: أن النبي - صلى الله عليه وسلم - أمر عقبة بن عامر أن يقضي بحضرته، وورد عن عمرو بن العاص كذلك.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه ابن لهيعة، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.\nقلت: قد تقدم: أن النبي - صلى الله عليه وسلم - أمر عقبة بن عامر أن يقضي بحضرته، وورد عن عمرو بن العاص كذلك."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه ابن لهيعة، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.\nقلت: قد تقدم: أن النبي - صلى الله عليه وسلم - أمر عقبة بن عامر أن يقضي بحضرته، وورد عن عمرو بن العاص كذلك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7009,
       "qudsi": 7009
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -780,8 +876,8 @@
     },
     "chapter_title": {
       "ar": "13 - 7 - 2 -",
-      "ms": "13 - 7 - 2 -",
-      "en": "13 - 7 - 2 -"
+      "ms": "27 - 26 - 1 -",
+      "en": "27-26-1"
     },
     "arabic": "عن ابن عباس «أن النبي - صلى الله عليه وسلم - استخلف ابن أم مكتوم على الصلاة، وغيرها من أمر المدينة».\nرواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
@@ -791,13 +887,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7010,
       "qudsi": 7010
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -811,8 +911,8 @@
     },
     "chapter_title": {
       "ar": "باب أخذ حق الضعيف من القوي",
-      "ms": "باب أخذ حق الضعيف من القوي",
-      "en": "باب أخذ حق الضعيف من القوي"
+      "ms": "Bab Ukhaqhu Alwadi' min Alqawi",
+      "en": "Menuntut hak orang lemah daripada orang yang kuat"
     },
     "arabic": "عن عائشة قالت: قال رسول الله - صلى الله عليه وسلم -: \" «لا يقدس الله أمة لا يؤخذ\nلضعيفها من شديدها» \".\nرواه البزار، وفيه المثنى بن الصباح، وهو ضعيف ووثقه ابن معين في رواية، وقال في رواية: ضعيف يكتب حديثه، ولا يترك. وقد تركه غيره.",
     "takhrij": "رواه البزار، وفيه المثنى بن الصباح، وهو ضعيف ووثقه ابن معين في رواية، وقال في رواية: ضعيف يكتب حديثه، ولا يترك. وقد تركه غيره.",
@@ -822,13 +922,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه المثنى بن الصباح، وهو ضعيف ووثقه ابن معين في رواية، وقال في رواية: ضعيف يكتب حديثه، ولا يترك. وقد تركه غيره.",
-        "grade_ar": "رواه البزار، وفيه المثنى بن الصباح، وهو ضعيف ووثقه ابن معين في رواية، وقال في رواية: ضعيف يكتب حديثه، ولا يترك. وقد تركه غيره."
+        "grade_ar": "رواه البزار، وفيه المثنى بن الصباح، وهو ضعيف ووثقه ابن معين في رواية، وقال في رواية: ضعيف يكتب حديثه، ولا يترك. وقد تركه غيره.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7011,
       "qudsi": 7011
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -842,8 +946,8 @@
     },
     "chapter_title": {
       "ar": "باب أخذ حق الضعيف من القوي",
-      "ms": "باب أخذ حق الضعيف من القوي",
-      "en": "باب أخذ حق الضعيف من القوي"
+      "ms": "Bab Ukhaqhu Alwadi' min Alqawi",
+      "en": "Menuntut hak orang lemah daripada orang yang kuat"
     },
     "arabic": "وعن أبي سعيد الخدري قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا قدست أمة لا يعطى الضعيف فيها حقه غير متعتع» \".\nرواه أبو يعلى، ورجاله رجال الصحيح.\nقلت: وتأتي أحاديث بنحو هذا في الخلافة إن شاء الله تعالى.",
     "takhrij": "رواه أبو يعلى، ورجاله رجال الصحيح.\nقلت: وتأتي أحاديث بنحو هذا في الخلافة إن شاء الله تعالى.",
@@ -853,13 +957,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله رجال الصحيح.\nقلت: وتأتي أحاديث بنحو هذا في الخلافة إن شاء الله تعالى.",
-        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح.\nقلت: وتأتي أحاديث بنحو هذا في الخلافة إن شاء الله تعالى."
+        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح.\nقلت: وتأتي أحاديث بنحو هذا في الخلافة إن شاء الله تعالى.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7012,
       "qudsi": 7012
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -873,8 +981,8 @@
     },
     "chapter_title": {
       "ar": "باب أخذ حق الضعيف من القوي",
-      "ms": "باب أخذ حق الضعيف من القوي",
-      "en": "باب أخذ حق الضعيف من القوي"
+      "ms": "Bab Ukhaqhu Alwadi' min Alqawi",
+      "en": "Menuntut hak orang lemah daripada orang yang kuat"
     },
     "arabic": "وعن ابن مسعود قال: «لما قدم رسول الله - صلى الله عليه وسلم - المدينة أقطع الدور، وأقطع ابن مسعود فيمن أقطع، فقال له أصحابه: يا رسول الله نكبه عنا. قال: \" فلم بعثني الله إذا؟ إن الله لا يقدس أمة لا يعطون الضعيف منهم حقه» \".\nرواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
@@ -884,13 +992,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7013,
       "qudsi": 7013
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -904,8 +1016,8 @@
     },
     "chapter_title": {
       "ar": "باب أخذ حق الضعيف من القوي",
-      "ms": "باب أخذ حق الضعيف من القوي",
-      "en": "باب أخذ حق الضعيف من القوي"
+      "ms": "Bab Ukhaqhu Alwadi' min Alqawi",
+      "en": "Menuntut hak orang lemah daripada orang yang kuat"
     },
     "arabic": "وعن قابوس بن مخارق عن أبيه قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا قدست أمة لا يؤخذ فيها للضعيف حقه غير متعتع» \".\nرواه الطبراني في الكبير والأوسط، ورجاله ثقات.\nوقد تقدمت أحاديث في حسن قضاء الدين في البيع.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
@@ -915,13 +1027,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7014,
       "qudsi": 7014
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -935,8 +1051,8 @@
     },
     "chapter_title": {
       "ar": "باب الرزق على الحكم",
-      "ms": "باب الرزق على الحكم",
-      "en": "باب الرزق على الحكم"
+      "ms": "Bab Arrozqo Alhukam",
+      "en": "Royalti bagi hakim"
     },
     "arabic": "وعن مسروق، قال: كره عبد الله لقاضي المسلمين أن يأخذ عليه رزقا، ولصاحب مغانمهم.\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -946,13 +1062,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7015,
       "qudsi": 7015
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -966,8 +1086,8 @@
     },
     "chapter_title": {
       "ar": "باب التسوية بين الخصمين",
-      "ms": "باب التسوية بين الخصمين",
-      "en": "باب التسوية بين الخصمين"
+      "ms": "Bab Atsuywanah Baynal Khosmin",
+      "en": "Penyelarasan antara kedua-dua pihak yang bersengketa"
     },
     "arabic": "وعن علي قال: «نهى النبي - صلى الله عليه وسلم - أن نعنف أحد الخصمين دون الآخر».\nرواه الطبراني في الأوسط، وفيه الهيثم بن غصن، ولم أجد من ذكره، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه الهيثم بن غصن، ولم أجد من ذكره، وبقية رجاله ثقات.",
@@ -977,13 +1097,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه الهيثم بن غصن، ولم أجد من ذكره، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه الهيثم بن غصن، ولم أجد من ذكره، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه الهيثم بن غصن، ولم أجد من ذكره، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7016,
       "qudsi": 7016
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -997,8 +1121,8 @@
     },
     "chapter_title": {
       "ar": "باب التسوية بين الخصمين",
-      "ms": "باب التسوية بين الخصمين",
-      "en": "باب التسوية بين الخصمين"
+      "ms": "Bab Atsuywanah Baynal Khosmin",
+      "en": "Penyelarasan antara kedua-dua pihak yang bersengketa"
     },
     "arabic": "وعن أم سلمة زوج النبي - صلى الله عليه وسلم - قالت: قال رسول الله - صلى الله عليه وسلم -: \" «إذا ابتلي أحدكم في القضاء بين المسلمين فلا يقضين، وهو غضبان وليسو بينهم بالنظر والمجلس والإشارة، ولا يرفع صوته على أحد الخصمين فوق الآخر» \".\nرواه أبو يعلى، والطبراني في الكبير باختصار، وفيه عباد بن كثير الثقفي، وهو ضعيف.",
     "takhrij": "رواه أبو يعلى، والطبراني في الكبير باختصار، وفيه عباد بن كثير الثقفي، وهو ضعيف.",
@@ -1008,13 +1132,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والطبراني في الكبير باختصار، وفيه عباد بن كثير الثقفي، وهو ضعيف.",
-        "grade_ar": "رواه أبو يعلى، والطبراني في الكبير باختصار، وفيه عباد بن كثير الثقفي، وهو ضعيف."
+        "grade_ar": "رواه أبو يعلى، والطبراني في الكبير باختصار، وفيه عباد بن كثير الثقفي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7017,
       "qudsi": 7017
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1028,8 +1156,8 @@
     },
     "chapter_title": {
       "ar": "باب في الخصمين يتعدان ولم يأت أحدهما",
-      "ms": "باب في الخصمين يتعدان ولم يأت أحدهما",
-      "en": "باب في الخصمين يتعدان ولم يأت أحدهما"
+      "ms": "Bab Fial Khosmin Yatu'dana Lamiyata Ahaduhuma",
+      "en": "Dalam sengketa kedua-dua pihak melanggar tetapi tiada seorang yang datang"
     },
     "arabic": "وعن أبي موسى الأشعري أن معاوية بن أبي سفيان قال له: «أما علمت أن رسول الله\n- صلى الله عليه وسلم - كان إذا اختصم عنده الرجلان فاتعدا الموعد فجاء أحدهما، ولم يأت الآخر قضى رسول الله - صلى الله عليه وسلم - للذي جاء على الذي لم يجئ، فقال أبو موسى: إنما كان ذلك في الدابة والشاة والبعير. والذي نحن فيه أمر الناس».\nرواه الطبراني في الأوسط، وفيه خالد بن نافع الأشعري. قال أبو حاتم: ليس بقوي يكتب حديثه، وضعفه الأئمة.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه خالد بن نافع الأشعري. قال أبو حاتم: ليس بقوي يكتب حديثه، وضعفه الأئمة.",
@@ -1039,13 +1167,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه خالد بن نافع الأشعري. قال أبو حاتم: ليس بقوي يكتب حديثه، وضعفه الأئمة.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه خالد بن نافع الأشعري. قال أبو حاتم: ليس بقوي يكتب حديثه، وضعفه الأئمة."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه خالد بن نافع الأشعري. قال أبو حاتم: ليس بقوي يكتب حديثه، وضعفه الأئمة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7018,
       "qudsi": 7018
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1059,8 +1191,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن دعي إلى الحاكم فامتنع",
-      "ms": "باب فيمن دعي إلى الحاكم فامتنع",
-      "en": "باب فيمن دعي إلى الحاكم فامتنع"
+      "ms": "Bab Fiman Daa'ya Alia Humata Mamanat",
+      "en": "Pabila dipanggil kepada hakim maka menolak"
     },
     "arabic": "وعن عمران بن حصين قال: قال رسول الله - صلى الله عليه وسلم -: \" «من دعي إلى حاكم من حكام المسلمين فلم يأته فهو ظالم» \". - أو قال: \" «لا حق له» \".\nرواه البزار، وفيه روح بن عطاء بن أبي ميمونة، وهو ضعيف، وقد وثقه ابن عدي.",
     "takhrij": "رواه البزار، وفيه روح بن عطاء بن أبي ميمونة، وهو ضعيف، وقد وثقه ابن عدي.",
@@ -1070,13 +1202,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه روح بن عطاء بن أبي ميمونة، وهو ضعيف، وقد وثقه ابن عدي.",
-        "grade_ar": "رواه البزار، وفيه روح بن عطاء بن أبي ميمونة، وهو ضعيف، وقد وثقه ابن عدي."
+        "grade_ar": "رواه البزار، وفيه روح بن عطاء بن أبي ميمونة، وهو ضعيف، وقد وثقه ابن عدي.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7019,
       "qudsi": 7019
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1090,8 +1226,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن دعي إلى الحاكم فامتنع",
-      "ms": "باب فيمن دعي إلى الحاكم فامتنع",
-      "en": "باب فيمن دعي إلى الحاكم فامتنع"
+      "ms": "Bab Fiman Daa'ya Alia Humata Mamanat",
+      "en": "Pabila dipanggil kepada hakim maka menolak"
     },
     "arabic": "وعن سمرة أن رسول الله - صلى الله عليه وسلم - كان يقول: \" «إذا طالب الرجل الآخر، فدعا أحدهما صاحبه إلى الذي يقضي بينهما فأبى أن يجيء فلا حق له» \".\nرواه البزار، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
@@ -1101,13 +1237,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه يوسف بن خالد السمتي، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7020,
       "qudsi": 7020
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1121,8 +1261,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن دعي إلى الحاكم فامتنع",
-      "ms": "باب فيمن دعي إلى الحاكم فامتنع",
-      "en": "باب فيمن دعي إلى الحاكم فامتنع"
+      "ms": "Bab Fiman Daa'ya Alia Humata Mamanat",
+      "en": "Pabila dipanggil kepada hakim maka menolak"
     },
     "arabic": "وعن سمرة أن رسول الله - صلى الله عليه وسلم - كان يقول لنا: \" «إذا خاصم الرجل الآخر فدعا أحدهما صاحبه إلى الرسول ليقضي بينهما، من أبى أن يجيء فلا حق له» \".\nرواه الطبراني في الكبير، وفي إسناده مساتير.",
     "takhrij": "رواه الطبراني في الكبير، وفي إسناده مساتير.",
@@ -1132,13 +1272,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفي إسناده مساتير.",
-        "grade_ar": "رواه الطبراني في الكبير، وفي إسناده مساتير."
+        "grade_ar": "رواه الطبراني في الكبير، وفي إسناده مساتير.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7021,
       "qudsi": 7021
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1152,8 +1296,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن دعي إلى الحاكم فامتنع",
-      "ms": "باب فيمن دعي إلى الحاكم فامتنع",
-      "en": "باب فيمن دعي إلى الحاكم فامتنع"
+      "ms": "Bab Fiman Daa'ya Alia Humata Mamanat",
+      "en": "Pabila dipanggil kepada hakim maka menolak"
     },
     "arabic": "وعنه قال: قال رسول الله - صلى الله عليه وسلم -: \" «من دعي إلى سلطان فلم يجب فهو ظالم لا حق له» \".\nرواه الطبراني، في الكبير وفيه روح بن عطاء وثقه ابن عدي، وضعفه الأئمة.",
     "takhrij": "رواه الطبراني، في الكبير وفيه روح بن عطاء وثقه ابن عدي، وضعفه الأئمة.",
@@ -1163,13 +1307,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، في الكبير وفيه روح بن عطاء وثقه ابن عدي، وضعفه الأئمة.",
-        "grade_ar": "رواه الطبراني، في الكبير وفيه روح بن عطاء وثقه ابن عدي، وضعفه الأئمة."
+        "grade_ar": "رواه الطبراني، في الكبير وفيه روح بن عطاء وثقه ابن عدي، وضعفه الأئمة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7022,
       "qudsi": 7022
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1183,8 +1331,8 @@
     },
     "chapter_title": {
       "ar": "باب لا يحل حكم الحاكم حراما",
-      "ms": "باب لا يحل حكم الحاكم حراما",
-      "en": "باب لا يحل حكم الحاكم حراما"
+      "ms": "Bab Lahul Hikm AlHukam Harama",
+      "en": "Hukum tidak boleh dijatuhkan sesuatu yang haram"
     },
     "arabic": "عن ابن عمر قال: «اختصم رجلان إلى النبي - صلى الله عليه وسلم - فقال: \" إنما أنا بشر إنما أنا أقضي بينكم بما أسمع منكم، ولعل أحدكم أن يكون ألحن بحجته من أخيه فمن قضيت له من حق أخيه شيئا، فإنما أقطع له قطعة من النار» \".\nرواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك.",
@@ -1194,13 +1342,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه القاسم بن عبد الله بن عمر، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7023,
       "qudsi": 7023
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1214,8 +1366,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن ثوبان قال: «لعن رسول الله - صلى الله عليه وسلم - الراشي والمرتشي والرائش» - يعني الذي يمشي بينهما -.\nرواه أحمد والبزار والطبراني في الكبير، وفيه أبو الخطاب، وهو\nمجهول.",
     "takhrij": "رواه أحمد والبزار والطبراني في الكبير، وفيه أبو الخطاب، وهو",
@@ -1225,13 +1377,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والبزار والطبراني في الكبير، وفيه أبو الخطاب، وهو",
-        "grade_ar": "رواه أحمد والبزار والطبراني في الكبير، وفيه أبو الخطاب، وهو"
+        "grade_ar": "رواه أحمد والبزار والطبراني في الكبير، وفيه أبو الخطاب، وهو",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7024,
       "qudsi": 7024
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1245,8 +1401,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن عائشة قالت: «لعن رسول الله - صلى الله عليه وسلم - الراشي والمرتشي».\nرواه البزار، وأبو يعلى، وفيه إسحاق بن يحيى بن طلحة، وهو متروك.",
     "takhrij": "رواه البزار، وأبو يعلى، وفيه إسحاق بن يحيى بن طلحة، وهو متروك.",
@@ -1256,13 +1412,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وأبو يعلى، وفيه إسحاق بن يحيى بن طلحة، وهو متروك.",
-        "grade_ar": "رواه البزار، وأبو يعلى، وفيه إسحاق بن يحيى بن طلحة، وهو متروك."
+        "grade_ar": "رواه البزار، وأبو يعلى، وفيه إسحاق بن يحيى بن طلحة، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7025,
       "qudsi": 7025
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1276,8 +1436,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن عبد الرحمن بن عوف قال: قال رسول الله - صلى الله عليه وسلم -: \" «الراشي والمرتشي في النار» \".\nرواه البزار، وفيه من لم أعرفه.",
     "takhrij": "رواه البزار، وفيه من لم أعرفه.",
@@ -1287,13 +1447,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه من لم أعرفه.",
-        "grade_ar": "رواه البزار، وفيه من لم أعرفه."
+        "grade_ar": "رواه البزار، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7026,
       "qudsi": 7026
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1307,8 +1471,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن عبد الله بن عمرو قال: قال رسول الله - صلى الله عليه وسلم -: \" «الراشي والمرتشي في النار» \".\nقلت: له في السنن: \" «لعن الله الراشي والمرتشي» \".\nرواه الطبراني في الصغير، ورجاله ثقات.",
     "takhrij": "قلت: له في السنن: \" «لعن الله الراشي والمرتشي» \".\nرواه الطبراني في الصغير، ورجاله ثقات.",
@@ -1318,13 +1482,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له في السنن: \" «لعن الله الراشي والمرتشي» \".\nرواه الطبراني في الصغير، ورجاله ثقات.",
-        "grade_ar": "قلت: له في السنن: \" «لعن الله الراشي والمرتشي» \".\nرواه الطبراني في الصغير، ورجاله ثقات."
+        "grade_ar": "قلت: له في السنن: \" «لعن الله الراشي والمرتشي» \".\nرواه الطبراني في الصغير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7027,
       "qudsi": 7027
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1338,8 +1506,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن أم سلمة أن رسول الله - صلى الله عليه وسلم - قال: \" «لعن الله الراشي والمرتشي في الحكم» \".\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -1349,13 +1517,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7028,
       "qudsi": 7028
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1369,8 +1541,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن عليم قال: «كنا جلوسا على سطح معنا رجل من أصحاب النبي - صلى الله عليه وسلم - قال عليم: لا أعلم إلا عبسا الغفاري - والناس يخرجون في الطاعون. قال عبس: يا طاعون خذني، ثلاثا يقولها. فقال له عليم: لم تقل هذا؟ ألم يقل رسول الله - صلى الله عليه وسلم -: \" لا يتمنى أحدكم الموت، فإنه عند انقطاع عمله، ولا يرد فيستعتب \"؟. فقال: إني سمعت رسول الله - صلى الله عليه وسلم - يقول: \" بادروا بالموت ستا: إمرة السفهاء [وكثرة الشرط] وبيع الحكم واستخفافا بالدم وقطيعة الرحم ونشوءا يتخذون القرآن مزامير يقدمونه يغنيهم، وإن كان أقل منهم فقها» \".\nرواه الطبراني في الأوسط إلا أنه قال: عابس الغفاري وقال: \" «يقدمون الرجل ليس بأفقههم، ولا أعلمهم، ولا بأفضلهم يغنيهم غناء» \".\nوفيه عثمان بن عمير، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط إلا أنه قال: عابس الغفاري وقال: \" «يقدمون الرجل ليس بأفقههم، ولا أعلمهم، ولا بأفضلهم يغنيهم غناء» \".",
@@ -1380,13 +1552,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط إلا أنه قال: عابس الغفاري وقال: \" «يقدمون الرجل ليس بأفقههم، ولا أعلمهم، ولا بأفضلهم يغنيهم غناء» \".",
-        "grade_ar": "رواه الطبراني في الأوسط إلا أنه قال: عابس الغفاري وقال: \" «يقدمون الرجل ليس بأفقههم، ولا أعلمهم، ولا بأفضلهم يغنيهم غناء» \"."
+        "grade_ar": "رواه الطبراني في الأوسط إلا أنه قال: عابس الغفاري وقال: \" «يقدمون الرجل ليس بأفقههم، ولا أعلمهم، ولا بأفضلهم يغنيهم غناء» \".",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7029,
       "qudsi": 7029
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1400,8 +1576,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن أبي هريرة أنه قال: في كيسي هذا حديث لو حدثتكموه لرجمتموني. ثم قال: اللهم لا أبلغن رأس الستين. قالوا: وما رأس الستين؟ قال: إمارة الصبيان، وبيع الحكم، وكثرة الشرط، والشهادة بالمعرفة، ويتخذون الأمانة غنيمة والصدقة مغرما، ونشوء يتخذون القرآن مزامير. قال حماد: وأظنه قال: والتهاون بالدم.\nرواه الطبراني في الأوسط، وفيه القاسم بن محمد الدلال، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه القاسم بن محمد الدلال، وهو ضعيف.",
@@ -1411,13 +1587,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه القاسم بن محمد الدلال، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه القاسم بن محمد الدلال، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه القاسم بن محمد الدلال، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7030,
       "qudsi": 7030
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1431,8 +1611,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن مسروق قال: كنت جالسا عند عبد الله، فقال له رجل: ما السحت؟ قال: الرشا في الحكم. قال: ذاك الكفر. ثم قرأ: {ومن لم يحكم بما أنزل الله فأولئك هم الكافرون} [المائدة: 44]).\nرواه أبو يعلى. وشيخ أبي يعلى محمد بن عثمان بن عمر لم أعرفه.",
     "takhrij": "رواه أبو يعلى. وشيخ أبي يعلى محمد بن عثمان بن عمر لم أعرفه.",
@@ -1442,13 +1622,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى. وشيخ أبي يعلى محمد بن عثمان بن عمر لم أعرفه.",
-        "grade_ar": "رواه أبو يعلى. وشيخ أبي يعلى محمد بن عثمان بن عمر لم أعرفه."
+        "grade_ar": "رواه أبو يعلى. وشيخ أبي يعلى محمد بن عثمان بن عمر لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7031,
       "qudsi": 7031
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1462,8 +1646,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعن ابن مسعود قال: الرشوة في الحكم كفر، وهو بين الناس\nسحت.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -1473,13 +1657,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7032,
       "qudsi": 7032
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1493,8 +1681,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرشا",
-      "ms": "باب في الرشا",
-      "en": "باب في الرشا"
+      "ms": "Bab Fial Rosha",
+      "en": "Apabila diberi raswa"
     },
     "arabic": "وعنه قال: السحت: الرشوة في الدين.\nرواه الطبراني في الكبير، وفيه أبو نعيم غير مسمى، فإن كان الفضل بن دكين فهو ثقة، وإن كان ضرار بن صرد فهو ضعيف، وكلاهما روى عن سفيان، وروى عنه علي بن عبد العزيز البغوي.",
     "takhrij": "رواه الطبراني في الكبير، وفيه أبو نعيم غير مسمى، فإن كان الفضل بن دكين فهو ثقة، وإن كان ضرار بن صرد فهو ضعيف، وكلاهما روى عن سفيان، وروى عنه علي بن عبد العزيز البغوي.",
@@ -1504,13 +1692,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه أبو نعيم غير مسمى، فإن كان الفضل بن دكين فهو ثقة، وإن كان ضرار بن صرد فهو ضعيف، وكلاهما روى عن سفيان، وروى عنه علي بن عبد العزيز البغوي.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو نعيم غير مسمى، فإن كان الفضل بن دكين فهو ثقة، وإن كان ضرار بن صرد فهو ضعيف، وكلاهما روى عن سفيان، وروى عنه علي بن عبد العزيز البغوي."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو نعيم غير مسمى، فإن كان الفضل بن دكين فهو ثقة، وإن كان ضرار بن صرد فهو ضعيف، وكلاهما روى عن سفيان، وروى عنه علي بن عبد العزيز البغوي.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7033,
       "qudsi": 7033
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1524,8 +1716,8 @@
     },
     "chapter_title": {
       "ar": "باب: هدايا الأمراء",
-      "ms": "باب: هدايا الأمراء",
-      "en": "باب: هدايا الأمراء"
+      "ms": "Bab Hidayyatul A'mara",
+      "en": "Hadiah daripada para pembeza"
     },
     "arabic": "وعن أبي حميد الساعدي قال: قال رسول الله - صلى الله عليه وسلم -: \" «هدايا العمال غلول» \".\nرواه البزار من رواية إسماعيل بن عياش، عن الحجازيين، وهي ضعيفة.",
     "takhrij": "رواه البزار من رواية إسماعيل بن عياش، عن الحجازيين، وهي ضعيفة.",
@@ -1535,13 +1727,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار من رواية إسماعيل بن عياش، عن الحجازيين، وهي ضعيفة.",
-        "grade_ar": "رواه البزار من رواية إسماعيل بن عياش، عن الحجازيين، وهي ضعيفة."
+        "grade_ar": "رواه البزار من رواية إسماعيل بن عياش، عن الحجازيين، وهي ضعيفة.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7034,
       "qudsi": 7034
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1555,8 +1751,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن أبي هريرة قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «من شهد على مسلم شهادة ليس لها بأهل فليتبوأ مقعده من النار» \".\nرواه أحمد. وتابعيه لم يسم، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد. وتابعيه لم يسم، وبقية رجاله ثقات.",
@@ -1566,13 +1762,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد. وتابعيه لم يسم، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد. وتابعيه لم يسم، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد. وتابعيه لم يسم، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7035,
       "qudsi": 7035
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1586,8 +1786,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن ابن عمر عن رسول الله - صلى الله عليه وسلم - قال: \" «إن الطير لتضرب بمناقيرها على الأرض وتحرك أذنابها من هول يوم القيامة، وما يتكلم شاهد الزور ولا يفارق قدماه على الأرض حتى يقذف به في النار» \".\nقلت: روى ابن ماجه بعضه.\nرواه الطبراني في الأوسط، وفيه من لا أعرفه.",
     "takhrij": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الأوسط، وفيه من لا أعرفه.",
@@ -1597,13 +1797,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الأوسط، وفيه من لا أعرفه.",
-        "grade_ar": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الأوسط، وفيه من لا أعرفه."
+        "grade_ar": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الأوسط، وفيه من لا أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7036,
       "qudsi": 7036
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1617,8 +1821,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن ابن عباس عن النبي - صلى الله عليه وسلم - قال: \" «من شهد شهادة يستباح بها مال امرئ مسلم ويسفك بها دما، فقد أوجب النار» \".\nرواه الطبراني في الكبير، والبزار وزاد: \" «ومن شرب شرابا حتى يذهب عقله الذي رزقه الله، فقد أتى بابا من أبواب الكبائر» \".\nوأبو يعلى إلا أنه قال: \" «من [يعني] كتم الشهادة اجتاح بها مال امرئ» \".\nوالباقي بنحوه. وفيه حنش واسمه حسين بن قيس، وهو متروك، وزعم أبو محصن أنه شيخ صدق.",
     "takhrij": "رواه الطبراني في الكبير، والبزار وزاد: \" «ومن شرب شرابا حتى يذهب عقله الذي رزقه الله، فقد أتى بابا من أبواب الكبائر» \".",
@@ -1628,13 +1832,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، والبزار وزاد: \" «ومن شرب شرابا حتى يذهب عقله الذي رزقه الله، فقد أتى بابا من أبواب الكبائر» \".",
-        "grade_ar": "رواه الطبراني في الكبير، والبزار وزاد: \" «ومن شرب شرابا حتى يذهب عقله الذي رزقه الله، فقد أتى بابا من أبواب الكبائر» \"."
+        "grade_ar": "رواه الطبراني في الكبير، والبزار وزاد: \" «ومن شرب شرابا حتى يذهب عقله الذي رزقه الله، فقد أتى بابا من أبواب الكبائر» \".",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7037,
       "qudsi": 7037
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1648,8 +1856,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن أبي موسى عن النبي - صلى الله عليه وسلم - قال: \" «من كتم شهادة إذا دعي إليها كان كمن شهد بالزور» \".\nرواه الطبراني في الكبير والأوسط، وفيه عبد الله بن صالح وثقه عبد الملك بن شعيب بن الليث، فقال: ثقة مأمون. وضعفه جماعة.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن صالح وثقه عبد الملك بن شعيب بن الليث، فقال: ثقة مأمون. وضعفه جماعة.",
@@ -1659,13 +1867,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن صالح وثقه عبد الملك بن شعيب بن الليث، فقال: ثقة مأمون. وضعفه جماعة.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن صالح وثقه عبد الملك بن شعيب بن الليث، فقال: ثقة مأمون. وضعفه جماعة."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن صالح وثقه عبد الملك بن شعيب بن الليث، فقال: ثقة مأمون. وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7038,
       "qudsi": 7038
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1679,8 +1891,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: عدلت شهادة الزور بالإشراك بالله تعالى. وقرأ: {واجتنبوا قول الزور} [الحج: 30]).\nرواه الطبراني في\nالكبير، وإسناده حسن.",
     "takhrij": "رواه الطبراني في",
@@ -1690,13 +1902,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في",
-        "grade_ar": "رواه الطبراني في"
+        "grade_ar": "رواه الطبراني في",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7039,
       "qudsi": 7039
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1710,8 +1926,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن أبي الدرداء عن النبي - صلى الله عليه وسلم - قال: \" «أيما رجل حالت شفاعته دون حد من حدود الله تعالى لم يزل في سخط الله حتى ينزع. وأيما رجل شد غضبا على مسلم في خصومة لا علم له بها، فقد عاند الله حقه، وحرص على سخطه وعليه لعنة الله تتابع إلى يوم القيامة. وأيما رجل أشاع على رجل مسلم بكلمة، وهو منها بريء سبه بها في الدنيا كان حقا على الله أن يذيبه يوم القيامة في النار حتى يأتي بإنفاذ ما قال» \".",
     "takhrij": "",
@@ -1735,8 +1951,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وفي رواية عن أبي الدرداء أيضا عن رسول الله - صلى الله عليه وسلم - قال: \" «من ذكر امرءا بشيء ليس فيه ليعيبه به حبسه الله في نار جهنم حتى يأتي بنفاذ ما قال فيه» \".\nرواه كله الطبراني في الكبير، وإسناد الأول فيه من لم أعرفه، ورجال الثاني ثقات.",
     "takhrij": "رواه كله الطبراني في الكبير، وإسناد الأول فيه من لم أعرفه، ورجال الثاني ثقات.",
@@ -1746,13 +1962,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه كله الطبراني في الكبير، وإسناد الأول فيه من لم أعرفه، ورجال الثاني ثقات.",
-        "grade_ar": "رواه كله الطبراني في الكبير، وإسناد الأول فيه من لم أعرفه، ورجال الثاني ثقات."
+        "grade_ar": "رواه كله الطبراني في الكبير، وإسناد الأول فيه من لم أعرفه، ورجال الثاني ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7041,
       "qudsi": 7041
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1766,8 +1986,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «من حالت شفاعته دون حد من حدود الله تعالى، فقد ضاد الله في ملكه. ومن أعان على خصومة لا يعلم أحق أم باطل فهو في سخط الله حتى ينزع، ومن مشى مع قوم يرى أنه شاهد وليس بشاهد فهو كشاهد زور، ومن تحلم كاذبا كلف أن يعقد بين طرفي شعيرة. وسباب المسلم فسوق وقتاله كفر» \".\nرواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين ووثقه ابن حبان.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين ووثقه ابن حبان.",
@@ -1777,13 +1997,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين ووثقه ابن حبان.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين ووثقه ابن حبان."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين ووثقه ابن حبان.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7042,
       "qudsi": 7042
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1797,8 +2021,8 @@
     },
     "chapter_title": {
       "ar": "باب في الشهود",
-      "ms": "باب في الشهود",
-      "en": "باب في الشهود"
+      "ms": "Bab Fial Syuudhon",
+      "en": "Apabila para saksi"
     },
     "arabic": "عن أبي سلمة عن أبي هريرة - فيما أحسب - قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا ترث ملة ملة، ولا تجوز شهادة ملة على ملة إلا أمتي؛ تجوز شهادتهم على من سواهم» \".\nرواه الطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف.",
@@ -1808,13 +2032,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7043,
       "qudsi": 7043
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1828,8 +2056,8 @@
     },
     "chapter_title": {
       "ar": "باب شهادة النساء",
-      "ms": "باب شهادة النساء",
-      "en": "باب شهادة النساء"
+      "ms": "Bab Syahadah An-Nisa'",
+      "en": "Saksi wanita"
     },
     "arabic": "عن ابن عمر أنه سأل النبي - صلى الله عليه وسلم - فقال: - أو أن رجلا سأل النبي - صلى الله عليه وسلم - فقال: - «ما الذي يجوز في الرضاع من الشهود؟ فقال النبي - صلى الله عليه وسلم -: \" رجل أو امرأة» \". وفي رواية: \" «رجل وامرأة» \".\nرواه أحمد، والطبراني في الكبير، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
@@ -1839,13 +2067,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7044,
       "qudsi": 7044
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1859,8 +2091,8 @@
     },
     "chapter_title": {
       "ar": "باب شهادة النساء",
-      "ms": "باب شهادة النساء",
-      "en": "باب شهادة النساء"
+      "ms": "Bab Syahadah An-Nisa'",
+      "en": "Saksi wanita"
     },
     "arabic": "وعن حذيفة «أن النبي - صلى الله عليه وسلم - أجاز شهادة القابلة».\nرواه الطبراني في الأوسط، وفيه من لم أعرفه.\nباب في الشاهد واليمين.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
@@ -1870,13 +2102,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7045,
       "qudsi": 7045
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1890,8 +2126,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن عمارة بن حزم «أنه شهد أن النبي - صلى الله عليه وسلم - قضى باليمين والشاهد».\nقال زيد بن الحباب: سألت مالك بن أنس عن اليمين والشاهد هل يجوز في الطلاق والعتاق؟ فقال: لا؛ إنما هذا في الشراء والبيع وأشباهه.\nرواه أحمد وجادة، وكذلك الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه أحمد وجادة، وكذلك الطبراني في الكبير، ورجاله ثقات.",
@@ -1901,13 +2137,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد وجادة، وكذلك الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد وجادة، وكذلك الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه أحمد وجادة، وكذلك الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7046,
       "qudsi": 7046
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1921,8 +2161,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن بلال بن الحارث «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -1932,13 +2172,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7047,
       "qudsi": 7047
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1952,8 +2196,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن زيد بن ثابت «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».\nرواه الطبراني في الكبير، وفيه عثمان بن الحكم الجذامي قال أبو حاتم: ليس بالمتقن، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عثمان بن الحكم الجذامي قال أبو حاتم: ليس بالمتقن، وبقية رجاله ثقات.",
@@ -1963,13 +2207,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عثمان بن الحكم الجذامي قال أبو حاتم: ليس بالمتقن، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عثمان بن الحكم الجذامي قال أبو حاتم: ليس بالمتقن، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عثمان بن الحكم الجذامي قال أبو حاتم: ليس بالمتقن، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7048,
       "qudsi": 7048
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1983,8 +2231,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن أبي سعيد الخدري «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».\nرواه الطبراني في الصغير والأوسط، وفيه عبد الرحمن بن زيد بن أسلم، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الصغير والأوسط، وفيه عبد الرحمن بن زيد بن أسلم، وهو ضعيف.",
@@ -1994,13 +2242,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط، وفيه عبد الرحمن بن زيد بن أسلم، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه عبد الرحمن بن زيد بن أسلم، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه عبد الرحمن بن زيد بن أسلم، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7049,
       "qudsi": 7049
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2014,8 +2266,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن عبد الله بن عمر «أن رسول الله - صلى الله عليه وسلم - قضى باليمين مع الشاهد».\nرواه الطبراني في الأوسط، وفيه محمد بن عبد الله بن عبيد بن عمر، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن عبد الله بن عبيد بن عمر، وهو متروك.",
@@ -2025,13 +2277,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن عبد الله بن عبيد بن عمر، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن عبد الله بن عبيد بن عمر، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن عبد الله بن عبيد بن عمر، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7050,
       "qudsi": 7050
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2045,8 +2301,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن جابر بن عبد الله الأنصاري قال: قال رسول الله - صلى الله عليه وسلم -: \" «أمرني جبريل عليه السلام أن أقضي باليمين مع الشاهد» \".\nقلت: روى له ابن ماجه: «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».\nوفيه إبراهيم بن أبي حية، وهو متروك.",
     "takhrij": "قلت: روى له ابن ماجه: «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».",
@@ -2056,13 +2312,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى له ابن ماجه: «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».",
-        "grade_ar": "قلت: روى له ابن ماجه: «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد»."
+        "grade_ar": "قلت: روى له ابن ماجه: «أن النبي - صلى الله عليه وسلم - قضى باليمين مع الشاهد».",
+        "grade_ms": "",
+        "grade_en": ""
       }
     ],
     "numbering": {
       "universal": 7051,
       "qudsi": 7051
-    }
+    },
+    "takhrij_ms": "",
+    "takhrij_en": ""
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2076,8 +2336,8 @@
     },
     "chapter_title": {
       "ar": "13 - 15 - 3 -",
-      "ms": "13 - 15 - 3 -",
-      "en": "13 - 15 - 3 -"
+      "ms": "27 - 25 - 5 -",
+      "en": "27-25-5"
     },
     "arabic": "وعن زينب بنت ثعلبة «أن رسول الله - صلى الله عليه وسلم - بعث صحابته فأخذوا سبي بني العنبر - وهم مخضرمون وقد أسلموا - فركب زبيب ناقة له، ثم استقدم القوم قال: يا رسول الله بأبي أنت وأمي إن صحابتك أخذوا سبي بني العنبر وهم مخضرمون، وقد أسلموا؟ فقال له النبي - صلى الله عليه وسلم -: \" ألك بينة يا زبيب؟ \" قال: نعم؛ شهد سمرة وحلف زبيب. فقال رسول الله - صلى الله عليه وسلم -: \" ردوا على بني العنبر كل شيء لهم فردوا عليهم كل شيء لهم غير زربية أمي. فذكر الحديث إلى أن قال: ودنا رسول الله - صلى الله عليه وسلم - من زبيب فمسح يده على رأسه حتى أجراها على سرته. قال زبيب: حتى وجدت برد كف رسول الله - صلى الله عليه وسلم -. ثم قال: \" اللهم ارزقه العفو والعافية \". ثم انصرف زبيب بالسيف فباعه ببكرتين من صدقة النبي - صلى الله عليه\nوسلم - فتوالدتا عند زبيب حتى بلغتا مائة ونيفا».\nقلت: روى له أبو داود حديثا بغير هذا السياق، وفيه: أنهم ردوا عليه نصف الذي لهم. وهنا: أنهم ردوا الجميع. وهناك: لم يشهد سمرة وأبى أن يشهد. وهنا: أنه شهد.\nرواه الطبراني في الكبير، وفيه من لم أعرفه.",
     "takhrij": "قلت: روى له أبو داود حديثا بغير هذا السياق، وفيه: أنهم ردوا عليه نصف الذي لهم. وهنا: أنهم ردوا الجميع. وهناك: لم يشهد سمرة وأبى أن يشهد. وهنا: أنه شهد.\nرواه الطبراني في الكبير، وفيه من لم أعرفه.",
@@ -2087,13 +2347,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى له أبو داود حديثا بغير هذا السياق، وفيه: أنهم ردوا عليه نصف الذي لهم. وهنا: أنهم ردوا الجميع. وهناك: لم يشهد سمرة وأبى أن يشهد. وهنا: أنه شهد.\nرواه الطبراني في الكبير، وفيه من لم أعرفه.",
-        "grade_ar": "قلت: روى له أبو داود حديثا بغير هذا السياق، وفيه: أنهم ردوا عليه نصف الذي لهم. وهنا: أنهم ردوا الجميع. وهناك: لم يشهد سمرة وأبى أن يشهد. وهنا: أنه شهد.\nرواه الطبراني في الكبير، وفيه من لم أعرفه."
+        "grade_ar": "قلت: روى له أبو داود حديثا بغير هذا السياق، وفيه: أنهم ردوا عليه نصف الذي لهم. وهنا: أنهم ردوا الجميع. وهناك: لم يشهد سمرة وأبى أن يشهد. وهنا: أنه شهد.\nرواه الطبراني في الكبير، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7052,
       "qudsi": 7052
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2107,8 +2371,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن كانت يده على شيء فادعاه غيره",
-      "ms": "باب فيمن كانت يده على شيء فادعاه غيره",
-      "en": "باب فيمن كانت يده على شيء فادعاه غيره"
+      "ms": "Bab Fiman Kanda Yada'la Shan' Fada'a'ahu Gairuh",
+      "en": "Apabila tangan seseorang yang mempunyai sesuatu maka dia dituntut oleh yang lain"
     },
     "arabic": "وعن عدي بن عدي الكندي أنه أخبرهم، قال: «جاء رجلان إلى رسول الله - صلى الله عليه وسلم - يختصمان في أرض فقال أحدهما: هي أرضي. وقال الآخر: هي أرضي حرثتها وقصبتها. فأحلف رسول الله - صلى الله عليه وسلم - الذي بيده الأرض».\nرواه الطبراني في الكبير، ورجال أحدهما رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجال أحدهما رجال الصحيح.",
@@ -2118,13 +2382,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجال أحدهما رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجال أحدهما رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجال أحدهما رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7053,
       "qudsi": 7053
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2138,8 +2406,8 @@
     },
     "chapter_title": {
       "ar": "باب في الخصمين يقيم كل واحد منهما بينة",
-      "ms": "باب في الخصمين يقيم كل واحد منهما بينة",
-      "en": "باب في الخصمين يقيم كل واحد منهما بينة"
+      "ms": "Bab Fial Khosmin Yaqimu Kulluhumabidanha",
+      "en": "Apabila dalam sengketa kedua-dua pihak membuktikan"
     },
     "arabic": "وعن أبي هريرة «أن رجلين اختصما إلى رسول الله - صلى الله عليه وسلم - فجاء كل واحد منهما بشهود عدول في عدة واحدة فساهم بينهما رسول الله - صلى الله عليه وسلم - وقال: \" اللهم اقض بينهما» \".\nرواه الطبراني في الأوسط، وفيه أسامة بن زيد القرشي، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه أسامة بن زيد القرشي، وهو ضعيف.",
@@ -2149,13 +2417,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه أسامة بن زيد القرشي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه أسامة بن زيد القرشي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه أسامة بن زيد القرشي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7054,
       "qudsi": 7054
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2169,8 +2441,8 @@
     },
     "chapter_title": {
       "ar": "باب في الخصمين يقيم كل واحد منهما بينة",
-      "ms": "باب في الخصمين يقيم كل واحد منهما بينة",
-      "en": "باب في الخصمين يقيم كل واحد منهما بينة"
+      "ms": "Bab Fial Khosmin Yaqimu Kulluhumabidanha",
+      "en": "Apabila dalam sengketa kedua-dua pihak membuktikan"
     },
     "arabic": "وعن جابر بن سمرة «أن رجلين اختصما إلى رسول الله - صلى الله عليه وسلم - في بعير فأقام كل واحد منهما بينة أنه له فقضى به بينهما».\nرواه الطبراني في الكبير، وفيه ياسين الزيات، وهو متروك.",
     "takhrij": "رواه الطبراني في الكبير، وفيه ياسين الزيات، وهو متروك.",
@@ -2180,13 +2452,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه ياسين الزيات، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه ياسين الزيات، وهو متروك."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه ياسين الزيات، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7055,
       "qudsi": 7055
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2200,8 +2476,8 @@
     },
     "chapter_title": {
       "ar": "باب الحبس",
-      "ms": "باب الحبس",
-      "en": "باب الحبس"
+      "ms": "Bab Alhabs",
+      "en": "Penahanan"
     },
     "arabic": "وعن أبي هريرة عن النبي - صلى الله عليه وسلم - «أنه حبس في تهمة».",
     "takhrij": "",
@@ -2225,8 +2501,8 @@
     },
     "chapter_title": {
       "ar": "باب الحبس",
-      "ms": "باب الحبس",
-      "en": "باب الحبس"
+      "ms": "Bab Alhabs",
+      "en": "Penahanan"
     },
     "arabic": "وفي رواية: «أنه كفل في تهمة».\nرواه البزار، وفيه إبراهيم بن خثيم بن عراك، وهو متروك.",
     "takhrij": "رواه البزار، وفيه إبراهيم بن خثيم بن عراك، وهو متروك.",
@@ -2236,13 +2512,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه إبراهيم بن خثيم بن عراك، وهو متروك.",
-        "grade_ar": "رواه البزار، وفيه إبراهيم بن خثيم بن عراك، وهو متروك."
+        "grade_ar": "رواه البزار، وفيه إبراهيم بن خثيم بن عراك، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7057,
       "qudsi": 7057
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2256,8 +2536,8 @@
     },
     "chapter_title": {
       "ar": "باب الحبس",
-      "ms": "باب الحبس",
-      "en": "باب الحبس"
+      "ms": "Bab Alhabs",
+      "en": "Penahanan"
     },
     "arabic": "وعن نبيشة «أن النبي - صلى الله عليه وسلم - حبس في تهمة».\nرواه الطبراني في الأوسط، وفيه من لم أعرفه.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
@@ -2267,13 +2547,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7058,
       "qudsi": 7058
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2287,8 +2571,8 @@
     },
     "chapter_title": {
       "ar": "باب جامع في الأحكام",
-      "ms": "باب جامع في الأحكام",
-      "en": "باب جامع في الأحكام"
+      "ms": "Bab Jam' Fialahkama'",
+      "en": "Pengumpulan dalam hukum"
     },
     "arabic": "وعن عبادة بن الصامت رحمه الله قال: إن من قضاء رسول الله - صلى الله عليه وسلم -: \" «أن المعدن جبار والبئر جبار والعجماء جرحها جبار» \".\nوالعجماء: البهيمة من الأنعام، وغيرها.\nوالجبار: هو الهدر الذي لا يغرم.\nوقضى: \" «في الركاز الخمس» \".\nوقضى: \" «أن تمر النخيل لمن أبرها إلا\nأن يشترط المبتاع» \".\nوقضى: \" «أن مال المملوك لمن باعه إلا أن يشترط المبتاع» \".\nوقضى: \" «أن الولد للفراش وللعاهر الحجر» \".\nوقضى: «بالشفعة [بين الشركاء] في الأرضين والدور».\nوقضى «لحمل ابن مالك [الهذلي] بميراثه عن امرأته التي قتلتها الأخرى».\nوقضى «في الجنين المقتول بغرة عبد أو أمة، قال: فورثها بعلها وبنوها، وكان له من امرأتيه كليهما ولد. قال: فقال أبو القاتلة المقضي عليه: يا رسول الله كيف أغرم من لا شرب، ولا أكل، ولا صاح، ولا استهل، فمثل ذلك بطل فقال رسول الله - صلى الله عليه وسلم -: \" هذا من الكهان \". من أجل سجعه الذي سجع له».\nقال: وقضى «في الرحبة تكون في الطريق، ثم يريد أهلها [البنيان] فيها فقضى: \" أن يترك للطريق منها سبع أذرع» \". قال: وكانت تلك الطريق تسمى: المقيا.\nوقضى «في النخلة أو النخلتين أو الثلاث فيختلفون في حقوق ذلك فقضى: \" أن في كل نخلة من أولئك مبلغ جريدها حيز لها» \".\nوقضى «في شرب النخل من السيل: \" أن الأعلى يشرب قبل الأسفل ويترك الماء إلى الكعبين، ثم يرسل الماء إلى الأسفل الذي يليه، فكذلك تنقضي حوائط أو يفنى الماء» \".\nوقضى: \" «أن المرأة لا تعطي من مالها شيئا إلا بإذن زوجها» \".\nوقضى: \" «للجدتين من الميراث بالسدس بينهما بالسواء» \".\nوقضى: \" «أن من أعتق شركا في مملوك فعليه جواز عتقه إن كان له مال» \".\nوقضى: \" «أن لا ضرر، ولا ضرار» \".\nوقضى: \" «أنه ليس لعرق ظالم حق» \".\n«وقضى بين أهل المدينة في النخل: \" لا يمنع نقع بئر» \".\n«وقضى بين أهل البادية: \" أنه لا يمنع فضل ماء ليمنع به فضل الكلأ» \".\nوقضى «في الدية الكبرى المغلظة: \" ثلاثين بنت لبون وثلاثين حقة وأربعين خلفة» \".\nوقضى «في الدية الصغرى: \" ثلاثين ابنة لبون، وثلاثين حقة وعشرين ابنة مخاض، وعشرين بني مخاض ذكور» \".\nثم غلت الإبل بعد وفاة رسول الله - صلى الله عليه وسلم - وهانت الدراهم فقوم عمر رضي الله عنه إبل الدية ستة آلاف درهم حساب أوقية لكل بعير. ثم غلت الإبل وهانت الورق فزاد عمر ألفين حساب أوقيتين لكل بعير. ثم غلت الإبل وهانت الدراهم فأتمها عمر رضي الله عنه اثني عشر ألفا حساب ثلاث أواق لكل بعير. قال: فزاد ثلث الدية في الشهر الحرام وثلثا آخر في البلد الحرام. قال: فتمت دية الحرمين عشرين ألفا. قال: فكان يقال:\nيؤخذ من أهل البادية من ماشيتهم، ولا يكلفون الورق، ولا الذهب. ويؤخذ من كل قوم ما لهم قيمة العدل من أموالهم.\nقلت: روى ابن ماجه طرفا منه.\nرواه عبد الله بن أحمد. وإسحاق لم يدرك عبادة. والله أعلم.",
     "takhrij": "قلت: روى ابن ماجه طرفا منه.\nرواه عبد الله بن أحمد. وإسحاق لم يدرك عبادة. والله أعلم.",
@@ -2298,13 +2582,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى ابن ماجه طرفا منه.\nرواه عبد الله بن أحمد. وإسحاق لم يدرك عبادة. والله أعلم.",
-        "grade_ar": "قلت: روى ابن ماجه طرفا منه.\nرواه عبد الله بن أحمد. وإسحاق لم يدرك عبادة. والله أعلم."
+        "grade_ar": "قلت: روى ابن ماجه طرفا منه.\nرواه عبد الله بن أحمد. وإسحاق لم يدرك عبادة. والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7059,
       "qudsi": 7059
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2318,8 +2606,8 @@
     },
     "chapter_title": {
       "ar": "باب الشروط",
-      "ms": "باب الشروط",
-      "en": "باب الشروط"
+      "ms": "Bab Ash-Syarain",
+      "en": "Syarat"
     },
     "arabic": "وعن حذيفة قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «من شرط لأخيه شرطا لا يريد أن يفي له به فهو كالمدلي جاره إلى غير منعة» \".\nرواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة مدلس، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة مدلس، وبقية رجاله رجال الصحيح.",
@@ -2329,13 +2617,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة مدلس، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة مدلس، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة مدلس، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7060,
       "qudsi": 7060
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2349,8 +2641,8 @@
     },
     "chapter_title": {
       "ar": "باب الشروط",
-      "ms": "باب الشروط",
-      "en": "باب الشروط"
+      "ms": "Bab Ash-Syarain",
+      "en": "Syarat"
     },
     "arabic": "وعن رافع بن خديج، قال: قال رسول الله - صلى الله عليه وسلم -: \" «المسلمون عند شروطهم فيما أحل» \".\nرواه الطبراني في الكبير، وفيه حكيم بن جبير، وهو متروك، وقال أبو زرعة: محله الصدق إن شاء الله.",
     "takhrij": "رواه الطبراني في الكبير، وفيه حكيم بن جبير، وهو متروك، وقال أبو زرعة: محله الصدق إن شاء الله.",
@@ -2360,13 +2652,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه حكيم بن جبير، وهو متروك، وقال أبو زرعة: محله الصدق إن شاء الله.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه حكيم بن جبير، وهو متروك، وقال أبو زرعة: محله الصدق إن شاء الله."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه حكيم بن جبير، وهو متروك، وقال أبو زرعة: محله الصدق إن شاء الله.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7061,
       "qudsi": 7061
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2380,8 +2676,8 @@
     },
     "chapter_title": {
       "ar": "باب الشروط",
-      "ms": "باب الشروط",
-      "en": "باب الشروط"
+      "ms": "Bab Ash-Syarain",
+      "en": "Syarat"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «كل شرط ليس في كتاب الله فهو باطل، وإن كان مئة شرط» \".\nرواه الطبراني في الكبير، وفيه عمرو بن يحيى بن عفرة، ولم أجد من ترجمه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عمرو بن يحيى بن عفرة، ولم أجد من ترجمه، وبقية رجاله ثقات.",
@@ -2391,13 +2687,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عمرو بن يحيى بن عفرة، ولم أجد من ترجمه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عمرو بن يحيى بن عفرة، ولم أجد من ترجمه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عمرو بن يحيى بن عفرة، ولم أجد من ترجمه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7062,
       "qudsi": 7062
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2411,8 +2711,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعان في خصومة",
-      "ms": "باب فيمن أعان في خصومة",
-      "en": "باب فيمن أعان في خصومة"
+      "ms": "Bab Fiman 'An Fakhosmah",
+      "en": "Pembantu dalam sengketa"
     },
     "arabic": "عن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «من أعان ظالما بباطل ليدحض به حقا، فقد برئ من ذمة الله وذمة رسوله - صلى الله عليه وسلم» - \".\nرواه الطبراني في الثلاثة، وفي إسناد الكبير: حنش، وهو متروك، وزعم أبو محصن أنه شيخ صدق، وفي إسناد الصغير والأوسط سعيد بن رحمة، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الثلاثة، وفي إسناد الكبير: حنش، وهو متروك، وزعم أبو محصن أنه شيخ صدق، وفي إسناد الصغير والأوسط سعيد بن رحمة، وهو ضعيف.",
@@ -2422,13 +2722,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الثلاثة، وفي إسناد الكبير: حنش، وهو متروك، وزعم أبو محصن أنه شيخ صدق، وفي إسناد الصغير والأوسط سعيد بن رحمة، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الثلاثة، وفي إسناد الكبير: حنش، وهو متروك، وزعم أبو محصن أنه شيخ صدق، وفي إسناد الصغير والأوسط سعيد بن رحمة، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الثلاثة، وفي إسناد الكبير: حنش، وهو متروك، وزعم أبو محصن أنه شيخ صدق، وفي إسناد الصغير والأوسط سعيد بن رحمة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani), Tiga Mu'jam at-Tabarani. Mengandungi perawi yang dhaif. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani), Al-Tabarani's Three Mu'jams. Contains a weak (da'if) narrator. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7063,
       "qudsi": 7063
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani), Tiga Mu'jam at-Tabarani. Mengandungi perawi yang dhaif. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani), Al-Tabarani's Three Mu'jams. Contains a weak (da'if) narrator. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2442,8 +2746,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعان في خصومة",
-      "ms": "باب فيمن أعان في خصومة",
-      "en": "باب فيمن أعان في خصومة"
+      "ms": "Bab Fiman 'An Fakhosmah",
+      "en": "Pembantu dalam sengketa"
     },
     "arabic": "وعن أوس بن شرحبيل أحد بني أشجع أنه سمع رسول الله - صلى الله عليه وسلم - يقول: \" «من مشى مع ظالم ليعينه، وهو يعلم أنه ظالم، فقد خرج من الإسلام» \".\nرواه الطبراني في الكبير، وفيه عياش بن مؤنس، ولم أجد من ترجمه، وبقية رجاله وثقوا، وفي بعضهم كلام.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عياش بن مؤنس، ولم أجد من ترجمه، وبقية رجاله وثقوا، وفي بعضهم كلام.",
@@ -2453,13 +2757,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عياش بن مؤنس، ولم أجد من ترجمه، وبقية رجاله وثقوا، وفي بعضهم كلام.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عياش بن مؤنس، ولم أجد من ترجمه، وبقية رجاله وثقوا، وفي بعضهم كلام."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عياش بن مؤنس، ولم أجد من ترجمه، وبقية رجاله وثقوا، وفي بعضهم كلام.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7064,
       "qudsi": 7064
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2473,8 +2781,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعان في خصومة",
-      "ms": "باب فيمن أعان في خصومة",
-      "en": "باب فيمن أعان في خصومة"
+      "ms": "Bab Fiman 'An Fakhosmah",
+      "en": "Pembantu dalam sengketa"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «من حالت شفاعته دون حد من حدود الله فقد ضاد الله في الله في ملكه، ومن أعان على خصومة وهو لا يعلم أحق أو باطل فهو في سخط الله حتى ينزع، ومن مشى مع قوم يرى أنه شاهد وليس بشاهد فهو شاهد زور. ومن تحلم كاذبا\nكلف أن يعقد بين طرفي شعيرة. وسباب المسلم فسوق وقتاله كفر» \".\nرواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين، ووثقه ابن حبان.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين، ووثقه ابن حبان.",
@@ -2484,13 +2792,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين، ووثقه ابن حبان.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين، ووثقه ابن حبان."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه رجاء السقطي ضعفه ابن معين، ووثقه ابن حبان.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7065,
       "qudsi": 7065
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2504,8 +2816,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ظلم مسكينا",
-      "ms": "باب فيمن ظلم مسكينا",
-      "en": "باب فيمن ظلم مسكينا"
+      "ms": "Bab Fiman Dzalama Musakuna",
+      "en": "Pembelaan terhadap musakun"
     },
     "arabic": "وعن علي رضي الله عنه قال: قال رسول الله - صلى الله عليه وسلم -: \" «يقول الله: اشتد غضبي على من ظلم من لا يجد ناصرا غيري» \".\nرواه الطبراني في الصغير والأوسط، وفيه مسعر بن الحجاج النهدي كذا هو في الطبراني، ولم أجد إلا مسعر بن يحيى النهدي، ضعفه الذهبي بخبر ذكره له، والله أعلم.",
     "takhrij": "رواه الطبراني في الصغير والأوسط، وفيه مسعر بن الحجاج النهدي كذا هو في الطبراني، ولم أجد إلا مسعر بن يحيى النهدي، ضعفه الذهبي بخبر ذكره له، والله أعلم.",
@@ -2515,13 +2827,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط، وفيه مسعر بن الحجاج النهدي كذا هو في الطبراني، ولم أجد إلا مسعر بن يحيى النهدي، ضعفه الذهبي بخبر ذكره له، والله أعلم.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه مسعر بن الحجاج النهدي كذا هو في الطبراني، ولم أجد إلا مسعر بن يحيى النهدي، ضعفه الذهبي بخبر ذكره له، والله أعلم."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه مسعر بن الحجاج النهدي كذا هو في الطبراني، ولم أجد إلا مسعر بن يحيى النهدي، ضعفه الذهبي بخبر ذكره له، والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7066,
       "qudsi": 7066
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2535,8 +2851,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن لم يدخله غضبه في باطل",
-      "ms": "باب فيمن لم يدخله غضبه في باطل",
-      "en": "باب فيمن لم يدخله غضبه في باطل"
+      "ms": "Bab Fiman Lam Yadkhulahu Dughdhu Fii Bati'",
+      "en": "Pengundurannya dari kemarahan dalam yang tidak benar"
     },
     "arabic": "وعن أنس بن مالك قال: قال رسول الله - صلى الله عليه وسلم -: \" «ثلاث من أخلاق المؤمنين: من إذا غضب لم يدخله غضبه في باطل، ومن إذا رضي لم يخرجه رضاه من حق، ومن إذا قدر لم يتعاط ما ليس له» \".\nرواه الطبراني في الصغير، وفيه بشير بن الحسين، وهو متروك كذاب.",
     "takhrij": "رواه الطبراني في الصغير، وفيه بشير بن الحسين، وهو متروك كذاب.",
@@ -2546,13 +2862,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، وفيه بشير بن الحسين، وهو متروك كذاب.",
-        "grade_ar": "رواه الطبراني في الصغير، وفيه بشير بن الحسين، وهو متروك كذاب."
+        "grade_ar": "رواه الطبراني في الصغير، وفيه بشير بن الحسين، وهو متروك كذاب.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 7067,
       "qudsi": 7067
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2566,8 +2886,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن عبد الله بن عمرو «أن النبي - صلى الله عليه وسلم - كتب كتابا بين المهاجرين والأنصار: \" أن يعقلوا معاقلهم، وأن يفدوا غائبهم بالمعروف والإصلاح بين المسلمين» \".\nرواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
     "takhrij": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
@@ -2577,13 +2897,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
-        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة."
+        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7068,
       "qudsi": 7068
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2597,8 +2921,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن مخول البهذي قال: «رميت حبائل لي بالأبواء فوقع فيها ظبي، فأفلت فأخذه رجل فجاء وجئت إلى رسول الله - صلى الله عليه وسلم - فلم يكن أحدنا صار في يده دون صاحبه، فجعله رسول الله - صلى الله عليه وسلم - بيننا».\nرواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
@@ -2608,13 +2932,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7069,
       "qudsi": 7069
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2628,8 +2956,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن عبيد الله بن عباس بن عبد المطلب أخي عبد الله بن عباس قال: كان للعباس ميزاب على طريق عمر بن الخطاب فلبس عمر ثيابه يوم الجمعة، وكان ذبح للعباس فرخان. فلما وصل الميزاب صب ماء بدم الفرخين [فأصاب عمر وفيه دم الفرخين] فأمر عمر بقلع الميزاب، ثم رجع عمر فطرح ثيابه ولبس ثيابا غير ثيابه [ثم جاء] فصلى بالناس فأتاه العباس، فقال: والله إنه للموضع الذي وضعه\nالنبي - صلى الله عليه وسلم -. فقال عمر للعباس: وأنا أعزم عليك لما صعدت على ظهري حتى تضعه في الموضع الذي وضعه رسول الله - صلى الله عليه وسلم - ففعل ذلك العباس.\nرواه أحمد، ورجاله ثقات إلا أن هشام بن سعد لم يسمع من عبيد الله بن عباس، والله أعلم ..",
     "takhrij": "رواه أحمد، ورجاله ثقات إلا أن هشام بن سعد لم يسمع من عبيد الله بن عباس، والله أعلم ..",
@@ -2639,13 +2967,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات إلا أن هشام بن سعد لم يسمع من عبيد الله بن عباس، والله أعلم ..",
-        "grade_ar": "رواه أحمد، ورجاله ثقات إلا أن هشام بن سعد لم يسمع من عبيد الله بن عباس، والله أعلم .."
+        "grade_ar": "رواه أحمد، ورجاله ثقات إلا أن هشام بن سعد لم يسمع من عبيد الله بن عباس، والله أعلم ..",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7070,
       "qudsi": 7070
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2659,8 +2991,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن ابن عباس قال: لما قبض رسول الله - صلى الله عليه وسلم - واستخلف أبو بكر خاصم العباس عليا في أشياء تركها رسول الله - صلى الله عليه وسلم -. فقال أبو بكر: شيء تركه رسول الله - صلى الله عليه وسلم - فلم يحركه فلا أحركه. فلما استخلف عمر اختصما إليه، فقال: شيء لم يحركه أبو بكر فلست أحركه. فلما استخلف عثمان اختصما إليه فأسكت عثمان ونكس رأسه. قال ابن عباس: فخشيت أن يأخذه فضربت [يدي] بين كتفي العباس فقلت: يا أبت أقسمت عليك إلا سلمته إلى علي. قال: فسلمه له.\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -2670,13 +3002,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7071,
       "qudsi": 7071
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2690,8 +3026,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن شيخ من قريش من بني تيم قال: حدثني فلان وفلان وفلان فعد ستة أو سبعة كلهم من قريش فيهم عبد الله بن الزبير، قال: \" بينما نحن جلوس عند عمر إذ دخل علي والعباس وارتفعت أصواتهما. فقال عمر: مه يا عباس قد علمت ما تقول، ابن أخي ولي شطر المال. وقد علمت ما تقول يا علي، تقول: ابنته تحتي ولها شطر المال. وهذا ما كان في يدي رسول الله - صلى الله عليه وسلم -، فقد رأينا ما يصنع فيه فوليه أبو بكر بعده فعمل فيه بعمل رسول الله - صلى الله عليه وسلم -. ثم وليته من بعد أبي بكر فأحلف بالله لأجهدن أن أعمل فيه بعمل رسول الله - صلى الله عليه وسلم - وعمل أبي بكر.\nوقال محمد: حدثني أبو بكر وحلف بالله إنه لصادق: أنه سمع رسول الله - صلى الله عليه وسلم - يقول: \" «إن النبي لا يورث، وإنما ميراثه في فقراء المسلمين والمساكين» \".\nوحدثني أبو بكر وحلف بالله إنه لصادق أن النبي - صلى الله عليه وسلم - قال: \" «إن النبي لا يموت حتى يؤمه بعض أمته» \". وهذا ما كان في يدي رسول الله - صلى الله عليه وسلم -، فقد رأينا كيف كان يصنع فيه، فإن شئتما أعطيتماني لتعملا فيه بعمل رسول الله - صلى الله عليه وسلم -، وأبي بكر حتى أدفعه إليكما قال: فخلوا، ثم جاءا، فقال العباس: ادفعه إلى علي، فإني قد طبت نفسا به له.\nرواه أحمد، وفيه راو لم يسم، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه راو لم يسم، وبقية رجاله رجال الصحيح.",
@@ -2701,13 +3037,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه راو لم يسم، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه راو لم يسم، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه راو لم يسم، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7072,
       "qudsi": 7072
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2721,8 +3061,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن ابن سيرين أن الحسن بن علي قال: لو نظرتم ما بين جابرس إلى جابلق ما وجدتم\nرجلا جده نبي غيري وأخي، وإني أرى أن تجتمعوا على معاوية، وإن أدري لعله فتنة لكم ومتاع إلى حين.\nقال معمر: جابرس وجابلق: المشرق والمغرب.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -2732,13 +3072,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7073,
       "qudsi": 7073
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2752,8 +3096,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن الشعبي قال: شهدت الحسن بن علي بالنخيلة حين صالحه معاوية، فقال له معاوية: إذا كان ذا فقم فتكلم وأخبر الناس أنك قد سلمت هذا الأمر لي. وربما قال سفيان: أخبر الناس بهذا الأمر الذي تركته. فقام فخطب على المنبر فحمد الله وأثنى عليه. قال الشعبي: وأنا أسمع. ثم قال: أما بعد، فإن أكيس الكيس التقى، وإن أحمق الحمق الفجور، وإن هذا الأمر الذي اختلفت فيه أنا ومعاوية إما كان حقا لي تركته لمعاوية إرادة صلاح هذه الأمة، وحقن دمائهم، أو يكون حقا كان لامرئ أحق به مني ففعلت ذلك، وإن أدري لعله فتنة لكم ومتاع إلى حين.\nرواه الطبراني في الكبير، وفيه مجالد بن سعيد، وفيه كلام، وقد وثق، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، وفيه مجالد بن سعيد، وفيه كلام، وقد وثق، وبقية رجاله رجال الصحيح.",
@@ -2763,13 +3107,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه مجالد بن سعيد، وفيه كلام، وقد وثق، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه مجالد بن سعيد، وفيه كلام، وقد وثق، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه مجالد بن سعيد، وفيه كلام، وقد وثق، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7074,
       "qudsi": 7074
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2783,8 +3131,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن ابن عمر قال: لما كان اليوم الذي اجتمع فيه علي ومعاوية بدومة الجندل قالت لي حفصة: إنه لا يجمل بك أن تتخلف عن صلح يصلح الله به بين أمة محمد - صلى الله عليه وسلم - أنت صهر رسول الله - صلى الله عليه وسلم - وابن عمر بن الخطاب. فأقبل معاوية يومئذ على بختي عظيم فقال: من يطمع في هذا الأمر ويرجوه أو يمد له عنقه؟ قال ابن عمر: فما حدثت نفسي بالدنيا قبل يومئذ ذهبت أن أقول: يطمع فيه من ضربك وأباك على الإسلام حتى أدخلكما فيه. فذكرت الجنة ونعيمها فأعرضت عنه.\nرواه الطبراني في الكبير، ورجاله ثقات والظاهر أنه أراد صلح الحسن بن علي، ووهم الراوي.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات والظاهر أنه أراد صلح الحسن بن علي، ووهم الراوي.",
@@ -2794,13 +3142,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات والظاهر أنه أراد صلح الحسن بن علي، ووهم الراوي.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات والظاهر أنه أراد صلح الحسن بن علي، ووهم الراوي."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات والظاهر أنه أراد صلح الحسن بن علي، ووهم الراوي.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7075,
       "qudsi": 7075
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2814,8 +3166,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن صهيب مولى العباس قال: أرسلني العباس إلى عثمان أدعوه فأتيناه فإذا هو يغدي الناس فدعوته فأتاه، فقال: أفلح الوجه أبا الفضل. قال: ووجهك أمير المؤمنين. قال: ما زدت على أن أتاني رسولك، وأنا أغدي الناس فغديتهم، ثم أتيتك. فقال العباس: أذكرك الله في علي، فإنه ابن عمك، وأخوك في دينك، وصاحبك مع نبيك - صلى الله عليه وسلم - وصهرك، وإنه قد بلغني أنك تريد أن تقوم بعلي وأصحابه فاعفني من ذلك يا أمير المؤمنين. فقال عثمان: إن أول ما أجيبك أني قد شفعتك في\nعلي إن عليا لو شاء ما كان أحد دونه، ولكنه أبى أن يكون إلا رأيه. ثم بعث إلى علي، فقال: أذكرك الله في ابن عمك وابن عمتك وأخيك في دينك وصاحبك مع رسول الله - صلى الله عليه وسلم - وولي بيعتك. فقال: والله لو أمرني أن أخرج عن داري لخرجت.\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -2825,13 +3177,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7076,
       "qudsi": 7076
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2845,8 +3201,8 @@
     },
     "chapter_title": {
       "ar": "باب في الصلح",
-      "ms": "باب في الصلح",
-      "en": "باب في الصلح"
+      "ms": "Bab Fial Sulh",
+      "en": "Perdamaian"
     },
     "arabic": "وعن أم هانئ قالت: «دخل علي رسول الله - صلى الله عليه وسلم - عام الفتح، فقلت: ألا تعذرني من علي فقلت: \" ما له؟ \". فقلت: جاءني رجل فعادني. فقال علي: تنحي عنه وإلا أنفدك بالرمح. وأنه طعنني في مقدم رأسي، فقال النبي - صلى الله عليه وسلم -: \" ما كان علي ليطعنك» \".\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -2856,12 +3212,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7077,
       "qudsi": 7077
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   }
 ]

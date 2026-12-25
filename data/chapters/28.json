@@ -4,230 +4,296 @@
     "title_ar": "باب المسلمون تكافأ دماؤهم",
     "hadith_count": 1,
     "first_hadith": 10701,
-    "last_hadith": 10701
+    "last_hadith": 10701,
+    "title_ms": "Bab Muslim Berdarah Sama",
+    "title_en": "Muslim Berdarah Sama"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب لا يجني أحد على أحد ولا يؤخذ أحد بجريرة غيره",
     "hadith_count": 5,
     "first_hadith": 10702,
-    "last_hadith": 10706
+    "last_hadith": 10706,
+    "title_ms": "Bab Tiada yang mengambil darjah darjah orang lain dan tiada yang dikenakan kepada orang lain",
+    "title_en": "Bab Tiada yang mengambil darjah darjah orang lain dan tiada yang dikenakan kepada orang lain"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب في حرمة دماء المسلمين",
     "hadith_count": 2,
     "first_hadith": 10707,
-    "last_hadith": 10708
+    "last_hadith": 10708,
+    "title_ms": "Bab Tentang Haramnya darah Muslim",
+    "title_en": "Tentang Haramnya darah Muslim"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب في من حضر قتل مظلوم أو عقوبته",
     "hadith_count": 2,
     "first_hadith": 10709,
-    "last_hadith": 10710
+    "last_hadith": 10710,
+    "title_ms": "Bab Tentang Orang yang Hadir Pembunuhan Tidak Sengaja atau hukumannya",
+    "title_en": "Tentang Orang yang Hadir Pembunuhan Tidak Sengaja atau hukumannya"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب في من أمنه أحد على دمه فقتله",
     "hadith_count": 5,
     "first_hadith": 10711,
-    "last_hadith": 10715
+    "last_hadith": 10715,
+    "title_ms": "باب في من أمنه أحد على دمه فقتله",
+    "title_en": "Chapter on Killing a Person to Whom Someone Had Given Trust of Their Blood (Life)"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب في من قتل غير قاتل وليه",
     "hadith_count": 1,
     "first_hadith": 10716,
-    "last_hadith": 10716
+    "last_hadith": 10716,
+    "title_ms": "باب في من قتل غير قاتل وليه",
+    "title_en": "Chapter on the Kicker of a Person (Slaughterer) Who Was Not Their Legal Executor (Wali)"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب في من قاتل لعصبية",
     "hadith_count": 1,
     "first_hadith": 10717,
-    "last_hadith": 10717
+    "last_hadith": 10717,
+    "title_ms": "باب في من قاتل لعصبية",
+    "title_en": "Chapter on the Kicker out of Tribal Enmality"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب قتل الخطأ والعمد",
     "hadith_count": 6,
     "first_hadith": 10718,
-    "last_hadith": 10723
+    "last_hadith": 10723,
+    "title_ms": "باب قتل الخطأ والعمد",
+    "title_en": "Chapter on Killing by Accident (Unintentional) and Deliberately"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب القوم يزدحمون فيقع بعضهم فيتعلق بغيره",
     "hadith_count": 3,
     "first_hadith": 10724,
-    "last_hadith": 10726
+    "last_hadith": 10726,
+    "title_ms": "باب القوم يزدحمون فيقع بعضهم فيتعلق بغيره",
+    "title_en": "Chapter on People Crowding Together Where Someone Falls and Clings to Another"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب ما جاء في القود والقصاص، ومن لا قود عليه",
     "hadith_count": 7,
     "first_hadith": 10727,
-    "last_hadith": 10733
+    "last_hadith": 10733,
+    "title_ms": "باب ما جاء في القود والقصاص، ومن لا قود عليه",
+    "title_en": "Chapter on Qod (Execution) and Qisas (Retribution), and Regarding Those for Whom No Execution Order Exists"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب القسامة، والقتيل يكون بأرض قوم",
     "hadith_count": 5,
     "first_hadith": 10734,
-    "last_hadith": 10738
+    "last_hadith": 10738,
+    "title_ms": "باب القسامة، والقتيل يكون بأرض قوم",
+    "title_en": "Chapter on Qusamah (Death Penalty) and on the Deceased Being in the Land of a People"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب في من قتل بالسم",
     "hadith_count": 1,
     "first_hadith": 10739,
-    "last_hadith": 10739
+    "last_hadith": 10739,
+    "title_ms": "باب في من قتل بالسم",
+    "title_en": "Chapter on Killing by Poison"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب لا قود إلا بالسيف",
     "hadith_count": 2,
     "first_hadith": 10740,
-    "last_hadith": 10741
+    "last_hadith": 10741,
+    "title_ms": "باب لا قود إلا بالسيف",
+    "title_en": "Chapter That Execution Is Only by the Sword"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب حسن القتل",
     "hadith_count": 1,
     "first_hadith": 10742,
-    "last_hadith": 10742
+    "last_hadith": 10742,
+    "title_ms": "باب حسن القتل",
+    "title_en": "Chapter on the Goodness of Death (as in Martyrdom or Justice)"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب الخطأ في القصاص",
     "hadith_count": 1,
     "first_hadith": 10743,
-    "last_hadith": 10743
+    "last_hadith": 10743,
+    "title_ms": "باب الخطأ في القصاص",
+    "title_en": "Chapter on Mistakes Regarding Retribution (Qisas)"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب ما جاء في العقل.",
     "hadith_count": 1,
     "first_hadith": 10744,
-    "last_hadith": 10744
+    "last_hadith": 10744,
+    "title_ms": "باب ما جاء في العقل",
+    "title_en": "Chapter on Intellect (Rationality)"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب في من أخرج شيئا من حده فأصاب به شيئا.",
     "hadith_count": 1,
     "first_hadith": 10745,
-    "last_hadith": 10745
+    "last_hadith": 10745,
+    "title_ms": "باب في من أخرج شيئا من حده فأصاب به شيئا",
+    "title_en": "Chapter on a Person Stepping Out of Their Boundaries and Striking Someone"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب لا يقتل مسلم بكافر.",
     "hadith_count": 3,
     "first_hadith": 10746,
-    "last_hadith": 10748
+    "last_hadith": 10748,
+    "title_ms": "باب لا يقتل مسلم بكافر",
+    "title_en": "Chapter That One Should Not Kill a Muslim by Killing an Infidel (Indirectly)"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب وضع دماء الجاهلية.",
     "hadith_count": 1,
     "first_hadith": 10749,
-    "last_hadith": 10749
+    "last_hadith": 10749,
+    "title_ms": "باب وضع دماء الجاهلية",
+    "title_en": "Chapter on the Bloodshed of Jahiliyyah (Pre-Islamic)"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب في القتيل يوجد في الفلاة.",
     "hadith_count": 1,
     "first_hadith": 10750,
-    "last_hadith": 10750
+    "last_hadith": 10750,
+    "title_ms": "باب في القتيل يوجد في الفلاة",
+    "title_en": "Chapter on a Deceased Person Found in the Wilderness"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب في من قتل معاهدا أو أخفر ذمة.",
     "hadith_count": 6,
     "first_hadith": 10751,
-    "last_hadith": 10756
+    "last_hadith": 10756,
+    "title_ms": "باب في من قتل معاهدا أو أخفر ذمة",
+    "title_en": "Chapter on Killing a Protected Person (Mu'ahid) or One with a Protected Status"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب في المحاربين.",
     "hadith_count": 3,
     "first_hadith": 10757,
-    "last_hadith": 10759
+    "last_hadith": 10759,
+    "title_ms": "باب في المحاربين",
+    "title_en": "Chapter on Warriors/Combatants"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب في من عض يد رجل فانتزعها فسقطت ثنية العاض.",
     "hadith_count": 1,
     "first_hadith": 10760,
-    "last_hadith": 10760
+    "last_hadith": 10760,
+    "title_ms": "باب في من عض يد رجل فانتزعها فسقطت ثنية العاض",
+    "title_en": "Chapter on Someone Biting a Person's Hand and Pulling It Off, Causing a Bone Fragment to Fall"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب في من له عين واحدة، ففقأ إحدى عيني غيره.",
     "hadith_count": 1,
     "first_hadith": 10761,
-    "last_hadith": 10761
+    "last_hadith": 10761,
+    "title_ms": "باب في من له عين واحدة، ففقأ إحدى عيني غيره",
+    "title_en": "Chapter on One-Eyed Person Knocking Out the Eye of Another"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب في من كشف ستر بيت غيره، فنظر إلى أهله بغير إذن ففقؤوا عينه.",
     "hadith_count": 2,
     "first_hadith": 10762,
-    "last_hadith": 10763
+    "last_hadith": 10763,
+    "title_ms": "باب في من كشف ستر بيت غيره، فنظر إلى أهله بغير إذن ففقؤوا عينه",
+    "title_en": "Chapter on Someone Revealing the Privacy of Another's Home, Looking at Their Family Without Permission, and Their Eye Being Knocked Out"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب ما جاء في الجراحات.",
     "hadith_count": 5,
     "first_hadith": 10764,
-    "last_hadith": 10768
+    "last_hadith": 10768,
+    "title_ms": "باب ما جاء في الجراحات",
+    "title_en": "Chapter on Wounds"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب الديات في الأعضاء وغيرها.",
     "hadith_count": 19,
     "first_hadith": 10769,
-    "last_hadith": 10787
+    "last_hadith": 10787,
+    "title_ms": "باب الديات في الأعضاء وغيرها",
+    "title_en": "Chapter on Blood Money for Limbs and Other Injuries"
   },
   {
     "chapter_number": 28,
     "title_ar": "....",
     "hadith_count": 3,
     "first_hadith": 10788,
-    "last_hadith": 10790
+    "last_hadith": 10790,
+    "title_ms": "....",
+    "title_en": "...."
   },
   {
     "chapter_number": 29,
     "title_ar": "باب ما جاء في العاقلة.",
     "hadith_count": 3,
     "first_hadith": 10791,
-    "last_hadith": 10793
+    "last_hadith": 10793,
+    "title_ms": "باب ما جاء في العاقلة",
+    "title_en": "Chapter on the Family/Heir"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب ما جاء في الشهر الحرام.",
     "hadith_count": 1,
     "first_hadith": 10794,
-    "last_hadith": 10794
+    "last_hadith": 10794,
+    "title_ms": "باب ما جاء في الشهر الحرام",
+    "title_en": "Chapter on the Forbidden Month"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب ما جاء في العفو عن الجاني والقاتل.",
     "hadith_count": 7,
     "first_hadith": 10795,
-    "last_hadith": 10801
+    "last_hadith": 10801,
+    "title_ms": "باب ما جاء في العفو عن الجاني والقاتل",
+    "title_en": "Chapter on Forgiveness of the Offender and the Killer"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب إذا عفا بعض الأولياء.",
     "hadith_count": 1,
     "first_hadith": 10802,
-    "last_hadith": 10802
+    "last_hadith": 10802,
+    "title_ms": "باب إذا عفا بعض الأولياء",
+    "title_en": "Chapter When Some of the Legal Executors (Wali) Forgive"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب فيما هو جبار.",
     "hadith_count": 1,
     "first_hadith": 10803,
-    "last_hadith": 10803
+    "last_hadith": 10803,
+    "title_ms": "باب فيما هو جبار",
+    "title_en": "Chapter on that Which Is Tyrannical (Excessive)"
   }
 ]

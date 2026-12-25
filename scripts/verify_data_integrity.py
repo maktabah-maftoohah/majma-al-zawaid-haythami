@@ -112,6 +112,36 @@ def verify_numbering_index(data_dir, total_hadiths):
         raise AssertionError(f"qudsi_to_book count mismatch: {len(qudsi_to_book)} != {total_hadiths}")
     print(f"numbering_index: default_numbering='qudsi', qudsi_to_book count={len(qudsi_to_book)}")
 
+def verify_flipbook_assets(root, data_dir):
+    """Verify flipbook assets: manifest, webp pages, and that hadith pages map to existing leaf files."""
+    with open(data_dir / "flipbook-manifest.json", "r", encoding="utf-8") as mf:
+        manifest = json.load(mf)
+    assert manifest["collection"] == "majma-al-zawaid-haythami", "flipbook-manifest.json: wrong collection"
+    assert manifest["format"] == "webp", "flipbook-manifest.json: wrong format"
+    vols = manifest["volumes"]
+    assert set(vols.keys()) == {str(i) for i in range(1, 11)}, "flipbook-manifest.json: missing volume keys"
+
+    for v in range(1, 11):
+        vkey = str(v)
+        assert vols[vkey]["total_leaves"] > 200, f"volume {v}: too few pages ({vols[vkey]['total_leaves']})"
+        assert (root / "pages" / f"v{v}" / "0000.webp").exists(), f"volume {v}: missing first leaf"
+
+    checked = 0
+    for f in sorted((data_dir / "hadiths").glob("*.json")):
+        with open(f, "r", encoding="utf-8") as jf:
+            data = json.load(jf)
+        for item in data:
+            vol = item.get("volume")
+            page = item.get("page")
+            if isinstance(vol, int) and isinstance(page, int) and page >= 1:
+                vkey = str(vol)
+                v_info = vols[vkey]
+                leaf = max(0, min(v_info["total_leaves"] - 1, page - 1 + int(v_info.get("page_offset", 0))))
+                assert (root / "pages" / f"v{vol}" / f"{leaf:04d}.webp").exists(), f"volume {vol}: missing leaf {leaf:04d}.webp"
+                checked += 1
+
+    print(f"flipbook assets verified: 10 volumes, {checked} hadith scan mappings checked")
+
 def test_data():
     root = Path(__file__).resolve().parent.parent
     data_dir = root / "data"
@@ -134,6 +164,8 @@ def test_data():
     
     # Verify data/numbering_index.json
     verify_numbering_index(data_dir, total_hadiths)
+
+    verify_flipbook_assets(root, data_dir)
     
     print("=" * 50)
     print("Data integrity verification PASSED for majma-al-zawaid-haythami")

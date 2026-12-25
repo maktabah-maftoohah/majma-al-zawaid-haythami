@@ -4,517 +4,665 @@
     "title_ar": "باب علو الإسلام على كل دين خالفه وظهوره عليه",
     "hadith_count": 4,
     "first_hadith": 9805,
-    "last_hadith": 9808
+    "last_hadith": 9808,
+    "title_ms": "Bab tentang Kenaungan Islam terhadap Setiap Agama Lain dan Munculnya di Atas Mereka",
+    "title_en": "Chapter on the Superiority of Islam over Every Other Religion and its Manifestation Above Them"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب تبليغ النبي صلى الله عليه وسلم ما أرسل به وصبره على ذلك",
     "hadith_count": 27,
     "first_hadith": 9809,
-    "last_hadith": 9835
+    "last_hadith": 9835,
+    "title_ms": "Bab Penerangan Nabi ﷺ apa yang diutuskan kepadanya dan kesabarannya kepadanya",
+    "title_en": "Bab regarding the Prophet ﷺ on what was sent to him and his perseverance thereupon"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب تكسيره الأصنام",
     "hadith_count": 4,
     "first_hadith": 9836,
-    "last_hadith": 9839
+    "last_hadith": 9839,
+    "title_ms": "Bab mematahkan idol-Idola",
+    "title_en": "Bab pada memecahkan berhala-berhala"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب الهجرة إلى الحبشة",
     "hadith_count": 11,
     "first_hadith": 9840,
-    "last_hadith": 9850
+    "last_hadith": 9850,
+    "title_ms": "Bab Hijrah ke Habasyah",
+    "title_en": "Bab pada perpindahan (Hijrah) ke Habasyah"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب خروج النبي صلى الله عليه وسلم إلى الطائف وعرضه نفسه على القبائل",
     "hadith_count": 5,
     "first_hadith": 9851,
-    "last_hadith": 9855
+    "last_hadith": 9855,
+    "title_ms": "Bab keluar Nabi ﷺ ke Taif dan menawar diri kepada kaum-kaum",
+    "title_en": "Bab keluar Nabi ﷺ ke Taif dan menawarkan diri kepada kaum-kaum"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب البيعة على الإسلام التي تسمى بيعة النساء",
     "hadith_count": 19,
     "first_hadith": 9856,
-    "last_hadith": 9874
+    "last_hadith": 9874,
+    "title_ms": "Bab bai'ah atas Islam yang bernama bai'ah wanita",
+    "title_en": "Bab bai'ah di atas Islam yang disebut bai'ah wanita"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب بيعة من لم يحتلم",
     "hadith_count": 1,
     "first_hadith": 9875,
-    "last_hadith": 9875
+    "last_hadith": 9875,
+    "title_ms": "Bab bai'ah orang yang belum berzina",
+    "title_en": "Bab bai'ah orang yang belum berzina"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب ابتداء أمر الأنصار، والبيعة على الحرب",
     "hadith_count": 21,
     "first_hadith": 9876,
-    "last_hadith": 9896
+    "last_hadith": 9896,
+    "title_ms": "Bab permulaan urusan Ansar, dan bai'ah di atas perang",
+    "title_en": "Bab permulaan urusan Anshar dan bai'ah atas perang"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب قوله بعثت بين يدي الساعة بالسيف",
     "hadith_count": 1,
     "first_hadith": 9897,
-    "last_hadith": 9897
+    "last_hadith": 9897,
+    "title_ms": "Bab mengatakan telah diturunkan sebelum waktu dengan pedang",
+    "title_en": "Bab ketika berkata telah diturunkan sebelum waktu dengan pedang"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب فيمن شهد العقبة",
     "hadith_count": 4,
     "first_hadith": 9898,
-    "last_hadith": 9901
+    "last_hadith": 9901,
+    "title_ms": "Bab orang yang berada di Aqabah",
+    "title_en": "Bab bagi orang-orang yang berada di Aqabah"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب الهجرة إلى المدينة",
     "hadith_count": 27,
     "first_hadith": 9902,
-    "last_hadith": 9928
+    "last_hadith": 9928,
+    "title_ms": "Bab Hijrah ke Madinah",
+    "title_en": "Bab pada perpindahan ke Madinah"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب علو أمره على من عاداه",
     "hadith_count": 2,
     "first_hadith": 9930,
-    "last_hadith": 9931
+    "last_hadith": 9931,
+    "title_ms": "Bab meningginya kedudukan orang yang membencinya",
+    "title_en": "Bab meningginya kedudukan orang-orang yang membencinya"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب نصره بالريح والرعب",
     "hadith_count": 5,
     "first_hadith": 9932,
-    "last_hadith": 9936
+    "last_hadith": 9936,
+    "title_ms": "Bab membantunya dengan angin dan ketakutan",
+    "title_en": "Bab membantunya dengan angin dan ketakutan"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب الغزو في الشهر الحرام",
     "hadith_count": 1,
     "first_hadith": 9937,
-    "last_hadith": 9937
+    "last_hadith": 9937,
+    "title_ms": "Bab penaklukan pada bulan Haram",
+    "title_en": "Bab penyerangan pada bulan Haram"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب في أول أمير كان في الإسلام",
     "hadith_count": 2,
     "first_hadith": 9938,
-    "last_hadith": 9939
+    "last_hadith": 9939,
+    "title_ms": "Bab pada orang pertama yang menjadi Amir dalam Islam",
+    "title_en": "Bab orang pertama yang menjadi Amir dalam Islam"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب سرية حمزة رضي الله عنه",
     "hadith_count": 1,
     "first_hadith": 9940,
-    "last_hadith": 9940
+    "last_hadith": 9940,
+    "title_ms": "Bab suruhan Hamzah radhiallahu 'anhu",
+    "title_en": "Bab pada suruhan Hamzah radhiallahu 'anhu"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب ما جاء في غزوة الأبواء",
     "hadith_count": 1,
     "first_hadith": 9941,
-    "last_hadith": 9941
+    "last_hadith": 9941,
+    "title_ms": "Bab apa yang disampaikan dalam peperangan Abwa",
+    "title_en": "Bab mengenai apa yang disampaikan dalam Perang Abwa"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب غزوة بدر",
     "hadith_count": 58,
     "first_hadith": 9942,
-    "last_hadith": 9999
+    "last_hadith": 9999,
+    "title_ms": "Bab peperangan Badar",
+    "title_en": "Bab mengenai Perang Badar"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب ما جاء في الأسرى",
     "hadith_count": 22,
     "first_hadith": 10000,
-    "last_hadith": 10021
+    "last_hadith": 10021,
+    "title_ms": "Bab apa yang disampaikan dalam tawanan perang",
+    "title_en": "Bab mengenai apa yang disampaikan mengenai tawanan perang"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب",
     "hadith_count": 5,
     "first_hadith": 10022,
-    "last_hadith": 10032
+    "last_hadith": 10032,
+    "title_ms": "Bab (Berkaitan)",
+    "title_en": "Chapter (Related)"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب فيمن قتل من المشركين يوم بدر",
     "hadith_count": 6,
     "first_hadith": 10023,
-    "last_hadith": 10028
+    "last_hadith": 10028,
+    "title_ms": "Bab bagi orang yang dibunuh oleh kaum musyrik pada hari Badar",
+    "title_en": "Bab mengenai orang yang dibunuh oleh kaum musyrik pada hari Badar"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب فيمن حمل لواء يوم بدر",
     "hadith_count": 1,
     "first_hadith": 10033,
-    "last_hadith": 10033
+    "last_hadith": 10033,
+    "title_ms": "Bab bagi orang yang membawa bendera pada hari Badar",
+    "title_en": "Bab mengenai orang yang membawa bendera pada hari Badar"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب في أي شهر كانت وقعة بدر وعدة من شهدها",
     "hadith_count": 7,
     "first_hadith": 10034,
-    "last_hadith": 10040
+    "last_hadith": 10040,
+    "title_ms": "Bab pada bulan yang mana terjadinya peperangan Badar dan sebilangan yang menjadi saksi pada hari itu",
+    "title_en": "Bab pada bulan manakah Perang Badar terjadi dan sebilangan yang menjadi saksi pada hari tersebut"
   },
   {
     "chapter_number": 24,
     "title_ar": "قد حضر بدرا جماعة",
     "hadith_count": 12,
     "first_hadith": 10041,
-    "last_hadith": 10052
+    "last_hadith": 10052,
+    "title_ms": "Sudah berkumpul pada Badar kumpulan orang ramai",
+    "title_en": "Sudah berkumpul pada Badar kumpulan orang ramai"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب فضل أهل بدر",
     "hadith_count": 4,
     "first_hadith": 10053,
-    "last_hadith": 10056
+    "last_hadith": 10056,
+    "title_ms": "Bab kelebihan penduduk Badar",
+    "title_en": "Bab kelebihan penduduk Badar"
   },
   {
     "chapter_number": 26,
     "title_ar": "(باب فيما رآه النبي - صلى الله عليه وسلم - في المنام مما يتعلق بأحد)",
     "hadith_count": 3,
     "first_hadith": 10057,
-    "last_hadith": 10059
+    "last_hadith": 10059,
+    "title_ms": "Bab tentang apa yang dilihat oleh Nabi ﷺ dalam mimpi yang berhubungan dengan Abdullah",
+    "title_en": "Bab mengenai apa yang dilihat oleh Nabi ﷺ dalam mimpi yang berhubungan dengan Abu bakar"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب فيمن استصغر يوم أحد",
     "hadith_count": 5,
     "first_hadith": 10060,
-    "last_hadith": 10064
+    "last_hadith": 10064,
+    "title_ms": "Bab bagi orang yang merendahkan diri pada hari Ahd",
+    "title_en": "Bab bagi orang yang merendahkan diri pada hari Uhud"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب منه في وقعة أحد",
     "hadith_count": 35,
     "first_hadith": 10065,
-    "last_hadith": 10113
+    "last_hadith": 10113,
+    "title_ms": "Bab mengenai apa yang berlaku pada hari Uhud",
+    "title_en": "Bab mengenai apa yang berlaku pada hari Uhud"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب مقتل حمزة رضي الله عنه",
     "hadith_count": 14,
     "first_hadith": 10099,
-    "last_hadith": 10112
+    "last_hadith": 10112,
+    "title_ms": "Bab pemergian Hamzah radhiallahu 'anhu",
+    "title_en": "Bab pemergian Hamzah radhiallahu 'anhu"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب في دعائه صلى الله عليه وسلم بأحد",
     "hadith_count": 1,
     "first_hadith": 10114,
-    "last_hadith": 10114
+    "last_hadith": 10114,
+    "title_ms": "Bab doa Nabi ﷺ di Uhud",
+    "title_en": "Bab doa Nabi ﷺ di Uhud"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب فيمن خسف به من الكفار يوم أحد",
     "hadith_count": 1,
     "first_hadith": 10115,
-    "last_hadith": 10115
+    "last_hadith": 10115,
+    "title_ms": "Bab bagi orang yang ditelan tanah oleh kafir pada hari Uhud",
+    "title_en": "Bab bagi orang yang ditelan tanah oleh kafir pada hari Uhud"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب فيمن أحسن القتال يوم أحد",
     "hadith_count": 3,
     "first_hadith": 10116,
-    "last_hadith": 10118
+    "last_hadith": 10118,
+    "title_ms": "Bab bagi orang yang memajukan peperangan pada hari Uhud",
+    "title_en": "Bab bagi orang yang memajukan peperangan pada hari Uhud"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب فيمن استشهد يوم أحد",
     "hadith_count": 5,
     "first_hadith": 10119,
-    "last_hadith": 10123
+    "last_hadith": 10123,
+    "title_ms": "Bab bagi orang yang gugur pada hari Uhud",
+    "title_en": "Bab bagi orang yang gugur pada hari Uhud"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب تاريخ وقعة أحد",
     "hadith_count": 1,
     "first_hadith": 10124,
-    "last_hadith": 10124
+    "last_hadith": 10124,
+    "title_ms": "Bab Sejarah Peperangan Uhud",
+    "title_en": "Bab sejarah hari Uhud"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب غزوة بني النضير",
     "hadith_count": 1,
     "first_hadith": 10125,
-    "last_hadith": 10125
+    "last_hadith": 10125,
+    "title_ms": "Bab peperangan anak bangsa Nadir",
+    "title_en": "Bab Perang Banu Nadir"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب غزوة بئر معونة",
     "hadith_count": 7,
     "first_hadith": 10126,
-    "last_hadith": 10132
+    "last_hadith": 10132,
+    "title_ms": "Bab peperangan Perangkap Mu'awanah",
+    "title_en": "Bab Perang Perangkap Mu'awanah"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب فيمن استشهد يوم بئر معونة",
     "hadith_count": 4,
     "first_hadith": 10133,
-    "last_hadith": 10136
+    "last_hadith": 10136,
+    "title_ms": "Bab bagi orang yang gugur pada hari Perangkap Mu'awanah",
+    "title_en": "Bab bagi orang yang gugur pada hari Mu'awnah"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب غزوة الخندق وقريظة",
     "hadith_count": 33,
     "first_hadith": 10137,
-    "last_hadith": 10169
+    "last_hadith": 10169,
+    "title_ms": "Tentang perang Trench dan Perang Ghufayah",
+    "title_en": "Tentang perang Trench dan Perang Ghufayah"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب فيمن استشهد يوم الخندق",
     "hadith_count": 1,
     "first_hadith": 10170,
-    "last_hadith": 10170
+    "last_hadith": 10170,
+    "title_ms": "Tentang orang-orang yang terbunuh pada hari Trench",
+    "title_en": "Tentang orang-orang yang terbunuh pada hari Trench"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب تاريخ الخندق",
     "hadith_count": 1,
     "first_hadith": 10171,
-    "last_hadith": 10171
+    "last_hadith": 10171,
+    "title_ms": "Tentang sejarah Trench",
+    "title_en": "Tentang sejarah Trench"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب غزوة المريسيع وهي غزوة بني المصطلق",
     "hadith_count": 4,
     "first_hadith": 10172,
-    "last_hadith": 10175
+    "last_hadith": 10175,
+    "title_ms": "Tentang perang Nashwanah, dan perang Bani Musailamah",
+    "title_en": "Tentang perang Nashwanah, dan perang Bani Musailamah"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب غزوة ذي قرد",
     "hadith_count": 1,
     "first_hadith": 10176,
-    "last_hadith": 10176
+    "last_hadith": 10176,
+    "title_ms": "Tentang perang Zhi Qard",
+    "title_en": "Tentang perang Zhi Qard"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب الحديبية وعمرة القضاء",
     "hadith_count": 13,
     "first_hadith": 10177,
-    "last_hadith": 10189
+    "last_hadith": 10189,
+    "title_ms": "Tentang Haudhibiyah dan Umrah Ta'wil",
+    "title_en": "Tentang Haudhibiyah dan Umrah Ta'wil"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب غزوة خيبر",
     "hadith_count": 25,
     "first_hadith": 10190,
-    "last_hadith": 10214
+    "last_hadith": 10214,
+    "title_ms": "Tentang perang Khaibar",
+    "title_en": "Tentang perang Khaibar"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب غزوة مؤتة",
     "hadith_count": 12,
     "first_hadith": 10215,
-    "last_hadith": 10226
+    "last_hadith": 10226,
+    "title_ms": "Tentang perang Mu'tah",
+    "title_en": "Tentang perang Mu'tah"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب غزوة الفتح",
     "hadith_count": 37,
     "first_hadith": 10227,
-    "last_hadith": 10263
+    "last_hadith": 10263,
+    "title_ms": "Tentang perang Fath",
+    "title_en": "Tentang perang Fath"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب غزوة حنين",
     "hadith_count": 26,
     "first_hadith": 10264,
-    "last_hadith": 10290
+    "last_hadith": 10290,
+    "title_ms": "Tentang perang Hunain",
+    "title_en": "Tentang perang Hunain"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب ما جاء في غنائم هوازن وسبيهم",
     "hadith_count": 9,
     "first_hadith": 10291,
-    "last_hadith": 10299
+    "last_hadith": 10299,
+    "title_ms": "Tentang apa yang datang mengenai harta rampasan Awazin dan tawanan mereka",
+    "title_en": "Tentang apa yang datang mengenai harta rampasan Awazin dan tawanan mereka"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب في من استشهد يوم حنين",
     "hadith_count": 6,
     "first_hadith": 10300,
-    "last_hadith": 10305
+    "last_hadith": 10305,
+    "title_ms": "Tentang orang-orang yang terbunuh pada hari Hunain",
+    "title_en": "Tentang orang-orang yang terbunuh pada hari Hunain"
   },
   {
     "chapter_number": 50,
     "title_ar": "باب غزوة الطائف",
     "hadith_count": 5,
     "first_hadith": 10306,
-    "last_hadith": 10310
+    "last_hadith": 10310,
+    "title_ms": "Tentang perang Ta'if",
+    "title_en": "Tentang perang Ta'if"
   },
   {
     "chapter_number": 51,
     "title_ar": "باب غزوة تبوك",
     "hadith_count": 18,
     "first_hadith": 10311,
-    "last_hadith": 10329
+    "last_hadith": 10329,
+    "title_ms": "Tentang perang Tabuk",
+    "title_en": "Tentang perang Tabuk"
   },
   {
     "chapter_number": 52,
     "title_ar": "25 - 34 - 1 -",
     "hadith_count": 4,
     "first_hadith": 10330,
-    "last_hadith": 10333
+    "last_hadith": 10333,
+    "title_ms": "25 - 34 - 1 -",
+    "title_en": "25 - 34 - 1 -"
   },
   {
     "chapter_number": 53,
     "title_ar": "25 - 34 - 2 -",
     "hadith_count": 2,
     "first_hadith": 10334,
-    "last_hadith": 10335
+    "last_hadith": 10335,
+    "title_ms": "25 - 34 - 2 -",
+    "title_en": "25 - 34 - 2 -"
   },
   {
     "chapter_number": 54,
     "title_ar": "باب سرية عبد الله بن جحش",
     "hadith_count": 2,
     "first_hadith": 10336,
-    "last_hadith": 10337
+    "last_hadith": 10337,
+    "title_ms": "Tentang siriyyah Abdullah bin Jushh",
+    "title_en": "Tentang siriyyah Abdullah bin Jushh"
   },
   {
     "chapter_number": 55,
     "title_ar": "باب في يوم الرجيع",
     "hadith_count": 4,
     "first_hadith": 10338,
-    "last_hadith": 10341
+    "last_hadith": 10341,
+    "title_ms": "Tentang hari Rujayyah",
+    "title_en": "Tentang hari Rujayyah"
   },
   {
     "chapter_number": 56,
     "title_ar": "باب في سرية إلى أبي سفيان بن الحارث",
     "hadith_count": 1,
     "first_hadith": 10342,
-    "last_hadith": 10342
+    "last_hadith": 10342,
+    "title_ms": "Tentang siriyyah ke Abi Sufyan bin Harits",
+    "title_en": "Tentang siriyyah ke Abi Sufyan bin Harits"
   },
   {
     "chapter_number": 57,
     "title_ar": "25 - 34 - 6 -",
     "hadith_count": 1,
     "first_hadith": 10343,
-    "last_hadith": 10343
+    "last_hadith": 10343,
+    "title_ms": "25 - 34 - 6 -",
+    "title_en": "25 - 34 - 6 -"
   },
   {
     "chapter_number": 58,
     "title_ar": "باب قتل خالد بن سفيان الهذلي",
     "hadith_count": 4,
     "first_hadith": 10344,
-    "last_hadith": 10347
+    "last_hadith": 10347,
+    "title_ms": "Tentang pembunuhan Khalid bin Sufyan al-Hadhlawi",
+    "title_en": "Tentang pembunuhan Khalid bin Sufyan al-Hadhlawi"
   },
   {
     "chapter_number": 59,
     "title_ar": "25 - 34 - 8 -",
     "hadith_count": 2,
     "first_hadith": 10348,
-    "last_hadith": 10349
+    "last_hadith": 10349,
+    "title_ms": "25 - 34 - 8 -",
+    "title_en": "25 - 34 - 8 -"
   },
   {
     "chapter_number": 60,
     "title_ar": "باب سرية بكر بن وائل",
     "hadith_count": 1,
     "first_hadith": 10350,
-    "last_hadith": 10350
+    "last_hadith": 10350,
+    "title_ms": "Tentang siriyyah Bakar bin Wail",
+    "title_en": "Tentang siriyyah Bakar bin Wail"
   },
   {
     "chapter_number": 61,
     "title_ar": "باب في سرية إلى نجد",
     "hadith_count": 1,
     "first_hadith": 10351,
-    "last_hadith": 10351
+    "last_hadith": 10351,
+    "title_ms": "Tentang siriyyah ke Najd",
+    "title_en": "Tentang siriyyah ke Najd"
   },
   {
     "chapter_number": 62,
     "title_ar": "باب في سرية إلى بلاد طيء",
     "hadith_count": 1,
     "first_hadith": 10352,
-    "last_hadith": 10352
+    "last_hadith": 10352,
+    "title_ms": "Tentang siriyyah ke negeri Taim",
+    "title_en": "Tentang siriyyah ke negeri Taim"
   },
   {
     "chapter_number": 63,
     "title_ar": "باب في سرية إلى جفينة",
     "hadith_count": 1,
     "first_hadith": 10353,
-    "last_hadith": 10353
+    "last_hadith": 10353,
+    "title_ms": "Tentang siriyyah ke Jafinah",
+    "title_en": "Tentang siriyyah ke Jafinah"
   },
   {
     "chapter_number": 64,
     "title_ar": "باب في سرية إلى ضاحية مضر",
     "hadith_count": 1,
     "first_hadith": 10354,
-    "last_hadith": 10354
+    "last_hadith": 10354,
+    "title_ms": "Tentang siriyyah ke hulu Mada'in",
+    "title_en": "Tentang siriyyah ke hulu Mada'in"
   },
   {
     "chapter_number": 65,
     "title_ar": "باب في سراياه",
     "hadith_count": 6,
     "first_hadith": 10355,
-    "last_hadith": 10360
+    "last_hadith": 10360,
+    "title_ms": "Tentang siriyyahnya",
+    "title_en": "Tentang siriyyahnya"
   },
   {
     "chapter_number": 66,
     "title_ar": "باب في يوم ذي قار",
     "hadith_count": 2,
     "first_hadith": 10361,
-    "last_hadith": 10362
+    "last_hadith": 10362,
+    "title_ms": "Tentang hari Zhi Qar",
+    "title_en": "Tentang hari Zhi Qar"
   },
   {
     "chapter_number": 67,
     "title_ar": "باب في قتال فارس والروم وعداوتهم",
     "hadith_count": 11,
     "first_hadith": 10363,
-    "last_hadith": 10373
+    "last_hadith": 10373,
+    "title_ms": "Tentang pertengkaran dengan Farsi dan Rumi serta kebencian mereka",
+    "title_en": "Tentang pertengkaran dengan Farsi dan Rumi serta kebencian mereka"
   },
   {
     "chapter_number": 68,
     "title_ar": "باب في من قتل بالشام",
     "hadith_count": 4,
     "first_hadith": 10374,
-    "last_hadith": 10377
+    "last_hadith": 10377,
+    "title_ms": "Tentang orang-orang yang terbunuh di Syam",
+    "title_en": "Tentang orang-orang yang terbunuh di Syam"
   },
   {
     "chapter_number": 69,
     "title_ar": "باب في وقعة القادسية ونهاوند وغير ذلك",
     "hadith_count": 2,
     "first_hadith": 10378,
-    "last_hadith": 10379
+    "last_hadith": 10379,
+    "title_ms": "Tentang pertengkaran al-Qadisiyah dan Nahwand dan yang lain",
+    "title_en": "Tentang pertengkaran al-Qadisiyah dan Nahwand dan yang lain"
   },
   {
     "chapter_number": 70,
     "title_ar": "باب في من قتل يوم الجسر",
     "hadith_count": 3,
     "first_hadith": 10380,
-    "last_hadith": 10382
+    "last_hadith": 10382,
+    "title_ms": "Tentang orang-orang yang terbunuh pada hari al-Jashr",
+    "title_en": "Tentang orang-orang yang terbunuh pada hari al-Jashr"
   },
   {
     "chapter_number": 71,
     "title_ar": "باب وقعة الإسكندرية",
     "hadith_count": 1,
     "first_hadith": 10383,
-    "last_hadith": 10383
+    "last_hadith": 10383,
+    "title_ms": "Tentang pertengkaran Iskandariyah",
+    "title_en": "Tentang pertengkaran Iskandariyah"
   },
   {
     "chapter_number": 72,
     "title_ar": "باب فتح القسطنطينية ورومية",
     "hadith_count": 4,
     "first_hadith": 10384,
-    "last_hadith": 10387
+    "last_hadith": 10387,
+    "title_ms": "Tentang Fath Qusطنiniyyah dan Rumiyah",
+    "title_en": "Tentang Fath Qusطنiniyyah dan Rumiyah"
   },
   {
     "chapter_number": 73,
     "title_ar": "باب قتال أهل الردة",
     "hadith_count": 7,
     "first_hadith": 10388,
-    "last_hadith": 10394
+    "last_hadith": 10394,
+    "title_ms": "Bab Pertarungan dengan Ahli Al-Rida",
+    "title_en": "Sabuk Pedang terhadap Ahli Al-Rida"
   },
   {
     "chapter_number": 74,
     "title_ar": "باب في من استشهد يوم اليمامة",
     "hadith_count": 4,
     "first_hadith": 10395,
-    "last_hadith": 10398
+    "last_hadith": 10398,
+    "title_ms": "Bab Tentang Wafatnya di Hari Yamanamab",
+    "title_en": "Sabuk Pedang terhadap Ahli Al-Rida"
   }
 ]

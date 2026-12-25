@@ -4,62 +4,80 @@
     "title_ar": "26 - 1 - 1 -",
     "hadith_count": 33,
     "first_hadith": 10399,
-    "last_hadith": 10431
+    "last_hadith": 10431,
+    "title_ms": "26 - 1 - 1 -",
+    "title_en": "26 - 1 - 1 -"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب منه في الخوارج",
     "hadith_count": 6,
     "first_hadith": 10432,
-    "last_hadith": 10437
+    "last_hadith": 10437,
+    "title_ms": "Bab Dalamnya tentang Ahli Khawarij",
+    "title_en": "Sabuk Pedang terhadap Ahli Khawarij"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب ما جاء في ذي الثدية وأهل النهروان",
     "hadith_count": 16,
     "first_hadith": 10438,
-    "last_hadith": 10453
+    "last_hadith": 10453,
+    "title_ms": "Bab Tentang Apa yang Diceritakan mengenai Dhi At-Thadah dan Ahli Nashirwan",
+    "title_en": "Sabuk Pedang mengenai Ahli Nashirwan"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب الحكم في البغاة والخوارج وقتالهم",
     "hadith_count": 2,
     "first_hadith": 10454,
-    "last_hadith": 10455
+    "last_hadith": 10455,
+    "title_ms": "Bab Hikmah terhadap Bagiyah dan Ahli Khawarij serta Pertarungan Mereka",
+    "title_en": "Sabuk Pedang terhadap Bagiyah dan Ahli Khawarij"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب النهي عن حب الخوارج والركون إليهم",
     "hadith_count": 2,
     "first_hadith": 10456,
-    "last_hadith": 10457
+    "last_hadith": 10457,
+    "title_ms": "Bab Larangan Membedah Diri terhadap Ahli Khawarij dan Menggantungkan Diri Mereka",
+    "title_en": "Sabuk Pedang Menghadapi Ahli Khawarij"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب القتال على التأويل",
     "hadith_count": 1,
     "first_hadith": 10458,
-    "last_hadith": 10458
+    "last_hadith": 10458,
+    "title_ms": "Bab Pertarungan Atas Ta'wil",
+    "title_en": "Sabuk Pedang Atas Ta'wil"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب العصبية",
     "hadith_count": 1,
     "first_hadith": 10459,
-    "last_hadith": 10459
+    "last_hadith": 10459,
+    "title_ms": "Bab Asabiyyah",
+    "title_en": "Sabuk Pedang Asabiyyah"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب في من قتل دون حقه وأهله وماله",
     "hadith_count": 11,
     "first_hadith": 10460,
-    "last_hadith": 10470
+    "last_hadith": 10470,
+    "title_ms": "Bab Tentang Siapa yang Membunuh Tanpa Hak Dan Keluarga serta Hartanya",
+    "title_en": "Sabuk Pedang Terhadap Pembunuhan Tanpa Hak"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب في من دخل دارا بغير إذن",
     "hadith_count": 1,
     "first_hadith": 10471,
-    "last_hadith": 10471
+    "last_hadith": 10471,
+    "title_ms": "Bab Tentang Siapa yang Masuk Rumah Tanpa Izin",
+    "title_en": "Sabuk Pedang Mengenai Masuk Rumah Tanpa Izin"
   }
 ]

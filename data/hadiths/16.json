@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "عن أبي هريرة قال: «جلس إلى النبي - صلى الله عليه وسلم - رجل فقال له رسول الله - صلى الله عليه وسلم: \" من أين أنت؟ \". قال: بربري. فقال له رسول الله - صلى الله عليه وسلم: \" قم عني \". قال: بمرفقه هكذا، فلما قام عنه أقبل علينا رسول الله - صلى الله عليه وسلم - فقال: \" إن الإيمان لا يجاوز حناجرهم».\nرواه أحمد، وفيه عبد الله بن نافع، وهو متروك. وقال ابن معين: يكتب حديثه. وصالح مولى التوأمة، وقد اختلط.",
     "takhrij": "رواه أحمد، وفيه عبد الله بن نافع، وهو متروك. وقال ابن معين: يكتب حديثه. وصالح مولى التوأمة، وقد اختلط.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عبد الله بن نافع، وهو متروك. وقال ابن معين: يكتب حديثه. وصالح مولى التوأمة، وقد اختلط.",
-        "grade_ar": "رواه أحمد، وفيه عبد الله بن نافع، وهو متروك. وقال ابن معين: يكتب حديثه. وصالح مولى التوأمة، وقد اختلط."
+        "grade_ar": "رواه أحمد، وفيه عبد الله بن نافع، وهو متروك. وقال ابن معين: يكتب حديثه. وصالح مولى التوأمة، وقد اختلط.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7198,
       "qudsi": 7198
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -42,8 +46,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن عبد الله بن عمرو أن رسول الله - صلى الله عليه وسلم - قال: \" «من أخرج صدقة فلم يجد إلا بربريا فليردها» \".\nرواه أحمد، وفيه ابن لهيعة وحديثه حسن، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن، وبقية رجاله ثقات.",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7199,
       "qudsi": 7199
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -73,8 +81,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن مولى لرفيع بن ثابت أن رجلا من أصحاب النبي - صلى الله عليه وسلم - اشترى جارية بربرية بمائتي دينار، فبعث بها إلى أبي محمد البدري من أصحاب النبي - صلى الله عليه وسلم -؛ وكان بدريا فوهب له الجارية البربرية، فلما جاءته قال: هذه من المجوس الذين نهى النبي - صلى الله عليه وسلم - عنهم والذين أشركوا.\nفحدثت بهذا الحديث رجلا فحدثني: أن يحيى بن سعيد حدثه: أن عما له مات بالمغرب، وكان بدريا.\nرواه الطبراني، وفيه راو لم يسم وابن لهيعة.",
     "takhrij": "رواه الطبراني، وفيه راو لم يسم وابن لهيعة.",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه راو لم يسم وابن لهيعة.",
-        "grade_ar": "رواه الطبراني، وفيه راو لم يسم وابن لهيعة."
+        "grade_ar": "رواه الطبراني، وفيه راو لم يسم وابن لهيعة.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7200,
       "qudsi": 7200
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -104,8 +116,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن عثمان بن عفان قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «الخبث سبعون جزءا فجزء في الجن والأنس وتسعة وستون في البربر» \".\nرواه الطبراني في الأوسط.",
     "takhrij": "رواه الطبراني في الأوسط.",
@@ -115,13 +127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط.",
-        "grade_ar": "رواه الطبراني في الأوسط."
+        "grade_ar": "رواه الطبراني في الأوسط.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7201,
       "qudsi": 7201
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -135,8 +151,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وفي رواية عنده أيضا: \" «قسم الله الخبث على سبعين جزءا فجعل في البربر تسعة وستين جزءا وللناس جزءا واحدا» \".\nوفي إسناد الأول عبد الله بن صالح كاتب الليث، وقد ضعفه جماعة ووثقه آخرون، وبقية رجاله ثقات، وفيه أيضا مطلب بن شعيب؛ قال ابن عدي: لم أر له حديثا منكرا سوى حديث: \" «إذا أتاكم كريم قوم فأكرموه» \".",
     "takhrij": "",
@@ -160,8 +176,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن عقبة بن عامر أن رسول الله - صلى الله عليه وسلم - قال: \" «الخبث سبعون\nجزءا للبربر تسعة وستون جزءا وللجن والأنس جزء واحد» \".\nرواه الطبراني، وفيه عبد الله بن عبد الرحمن بن عبد الحكم، ولم أعرفه، وبقية رجاله ثقات، وفي بعضهم ضعف.",
     "takhrij": "رواه الطبراني، وفيه عبد الله بن عبد الرحمن بن عبد الحكم، ولم أعرفه، وبقية رجاله ثقات، وفي بعضهم ضعف.",
@@ -171,13 +187,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عبد الله بن عبد الرحمن بن عبد الحكم، ولم أعرفه، وبقية رجاله ثقات، وفي بعضهم ضعف.",
-        "grade_ar": "رواه الطبراني، وفيه عبد الله بن عبد الرحمن بن عبد الحكم، ولم أعرفه، وبقية رجاله ثقات، وفي بعضهم ضعف."
+        "grade_ar": "رواه الطبراني، وفيه عبد الله بن عبد الرحمن بن عبد الحكم، ولم أعرفه، وبقية رجاله ثقات، وفي بعضهم ضعف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7203,
       "qudsi": 7203
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -191,8 +211,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم: \" «اشتروا الرقيق وشاركوهم في أرزاقهم وإياكم والزنج، فإنهم قصيرة أعمارهم قليلة أرزاقهم» \".\nرواه الطبراني في الكبير والأوسط، وفيه من لم أعرفه.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، وفيه من لم أعرفه.",
@@ -202,13 +222,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7204,
       "qudsi": 7204
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -222,8 +246,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن ابن عباس قال: «ذكر السودان عند النبي - صلى الله عليه وسلم - فقال: \" دعوني من السودان، فإن الأسود لبطنه وفرجه» \".\nرواه الطبراني، وفيه محمد بن زكريا الغلابي، وهو ضعيف جدا، وقد وثقه ابن حبان وقال: يعتبر بحديثه إذا روى عن ثقة.",
     "takhrij": "رواه الطبراني، وفيه محمد بن زكريا الغلابي، وهو ضعيف جدا، وقد وثقه ابن حبان وقال: يعتبر بحديثه إذا روى عن ثقة.",
@@ -233,13 +257,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه محمد بن زكريا الغلابي، وهو ضعيف جدا، وقد وثقه ابن حبان وقال: يعتبر بحديثه إذا روى عن ثقة.",
-        "grade_ar": "رواه الطبراني، وفيه محمد بن زكريا الغلابي، وهو ضعيف جدا، وقد وثقه ابن حبان وقال: يعتبر بحديثه إذا روى عن ثقة."
+        "grade_ar": "رواه الطبراني، وفيه محمد بن زكريا الغلابي، وهو ضعيف جدا، وقد وثقه ابن حبان وقال: يعتبر بحديثه إذا روى عن ثقة.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7205,
       "qudsi": 7205
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -253,8 +281,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن أم أيمن قالت: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «إنما الأسود لفرجه وبطنه» \".\nرواه الطبراني، وفيه خالد بن محمد من آل الزبير، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه خالد بن محمد من آل الزبير، وهو ضعيف.",
@@ -264,13 +292,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه خالد بن محمد من آل الزبير، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه خالد بن محمد من آل الزبير، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه خالد بن محمد من آل الزبير، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7206,
       "qudsi": 7206
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -284,8 +316,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن ابن عباس - رضي الله عنهما - قال: قيل: «يا رسول الله ما يمنع حبش بني المغيرة أن يأتوك إلا أنهم يخشون أن تردهم. قال: \" لا خير في الحبش. إذا جاعوا سرقوا، وإن شبعوا زنوا، وإن فيهم لخلتين حسنتين: إطعام الطعام وبأس عند البأس» \".\nرواه الطبراني، والبزار ولفظه: أن النبي - صلى الله عليه وسلم - قال: \" «لا خير في الحبش. إن شبعوا زنوا، وإن فيهم لخلتين: إطعام الطعام وبأس عند البأس» \".\nورجال البزار ثقات وعوسجة المكي فيه خلاف لا يضر، ووثقه غير واحد.",
     "takhrij": "رواه الطبراني، والبزار ولفظه: أن النبي - صلى الله عليه وسلم - قال: \" «لا خير في الحبش. إن شبعوا زنوا، وإن فيهم لخلتين: إطعام الطعام وبأس عند البأس» \".",
@@ -295,13 +327,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، والبزار ولفظه: أن النبي - صلى الله عليه وسلم - قال: \" «لا خير في الحبش. إن شبعوا زنوا، وإن فيهم لخلتين: إطعام الطعام وبأس عند البأس» \".",
-        "grade_ar": "رواه الطبراني، والبزار ولفظه: أن النبي - صلى الله عليه وسلم - قال: \" «لا خير في الحبش. إن شبعوا زنوا، وإن فيهم لخلتين: إطعام الطعام وبأس عند البأس» \"."
+        "grade_ar": "رواه الطبراني، والبزار ولفظه: أن النبي - صلى الله عليه وسلم - قال: \" «لا خير في الحبش. إن شبعوا زنوا، وإن فيهم لخلتين: إطعام الطعام وبأس عند البأس» \".",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7207,
       "qudsi": 7207
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -315,8 +351,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يكره من حبس الرقيق",
-      "ms": "باب ما يكره من حبس الرقيق",
-      "en": "باب ما يكره من حبس الرقيق"
+      "ms": "Tentang yang diharamkan dalam penahanan budak",
+      "en": "Tobad a thing that is disliked concerning the confinement of slaves"
     },
     "arabic": "وعن عائشة قالت: «سمعت رسول الله - صلى الله عليه وسلم - يقول: \" إن الأسود إذا جاع سرق، وإذا شبع زنى، وإن فيهم لخلتين: صدق السماحة والنجدة» \".\nرواه الطبراني في الأوسط، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وعلي بن سعيد الرازي؛ قال الدارقطني: ليس بذاك، تفرد بأشياء. وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وعلي بن سعيد الرازي؛ قال الدارقطني: ليس بذاك، تفرد بأشياء. وبقية رجاله رجال الصحيح.",
@@ -326,13 +362,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وعلي بن سعيد الرازي؛ قال الدارقطني: ليس بذاك، تفرد بأشياء. وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وعلي بن سعيد الرازي؛ قال الدارقطني: ليس بذاك، تفرد بأشياء. وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وعلي بن سعيد الرازي؛ قال الدارقطني: ليس بذاك، تفرد بأشياء. وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7208,
       "qudsi": 7208
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -346,8 +386,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل السودان",
-      "ms": "باب فضل السودان",
-      "en": "باب فضل السودان"
+      "ms": "Tentang keutamaan orang Sudan",
+      "en": "Regarding the excellence of Sudanese people"
     },
     "arabic": "عن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم: \" «اتخذوا السودان، فإن ثلاثة منهم من سادات أهل الجنة: لقمان الحكيم، والنجاشي، وبلال المؤذن» \".\nرواه\nالطبراني وقال: أراد الحبش، وفيه أبين بن سفيان، وهو ضعيف.",
     "takhrij": "رواه",
@@ -357,13 +397,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه",
-        "grade_ar": "رواه"
+        "grade_ar": "رواه",
+        "grade_ms": "",
+        "grade_en": ""
       }
     ],
     "numbering": {
       "universal": 7209,
       "qudsi": 7209
-    }
+    },
+    "takhrij_ms": "",
+    "takhrij_en": ""
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -377,8 +421,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل السودان",
-      "ms": "باب فضل السودان",
-      "en": "باب فضل السودان"
+      "ms": "Tentang keutamaan orang Sudan",
+      "en": "Regarding the excellence of Sudanese people"
     },
     "arabic": "وعن عمير قال: قال لي سهل بن صخر -، وكانت له صحبة: يا بني إذا ملكت ثمن عبد فاشتر به عبدا، فإن الجدود في نواصي الرجال.\nرواه الطبراني، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
@@ -388,13 +432,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه يوسف بن خالد السمتي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه يوسف بن خالد السمتي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7210,
       "qudsi": 7210
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -408,8 +456,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "عن معاذ بن جبل قال: قال رسول الله - صلى الله عليه وسلم: \" «إذا ابتاع أحدكم الجارية فليكن أول ما يطعمها الحلواء، فإنها أطيب لنفسها» \".\nرواه الطبراني في الأوسط، وإسناده أقل درجاته الحسن.",
     "takhrij": "رواه الطبراني في الأوسط، وإسناده أقل درجاته الحسن.",
@@ -419,13 +467,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وإسناده أقل درجاته الحسن.",
-        "grade_ar": "رواه الطبراني في الأوسط، وإسناده أقل درجاته الحسن."
+        "grade_ar": "رواه الطبراني في الأوسط، وإسناده أقل درجاته الحسن.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7211,
       "qudsi": 7211
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -439,8 +491,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن يزيد بن جارية «أن النبي - صلى الله عليه وسلم - قال في حجة الوداع: \" أرقاءكم أرقاءكم أرقاءكم أطعموهم مما تأكلون واكسوهم مما تلبسون، فإن جاءوا بذنب لا تريدون أن تغفروه فبيعوا عباد الله، ولا تعذبوهم» \".\nرواه أحمد، والطبراني، وفيه عاصم بن عبيد الله، وهو ضعيف.",
     "takhrij": "رواه أحمد، والطبراني، وفيه عاصم بن عبيد الله، وهو ضعيف.",
@@ -450,13 +502,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني، وفيه عاصم بن عبيد الله، وهو ضعيف.",
-        "grade_ar": "رواه أحمد، والطبراني، وفيه عاصم بن عبيد الله، وهو ضعيف."
+        "grade_ar": "رواه أحمد، والطبراني، وفيه عاصم بن عبيد الله، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7212,
       "qudsi": 7212
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -470,8 +526,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن أبي بكر الصديق قال: قال رسول الله - صلى الله عليه وسلم: \" «لا يدخل الجنة سيئ الملكة \". فقال رجل: يا رسول الله أليس أخبرتنا أن هذه الأمة أكثر الأمم مملوكين وأيتاما؟ قال: \" بلى فأكرموهم كرامة أولادكم وأطعموهم مما تأكلون \". قالوا: فما تنفعنا الدنيا يا رسول الله؟ قال: \" فرس ترتبطه تقاتل عليه في سبيل الله ومملوك يكفيك فإذا صلى فهو أخوك فإذا صلى فهو أخوك» \".\nقلت: روى الترمذي، وغيره طرفا منه.\nرواه أحمد، وأبو يعلى، وفيه فرقد السبخي، وهو ضعيف.",
     "takhrij": "قلت: روى الترمذي، وغيره طرفا منه.\nرواه أحمد، وأبو يعلى، وفيه فرقد السبخي، وهو ضعيف.",
@@ -481,13 +537,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى الترمذي، وغيره طرفا منه.\nرواه أحمد، وأبو يعلى، وفيه فرقد السبخي، وهو ضعيف.",
-        "grade_ar": "قلت: روى الترمذي، وغيره طرفا منه.\nرواه أحمد، وأبو يعلى، وفيه فرقد السبخي، وهو ضعيف."
+        "grade_ar": "قلت: روى الترمذي، وغيره طرفا منه.\nرواه أحمد، وأبو يعلى، وفيه فرقد السبخي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7213,
       "qudsi": 7213
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -501,8 +561,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن رجل من أصحاب النبي - صلى الله عليه وسلم - قال: قال رسول الله - صلى الله عليه وسلم: \" «إخوانكم فأصلحوا إليهم واستعينوهم على ما غلبوا، وأعينوهم على ما غلبهم» \".\nرواه أبو يعلى، ورجاله ثقات.",
     "takhrij": "رواه أبو يعلى، ورجاله ثقات.",
@@ -512,13 +572,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله ثقات.",
-        "grade_ar": "رواه أبو يعلى، ورجاله ثقات."
+        "grade_ar": "رواه أبو يعلى، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7214,
       "qudsi": 7214
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -532,8 +596,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن ابن عمر قال: «قال رسول الله - صلى الله عليه وسلم - في العبيد: \" إن أحسنوا فاقبلوا، وإن أساءوا فاعفوا، وإن غلبوكم فبيعوا» \".\nرواه البزار، وفيه عاصم بن عبيد الله، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه عاصم بن عبيد الله، وهو ضعيف.",
@@ -543,13 +607,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه عاصم بن عبيد الله، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه عاصم بن عبيد الله، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه عاصم بن عبيد الله، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7215,
       "qudsi": 7215
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -563,8 +631,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن عبد الله بن عباس، عن النبي - صلى الله عليه وسلم - قال: \" «للمملوك على سيده ثلاث خصال: لا يعجله عن صلاته، ولا يقيمه عن طعامه، ويشبعه كل الإشباع» \".\nرواه الطبراني في الصغير،\nوإسناده ضعيف.",
     "takhrij": "رواه الطبراني في الصغير،",
@@ -574,13 +642,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير،",
-        "grade_ar": "رواه الطبراني في الصغير،"
+        "grade_ar": "رواه الطبراني في الصغير،",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7216,
       "qudsi": 7216
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -594,8 +666,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن كعب بن مالك قال: «عهدي بنبيكم - صلى الله عليه وسلم - قبل وفاته بخمس ليال فسمعته يقول: \" إنه لم يكن نبي إلا وله خليل من أمته، وإن خليلي أبو بكر بن أبي قحافة، وإن الله اتخذ صاحبكم خليلا. ألا وإن الأمم قبلكم كانوا يتخذون قبور أنبيائهم مساجد، وإني أنهاكم عن ذلك. اللهم هل بلغت؟ \" ثلاث مرات، ثم قال: \" اللهم اشهد \" ثلاث مرات. وأغمي عليه هنيهة، ثم قال: \" الله الله فيما ملكت أيمانكم أشبعوا بطونهم واكسوا ظهورهم وألينوا القول لهم» \".\nرواه الطبراني، وفيه عبيد الله بن زحر، وعلي بن يزيد وهما ضعيفان، وقد وثقا.",
     "takhrij": "رواه الطبراني، وفيه عبيد الله بن زحر، وعلي بن يزيد وهما ضعيفان، وقد وثقا.",
@@ -605,13 +677,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عبيد الله بن زحر، وعلي بن يزيد وهما ضعيفان، وقد وثقا.",
-        "grade_ar": "رواه الطبراني، وفيه عبيد الله بن زحر، وعلي بن يزيد وهما ضعيفان، وقد وثقا."
+        "grade_ar": "رواه الطبراني، وفيه عبيد الله بن زحر، وعلي بن يزيد وهما ضعيفان، وقد وثقا.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7217,
       "qudsi": 7217
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -625,8 +701,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن ابن عمر قال: «كان عامة وصية رسول الله - صلى الله عليه وسلم: \" الصلاة وما ملكت أيمانكم \". حتى جعل يغرغر بها صدره وما يقبض بها لسانه».\nرواه الطبراني، وفيه عبيد الله أبو الوليد الوصافي، وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه عبيد الله أبو الوليد الوصافي، وهو متروك.",
@@ -636,13 +712,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عبيد الله أبو الوليد الوصافي، وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه عبيد الله أبو الوليد الوصافي، وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه عبيد الله أبو الوليد الوصافي، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7218,
       "qudsi": 7218
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -656,8 +736,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن حذيفة قال: «أتى النبي - صلى الله عليه وسلم - رجل فقال: يا رسول الله إني ابتعت عبدا فما أصنع به؟ قال: \" أخوك في الإسلام أطعمه مما تأكل وألبسه مما تلبس فإذا كرهته فبعه» \".\nرواه الطبراني في الأوسط، وفيه سعيد بن محمد الوراق، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه سعيد بن محمد الوراق، وهو متروك.",
@@ -667,13 +747,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه سعيد بن محمد الوراق، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه سعيد بن محمد الوراق، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه سعيد بن محمد الوراق، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7219,
       "qudsi": 7219
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -687,8 +771,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن عبد الرحمن بن عوف قال: «كلم طلحة عامر بن فهيرة بشيء، فقال له النبي - صلى الله عليه وسلم: \" مهلا يا طلحة، فإنه شهد بدرا كما شهدته وخيركم خيركم لمواليهم» \".\nرواه الطبراني في الثلاثة، وفيه مصعب بن مصعب، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الثلاثة، وفيه مصعب بن مصعب، وهو ضعيف.",
@@ -698,13 +782,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الثلاثة، وفيه مصعب بن مصعب، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الثلاثة، وفيه مصعب بن مصعب، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الثلاثة، وفيه مصعب بن مصعب، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Tiga Mu'jam at-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani's Three Mu'jams. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7220,
       "qudsi": 7220
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Tiga Mu'jam at-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani's Three Mu'jams. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -718,8 +806,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن أبي أمامة «أن النبي - صلى الله عليه وسلم - أقبل من خيبر ومعه غلامان فقال علي: يا رسول الله أخدمنا قال: \" خذ أيهما شئت \" قال: خر لي. قال: \" خذ هذا، ولا تضربه، فإني قد رأيته يصلي مقفلنا من خيبر، وإني قد نهيت عن ضرب أهل الصلاة \".\nوأعطى أبا ذر غلاما، وقال: \" استوص به معروفا \". فأعتقه فقال له النبي - صلى الله عليه وسلم: \" ما فعل الغلام؟ \". قال: يا رسول الله أمرتني أن استوصي به معروفا فأعتقته».\nرواه أحمد، والطبراني.",
     "takhrij": "رواه أحمد، والطبراني.",
@@ -729,13 +817,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني.",
-        "grade_ar": "رواه أحمد، والطبراني."
+        "grade_ar": "رواه أحمد، والطبراني.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7221,
       "qudsi": 7221
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -749,8 +841,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وقال في رواية: «إن عليا قال لرسول الله - صلى الله عليه وسلم: ادفع إلي خادما. قال له: \" في البيت ثلاثة اختر واحدا» \". فذكره باختصار.",
     "takhrij": "",
@@ -774,8 +866,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وقال في رواية أخرى: «إن النبي - صلى الله عليه وسلم - أعطى أبا ذر فتى فقال: \" أطعمه مما تأكل واكسه مما تلبس \". وكان لأبي ذر ثوب فشقه فاتزر نصفه وأعطى الغلام نصفه فقال له رسول الله - صلى الله عليه وسلم: \" ما لي\nأرى ثوبك هكذا؟ \" قال: يا رسول الله قلت: \" أطعموهم مما تأكلون وألبسوهم مما تلبسون \". قال: \" نعم \". قلت: أعتقته. قال: \" أجرك الله يا أبا ذر» \".\nومدار الحديث على أبي غالب، وهو ثقة، وقد ضعف.",
     "takhrij": "",
@@ -799,8 +891,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن أنس «أن النبي - صلى الله عليه وسلم - أعطى عليا وفاطمة غلاما وقال: \" أحسنا إليه، فإني رأيته يصلي» \".\nرواه أبو يعلى، ورجاله ثقات.",
     "takhrij": "رواه أبو يعلى، ورجاله ثقات.",
@@ -810,13 +902,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله ثقات.",
-        "grade_ar": "رواه أبو يعلى، ورجاله ثقات."
+        "grade_ar": "رواه أبو يعلى، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7224,
       "qudsi": 7224
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -830,8 +926,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن ابن عمر أن النبي - صلى الله عليه وسلم - قال: \" «أطعموهم مما تأكلون واكسوهم مما تلبسون» \".\nرواه البزار، وفيه كوثر بن حكيم، وهو متروك.",
     "takhrij": "رواه البزار، وفيه كوثر بن حكيم، وهو متروك.",
@@ -841,13 +937,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه كوثر بن حكيم، وهو متروك.",
-        "grade_ar": "رواه البزار، وفيه كوثر بن حكيم، وهو متروك."
+        "grade_ar": "رواه البزار، وفيه كوثر بن حكيم، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7225,
       "qudsi": 7225
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -861,8 +961,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن عبد الله بن مسعود، عن النبي - صلى الله عليه وسلم - قال: \" «إذا أتى أحدكم خادمه بطعام فليدنه فليقعده عليه وليلقمه، فإنه ولي حره ودخانه» \".\nرواه أحمد، وفيه إبراهيم الهجري، وهو ضعيف.",
     "takhrij": "رواه أحمد، وفيه إبراهيم الهجري، وهو ضعيف.",
@@ -872,13 +972,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه إبراهيم الهجري، وهو ضعيف.",
-        "grade_ar": "رواه أحمد، وفيه إبراهيم الهجري، وهو ضعيف."
+        "grade_ar": "رواه أحمد، وفيه إبراهيم الهجري، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7226,
       "qudsi": 7226
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -892,8 +996,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن أبي الزبير «أنه سأل جابرا عن خادم الرجل إذا كفاه المشقة والحر؟ قال: أمرنا رسول الله - صلى الله عليه وسلم - أن ندعوه، فإن كره أحدنا أن يطعم معه فليطعمه في يده».\nرواه أحمد، والطبراني في الصغير بنحوه، وإسناده حسن.",
     "takhrij": "رواه أحمد، والطبراني في الصغير بنحوه، وإسناده حسن.",
@@ -903,13 +1007,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الصغير بنحوه، وإسناده حسن.",
-        "grade_ar": "رواه أحمد، والطبراني في الصغير بنحوه، وإسناده حسن."
+        "grade_ar": "رواه أحمد، والطبراني في الصغير بنحوه، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Saghir (at-Tabarani). Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Saghir (al-Tabarani). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 7227,
       "qudsi": 7227
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Saghir (at-Tabarani). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Saghir (al-Tabarani). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -923,8 +1031,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم: \" «ما ينبغي للرجل أن يلي مملوكه حر طعامه وبرده، فإذا حضر عزله عنه» \".\nرواه أبو يعلى، وفيه حسين بن قيس، وهو متروك، وقد وثقه ابن محصن.",
     "takhrij": "رواه أبو يعلى، وفيه حسين بن قيس، وهو متروك، وقد وثقه ابن محصن.",
@@ -934,13 +1042,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه حسين بن قيس، وهو متروك، وقد وثقه ابن محصن.",
-        "grade_ar": "رواه أبو يعلى، وفيه حسين بن قيس، وهو متروك، وقد وثقه ابن محصن."
+        "grade_ar": "رواه أبو يعلى، وفيه حسين بن قيس، وهو متروك، وقد وثقه ابن محصن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7228,
       "qudsi": 7228
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -954,8 +1066,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن عبادة بن الصامت أن رسول الله - صلى الله عليه وسلم - قال: \" «إذا صلي مملوك أحدكم طعاما فولي حره وعمله فقربه إليه، فليدعه فليأكل معه، وإن أبى فليصنع بيده مما يصنع» \".\nرواه الطبراني، وإسناده منقطع.",
     "takhrij": "رواه الطبراني، وإسناده منقطع.",
@@ -965,13 +1077,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وإسناده منقطع.",
-        "grade_ar": "رواه الطبراني، وإسناده منقطع."
+        "grade_ar": "رواه الطبراني، وإسناده منقطع.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7229,
       "qudsi": 7229
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -985,8 +1101,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم: \" «ما من صدقة أفضل من صدقة تصدق بها على مملوك عند مليك سوء» \".\nرواه الطبراني في الأوسط.",
     "takhrij": "رواه الطبراني في الأوسط.",
@@ -996,13 +1112,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط.",
-        "grade_ar": "رواه الطبراني في الأوسط."
+        "grade_ar": "رواه الطبراني في الأوسط.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7230,
       "qudsi": 7230
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1016,8 +1136,8 @@
     },
     "chapter_title": {
       "ar": "باب الإحسان إلى الموالي والوصية بهم",
-      "ms": "باب الإحسان إلى الموالي والوصية بهم",
-      "en": "باب الإحسان إلى الموالي والوصية بهم"
+      "ms": "Tentang kebaikan kepada orang yang diperkara dan wasiat mereka",
+      "en": "About kindness towards slaves and making a will for them"
     },
     "arabic": "وعن ابن عمر «أن رجلا أتى رسول الله - صلى الله عليه وسلم - فقال: إن خادمي يسيء ويظلم أفأضربه؟ قال: \" تعفو عنه كل يوم سبعين مرة» \".\nقلت: رواه الترمذي باختصار.\nرواه أبو يعلى، ورجاله ثقات.",
     "takhrij": "قلت: رواه الترمذي باختصار.\nرواه أبو يعلى، ورجاله ثقات.",
@@ -1027,13 +1147,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه الترمذي باختصار.\nرواه أبو يعلى، ورجاله ثقات.",
-        "grade_ar": "قلت: رواه الترمذي باختصار.\nرواه أبو يعلى، ورجاله ثقات."
+        "grade_ar": "قلت: رواه الترمذي باختصار.\nرواه أبو يعلى، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7231,
       "qudsi": 7231
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1047,8 +1171,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ضرب مملوكه أو مثل به",
-      "ms": "باب فيمن ضرب مملوكه أو مثل به",
-      "en": "باب فيمن ضرب مملوكه أو مثل به"
+      "ms": "Tentang orang yang memukul budaknya atau memberi contoh kepada dirinya",
+      "en": "Regarding a person who beat his slave or treated him similarly"
     },
     "arabic": "عن عمار بن ياسر قال: «قال رسول الله - صلى الله عليه وسلم: \" من ضرب مملوكه ظلما أقيد منه يوم القيامة».\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1058,13 +1182,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7232,
       "qudsi": 7232
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1078,8 +1206,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ضرب مملوكه أو مثل به",
-      "ms": "باب فيمن ضرب مملوكه أو مثل به",
-      "en": "باب فيمن ضرب مملوكه أو مثل به"
+      "ms": "Tentang orang yang memukul budaknya atau memberi contoh kepada dirinya",
+      "en": "Regarding a person who beat his slave or treated him similarly"
     },
     "arabic": "وعن ابن عمر قال: «قال رسول الله - صلى الله عليه وسلم: \" لا تضربوا الرقيق، فإنكم لا تدرون ما توافقون» \".\nرواه أبو يعلى،\nوالطبراني، وفيه عكرمة بن خالد بن سلمة، وهو ضعيف.",
     "takhrij": "رواه أبو يعلى،",
@@ -1089,13 +1217,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى،",
-        "grade_ar": "رواه أبو يعلى،"
+        "grade_ar": "رواه أبو يعلى،",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la.",
+        "grade_en": "Narrated by Musnad Abu Ya'la."
       }
     ],
     "numbering": {
       "universal": 7233,
       "qudsi": 7233
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1109,8 +1241,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ضرب مملوكه أو مثل به",
-      "ms": "باب فيمن ضرب مملوكه أو مثل به",
-      "en": "باب فيمن ضرب مملوكه أو مثل به"
+      "ms": "Tentang orang yang memukul budaknya atau memberi contoh kepada dirinya",
+      "en": "Regarding a person who beat his slave or treated him similarly"
     },
     "arabic": "«وعن كعب بن مالك قال: كانت جارية ترعى غنما لي، فأكل الذئب شاة فضربت وجه الجارية فندمت فأتيت النبي - صلى الله عليه وسلم - فقلت: يا رسول الله لو أعلم أنها مؤمنة لأعتقتها. فقال رسول الله - صلى الله عليه وسلم - للجارية: \" من أنا؟ \". قالت: أنت رسول الله. قال: \" فمن الله؟ \". قالت: الذي في السماء. فقال رسول الله - صلى الله عليه وسلم: \" أعتقها، فإنها مؤمنة» \".\nرواه الطبراني في الكبير والأوسط، وفيه عبد الله بن شبيب، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن شبيب، وهو ضعيف.",
@@ -1120,13 +1252,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن شبيب، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن شبيب، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه عبد الله بن شبيب، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7234,
       "qudsi": 7234
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1140,8 +1276,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ضرب مملوكه أو مثل به",
-      "ms": "باب فيمن ضرب مملوكه أو مثل به",
-      "en": "باب فيمن ضرب مملوكه أو مثل به"
+      "ms": "Tentang orang yang memukul budaknya atau memberi contoh kepada dirinya",
+      "en": "Regarding a person who beat his slave or treated him similarly"
     },
     "arabic": "وعن عبد الله بن عمرو، «عن النبي - صلى الله عليه وسلم - قال: \" من مثل بعبده أو حرقه بالنار فهو حر، وهو مولى الله ورسوله \".\nقال: فأتى رجل قد خصي يقال له: سندر، فأعتقه. ثم أتى أبا بكر بعد وفاة رسول الله - صلى الله عليه وسلم - فصنع إليه خيرا. ثم أتى عمر بعد أبي بكر فصنع إليه خيرا. ثم إنه أراد أن يخرج إلى مصر فكتب له عمر إلى عمرو بن العاص أن اصنع إليه خيرا واحفظ فيه وصية رسول الله - صلى الله عليه وسلم» -.\nرواه أحمد والطبراني، ورجاله ثقات. وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
     "takhrij": "رواه أحمد والطبراني، ورجاله ثقات. وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
@@ -1151,13 +1287,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني، ورجاله ثقات. وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
-        "grade_ar": "رواه أحمد والطبراني، ورجاله ثقات. وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة."
+        "grade_ar": "رواه أحمد والطبراني، ورجاله ثقات. وفيه الحجاج بن أرطاة، وهو مدلس، ولكنه ثقة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7235,
       "qudsi": 7235
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1171,8 +1311,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ضرب مملوكه أو مثل به",
-      "ms": "باب فيمن ضرب مملوكه أو مثل به",
-      "en": "باب فيمن ضرب مملوكه أو مثل به"
+      "ms": "Tentang orang yang memukul budaknya atau memberi contoh kepada dirinya",
+      "en": "Regarding a person who beat his slave or treated him similarly"
     },
     "arabic": "«وعن سندر أنه كان عند الزنباع بن سلامة، وأنه عتب عليه فخصاه، وجدعه. فأتى النبي - صلى الله عليه وسلم - فأخبره فأغلظ لزنباع القول وأعتقه منه. فقال: أوص بي. فقال: \" أوصي بك كل مسلم» \".\nرواه البزار والطبراني، وفيه عبد الله بن سندر، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار والطبراني، وفيه عبد الله بن سندر، ولم أعرفه، وبقية رجاله ثقات.",
@@ -1182,13 +1322,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار والطبراني، وفيه عبد الله بن سندر، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه البزار والطبراني، وفيه عبد الله بن سندر، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه البزار والطبراني، وفيه عبد الله بن سندر، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7236,
       "qudsi": 7236
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1202,8 +1346,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن خفف عن عامله من العمل",
-      "ms": "باب فيمن خفف عن عامله من العمل",
-      "en": "باب فيمن خفف عن عامله من العمل"
+      "ms": "Tentang orang yang mengurangkan beban kerja kepada pekerjaannya",
+      "en": "Regarding a person who lessened the burden on his worker"
     },
     "arabic": "عن عمرو بن حريث «أن رسول الله - صلى الله عليه وسلم - قال: \" ما خففت عن عاملك من عمله، فإن أجره في موازينك» \".\nرواه أبو يعلى. وعمرو هذا قال ابن معين: لم ير النبي - صلى الله عليه وسلم -. فإن كان كذلك فالحديث مرسل، ورجاله رجال الصحيح إلا عمرو.",
     "takhrij": "رواه أبو يعلى. وعمرو هذا قال ابن معين: لم ير النبي - صلى الله عليه وسلم -. فإن كان كذلك فالحديث مرسل، ورجاله رجال الصحيح إلا عمرو.",
@@ -1213,13 +1357,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى. وعمرو هذا قال ابن معين: لم ير النبي - صلى الله عليه وسلم -. فإن كان كذلك فالحديث مرسل، ورجاله رجال الصحيح إلا عمرو.",
-        "grade_ar": "رواه أبو يعلى. وعمرو هذا قال ابن معين: لم ير النبي - صلى الله عليه وسلم -. فإن كان كذلك فالحديث مرسل، ورجاله رجال الصحيح إلا عمرو."
+        "grade_ar": "رواه أبو يعلى. وعمرو هذا قال ابن معين: لم ير النبي - صلى الله عليه وسلم -. فإن كان كذلك فالحديث مرسل، ورجاله رجال الصحيح إلا عمرو.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7237,
       "qudsi": 7237
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1233,8 +1381,8 @@
     },
     "chapter_title": {
       "ar": "باب في العبد الصالح",
-      "ms": "باب في العبد الصالح",
-      "en": "باب في العبد الصالح"
+      "ms": "Tentang hamba yang saleh",
+      "en": "About a righteous slave"
     },
     "arabic": "عن ابن عباس «عن النبي - صلى الله عليه وسلم - قال: \" عبد أطاع الله وأطاع مواليه أدخله الله الجنة قبل مواليه بسبعين خريفا، فيقول السيد: رب هذا كان عبدي في الدنيا قال: جازيته بعمله وجازيتك بعملك» \".\nرواه الطبراني في الكبير والأوسط\nوقال: تفرد به يحيى بن عبد الله بن عبدويه الصفار، عن أبيه، قلت: ولم أجد من ذكر يحيى، وأبوه ذكره الخطيب، ولم يجرحه، ولم يوثقه، وبقية رجاله حديثهم حسن.",
     "takhrij": "رواه الطبراني في الكبير والأوسط",
@@ -1244,13 +1392,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط"
+        "grade_ar": "رواه الطبراني في الكبير والأوسط",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7238,
       "qudsi": 7238
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1264,8 +1416,8 @@
     },
     "chapter_title": {
       "ar": "باب في العبد الصالح",
-      "ms": "باب في العبد الصالح",
-      "en": "باب في العبد الصالح"
+      "ms": "Tentang hamba yang saleh",
+      "en": "About a righteous slave"
     },
     "arabic": "وعن أبي هريرة قال: «قال رسول الله - صلى الله عليه وسلم: \" إن عبدا دخل الجنة فرأى عبده فوق درجته فقال: يا رب هذا عبدي فوق درجتي؟ قال: نعم جزيته بعمله وجزيتك بعملك» \".\nرواه الطبراني في الأوسط، وفيه بشير بن ميمون، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه بشير بن ميمون، وهو متروك.",
@@ -1275,13 +1427,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه بشير بن ميمون، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه بشير بن ميمون، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه بشير بن ميمون، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7239,
       "qudsi": 7239
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1295,8 +1451,8 @@
     },
     "chapter_title": {
       "ar": "باب في العبد الصالح",
-      "ms": "باب في العبد الصالح",
-      "en": "باب في العبد الصالح"
+      "ms": "Tentang hamba yang saleh",
+      "en": "About a righteous slave"
     },
     "arabic": "وعن أبي هريرة قال: «قال رسول الله - صلى الله عليه وسلم: \" أول سابق إلى الجنة مملوك أطاع الله وأطاع مواليه» \".\nرواه الطبراني في الأوسط، وفيه: بشير بن ميمون أبو صيفي، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه: بشير بن ميمون أبو صيفي، وهو متروك.",
@@ -1306,13 +1462,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه: بشير بن ميمون أبو صيفي، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه: بشير بن ميمون أبو صيفي، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه: بشير بن ميمون أبو صيفي، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7240,
       "qudsi": 7240
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1326,8 +1486,8 @@
     },
     "chapter_title": {
       "ar": "باب في العبد الآبق",
-      "ms": "باب في العبد الآبق",
-      "en": "باب في العبد الآبق"
+      "ms": "Tentang hamba yang pendiam/Tidak pandai",
+      "en": "Regarding a stubborn slave"
     },
     "arabic": "عن جابر قال: «قال رسول الله - صلى الله عليه وسلم: \" عبد مات في إباقته دخل النار، وإن قتل في سبيل الله» \".\nرواه الطبراني في الأوسط، وفيه عبد الله بن محمد بن عقيل، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عبد الله بن محمد بن عقيل، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
@@ -1337,13 +1497,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عبد الله بن محمد بن عقيل، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن محمد بن عقيل، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن محمد بن عقيل، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7241,
       "qudsi": 7241
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1357,8 +1521,8 @@
     },
     "chapter_title": {
       "ar": "باب العتق والإعانة فيه",
-      "ms": "باب العتق والإعانة فيه",
-      "en": "باب العتق والإعانة فيه"
+      "ms": "Tentang pembebasan dan bantuan dalam hal tersebut",
+      "en": "Regarding emancipation and assistance therein"
     },
     "arabic": "«عن البراء بن عازب قال: جاء أعرابي إلى النبي - صلى الله عليه وسلم - فقال: يا رسول الله علمني عملا يدخلني الجنة. قال: لئن كنت أقصرت الخطبة لقد أعرضت المسألة: اعتق النسمة وفك الرقبة \". قال: يا رسول الله أوليستا بواحدة؟ قال: \" لا إن عتق النسمة أن تفرد بعتقها. وفك الرقبة أن تعين في عتقها. والمنحة الوكوف والفيء على ذي الرحم الظالم. فإن لم تطق ذلك فأطعم الجائع واسق الظمآن وأمر بالمعروف، وانه عن المنكر، فإن لم تطق ذلك فكف لسانك إلا من خير» \".\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -1368,13 +1532,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7242,
       "qudsi": 7242
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1388,8 +1556,8 @@
     },
     "chapter_title": {
       "ar": "باب العتق والإعانة فيه",
-      "ms": "باب العتق والإعانة فيه",
-      "en": "باب العتق والإعانة فيه"
+      "ms": "Tentang pembebasan dan bantuan dalam hal tersebut",
+      "en": "Regarding emancipation and assistance therein"
     },
     "arabic": "«وعن أبي موسى قال: سمعت رسول الله - صلى الله عليه وسلم - ذكر الصدقة فقال: \" من الصدقة عتق الرقبة وفكها \". فقال رجل: أليستا واحدة؟ قال: \" لا. عتقها أن تعتقها. وفكها أن تعين فيها \". قال: فإن لم أفعل؟ قال: \" فمنحة وكوف أو عطف على ذي الرحم» \".\nرواه الطبراني في الأوسط، وفيه عبد الملك بن موسى؛ قال الأزدي: منكر الحديث.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عبد الملك بن موسى؛ قال الأزدي: منكر الحديث.",
@@ -1399,13 +1567,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عبد الملك بن موسى؛ قال الأزدي: منكر الحديث.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الملك بن موسى؛ قال الأزدي: منكر الحديث."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الملك بن موسى؛ قال الأزدي: منكر الحديث.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7243,
       "qudsi": 7243
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1419,8 +1591,8 @@
     },
     "chapter_title": {
       "ar": "باب العتق والإعانة فيه",
-      "ms": "باب العتق والإعانة فيه",
-      "en": "باب العتق والإعانة فيه"
+      "ms": "Tentang pembebasan dan bantuan dalam hal tersebut",
+      "en": "Regarding emancipation and assistance therein"
     },
     "arabic": "وعن سهل بن حنيف قال: «قال رسول الله -\nصلى الله عليه وسلم: \" من أعان مجاهدا في سبيل الله عز وجل (أو غارما في عسرته) أو مكاتبا في رقبته أظله الله يوم لا ظل إلا ظله» \".\nرواه أحمد، وفيه عبد الله بن سهل بن حنيف، ولم أعرفه. وبقية رجاله حديثهم حسن.",
     "takhrij": "رواه أحمد، وفيه عبد الله بن سهل بن حنيف، ولم أعرفه. وبقية رجاله حديثهم حسن.",
@@ -1430,13 +1602,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عبد الله بن سهل بن حنيف، ولم أعرفه. وبقية رجاله حديثهم حسن.",
-        "grade_ar": "رواه أحمد، وفيه عبد الله بن سهل بن حنيف، ولم أعرفه. وبقية رجاله حديثهم حسن."
+        "grade_ar": "رواه أحمد، وفيه عبد الله بن سهل بن حنيف، ولم أعرفه. وبقية رجاله حديثهم حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7244,
       "qudsi": 7244
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1450,8 +1626,8 @@
     },
     "chapter_title": {
       "ar": "باب العتق والإعانة فيه",
-      "ms": "باب العتق والإعانة فيه",
-      "en": "باب العتق والإعانة فيه"
+      "ms": "Tentang pembebasan dan bantuan dalam hal tersebut",
+      "en": "Regarding emancipation and assistance therein"
     },
     "arabic": "«وعن ابن عباس أن رجلا أسلم فلما هاجر النبي - صلى الله عليه وسلم - خشي أهله أن يتبع النبي - صلى الله عليه وسلم - فقيدوه، فكتب إلى النبي - صلى الله عليه وسلم - إنك قد علمت بإسلامي فسيرني أو خلصني فبعث النبي - صلى الله عليه وسلم - ستة نفر على بعير وقال: \" لعلكم تجدون في دار من يعينكم عليه \". فأعتقه النبي - صلى الله عليه وسلم» -.\nرواه البزار، ورجاله ثقات.",
     "takhrij": "رواه البزار، ورجاله ثقات.",
@@ -1461,13 +1637,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، ورجاله ثقات.",
-        "grade_ar": "رواه البزار، ورجاله ثقات."
+        "grade_ar": "رواه البزار، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7245,
       "qudsi": 7245
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1481,8 +1661,8 @@
     },
     "chapter_title": {
       "ar": "باب عتق الأحمر والأسود",
-      "ms": "باب عتق الأحمر والأسود",
-      "en": "باب عتق الأحمر والأسود"
+      "ms": "Tentang pembebasan orang merah dan hitam",
+      "en": "Regarding emancipation of the red and black slaves"
     },
     "arabic": "عن أبي هريرة «أن رسول الله - صلى الله عليه وسلم - قال: \" خير الصدقة المنيحة تغدو بأجر وتروح بأجر، منيحة الناقة كعتاقة الأحمر، ومنيحة الشاة كعتاقة الأسود» \".\nرواه أحمد، وفيه عبيد الله بن صبيحة، ولم أعرفه. وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد، وفيه عبيد الله بن صبيحة، ولم أعرفه. وبقية رجاله ثقات.",
@@ -1492,13 +1672,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عبيد الله بن صبيحة، ولم أعرفه. وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد، وفيه عبيد الله بن صبيحة، ولم أعرفه. وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد، وفيه عبيد الله بن صبيحة، ولم أعرفه. وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7246,
       "qudsi": 7246
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1512,8 +1696,8 @@
     },
     "chapter_title": {
       "ar": "باب أي الرقاب أفضل",
-      "ms": "باب أي الرقاب أفضل",
-      "en": "باب أي الرقاب أفضل"
+      "ms": "Tentang manakah yang lebih baik dari pada budak",
+      "en": "Regarding which of the slaves is superior"
     },
     "arabic": "«عن أبي هريرة أن رجلا أتى النبي - صلى الله عليه وسلم - فقال: يا نبي الله أي الأعمال أفضل؟ قال: \" الإيمان بالله، والجهاد في سبيل الله \". قال: فأي الرقاب أعظم أجرا؟ قال: \" أغلاها ثمنا، وأنفسها عند أهلها \" قال: فإن لم أستطع؟ قال: \" قوم صانعا أو اصنع لأخرق \" قال: فإن لم أستطع؟ قال: \" فاحبس نفسك عن الشر، فإنه صدقة حسنة تصدق بها عن نفسك» \".\nقلت: في الصحيح طرفه من أوله.\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "قلت: في الصحيح طرفه من أوله.\nرواه أحمد، ورجاله ثقات.",
@@ -1523,13 +1707,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: في الصحيح طرفه من أوله.\nرواه أحمد، ورجاله ثقات.",
-        "grade_ar": "قلت: في الصحيح طرفه من أوله.\nرواه أحمد، ورجاله ثقات."
+        "grade_ar": "قلت: في الصحيح طرفه من أوله.\nرواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7247,
       "qudsi": 7247
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1543,8 +1731,8 @@
     },
     "chapter_title": {
       "ar": "باب عتق الأخيار",
-      "ms": "باب عتق الأخيار",
-      "en": "باب عتق الأخيار"
+      "ms": "Tentang pembebasan orang yang terpilih",
+      "en": "Regarding emancipation of the chosen ones"
     },
     "arabic": "«عن سعد مولى أبي بكر، وكان يخدم النبي - صلى الله عليه وسلم - وكان يعجبه خدمته فقال: \" يا أبا بكر أعتق سعدا \". فقال: يا رسول الله ما لنا ماهن غيره. قال: فقال رسول الله - صلى الله عليه وسلم: \" اعتق سعدا أتتك الرجال أعتق سعدا أتتك الرجال» \".\nقلت: روى ابن ماجه طرفا منه.\nرواه أحمد، وأبو يعلى، ورجاله رجال الصحيح.",
     "takhrij": "قلت: روى ابن ماجه طرفا منه.\nرواه أحمد، وأبو يعلى، ورجاله رجال الصحيح.",
@@ -1554,13 +1742,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى ابن ماجه طرفا منه.\nرواه أحمد، وأبو يعلى، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: روى ابن ماجه طرفا منه.\nرواه أحمد، وأبو يعلى، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: روى ابن ماجه طرفا منه.\nرواه أحمد، وأبو يعلى، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7248,
       "qudsi": 7248
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1574,8 +1766,8 @@
     },
     "chapter_title": {
       "ar": "باب عتق الأخيار",
-      "ms": "باب عتق الأخيار",
-      "en": "باب عتق الأخيار"
+      "ms": "Tentang pembebasan orang yang terpilih",
+      "en": "Regarding emancipation of the chosen ones"
     },
     "arabic": "وعن سلمة بن الأكوع\nقال: «كان للنبي - صلى الله عليه وسلم - غلام يقال له: يسار فنظر إليه يحسن الصلاة فأعتقه» - فذكر الحديث، وهو مذكور في الديات في المحاربين.\nرواه الطبراني، وفيه موسى بن محمد بن إبراهيم التيمي، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه موسى بن محمد بن إبراهيم التيمي، وهو ضعيف.",
@@ -1585,13 +1777,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه موسى بن محمد بن إبراهيم التيمي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه موسى بن محمد بن إبراهيم التيمي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه موسى بن محمد بن إبراهيم التيمي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7249,
       "qudsi": 7249
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1605,8 +1801,8 @@
     },
     "chapter_title": {
       "ar": "باب عتق الأخيار",
-      "ms": "باب عتق الأخيار",
-      "en": "باب عتق الأخيار"
+      "ms": "Tentang pembebasan orang yang terpilih",
+      "en": "Regarding emancipation of the chosen ones"
     },
     "arabic": "وعن الحسن بن علي أنه دخل المتوضأ فأصاب لقمة - أو قال: كسرة - في مجرى الغائط أو البول فأخذها فأماط عنها الأذى فغسلها غسلا نعما، ثم دفعها إلى غلامه، فقال: يا غلام ذكرني بها إذا توضأت، فلما توضأ قال للغلام: يا غلام ناولني اللقمة - أو قال: الكسرة -. قال: يا مولاي أكلتها، قال: اذهب فأنت حر لوجه الله! فقال له الغلام: يا مولاي لأي شيء أعتقتني؟ قال: لأني سمعت من فاطمة بنت رسول الله - صلى الله عليه وسلم - تذكر عن أبيها رسول الله - صلى الله عليه وسلم: \" «من أخذ لقمة أو كسرة من مجرى الغائط والبول فأخذها فأماط عنها الأذى وغسلها غسلا نعما، ثم أكلها لم تستقر في بطنه حتى يغفر له» \". فما كنت لأستخدم رجلا من أهل الجنة.\nرواه أبو يعلى عن عيسى بن سالم، عن وهب بن عبد الرحمن القرشي، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه أبو يعلى عن عيسى بن سالم، عن وهب بن عبد الرحمن القرشي، ولم أعرفه، وبقية رجاله ثقات.",
@@ -1616,13 +1812,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى عن عيسى بن سالم، عن وهب بن عبد الرحمن القرشي، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أبو يعلى عن عيسى بن سالم، عن وهب بن عبد الرحمن القرشي، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه أبو يعلى عن عيسى بن سالم، عن وهب بن عبد الرحمن القرشي، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7250,
       "qudsi": 7250
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1636,8 +1836,8 @@
     },
     "chapter_title": {
       "ar": "باب العتق من ولد إسماعيل",
-      "ms": "باب العتق من ولد إسماعيل",
-      "en": "باب العتق من ولد إسماعيل"
+      "ms": "Tentang pembebasan dari keturunan Ismail",
+      "en": "Regarding emancipation from the offspring of Ismail"
     },
     "arabic": "«عن عائشة أنه كان عليها رقبة من ولد إسماعيل فجاء سبي من اليمن من خولان، فأرادت أن تعتق منهم فنهاها رسول الله - صلى الله عليه وسلم -، ثم جاء سبي من مضر من بني العنبر، فأمرها النبي - صلى الله عليه وسلم - أن تعتق منهم».\nرواه أحمد، وفيه من لم أعرفهم.\nوفي المناقب أحاديث من هذا النحو.",
     "takhrij": "رواه أحمد، وفيه من لم أعرفهم.",
@@ -1647,13 +1847,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه من لم أعرفهم.",
-        "grade_ar": "رواه أحمد، وفيه من لم أعرفهم."
+        "grade_ar": "رواه أحمد، وفيه من لم أعرفهم.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7251,
       "qudsi": 7251
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1667,8 +1871,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "عن ابن عباس «عن النبي - صلى الله عليه وسلم - قال: \" لا طلاق إلا لعدة، ولا عتق إلا لوجه الله» \".\nرواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
@@ -1678,13 +1882,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7252,
       "qudsi": 7252
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1698,8 +1906,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "وعن عقبة بن عامر الجهني أن «رسول الله - صلى الله عليه وسلم - قال: \" من أعتق رقبة مؤمنة فهي فكاكه من النار» \".\nرواه أحمد، وأبو يعلى والطبراني، ورجاله رجال الصحيح خلا قيسا الجذامي، ولم يضعفه أحد.",
     "takhrij": "رواه أحمد، وأبو يعلى والطبراني، ورجاله رجال الصحيح خلا قيسا الجذامي، ولم يضعفه أحد.",
@@ -1709,13 +1917,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو يعلى والطبراني، ورجاله رجال الصحيح خلا قيسا الجذامي، ولم يضعفه أحد.",
-        "grade_ar": "رواه أحمد، وأبو يعلى والطبراني، ورجاله رجال الصحيح خلا قيسا الجذامي، ولم يضعفه أحد."
+        "grade_ar": "رواه أحمد، وأبو يعلى والطبراني، ورجاله رجال الصحيح خلا قيسا الجذامي، ولم يضعفه أحد.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7253,
       "qudsi": 7253
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1729,8 +1941,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "«وعن شعبة الكوفي قال: كنا عند أبي بردة بن أبي موسى فقال: أي بني ألا أحدثكم حديثا حدثني أبي، عن رسول الله - صلى الله عليه وسلم -؟ قال: \" من\nأعتق رقبة أعتق الله بكل عضو منها عضوا من النار» \".\nرواه أحمد والطبراني، وقال: لا يروى عن أبي موسى إلا بهذا الإسناد، ورجال أحمد ثقات.",
     "takhrij": "رواه أحمد والطبراني، وقال: لا يروى عن أبي موسى إلا بهذا الإسناد، ورجال أحمد ثقات.",
@@ -1740,13 +1952,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني، وقال: لا يروى عن أبي موسى إلا بهذا الإسناد، ورجال أحمد ثقات.",
-        "grade_ar": "رواه أحمد والطبراني، وقال: لا يروى عن أبي موسى إلا بهذا الإسناد، ورجال أحمد ثقات."
+        "grade_ar": "رواه أحمد والطبراني، وقال: لا يروى عن أبي موسى إلا بهذا الإسناد، ورجال أحمد ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7254,
       "qudsi": 7254
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1760,8 +1976,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "«وعن مالك بن الحارث أنه سمع النبي - صلى الله عليه وسلم - يقول: \" من ضم يتيما بين أبوين مسلمين إلى طعامه وشرابه حتى يستغني عنه وجبت له الجنة البتة، ومن أعتق امرأ مسلما كان فكاكه من النار يجزئ بكل عضو منه عضوا منه» \".\nرواه أحمد والطبراني، وفيه علي بن زيد، وحديثه حسن، وقد ضعف.",
     "takhrij": "رواه أحمد والطبراني، وفيه علي بن زيد، وحديثه حسن، وقد ضعف.",
@@ -1771,13 +1987,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني، وفيه علي بن زيد، وحديثه حسن، وقد ضعف.",
-        "grade_ar": "رواه أحمد والطبراني، وفيه علي بن زيد، وحديثه حسن، وقد ضعف."
+        "grade_ar": "رواه أحمد والطبراني، وفيه علي بن زيد، وحديثه حسن، وقد ضعف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7255,
       "qudsi": 7255
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1791,8 +2011,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "«وعن مالك بن (عمرو) القشيري قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" من أعتق رقبة مسلمة، فهي فداؤه من النار، ومكان كل عظم من عظامه محررة عظم من عظامه» \".\nرواه أحمد، وهو أطول من هذا، وهو في البر والصلة، وفيه علي بن زيد، وفيه ضعف، وهو حسن الحديث.",
     "takhrij": "رواه أحمد، وهو أطول من هذا، وهو في البر والصلة، وفيه علي بن زيد، وفيه ضعف، وهو حسن الحديث.",
@@ -1802,13 +2022,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وهو أطول من هذا، وهو في البر والصلة، وفيه علي بن زيد، وفيه ضعف، وهو حسن الحديث.",
-        "grade_ar": "رواه أحمد، وهو أطول من هذا، وهو في البر والصلة، وفيه علي بن زيد، وفيه ضعف، وهو حسن الحديث."
+        "grade_ar": "رواه أحمد، وهو أطول من هذا، وهو في البر والصلة، وفيه علي بن زيد، وفيه ضعف، وهو حسن الحديث.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7256,
       "qudsi": 7256
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1822,8 +2046,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "«وعن أبي ذر قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" من أعتق رقبة مؤمنة، فإنه يجري من كل عضو أو يحرر من كل عضو منه عضوا من النار» \".\nرواه البزار، وفيه أبو حريز؛ وثقه ابن حبان، وابن معين في رواية، وضعفه جمهور الأئمة.",
     "takhrij": "رواه البزار، وفيه أبو حريز؛ وثقه ابن حبان، وابن معين في رواية، وضعفه جمهور الأئمة.",
@@ -1833,13 +2057,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه أبو حريز؛ وثقه ابن حبان، وابن معين في رواية، وضعفه جمهور الأئمة.",
-        "grade_ar": "رواه البزار، وفيه أبو حريز؛ وثقه ابن حبان، وابن معين في رواية، وضعفه جمهور الأئمة."
+        "grade_ar": "رواه البزار، وفيه أبو حريز؛ وثقه ابن حبان، وابن معين في رواية، وضعفه جمهور الأئمة.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7257,
       "qudsi": 7257
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1853,8 +2081,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "وعن سهل بن سعد «أن رسول الله - صلى الله عليه وسلم - قال: \" من أعتق رقبة لله أعتق الله بكل عضو منها عضوا منه من النار» \".\nرواه الطبراني في الكبير والصغير، وفيه زكريا بن منظور، وقد وثق.",
     "takhrij": "رواه الطبراني في الكبير والصغير، وفيه زكريا بن منظور، وقد وثق.",
@@ -1864,13 +2092,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والصغير، وفيه زكريا بن منظور، وقد وثق.",
-        "grade_ar": "رواه الطبراني في الكبير والصغير، وفيه زكريا بن منظور، وقد وثق."
+        "grade_ar": "رواه الطبراني في الكبير والصغير، وفيه زكريا بن منظور، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7258,
       "qudsi": 7258
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1884,8 +2116,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "«وعن عبد الرحمن بن عوف قال: سئل رسول الله - صلى الله عليه وسلم: أي الليل أسمع؟ قال: \" جوف الليل الآخر. ثم الصلاة مقبولة حتى يطلع الفجر. ثم لا صلاة حتى تكون الشمس قيد رمح أو رمحين. ثم الصلاة مقبولة حتى يقوم الظل قيام الرمح. ثم لا صلاة حتى تزول الشمس (ثم الصلاة مقبولة حتى تكون الشمس) قيد رمح أو رمحين. ثم لا صلاة حتى تغيب الشمس \".\nقال: ثم قال: \" أيما امرئ مسلم أعتق امرأ مسلما فهو فكاكه من النار؛ يجزئ بكل عظم منه عظما منه، (وأيما امرأة مسلمة أعتقت امرأة مسلمة، فهي فكاكها من النار، يجزئ بكل عظم منها عظما منها) وأيما امرئ مسلم أعتق رقبتين مسلمتين فهما فكاكه من النار يجزئ بكل عظمين من عظامهما عظما منها».\nرواه الطبراني. وأبو سلمة لم يسمع من أبيه، وبقية رجاله حديثهم حسن.",
     "takhrij": "رواه الطبراني. وأبو سلمة لم يسمع من أبيه، وبقية رجاله حديثهم حسن.",
@@ -1895,13 +2127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وأبو سلمة لم يسمع من أبيه، وبقية رجاله حديثهم حسن.",
-        "grade_ar": "رواه الطبراني. وأبو سلمة لم يسمع من أبيه، وبقية رجاله حديثهم حسن."
+        "grade_ar": "رواه الطبراني. وأبو سلمة لم يسمع من أبيه، وبقية رجاله حديثهم حسن.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7259,
       "qudsi": 7259
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1915,8 +2151,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "«وعن ابن عباس أن رسول الله - صلى الله عليه وسلم - قال: \" من أعتق مؤمنا في الدنيا أعتق الله بكل عضو منه عضوا منه من النار» \".\nرواه الطبراني، وفيه محمد بن أبي حميد، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه محمد بن أبي حميد، وهو ضعيف.",
@@ -1926,13 +2162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه محمد بن أبي حميد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه محمد بن أبي حميد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه محمد بن أبي حميد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7260,
       "qudsi": 7260
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1946,8 +2186,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق رقبة مؤمنة",
-      "ms": "باب فيمن أعتق رقبة مؤمنة",
-      "en": "باب فيمن أعتق رقبة مؤمنة"
+      "ms": "Tentang orang yang membebaskan budak yang beriman",
+      "en": "About a person who emancipates a believing slave"
     },
     "arabic": "وعن أبي سكينة «عن رسول الله - صلى الله عليه وسلم - قال: \" إذا ملك أحدكم شيئا فيه ثمن رقبة فليعتقها، فإنه يفدي كل عضو منها عضوا منه» \".\nرواه الطبراني، وفيه يزيد بن ربيعة الصغاني، وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه يزيد بن ربيعة الصغاني، وهو متروك.",
@@ -1957,13 +2197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه يزيد بن ربيعة الصغاني، وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه يزيد بن ربيعة الصغاني، وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه يزيد بن ربيعة الصغاني، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7261,
       "qudsi": 7261
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1977,8 +2221,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرقبة المؤمنة",
-      "ms": "باب في الرقبة المؤمنة",
-      "en": "باب في الرقبة المؤمنة"
+      "ms": "Tentang budak yang beriman",
+      "en": "About a believing slave"
     },
     "arabic": "«عن رجل من الأنصار أنه جاء بأمة سوداء، فقال: يا رسول الله إن علي رقبة مؤمنة، فإن كنت ترى هذه مؤمنة فأعتقها. فقال لها رسول الله - صلى الله عليه وسلم: \" أتشهدين أن لا إله إلا الله؟ \". قالت: نعم. قال: \" أتشهدين أني رسول الله؟ \". قالت: نعم. قال: \" أتؤمنين بالبعث بعد الموت؟ \". قالت: نعم. قال: \" أعتقها» \".\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -1988,13 +2232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7262,
       "qudsi": 7262
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2008,8 +2256,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرقبة المؤمنة",
-      "ms": "باب في الرقبة المؤمنة",
-      "en": "باب في الرقبة المؤمنة"
+      "ms": "Tentang budak yang beriman",
+      "en": "About a believing slave"
     },
     "arabic": "«وعن ابن عباس أن رجلا أتى النبي - صلى الله عليه وسلم - فقال: إن علي رقبة، وعندي جارية سوداء أعجمية، فقال النبي - صلى الله عليه وسلم: \" ائتني بها \". قال: \" أتشهدين أن لا إله إلا الله؟ \". قالت: نعم. قال: وتشهدين أني رسول الله؟ \". قالت: نعم. قال: \" فأعتقها» \".\nرواه الطبراني في الكبير والأوسط، والبزار بإسنادين (متن) أحدهما مثل هذا، والآخر: «فقال لها: \" أين الله؟ \". فأشارت بيدها إلى السماء. قال: \" من أنا \". قالت: أنت رسول الله».\nوفيه سعيد بن أبي المرزبان، وهو ضعيف مدلس، وعنعنه، وفيه محمد بن أبي ليلى، وهو سيئ الحفظ، وقد وثق.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، والبزار بإسنادين (متن) أحدهما مثل هذا، والآخر: «فقال لها: \" أين الله؟ \". فأشارت بيدها إلى السماء. قال: \" من أنا \". قالت: أنت رسول الله».",
@@ -2019,13 +2267,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، والبزار بإسنادين (متن) أحدهما مثل هذا، والآخر: «فقال لها: \" أين الله؟ \". فأشارت بيدها إلى السماء. قال: \" من أنا \". قالت: أنت رسول الله».",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، والبزار بإسنادين (متن) أحدهما مثل هذا، والآخر: «فقال لها: \" أين الله؟ \". فأشارت بيدها إلى السماء. قال: \" من أنا \". قالت: أنت رسول الله»."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، والبزار بإسنادين (متن) أحدهما مثل هذا، والآخر: «فقال لها: \" أين الله؟ \". فأشارت بيدها إلى السماء. قال: \" من أنا \". قالت: أنت رسول الله».",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7263,
       "qudsi": 7263
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2039,8 +2291,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرقبة المؤمنة",
-      "ms": "باب في الرقبة المؤمنة",
-      "en": "باب في الرقبة المؤمنة"
+      "ms": "Tentang budak yang beriman",
+      "en": "About a believing slave"
     },
     "arabic": "«وعن أبي جحيفة قال: أتت امرأة النبي - صلى الله عليه وسلم - ومعها جارية سوداء فقالت المرأة: يا رسول الله إن علي رقبة مؤمنة أفتجزئ هذه؟ فقال لها رسول الله - صلى الله عليه وسلم: \" أين الله؟ \" قالت: في السماء. قال: \" فمن أنا؟ \" قالت: أنت رسول الله. قال: \" أتشهدين أن لا إله إلا الله، وأني رسول الله؟ \" قالت: نعم. قال: \" أتؤمنين بما جاء من عند الله؟ \" قالت: نعم. قال: \" أعتقيها، فإنها مؤمنة» \".\nرواه الطبراني، وفيه سعيد بن عنبسة، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه سعيد بن عنبسة، وهو ضعيف.",
@@ -2050,13 +2302,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه سعيد بن عنبسة، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه سعيد بن عنبسة، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه سعيد بن عنبسة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7264,
       "qudsi": 7264
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2070,8 +2326,8 @@
     },
     "chapter_title": {
       "ar": "باب في الرقبة المؤمنة",
-      "ms": "باب في الرقبة المؤمنة",
-      "en": "باب في الرقبة المؤمنة"
+      "ms": "Tentang budak yang beriman",
+      "en": "About a believing slave"
     },
     "arabic": "«وعن عون بن عبد الله بن عتبة قال: حدثني أبي، عن جدي قال: جاءت امرأة بأمة إلى رسول الله - صلى الله عليه وسلم - فقالت: يا رسول الله إن علي رقبة مؤمنة أفتجزئ هذه عني؟ فقال رسول الله - صلى الله عليه وسلم: \" من ربك؟ \" قالت: الله ربي. قال: \" فما دينك؟ \" قالت: الإسلام. قال: \" فمن أنا؟ \" قالت: أنت رسول الله. قال: \" فتشهدين أني رسول الله؟ \" قالت: نعم\nأشهد أنك رسول الله. قال: \" وتصلين الخمس؟ \" قالت: نعم. قال: \" وتصومين رمضان؟ \" قالت: نعم. قال: \" وتقرين بما جاء من عند الله؟ \" قالت: نعم. قال: فضرب بيده على ظهرها وقال: \" أعتقيها، فقد أجزأت عنك» \".\nرواه الطبراني، وفيه من لم أعرفهم.\nقلت: وقد تقدمت أحاديث في الإيمان، وفيمن ضرب مملوكه قبيل هذا.",
     "takhrij": "رواه الطبراني، وفيه من لم أعرفهم.\nقلت: وقد تقدمت أحاديث في الإيمان، وفيمن ضرب مملوكه قبيل هذا.",
@@ -2081,13 +2337,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه من لم أعرفهم.\nقلت: وقد تقدمت أحاديث في الإيمان، وفيمن ضرب مملوكه قبيل هذا.",
-        "grade_ar": "رواه الطبراني، وفيه من لم أعرفهم.\nقلت: وقد تقدمت أحاديث في الإيمان، وفيمن ضرب مملوكه قبيل هذا."
+        "grade_ar": "رواه الطبراني، وفيه من لم أعرفهم.\nقلت: وقد تقدمت أحاديث في الإيمان، وفيمن ضرب مملوكه قبيل هذا.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7265,
       "qudsi": 7265
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2101,8 +2361,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "عن ابن عباس «أن رسول الله - صلى الله عليه وسلم - كان يعتق من جاءه من العبيد قبل مواليهم إذا أسلموا. وقد أعتق يوم الطائف رجلين».",
     "takhrij": "",
@@ -2126,8 +2386,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "وفي رواية قال: «قال رسول الله - صلى الله عليه وسلم - يوم الطائف: \" من خرج من العبيد فهو حر \". فخرج عبيد من العبيد فيهم أبو بكرة فأعتقهم رسول الله - صلى الله عليه وسلم» -.\nرواه أحمد والطبراني (باختصار)، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
     "takhrij": "رواه أحمد والطبراني (باختصار)، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
@@ -2137,13 +2397,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني (باختصار)، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
-        "grade_ar": "رواه أحمد والطبراني (باختصار)، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس."
+        "grade_ar": "رواه أحمد والطبراني (باختصار)، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7267,
       "qudsi": 7267
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2157,8 +2421,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "«وعن الشعبي عن رجل من ثقيف قال: سألنا رسول الله - صلى الله عليه وسلم - ثلاثا فلم يرخص لنا، فقلنا: إن أرضنا أرض باردة، فسألناه أن يرخص لنا في الطهر فلم يرخص لنا، وسألناه أن يرخص لنا في الدباء فلم يرخص لنا، وسألناه أن يرد إلينا أبا بكرة فأبى وقال: \" هو طليق الله وطليق رسوله \". وكان أبو بكرة خرج إلى النبي - صلى الله عليه وسلم - حين حاصر الطائف فأسلم».",
     "takhrij": "",
@@ -2182,8 +2446,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "وفي رواية «عن الشعبي قال: أخبرني فلان الثقفي قال: سألنا رسول الله - صلى الله عليه وسلم - عن ثلاث فلم يرخص لنا في شيء منهن؛ سألناه أن يرد إلينا أبا بكرة، وكان مملوكا فأسلم قبلنا وقال: \" لا، هو طليق الله، ثم طليق رسول الله - صلى الله عليه وسلم -» \" فذكر نحوه.\nرواه كله أحمد، ورجاله ثقات.",
     "takhrij": "رواه كله أحمد، ورجاله ثقات.",
@@ -2193,13 +2457,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه كله أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه كله أحمد، ورجاله ثقات."
+        "grade_ar": "رواه كله أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7269,
       "qudsi": 7269
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2213,8 +2481,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "«وعن أبي بكرة أنه خرج إلى رسول الله - صلى الله عليه وسلم -، وهو محاصر أهل الطائف بثلاثة وعشرين عبدا فأعتقهم رسول الله - صلى الله عليه وسلم - وهم الذين يقال لهم: عتقاء».\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -2224,13 +2492,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7270,
       "qudsi": 7270
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2244,8 +2516,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "«وعن ابن عباس قال: لما نزل رسول الله - صلى الله عليه وسلم - إلى الطائف أمر مناديا فنادى: \" أيما عبد خرج فهو حر \" فخرج إليه عبدان فأعتقهما».\nرواه الطبراني، وفيه إبراهيم بن عثمان أبو شيبة، وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه إبراهيم بن عثمان أبو شيبة، وهو متروك.",
@@ -2255,13 +2527,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه إبراهيم بن عثمان أبو شيبة، وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه إبراهيم بن عثمان أبو شيبة، وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه إبراهيم بن عثمان أبو شيبة، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7271,
       "qudsi": 7271
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2275,8 +2551,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "«وعن أبي أمامة قال: تدلى عبد من حصن الطائف فجاءه مولاه فقال: يا رسول الله رد علي غلامي. فقال: \" إن العبد إذا أسلم قبل مولاه لم يرد إليه، وإذا أسلم المولى،\nثم أسلم العبد دفع إليه».\nرواه الطبراني، وفيه عمر بن إبراهيم بن وجيه (*)، وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه عمر بن إبراهيم بن وجيه (*)، وهو متروك.",
@@ -2286,13 +2562,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عمر بن إبراهيم بن وجيه (*)، وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه عمر بن إبراهيم بن وجيه (*)، وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه عمر بن إبراهيم بن وجيه (*)، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7272,
       "qudsi": 7272
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2306,8 +2586,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "ms": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر",
-      "en": "باب فيمن فر من عبيد أهل الحرب إلى المسلمين وأسلم ومولاه كافر"
+      "ms": "Tentang orang yang lari dari budak ahli perang ke orang-orang Islam, kemudian berislam dan pemiliknya kafir",
+      "en": "Regarding a person who escaped from the slaves of war to the Muslims, then emigrated and became Muslim while his owner was a kafir"
     },
     "arabic": "«وعن غيلان بن سلمة الثقفي: أن نافعا كان عبدا لغيلان ففر إلى رسول الله - صلى الله عليه وسلم - وغيلان مشرك فأسلم غيلان فرد رسول الله - صلى الله عليه وسلم - عليه ولاءه».\nرواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
@@ -2317,13 +2597,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7273,
       "qudsi": 7273
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2337,8 +2621,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق لاعبا",
-      "ms": "باب فيمن أعتق لاعبا",
-      "en": "باب فيمن أعتق لاعبا"
+      "ms": "Tentang orang yang membebaskan seorang pemukul",
+      "en": "Regarding a person who emancipates a wrestler/boxer"
     },
     "arabic": "عن أبي الدرداء قال: «قال رسول الله - صلى الله عليه وسلم: \" من لعب بطلاق أو عتاق فهو كما قال» \".\nرواه الطبراني، وفيه إسماعيل بن مسلم المكي، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه إسماعيل بن مسلم المكي، وهو ضعيف.",
@@ -2348,13 +2632,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه إسماعيل بن مسلم المكي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه إسماعيل بن مسلم المكي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه إسماعيل بن مسلم المكي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7274,
       "qudsi": 7274
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2368,8 +2656,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق ما لا يملك",
-      "ms": "باب فيمن أعتق ما لا يملك",
-      "en": "باب فيمن أعتق ما لا يملك"
+      "ms": "Tentang orang yang membebaskan sesuatu yang tidak dimilikinya",
+      "en": "About a person who emancipates what he does not own"
     },
     "arabic": "«عن ابن عباس عن رسول الله - صلى الله عليه وسلم - قال: \" لا طلاق إلا من بعد عقد، ولا عتق إلا من بعد ملك» \".\nرواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
@@ -2379,13 +2667,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7275,
       "qudsi": 7275
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2399,8 +2691,8 @@
     },
     "chapter_title": {
       "ar": "باب عتق ولد الزنا",
-      "ms": "باب عتق ولد الزنا",
-      "en": "باب عتق ولد الزنا"
+      "ms": "Tentang pembebasan anak zina",
+      "en": "Regarding emancipation of the child of adultery"
     },
     "arabic": "«عن ابن عمر قال: أمرنا رسول الله - صلى الله عليه وسلم - أن نمن على أولاد الزنا في العتق».\nرواه الطبراني في الأوسط، وفيه زكريا بن يحيى المديني، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه زكريا بن يحيى المديني، ولم أعرفه، وبقية رجاله ثقات.",
@@ -2410,13 +2702,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه زكريا بن يحيى المديني، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه زكريا بن يحيى المديني، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه زكريا بن يحيى المديني، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7276,
       "qudsi": 7276
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2430,8 +2726,8 @@
     },
     "chapter_title": {
       "ar": "باب عتق ولد الزنا",
-      "ms": "باب عتق ولد الزنا",
-      "en": "باب عتق ولد الزنا"
+      "ms": "Tentang pembebasan anak zina",
+      "en": "Regarding emancipation of the child of adultery"
     },
     "arabic": "وعن سلمى بنت نصر المحاربية قالت: سألت عائشة عن عتاقة ولد الزنا، فقالت: أعتقيه.\nرواه الطبراني. وسلمى لم أعرفها، وبقية رجاله ثقات إلا أن ابن إسحاق مدلس.\n«7278 عن سلمان قال: كاتبت أهلي على أن أغرس لهم خمسمائة فسيلة فإذا علقت فأنا حر. قال: فأتيت النبي - صلى الله عليه وسلم - فذكرت ذلك له فقال: \" اغرس واشترط لهم فإذا أردت أن تشترط فآذني \". قال: فآذنته. قال: فجاء فجعل يغرس بيده إلا واحدة غرستها بيدي، فعلقن إلا الواحدة».\nرواه أحمد، وفيه علي بن زيد، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.\nولهذا الحديث طرق مطولة في\nمناقبه، وغير ذلك.",
     "takhrij": "رواه الطبراني. وسلمى لم أعرفها، وبقية رجاله ثقات إلا أن ابن إسحاق مدلس.\nرواه أحمد، وفيه علي بن زيد، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.",
@@ -2441,13 +2737,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وسلمى لم أعرفها، وبقية رجاله ثقات إلا أن ابن إسحاق مدلس.\nرواه أحمد، وفيه علي بن زيد، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني. وسلمى لم أعرفها، وبقية رجاله ثقات إلا أن ابن إسحاق مدلس.\nرواه أحمد، وفيه علي بن زيد، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني. وسلمى لم أعرفها، وبقية رجاله ثقات إلا أن ابن إسحاق مدلس.\nرواه أحمد، وفيه علي بن زيد، وفيه ضعف، وحديثه حسن، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7277,
       "qudsi": 7277
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2461,8 +2761,8 @@
     },
     "chapter_title": {
       "ar": "باب في الكتابة",
-      "ms": "باب في الكتابة",
-      "en": "باب في الكتابة"
+      "ms": "Tentang penulisan",
+      "en": "Regarding writing"
     },
     "arabic": "«وعن بريرة قالت: كان في ثلاثة من السنة: تصدق علي بلحم فأهديته إلى عائشة فأبقته حتى دخل رسول الله - صلى الله عليه وسلم - فقال: \" ما هذا اللحم؟ \" فقالت: لحم تصدق به على بريرة فأهدته لنا. فقال: \" هو على بريرة صدقة ولنا هدية \".\nوكاتبت على تسع أواق فقالت عائشة: إن شاءوا عددت لهم عدة واحدة. قلت: هم يقولون: إلا أن يشترط لهم الولاء. فقال النبي - صلى الله عليه وسلم -: \" اشترطي واشترطي، فإن الولاء لمن أعتق \".\nقالت: وأعتقت فكان لي الخيار».\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -2472,13 +2772,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7279,
       "qudsi": 7279
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2492,8 +2796,8 @@
     },
     "chapter_title": {
       "ar": "باب في الكتابة",
-      "ms": "باب في الكتابة",
-      "en": "باب في الكتابة"
+      "ms": "Tentang penulisan",
+      "en": "Regarding writing"
     },
     "arabic": "وعن ابن عباس قال: «اشترت عائشة بريرة من الأنصار لتعتقها فاشترطوا عليها ولاءها فشرطت لهم ذلك فلما جاء النبي - صلى الله عليه وسلم - أخبرته فقال: \" إنما الولاء لمن أعتق \" ثم صعد المنبر، فقال: \" ما بال أقوام يشترطون شروطا ليست في كتاب الله؟ ما كان شرطا ليس في كتاب الله فمردود إلى كتاب الله \". وكان لبريرة زوج فخيرها رسول الله - صلى الله عليه وسلم - إن شاءت أن تمكث مع زوجها كما هي، وإن شاءت فارقته. ففارقته، فدخل النبي - صلى الله عليه وسلم - بيتا فرأى رجل شاة فقال لعائشة: \" ألا تطبخي لنا هذا اللحم؟ \" قالت: تصدق به على بريرة فأهدته لنا. قال: \" اطبخوه فهو لها صدقة ولنا هدية» \". قلت: في الصحيح وغيره بعضه.\nرواه الطبراني، وفيه تميم بن المنتصر، وقد روى عنه غير واحد، ولم يجرحه أحد، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، وفيه تميم بن المنتصر، وقد روى عنه غير واحد، ولم يجرحه أحد، وبقية رجاله رجال الصحيح.",
@@ -2503,13 +2807,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه تميم بن المنتصر، وقد روى عنه غير واحد، ولم يجرحه أحد، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وفيه تميم بن المنتصر، وقد روى عنه غير واحد، ولم يجرحه أحد، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وفيه تميم بن المنتصر، وقد روى عنه غير واحد، ولم يجرحه أحد، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7280,
       "qudsi": 7280
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2523,8 +2831,8 @@
     },
     "chapter_title": {
       "ar": "باب في الكتابة",
-      "ms": "باب في الكتابة",
-      "en": "باب في الكتابة"
+      "ms": "Tentang penulisan",
+      "en": "Regarding writing"
     },
     "arabic": "وعن ابن عباس قال: «كان زوج بريرة عبدا أسود يقال له: مغيث. قال ابن عباس: كنت أراه في سكك المدينة يعصر عينيه فقضى رسول الله - صلى الله عليه وسلم - بأربع: شرط مواليها عليها الولاء، فقضى رسول الله - صلى الله عليه وسلم -: \" أن الولاء لمن أعتق \". وخيرها فاختارت نفسها وأمرها أن تعتد، وتصدق عليها بصدقة فأهدت منها إلى عائشة، فسألت عائشة النبي - صلى الله عليه وسلم - فقال رسول الله - صلى الله عليه وسلم -: \" هو عليها صدقة ولنا هدية» \".\nقلت: رواه أبو داود باختصار.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "قلت: رواه أبو داود باختصار.\nرواه الطبراني، ورجاله رجال الصحيح.",
@@ -2534,13 +2842,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه أبو داود باختصار.\nرواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: رواه أبو داود باختصار.\nرواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: رواه أبو داود باختصار.\nرواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7281,
       "qudsi": 7281
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2554,8 +2866,8 @@
     },
     "chapter_title": {
       "ar": "باب في الكتابة",
-      "ms": "باب في الكتابة",
-      "en": "باب في الكتابة"
+      "ms": "Tentang penulisan",
+      "en": "Regarding writing"
     },
     "arabic": "وعن السدي، عن أبيه قال: كاتبتني زينب بنت قيس بن مخرمة على عشرة آلاف، فلما حلت تركت لي ألفا، وكانت ممن صلى إلى القبلتين مع رسول الله - صلى الله عليه وسلم -.\nرواه الطبراني، وفيه الحسين بن عمرو بن محمد العنقزي، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه الحسين بن عمرو بن محمد العنقزي، وهو ضعيف.",
@@ -2565,13 +2877,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه الحسين بن عمرو بن محمد العنقزي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه الحسين بن عمرو بن محمد العنقزي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه الحسين بن عمرو بن محمد العنقزي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7282,
       "qudsi": 7282
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2585,8 +2901,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "«عن إسماعيل بن أمية، عن جده قال: كان غلام يقال له: طهمان أو ذكوان فأعتق جده نصيبه، فجاء العبد إلى النبي - صلى الله عليه وسلم - فقال للنبي - صلى الله عليه وسلم -: \" تعتق في عنقك وترق في عنقك \". قال: وكان يخدم سيده حتى مات».\nرواه أحمد، وهو مرسل، ورجاله ثقات.\nورواه الطبراني فقال: عن إسماعيل بن أمية عن أبيه عن جده.\nرواه من طريق عبد الله بن أحمد، عن أبيه بإسناده - فيحتمل أن يكون سقط من نسختي - عن أبيه، عن جده، والله أعلم.",
     "takhrij": "رواه أحمد، وهو مرسل، ورجاله ثقات.\nرواه من طريق عبد الله بن أحمد، عن أبيه بإسناده - فيحتمل أن يكون سقط من نسختي - عن أبيه، عن جده، والله أعلم.",
@@ -2596,13 +2912,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وهو مرسل، ورجاله ثقات.\nرواه من طريق عبد الله بن أحمد، عن أبيه بإسناده - فيحتمل أن يكون سقط من نسختي - عن أبيه، عن جده، والله أعلم.",
-        "grade_ar": "رواه أحمد، وهو مرسل، ورجاله ثقات.\nرواه من طريق عبد الله بن أحمد، عن أبيه بإسناده - فيحتمل أن يكون سقط من نسختي - عن أبيه، عن جده، والله أعلم."
+        "grade_ar": "رواه أحمد، وهو مرسل، ورجاله ثقات.\nرواه من طريق عبد الله بن أحمد، عن أبيه بإسناده - فيحتمل أن يكون سقط من نسختي - عن أبيه، عن جده، والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7283,
       "qudsi": 7283
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2616,8 +2936,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وعن عبد الله بن سنان المزني قال: «قال رسول الله - صلى الله عليه وسلم -: \" يعتق الرجل من عبده ما شاء إن شاء ثلثا، وإن شاء ربعا» \".\nرواه الطبراني في الكبير والأوسط وقال: \" «إن شاء خمسا ليس بينه وبين الله ضغطة» \".\nوفيه محمد بن فضاء - بالفاء - وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير والأوسط وقال: \" «إن شاء خمسا ليس بينه وبين الله ضغطة» \".",
@@ -2627,13 +2947,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط وقال: \" «إن شاء خمسا ليس بينه وبين الله ضغطة» \".",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط وقال: \" «إن شاء خمسا ليس بينه وبين الله ضغطة» \"."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط وقال: \" «إن شاء خمسا ليس بينه وبين الله ضغطة» \".",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7284,
       "qudsi": 7284
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2647,8 +2971,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "«وعن جابر بن عبد الله أن عبدا كان بين عشرة فأعتق تسعة منهم وأبى العاشر أن يعتق وقال: يا رسول الله سمائي. قال: \" سماؤك فيه» \".\nرواه الطبراني في الأوسط، وفيه محمد بن الفضل، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن الفضل، وهو متروك.",
@@ -2658,13 +2982,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن الفضل، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن الفضل، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن الفضل، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7285,
       "qudsi": 7285
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2678,8 +3006,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "«وعن محمد بن عمر بن سعيد أن عبدا كان بين عشرة فأعتقوه إلا واحدا منهم، فأتى النبي - صلى الله عليه وسلم - يستشفع به على الرجل، وكلمه فيه فوهب الرجل نصيبه للنبي - صلى الله عليه وسلم - فأعتقه رسول الله - صلى الله عليه وسلم - فكان يقول: أنا مولى رسول الله - صلى الله عليه وسلم -. وكان اسمه رافعا أبا البهي».\nرواه الطبراني. ومحمد بن عمر هذا لم أعرفه، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني. ومحمد بن عمر هذا لم أعرفه، وبقية رجاله رجال الصحيح.",
@@ -2689,13 +3017,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. ومحمد بن عمر هذا لم أعرفه، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني. ومحمد بن عمر هذا لم أعرفه، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني. ومحمد بن عمر هذا لم أعرفه، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7286,
       "qudsi": 7286
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2709,8 +3041,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وعن سمرة، «عن رسول الله - صلى الله عليه وسلم - أن رجلا من هذيل أعتق شقيصا له في مملوك، فقال رسول الله - صلى الله عليه وسلم -: \" هو حر وليس لله تبارك وتعالى شريك» \".\nرواه أحمد بمثل حديث قبله، وهذا لفظه، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد بمثل حديث قبله، وهذا لفظه، ورجاله رجال الصحيح.",
@@ -2720,13 +3052,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد بمثل حديث قبله، وهذا لفظه، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد بمثل حديث قبله، وهذا لفظه، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد بمثل حديث قبله، وهذا لفظه، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7287,
       "qudsi": 7287
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2740,8 +3076,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "«وعن سعيد بن المسيب قال: حفظنا عن ثلاثين من أصحاب النبي - صلى الله عليه وسلم - عن رسول الله - صلى الله عليه وسلم - أنه قال: \" من أعتق شقصا في مملوك ضمن لهم بقيته» \".\nرواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
@@ -2751,13 +3087,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7288,
       "qudsi": 7288
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2771,8 +3111,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وعن ابن عباس قال: «قال رسول الله - صلى الله عليه وسلم -: \" من أعتق نصيبا في مملوك ضمن لهم نصيبهم من ماله» \".\nرواه البزار\nعن إبراهيم بن إسماعيل بن يحيى عن أبيه وهما ضعيفان.",
     "takhrij": "رواه البزار",
@@ -2782,13 +3122,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار",
-        "grade_ar": "رواه البزار"
+        "grade_ar": "رواه البزار",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7289,
       "qudsi": 7289
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2802,8 +3146,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وعن جابر بن عبد الله قال: «قال رسول الله - صلى الله عليه وسلم -: \" من أعتق شقصا [له] من رقيق، فإن عليه أن يعتق بقيته، فإن لم يكن له مال استسعى العبد في ثمنه» \".\nرواه الطبراني في الأوسط، وفيه محمد بن إسحاق المروزي، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن إسحاق المروزي، وهو ضعيف.",
@@ -2813,13 +3157,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن إسحاق المروزي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن إسحاق المروزي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن إسحاق المروزي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7290,
       "qudsi": 7290
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2833,8 +3181,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وعن عائشة قالت: «قال رسول الله - صلى الله عليه وسلم -: \" إذا كان العبد بين شركاء فأعتق بعضهم قوم عليه بأغلى القيمة فيغرم ثمنه ويعتق العبد» \".\nرواه الطبراني في الأوسط، وفيه المثنى بن الصباح، وهو ضعيف، وقد وثق.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه المثنى بن الصباح، وهو ضعيف، وقد وثق.",
@@ -2844,13 +3192,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه المثنى بن الصباح، وهو ضعيف، وقد وثق.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه المثنى بن الصباح، وهو ضعيف، وقد وثق."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه المثنى بن الصباح، وهو ضعيف، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7291,
       "qudsi": 7291
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2864,8 +3216,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وعن عبادة قال: «قال رسول الله - صلى الله عليه وسلم -: \" من أعتق شقصا من مملوك فهو ضامن بقيته» \".",
     "takhrij": "",
@@ -2889,8 +3241,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "وفي رواية: \" «فعليه جواز عتقه إن كان له مال» \".\nرواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
     "takhrij": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
@@ -2900,13 +3252,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
-        "grade_ar": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة."
+        "grade_ar": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7293,
       "qudsi": 7293
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2920,8 +3276,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعتق نصيبا في عبد",
-      "ms": "باب فيمن أعتق نصيبا في عبد",
-      "en": "باب فيمن أعتق نصيبا في عبد"
+      "ms": "Tentang orang yang membebaskan sebahagian daripada budak",
+      "en": "About a person who emancipates a portion of a slave"
     },
     "arabic": "«وعن عبد الله بن مسعود قال: كان رجلان من جهينة بينهما غلام فأعتقه أحدهما، فأتى النبي - صلى الله عليه وسلم - فضمنه إياه، وكانت له غنيمة قريب من مائة شاة فباعها فأعطى صاحبه».\nرواه الطبراني، وفيه الحسن بن عمارة، وهو ضعيف.\nتقدم في الوصايا.\n«7295 عن خوات بن جبير قال: مات رجل وأوصى إلي، فكان فيما أوصى به أم ولده وامرأة حرة، فوقع بين المرأة وأم الولد كلام، فقالت لها المرأة: يا لكعاء غدا يؤخذ بأذنك فتباعين في السوق. فذكرت ذلك لرسول الله - صلى الله عليه وسلم - فقال: \" لا تباع» \".\nرواه الطبراني فيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.\nوقد تقدم في أم الولد غير هذا.",
     "takhrij": "رواه الطبراني، وفيه الحسن بن عمارة، وهو ضعيف.\nرواه الطبراني فيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
@@ -2931,13 +3287,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه الحسن بن عمارة، وهو ضعيف.\nرواه الطبراني فيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه الحسن بن عمارة، وهو ضعيف.\nرواه الطبراني فيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه الحسن بن عمارة، وهو ضعيف.\nرواه الطبراني فيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7294,
       "qudsi": 7294
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2951,8 +3311,8 @@
     },
     "chapter_title": {
       "ar": "باب في المدبر",
-      "ms": "باب في المدبر",
-      "en": "باب في المدبر"
+      "ms": "Tentang orang yang menjalankan perniagaan",
+      "en": "Regarding the manager (Dabr)"
     },
     "arabic": "عن عمرة أن عائشة اشتكت فطالت شكواها فقدم إنسان المدينة يتطبب فذهب بنو أخيها يسألونه عن وجعها، قال: والله إنكم لتنعتون نعت امرأة مطبوبة. قالوا: هذه امرأة [مسحورة] سحرتها جارية لها. قالت: نعم أردت أن تموتي فأعتق. قالت: وكانت مدبرة، فقالت: بيعوها من أشد العرب ملكة واجعلوا ثمنها في مثلها.\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -2962,12 +3322,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7296,
       "qudsi": 7296
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   }
 ]

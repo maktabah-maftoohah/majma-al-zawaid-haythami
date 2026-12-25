@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب لا تسأل المرأة طلاق أختها",
-      "ms": "باب لا تسأل المرأة طلاق أختها",
-      "en": "باب لا تسأل المرأة طلاق أختها"
+      "ms": "Bab tidak bertanya kepada wanita tentang perceraian adik perempuannya",
+      "en": "Bab tidak bertanya kepada wanita mengenai perceraian adik perempuannya"
     },
     "arabic": "عن أم سلمة قالت: قال رسول الله - صلى الله عليه وسلم: «لا تسأل المرأة طلاق أختها لتكفئ ما في صحفتها، فإنما رزقها على الله عز وجل».\nرواه الطبراني عن شيخه أبي يحيى الرازي، ولم أعرفه، وبقية رجاله ثقات.\nباب [الرجعة].",
     "takhrij": "رواه الطبراني عن شيخه أبي يحيى الرازي، ولم أعرفه، وبقية رجاله ثقات.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني عن شيخه أبي يحيى الرازي، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني عن شيخه أبي يحيى الرازي، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني عن شيخه أبي يحيى الرازي، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7748,
       "qudsi": 7748
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -42,8 +46,8 @@
     },
     "chapter_title": {
       "ar": "باب",
-      "ms": "باب",
-      "en": "باب"
+      "ms": "Bab (Berkaitan)",
+      "en": "Chapter (Related)"
     },
     "arabic": "عن عاصم بن عمر «أن رسول الله - صلى الله عليه وسلم - طلق حفصة بنت عمر بن الخطاب [طلقة]، ثم ارتجعها.»\nرواه أحمد، والطبراني، ورجاله ثقات.",
     "takhrij": "رواه أحمد، والطبراني، ورجاله ثقات.",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، والطبراني، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، والطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7749,
       "qudsi": 7749
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -73,8 +81,8 @@
     },
     "chapter_title": {
       "ar": "باب",
-      "ms": "باب",
-      "en": "باب"
+      "ms": "Bab (Berkaitan)",
+      "en": "Chapter (Related)"
     },
     "arabic": "وعن أنس «أن رسول الله - صلى الله عليه وسلم - طلق حفصة، ثم ارتجعها».\nرواه البزار.",
     "takhrij": "رواه البزار.",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار.",
-        "grade_ar": "رواه البزار."
+        "grade_ar": "رواه البزار.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7750,
       "qudsi": 7750
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -104,8 +116,8 @@
     },
     "chapter_title": {
       "ar": "باب",
-      "ms": "باب",
-      "en": "باب"
+      "ms": "Bab (Berkaitan)",
+      "en": "Chapter (Related)"
     },
     "arabic": "وروى له أبو يعلى: «أن رسول الله - صلى الله عليه وسلم - حين طلق حفصة أمر أن يراجعها».\nورجال أبي يعلى رجال الصحيح.",
     "takhrij": "",
@@ -129,8 +141,8 @@
     },
     "chapter_title": {
       "ar": "باب",
-      "ms": "باب",
-      "en": "باب"
+      "ms": "Bab (Berkaitan)",
+      "en": "Chapter (Related)"
     },
     "arabic": "وعن ابن عمر قال: دخل عمر على حفصة وهي تبكي فقال لها: ما يبكيك؟ لعل رسول الله - صلى الله عليه وسلم - طلقك إنه قد كان طلقك مرة، ثم راجعك من أجلي والله لإن كان طلقك مرة أخرى لا كلمتك أبدا.\nرواه أبو يعلى، والبزار، ورجال أبي يعلى رجال الصحيح كذلك رجال البزار.",
     "takhrij": "رواه أبو يعلى، والبزار، ورجال أبي يعلى رجال الصحيح كذلك رجال البزار.",
@@ -140,13 +152,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والبزار، ورجال أبي يعلى رجال الصحيح كذلك رجال البزار.",
-        "grade_ar": "رواه أبو يعلى، والبزار، ورجال أبي يعلى رجال الصحيح كذلك رجال البزار."
+        "grade_ar": "رواه أبو يعلى، والبزار، ورجال أبي يعلى رجال الصحيح كذلك رجال البزار.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7752,
       "qudsi": 7752
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -160,8 +176,8 @@
     },
     "chapter_title": {
       "ar": "باب",
-      "ms": "باب",
-      "en": "باب"
+      "ms": "Bab (Berkaitan)",
+      "en": "Chapter (Related)"
     },
     "arabic": "وعن عقبة بن عامر الجهني «أن رسول الله - صلى الله عليه وسلم - طلق حفصة فبلغ ذلك عمر بن الخطاب فوضع التراب\nعلى رأسه، وقال: ما يعبأ الله بك يا ابن الخطاب بعدها، فنزل جبريل - عليه السلام - على النبي - صلى الله عليه وسلم - فقال: \" إن الله يأمرك أن تراجع حفصة رحمة لعمر».\nرواه الطبراني، وفيه عمرو بن صالح الحضرمي، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني، وفيه عمرو بن صالح الحضرمي، ولم أعرفه، وبقية رجاله ثقات.",
@@ -171,13 +187,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عمرو بن صالح الحضرمي، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه عمرو بن صالح الحضرمي، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه عمرو بن صالح الحضرمي، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7753,
       "qudsi": 7753
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -191,8 +211,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "عن جابر بن عبد الله أن رسول الله - صلى الله عليه وسلم - قال: «لا طلاق إلا بعد نكاح، ولا عتاق إلا من بعد ملك».\nرواه الطبراني في الأوسط، وهذا لفظه، والبزار بنحوه، ورجال البزار رجال الصحيح.",
     "takhrij": "رواه الطبراني في الأوسط، وهذا لفظه، والبزار بنحوه، ورجال البزار رجال الصحيح.",
@@ -202,13 +222,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وهذا لفظه، والبزار بنحوه، ورجال البزار رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الأوسط، وهذا لفظه، والبزار بنحوه، ورجال البزار رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الأوسط، وهذا لفظه، والبزار بنحوه، ورجال البزار رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7754,
       "qudsi": 7754
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -222,8 +246,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "وعن معاذ بن جبل قال: قال رسول الله - صلى الله عليه وسلم: «لا طلاق لمن يملك، ولا عتاق لمن لا يملك».\nرواه الطبراني في الكبير، والأوسط، ورجاله ثقات إلا أن طاووسا لم يلق معاذ بن جبل.",
     "takhrij": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات إلا أن طاووسا لم يلق معاذ بن جبل.",
@@ -233,13 +257,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات إلا أن طاووسا لم يلق معاذ بن جبل.",
-        "grade_ar": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات إلا أن طاووسا لم يلق معاذ بن جبل."
+        "grade_ar": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات إلا أن طاووسا لم يلق معاذ بن جبل.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7755,
       "qudsi": 7755
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -253,8 +281,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "وعن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم: «لا نكاح إلا بعد طلاق \"».\nرواه الطبراني في الصغير، والأوسط عن أحمد بن صالح، وهو متروك.",
     "takhrij": "رواه الطبراني في الصغير، والأوسط عن أحمد بن صالح، وهو متروك.",
@@ -264,13 +292,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، والأوسط عن أحمد بن صالح، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الصغير، والأوسط عن أحمد بن صالح، وهو متروك."
+        "grade_ar": "رواه الطبراني في الصغير، والأوسط عن أحمد بن صالح، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7756,
       "qudsi": 7756
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -284,8 +316,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "«وعن علي بن أبي طالب قال: حفظت لكم من رسول الله - صلى الله عليه وسلم - ستا: \" لا طلاق إلا من بعد نكاح، ولا عتاق إلا من بعد ملك، ولا وفاء لنذر في معصية، ولا يتم بعد حلم، ولا صمت يوم إلى الليل، ولا وصال في الصيام».\nقلت: روى أبو داود منه لا يتم بعد حلم، ولا صمت يوم إلى الليل.\nرواه الطبراني في الصغير، ورجاله ثقات، وقد تقدمت أحاديث في العتق والنذور.",
     "takhrij": "قلت: روى أبو داود منه لا يتم بعد حلم، ولا صمت يوم إلى الليل.\nرواه الطبراني في الصغير، ورجاله ثقات، وقد تقدمت أحاديث في العتق والنذور.",
@@ -295,13 +327,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى أبو داود منه لا يتم بعد حلم، ولا صمت يوم إلى الليل.\nرواه الطبراني في الصغير، ورجاله ثقات، وقد تقدمت أحاديث في العتق والنذور.",
-        "grade_ar": "قلت: روى أبو داود منه لا يتم بعد حلم، ولا صمت يوم إلى الليل.\nرواه الطبراني في الصغير، ورجاله ثقات، وقد تقدمت أحاديث في العتق والنذور."
+        "grade_ar": "قلت: روى أبو داود منه لا يتم بعد حلم، ولا صمت يوم إلى الليل.\nرواه الطبراني في الصغير، ورجاله ثقات، وقد تقدمت أحاديث في العتق والنذور.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7757,
       "qudsi": 7757
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -315,8 +351,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "وعن عصمة قال: «جاء مملوك إلى النبي - صلى الله عليه وسلم - فقال: يا رسول الله إن مولاي زوجني، وهو يريد أن يفرق بيني وبين امرأتي قال: فصعد رسول الله - صلى الله عليه وسلم - المنبر فقال: \" يا أيها الناس إنما الطلاق بيد من أخذ بالساق».\nرواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.",
@@ -326,13 +362,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه الفضل بن المختار، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7758,
       "qudsi": 7758
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -346,8 +386,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "وعن ابن جريج قال: بلغ ابن عباس أن ابن مسعود يقول: إن طلق ما لم ينكح فهو جائز فقال ابن عباس: أخطأ في هذا، إن الله عز وجل يقول: {إذا نكحتم المؤمنات ثم طلقتموهن من قبل أن تمسوهن} [الأحزاب: 49]، ولم يقل إذا نكحتم المؤمنات، ثم طلقتموهن نكحتموهن.\nرواه الطبراني، وإسناده منقطع، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، وإسناده منقطع، ورجاله ثقات.",
@@ -357,13 +397,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وإسناده منقطع، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وإسناده منقطع، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، وإسناده منقطع، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7759,
       "qudsi": 7759
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -377,8 +421,8 @@
     },
     "chapter_title": {
       "ar": "باب لا طلاق قبل نكاح",
-      "ms": "باب لا طلاق قبل نكاح",
-      "en": "باب لا طلاق قبل نكاح"
+      "ms": "Bab tiada perceraian sebelum nikah",
+      "en": "Bab tiada perceraian sebelum perkahwinan"
     },
     "arabic": "وعن أيوب بن سليمان الجوزي قال: قال: سألت عطاء بن أبي رباح عن رجل ذكر امرأة فقال: يوم أتزوجها فهي طالق ألبتة؟ فقال عطاء: \" لا طلاق\nلمن لا يملك عقدته، ولا عتق لمن لا يملك رقبته \".\nذكر ذلك عن ابن عباس وأسنده إلى النبي - صلى الله عليه وسلم.\nرواه الطبراني. وأيوب لم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني. وأيوب لم أعرفه، وبقية رجاله ثقات.",
@@ -388,13 +432,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وأيوب لم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني. وأيوب لم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني. وأيوب لم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7760,
       "qudsi": 7760
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -408,8 +456,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "ms": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "en": "باب فيمن يكثر الطلاق وسبب الطلاق"
+      "ms": "Bab dalam orang yang melantunkan banyak perceraian dan sebab perceraian",
+      "en": "Bab mengenai orang yang melakukan banyak perceraian dan sebabnya"
     },
     "arabic": "عن أبي موسى أن النبي - صلى الله عليه وسلم - قال: «لا تطلق النساء إلا من ريبة، إن الله - تبارك وتعالى - لا يحب الذواقين، ولا الذواقات».\nرواه البزار، والطبراني في الكبير، والأوسط وأحد أسانيد البزار فيه عمران القطان وثقه أحمد وابن حبان، وضعفه يحيى بن سعيد، وغيره.",
     "takhrij": "رواه البزار، والطبراني في الكبير، والأوسط وأحد أسانيد البزار فيه عمران القطان وثقه أحمد وابن حبان، وضعفه يحيى بن سعيد، وغيره.",
@@ -419,13 +467,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الكبير، والأوسط وأحد أسانيد البزار فيه عمران القطان وثقه أحمد وابن حبان، وضعفه يحيى بن سعيد، وغيره.",
-        "grade_ar": "رواه البزار، والطبراني في الكبير، والأوسط وأحد أسانيد البزار فيه عمران القطان وثقه أحمد وابن حبان، وضعفه يحيى بن سعيد، وغيره."
+        "grade_ar": "رواه البزار، والطبراني في الكبير، والأوسط وأحد أسانيد البزار فيه عمران القطان وثقه أحمد وابن حبان، وضعفه يحيى بن سعيد، وغيره.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7761,
       "qudsi": 7761
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -439,8 +491,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "ms": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "en": "باب فيمن يكثر الطلاق وسبب الطلاق"
+      "ms": "Bab dalam orang yang melantunkan banyak perceraian dan sebab perceraian",
+      "en": "Bab mengenai orang yang melakukan banyak perceraian dan sebabnya"
     },
     "arabic": "وعن عبادة بن الصامت قال: \" إن الله عز وجل لا يحب الذواقين، ولا الذواقات \".\nرواه الطبراني وفيه راو لم يسم، وبقية إسناده حسن.",
     "takhrij": "رواه الطبراني وفيه راو لم يسم، وبقية إسناده حسن.",
@@ -450,13 +502,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه راو لم يسم، وبقية إسناده حسن.",
-        "grade_ar": "رواه الطبراني وفيه راو لم يسم، وبقية إسناده حسن."
+        "grade_ar": "رواه الطبراني وفيه راو لم يسم، وبقية إسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Sanadnya hasan.",
+        "grade_en": "Narrated by Al-Tabarani. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 7762,
       "qudsi": 7762
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -470,8 +526,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "ms": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "en": "باب فيمن يكثر الطلاق وسبب الطلاق"
+      "ms": "Bab dalam orang yang melantunkan banyak perceraian dan sebab perceraian",
+      "en": "Bab mengenai orang yang melakukan banyak perceraian dan sebabnya"
     },
     "arabic": "وعن جابر «أن رجلا أتى النبي - صلى الله عليه وسلم - فقال: يا رسول الله إن امرأتي لا تدع يد لامس قال: \" طلقها \" قال: إني أحبها وهي جميلة قال: \" فاستمتع منها».\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
@@ -481,13 +537,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7763,
       "qudsi": 7763
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -501,8 +561,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "ms": "باب فيمن يكثر الطلاق وسبب الطلاق",
-      "en": "باب فيمن يكثر الطلاق وسبب الطلاق"
+      "ms": "Bab dalam orang yang melantunkan banyak perceraian dan sebab perceraian",
+      "en": "Bab mengenai orang yang melakukan banyak perceraian dan sebabnya"
     },
     "arabic": "وعن محمد - يعني ابن سيرين - قال: خطب الحسن بن علي إلى منصور بن سيار بن ريان الفزاري ابنته فقال: والله إني لأنكحك، وإني لأعلم أنك علق طلق ملق غير أنك أكرم العرب بيتا وأكرمه نسبا.\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -512,13 +572,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7764,
       "qudsi": 7764
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -532,8 +596,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن طلق لاعبا",
-      "ms": "باب فيمن طلق لاعبا",
-      "en": "باب فيمن طلق لاعبا"
+      "ms": "Bab dalam orang yang melantunkan kepada pemain",
+      "en": "Bab mengenai orang yang melantunkan kepada pemain"
     },
     "arabic": "عن فضالة بن عبيد الأنصاري عن رسول الله - صلى الله عليه وسلم - قال: «ثلاث لا يجوز اللعب فيهن: الطلاق والنكاح والعتق».\nرواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.\nوقد تقدمت أحاديث نحو هذا.",
     "takhrij": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
@@ -543,13 +607,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7765,
       "qudsi": 7765
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -563,8 +631,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق السنة وكيف الطلاق",
-      "ms": "باب طلاق السنة وكيف الطلاق",
-      "en": "باب طلاق السنة وكيف الطلاق"
+      "ms": "Bab perceraian Nabi dan bagaimana cara perceraian",
+      "en": "Bab perceraian Nabi dan bagaimana cara melakukannya"
     },
     "arabic": "عن ابن عمر «أن رجلا أتى عمر فقال: إني طلقت امرأتي ألبتة وهي حائض فقال عمر: عصيت ربك وفارقت امرأتك، فقال الرجل: فإن رسول الله - صلى الله عليه وسلم - أمر ابن عمر حين فارق زوجته أن يراجعها، فقال له عمر: إن رسول الله - صلى الله عليه وسلم - أمره أن يراجع بطلاق بقي، وإنه لم يبق لك ما ترجع به امرأتك».\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح خلا إسماعيل بن إبراهيم الترجماني، وهو ثقة.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح خلا إسماعيل بن إبراهيم الترجماني، وهو ثقة.",
@@ -574,13 +642,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح خلا إسماعيل بن إبراهيم الترجماني، وهو ثقة.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح خلا إسماعيل بن إبراهيم الترجماني، وهو ثقة."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح خلا إسماعيل بن إبراهيم الترجماني، وهو ثقة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7766,
       "qudsi": 7766
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -594,8 +666,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق السنة وكيف الطلاق",
-      "ms": "باب طلاق السنة وكيف الطلاق",
-      "en": "باب طلاق السنة وكيف الطلاق"
+      "ms": "Bab perceraian Nabi dan bagaimana cara perceraian",
+      "en": "Bab perceraian Nabi dan bagaimana cara melakukannya"
     },
     "arabic": "«وعن\nابن عمر أنه طلق امرأته تطليقة وهي حائض، ثم أراد أن يتبعها بطلقتين أخراوين عند القرأين الباقيين فبلغ ذلك النبي - صلى الله عليه وسلم - فقال: \" يا ابن عمر ما هكذا أمر الله أخطأت السنة والسنة أن تستقبل الطهر فتطلق لكل قرء \" فأمرني رسول الله - صلى الله عليه وسلم - فراجعتها، ثم قال: \" إذا هي حاضت، ثم طهرت فطلق عند ذلك وأمسك \" فقلت: يا رسول الله لو طلقتها ثلاثا كان لي أن أراجعها؟ قال: \" إذا بانت منك، وكانت معصية».\nقلت: لابن عمر حديث في الصحيح بغير هذا السياق.\nرواه الطبراني، وفيه علي بن سعيد الرازي قال الدارقطني: ليس بذاك وعظمه غيره، وبقية رجاله ثقات.",
     "takhrij": "قلت: لابن عمر حديث في الصحيح بغير هذا السياق.\nرواه الطبراني، وفيه علي بن سعيد الرازي قال الدارقطني: ليس بذاك وعظمه غيره، وبقية رجاله ثقات.",
@@ -605,13 +677,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لابن عمر حديث في الصحيح بغير هذا السياق.\nرواه الطبراني، وفيه علي بن سعيد الرازي قال الدارقطني: ليس بذاك وعظمه غيره، وبقية رجاله ثقات.",
-        "grade_ar": "قلت: لابن عمر حديث في الصحيح بغير هذا السياق.\nرواه الطبراني، وفيه علي بن سعيد الرازي قال الدارقطني: ليس بذاك وعظمه غيره، وبقية رجاله ثقات."
+        "grade_ar": "قلت: لابن عمر حديث في الصحيح بغير هذا السياق.\nرواه الطبراني، وفيه علي بن سعيد الرازي قال الدارقطني: ليس بذاك وعظمه غيره، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7767,
       "qudsi": 7767
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -625,8 +701,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق السنة وكيف الطلاق",
-      "ms": "باب طلاق السنة وكيف الطلاق",
-      "en": "باب طلاق السنة وكيف الطلاق"
+      "ms": "Bab perceraian Nabi dan bagaimana cara perceraian",
+      "en": "Bab perceraian Nabi dan bagaimana cara melakukannya"
     },
     "arabic": "«وعن أبي الزبير قال: سألت جابرا عن الرجل يطلق امرأته وهي حائض، فقال: طلق ابن عمر امرأته وهي حائض، قال: فأتى عمر النبي - صلى الله عليه وسلم - فأخبره ذلك، فقال رسول الله - صلى الله عليه وسلم: \" فليراجعها، فإنها امرأته».\nرواه أحمد، ورجاله رجال الصحيح خلا ابن لهيعة، وحديثه حسن.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح خلا ابن لهيعة، وحديثه حسن.",
@@ -636,13 +712,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح خلا ابن لهيعة، وحديثه حسن.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح خلا ابن لهيعة، وحديثه حسن."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح خلا ابن لهيعة، وحديثه حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7768,
       "qudsi": 7768
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -656,8 +736,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق السنة وكيف الطلاق",
-      "ms": "باب طلاق السنة وكيف الطلاق",
-      "en": "باب طلاق السنة وكيف الطلاق"
+      "ms": "Bab perceraian Nabi dan bagaimana cara perceraian",
+      "en": "Bab perceraian Nabi dan bagaimana cara melakukannya"
     },
     "arabic": "«وعن أبي موسى الأشعري عن النبي - صلى الله عليه وسلم - قال لامرأته: \" قد طلقتك قد راجعتك ليس هو طلاق المسلمين طلقوا المرأة في قبل طهرها».\nرواه الطبراني في الأوسط، وهذا لفظه، والكبير إلا أنه قال: عن حميد بن عبد الرحمن الحميري قال: «بلغ أبا موسى أن النبي - صلى الله عليه وسلم - غضب على الأشعريين فقال: يا رسول الله أبلغت أنك غضبت على الأشعريين؟ قال: \" أجل إن أحدهم يقول: قد نكحت قد طلقت» فذكر نحوه، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وهذا لفظه، والكبير إلا أنه قال: عن حميد بن عبد الرحمن الحميري قال: «بلغ أبا موسى أن النبي - صلى الله عليه وسلم - غضب على الأشعريين فقال: يا رسول الله أبلغت أنك غضبت على الأشعريين؟ قال: \" أجل إن أحدهم يقول: قد نكحت قد طلقت» فذكر نحوه، ورجاله ثقات.",
@@ -667,13 +747,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وهذا لفظه، والكبير إلا أنه قال: عن حميد بن عبد الرحمن الحميري قال: «بلغ أبا موسى أن النبي - صلى الله عليه وسلم - غضب على الأشعريين فقال: يا رسول الله أبلغت أنك غضبت على الأشعريين؟ قال: \" أجل إن أحدهم يقول: قد نكحت قد طلقت» فذكر نحوه، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وهذا لفظه، والكبير إلا أنه قال: عن حميد بن عبد الرحمن الحميري قال: «بلغ أبا موسى أن النبي - صلى الله عليه وسلم - غضب على الأشعريين فقال: يا رسول الله أبلغت أنك غضبت على الأشعريين؟ قال: \" أجل إن أحدهم يقول: قد نكحت قد طلقت» فذكر نحوه، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وهذا لفظه، والكبير إلا أنه قال: عن حميد بن عبد الرحمن الحميري قال: «بلغ أبا موسى أن النبي - صلى الله عليه وسلم - غضب على الأشعريين فقال: يا رسول الله أبلغت أنك غضبت على الأشعريين؟ قال: \" أجل إن أحدهم يقول: قد نكحت قد طلقت» فذكر نحوه، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7769,
       "qudsi": 7769
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -687,8 +771,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق السنة وكيف الطلاق",
-      "ms": "باب طلاق السنة وكيف الطلاق",
-      "en": "باب طلاق السنة وكيف الطلاق"
+      "ms": "Bab perceraian Nabi dan bagaimana cara perceraian",
+      "en": "Bab perceraian Nabi dan bagaimana cara melakukannya"
     },
     "arabic": "وعن ابن عباس عن النبي - صلى الله عليه وسلم - قال: «لا طلاق إلا لعدة، ولا عتق إلا لوجه الله \"».\nرواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
@@ -698,13 +782,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه أحمد بن سعيد بن فرقد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7770,
       "qudsi": 7770
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -718,8 +806,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق السنة وكيف الطلاق",
-      "ms": "باب طلاق السنة وكيف الطلاق",
-      "en": "باب طلاق السنة وكيف الطلاق"
+      "ms": "Bab perceraian Nabi dan bagaimana cara perceraian",
+      "en": "Bab perceraian Nabi dan bagaimana cara melakukannya"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود: طلقوهن لعدتهن، قال عبد الله: الطلاق في طهر غير جماع.\nرواه الطبراني، وفيه إسحاق بن إبراهيم العبدي، ولم أعرفه.",
     "takhrij": "رواه الطبراني، وفيه إسحاق بن إبراهيم العبدي، ولم أعرفه.",
@@ -729,13 +817,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه إسحاق بن إبراهيم العبدي، ولم أعرفه.",
-        "grade_ar": "رواه الطبراني، وفيه إسحاق بن إبراهيم العبدي، ولم أعرفه."
+        "grade_ar": "رواه الطبراني، وفيه إسحاق بن إبراهيم العبدي، ولم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7771,
       "qudsi": 7771
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -749,8 +841,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق العبد",
-      "ms": "باب طلاق العبد",
-      "en": "باب طلاق العبد"
+      "ms": "Bab perceraian hamba",
+      "en": "Bab mengenai perceraian hamba sahaya"
     },
     "arabic": "«عن أم سلمة أن غلاما لها طلق امرأته حرة تطليقتين، فاستفتت أم سلمة النبي - صلى الله عليه وسلم، فقال رسول الله - صلى الله عليه وسلم: \" حرمت عليه حتى تنكح زوجا غيره \".\nرواه الطبراني، وفيه عبد الله بن زياد بن سمعان، وهو متروك كذاب.",
     "takhrij": "رواه الطبراني، وفيه عبد الله بن زياد بن سمعان، وهو متروك كذاب.",
@@ -760,13 +852,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عبد الله بن زياد بن سمعان، وهو متروك كذاب.",
-        "grade_ar": "رواه الطبراني، وفيه عبد الله بن زياد بن سمعان، وهو متروك كذاب."
+        "grade_ar": "رواه الطبراني، وفيه عبد الله بن زياد بن سمعان، وهو متروك كذاب.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 7772,
       "qudsi": 7772
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -780,8 +876,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق العبد",
-      "ms": "باب طلاق العبد",
-      "en": "باب طلاق العبد"
+      "ms": "Bab perceraian hamba",
+      "en": "Bab mengenai perceraian hamba sahaya"
     },
     "arabic": "وعن عبد الله قال: الطلاق للرجال والعدة بالنساء.\nرواه الطبراني، ورجال أحد الإسنادين رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجال أحد الإسنادين رجال الصحيح.",
@@ -791,13 +887,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجال أحد الإسنادين رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجال أحد الإسنادين رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجال أحد الإسنادين رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7773,
       "qudsi": 7773
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -811,8 +911,8 @@
     },
     "chapter_title": {
       "ar": "باب ألفاظ الطلاق",
-      "ms": "باب ألفاظ الطلاق",
-      "en": "باب ألفاظ الطلاق"
+      "ms": "Bab istilah-istilah dalam perceraian",
+      "en": "Bab istilah-istilah dalam perceraian"
     },
     "arabic": "عن عبد الله - رضي الله عنه - قال: إذا قال لامرأته: أمرك بيدك أو استفتحي بأمرك أو وهبها لأهلها فقبلوها فهي واحدة بائنة.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -822,13 +922,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7774,
       "qudsi": 7774
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -842,8 +946,8 @@
     },
     "chapter_title": {
       "ar": "باب ألفاظ الطلاق",
-      "ms": "باب ألفاظ الطلاق",
-      "en": "باب ألفاظ الطلاق"
+      "ms": "Bab istilah-istilah dalam perceraian",
+      "en": "Bab istilah-istilah dalam perceraian"
     },
     "arabic": "وعن عبد الله قال: في الموهوبة: إن قبلوها فهي واحدة، وهو أحق بها، وإن لم يقبلوها فليس بشيء.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -853,13 +957,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7775,
       "qudsi": 7775
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -873,8 +981,8 @@
     },
     "chapter_title": {
       "ar": "باب ألفاظ الطلاق",
-      "ms": "باب ألفاظ الطلاق",
-      "en": "باب ألفاظ الطلاق"
+      "ms": "Bab istilah-istilah dalam perceraian",
+      "en": "Bab istilah-istilah dalam perceraian"
     },
     "arabic": "وعن ابن مسعود قال: في الحرام كفارة يمين ..",
     "takhrij": "",
@@ -898,8 +1006,8 @@
     },
     "chapter_title": {
       "ar": "باب ألفاظ الطلاق",
-      "ms": "باب ألفاظ الطلاق",
-      "en": "باب ألفاظ الطلاق"
+      "ms": "Bab istilah-istilah dalam perceraian",
+      "en": "Bab istilah-istilah dalam perceraian"
     },
     "arabic": "وفي رواية: هي يمين يكفرها.",
     "takhrij": "",
@@ -923,8 +1031,8 @@
     },
     "chapter_title": {
       "ar": "باب ألفاظ الطلاق",
-      "ms": "باب ألفاظ الطلاق",
-      "en": "باب ألفاظ الطلاق"
+      "ms": "Bab istilah-istilah dalam perceraian",
+      "en": "Bab istilah-istilah dalam perceraian"
     },
     "arabic": "وفي رواية: إن كان نوى طلاقا، وإلا فهي يمين.\nرواها كلها الطبراني، ورجاله ثقات إلا أن مجاهدا لم يدرك ابن مسعود.",
     "takhrij": "رواها كلها الطبراني، ورجاله ثقات إلا أن مجاهدا لم يدرك ابن مسعود.",
@@ -934,13 +1042,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواها كلها الطبراني، ورجاله ثقات إلا أن مجاهدا لم يدرك ابن مسعود.",
-        "grade_ar": "رواها كلها الطبراني، ورجاله ثقات إلا أن مجاهدا لم يدرك ابن مسعود."
+        "grade_ar": "رواها كلها الطبراني، ورجاله ثقات إلا أن مجاهدا لم يدرك ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7778,
       "qudsi": 7778
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -954,8 +1066,8 @@
     },
     "chapter_title": {
       "ar": "باب ألفاظ الطلاق",
-      "ms": "باب ألفاظ الطلاق",
-      "en": "باب ألفاظ الطلاق"
+      "ms": "Bab istilah-istilah dalam perceraian",
+      "en": "Bab istilah-istilah dalam perceraian"
     },
     "arabic": "وعن الضحاك أن عمر وابن مسعود قالا: في الحرام كفارة يمين.\nرواه الطبراني، وفيه جويبر، وهو متروك، والضحاك لم يدرك ابن مسعود.",
     "takhrij": "رواه الطبراني، وفيه جويبر، وهو متروك، والضحاك لم يدرك ابن مسعود.",
@@ -965,13 +1077,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه جويبر، وهو متروك، والضحاك لم يدرك ابن مسعود.",
-        "grade_ar": "رواه الطبراني، وفيه جويبر، وهو متروك، والضحاك لم يدرك ابن مسعود."
+        "grade_ar": "رواه الطبراني، وفيه جويبر، وهو متروك، والضحاك لم يدرك ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7779,
       "qudsi": 7779
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -985,8 +1101,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق الرجعة",
-      "ms": "باب طلاق الرجعة",
-      "en": "باب طلاق الرجعة"
+      "ms": "Bab perceraian balik",
+      "en": "Bab mengenai perceraian balik"
     },
     "arabic": "عن عبد الله أنه كان عند عمر بن الخطاب فجاءه رجل وامرأته، فقال: امرأتي طلقتها، ثم راجعتها فقالت المرأة: أما إن لم يحملني الذي كان منك أن أحدث الأمر على وجهه فقال عمر: حدثي، فقالت: طلقني، ثم تركني حتى إذا كان في آخر ثلاث حيض، وانقطع عني الدم وضعت غسلي ورددت بابي فنزعت ثيابي فقرع الباب، وقال: قد راجعتك قد راجعتك فتركت غسلي ولبست ثيابي فقال عمر: ما تقول فيها يا ابن أم عبد؟ فقلت: أراه أحق بها ما دون أن تحل لها الصلاة، فقال عمر: نعم ما رأيت، وأنا أرى ذلك.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -996,13 +1112,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7780,
       "qudsi": 7780
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1016,8 +1136,8 @@
     },
     "chapter_title": {
       "ar": "باب طلاق الرجعة",
-      "ms": "باب طلاق الرجعة",
-      "en": "باب طلاق الرجعة"
+      "ms": "Bab perceraian balik",
+      "en": "Bab mengenai perceraian balik"
     },
     "arabic": "وعن أبي عبيدة بن عبد الله بن مسعود قال: أرسل عثمان إلى أبي يسأله عنها، فقال أبي: كيف تفتي منافقا؟ فقال عثمان: نعيذك بالله أن تكون منافقا، ونعوذ بالله أن يكون مثل هذا في الإسلام، ثم تموت، ولم تبينه قال: فإني أرى أنه أحق بها حتى تغتسل من الحيضة الثالثة، وقد حل لها الصلاة قال: فلا أعلم عثمان إلا أخذ بذلك.\nرواه الطبراني، وفيه زيد بن رفيع، وهو ضعيف. وأبو عبيدة لم يسمع من أبيه.",
     "takhrij": "رواه الطبراني، وفيه زيد بن رفيع، وهو ضعيف. وأبو عبيدة لم يسمع من أبيه.",
@@ -1027,13 +1147,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه زيد بن رفيع، وهو ضعيف. وأبو عبيدة لم يسمع من أبيه.",
-        "grade_ar": "رواه الطبراني، وفيه زيد بن رفيع، وهو ضعيف. وأبو عبيدة لم يسمع من أبيه."
+        "grade_ar": "رواه الطبراني، وفيه زيد بن رفيع، وهو ضعيف. وأبو عبيدة لم يسمع من أبيه.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7781,
       "qudsi": 7781
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1047,8 +1171,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن طلق أكثر من ثلاث",
-      "ms": "باب فيمن طلق أكثر من ثلاث",
-      "en": "باب فيمن طلق أكثر من ثلاث"
+      "ms": "Bab dalam orang yang melantunkan lebih daripada tiga kali",
+      "en": "Bab mengenai orang yang melantunkan lebih daripada tiga kali"
     },
     "arabic": "«عن عبادة بن الصامت - رضي الله عنه - قال: طلق جدي امرأة له ألف تطليقة فانطلقت إلى النبي - صلى الله عليه وسلم - فسألته فقال: \" أما اتقى الله جدك أما ثلاثة فله، وأما تسعمائة وسبعة وتسعون فعدوان وظلم، إن شاء الله عذبه، وإن شاء غفر له».",
     "takhrij": "",
@@ -1072,8 +1196,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن طلق أكثر من ثلاث",
-      "ms": "باب فيمن طلق أكثر من ثلاث",
-      "en": "باب فيمن طلق أكثر من ثلاث"
+      "ms": "Bab dalam orang yang melantunkan lebih daripada tiga kali",
+      "en": "Bab mengenai orang yang melantunkan lebih daripada tiga kali"
     },
     "arabic": "وفي رواية: «عن عبادة أيضا قال: طلق بعض آبائي امرأة ألفا فانطلق بنوه إلى رسول الله - صلى الله عليه وسلم - فقالوا: يا رسول الله إن أبانا طلق أمنا ألفا، فهل له من مخرج؟ قال: \" إن أباكم لم يتق الله - تعالى - فيجعل له من أمره مخرجا بانت منه بثلاث على غير السنة وتسعمائة وسبع وتسعون إثم في عنقه».\nرواه كله الطبراني، وفيه عبيد الله بن الوليد الوصافي العجلي، وهو ضعيف.",
     "takhrij": "رواه كله الطبراني، وفيه عبيد الله بن الوليد الوصافي العجلي، وهو ضعيف.",
@@ -1083,13 +1207,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه كله الطبراني، وفيه عبيد الله بن الوليد الوصافي العجلي، وهو ضعيف.",
-        "grade_ar": "رواه كله الطبراني، وفيه عبيد الله بن الوليد الوصافي العجلي، وهو ضعيف."
+        "grade_ar": "رواه كله الطبراني، وفيه عبيد الله بن الوليد الوصافي العجلي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7783,
       "qudsi": 7783
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1103,8 +1231,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن طلق أكثر من ثلاث",
-      "ms": "باب فيمن طلق أكثر من ثلاث",
-      "en": "باب فيمن طلق أكثر من ثلاث"
+      "ms": "Bab dalam orang yang melantunkan lebih daripada tiga kali",
+      "en": "Bab mengenai orang yang melantunkan lebih daripada tiga kali"
     },
     "arabic": "وعن علقمة قال: جاء ابن مسعود رجل فقال: إني طلقت امرأتي تسعا وتسعين، وإني سألت فقيل: قد بانت مني، فقال ابن مسعود: قد أحبوا أن يفرقوا بينك وبينها، قال: فما تقول - رحمك الله؟ فظن أنه سيرخص له، فقال: ثلاث تبينها منك وسائرهن عدوان.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -1114,13 +1242,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7784,
       "qudsi": 7784
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1134,8 +1266,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن طلق أكثر من ثلاث",
-      "ms": "باب فيمن طلق أكثر من ثلاث",
-      "en": "باب فيمن طلق أكثر من ثلاث"
+      "ms": "Bab dalam orang yang melantunkan lebih daripada tiga kali",
+      "en": "Bab mengenai orang yang melantunkan lebih daripada tiga kali"
     },
     "arabic": "وعن علقمة قال: أتى رجل ابن مسعود - رضي الله عنه - فقال: إني طلقت امرأتي عدد النجوم فقال ابن مسعود: في نساء أهل - كلمة لا أحفظها.\nوجاءه رجل فقال: إني طلقت امرأتي ثمانيا، فقال ابن مسعود: أيريد هؤلاء أن تبين منك؟ قال: نعم.\nقال ابن مسعود: يا أيها الناس قد بين الله الطلاق، فمن طلق كما أمره الله فقد بين، ومن لبس به جعلنا به لبسه، والله لا تلبسون على أنفسكم ونحمله عنكم - يعني هو كما تقولون.\nقال: ونرى قول ابن مسعود - كلمة لا أحفظها - أنه لو كان عنده نساء أهل الأرض، ثم قال هذه ذهبن كلهن.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -1145,13 +1277,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7785,
       "qudsi": 7785
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1165,8 +1301,8 @@
     },
     "chapter_title": {
       "ar": "باب تعليق الطلاق",
-      "ms": "باب تعليق الطلاق",
-      "en": "باب تعليق الطلاق"
+      "ms": "Bab menandakan perceraian",
+      "en": "Bab menandakan perceraian"
     },
     "arabic": "عن عروة بن الزبير قال: ضرب الزبير أسماء بنت أبي بكر فصاحت بعبد الله بن الزبير فأقبل، فلما رآه قال: أمك طالق إن دخلت، فقال له عبد الله: أتجعل أمي عرضة ليمينك، فاقتحم عليه، فخلصها، فبانت منه، قال: ولقد كنت غلاما ربما أخذت\nبشعر منكبي الزبير.\nرواه الطبراني، وفيه عبد الله بن محمد بن يحيى بن عروة، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه عبد الله بن محمد بن يحيى بن عروة، وهو ضعيف.",
@@ -1176,13 +1312,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عبد الله بن محمد بن يحيى بن عروة، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه عبد الله بن محمد بن يحيى بن عروة، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه عبد الله بن محمد بن يحيى بن عروة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7786,
       "qudsi": 7786
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1196,8 +1336,8 @@
     },
     "chapter_title": {
       "ar": "باب متعة الطلاق",
-      "ms": "باب متعة الطلاق",
-      "en": "باب متعة الطلاق"
+      "ms": "Bab perceraian sementara",
+      "en": "Bab mengenai perceraian sementara"
     },
     "arabic": "«عن أبي أسيد وسهل بن سعد قالا: مر بنا رسول الله - صلى الله عليه وسلم - وأصحاب له فخرجنا معه حتى انطلقنا إلى حائط يقال له: الشوط، حتى إذا انتهينا إلى حائطين منهما جلسنا بينهما، فقال رسول الله - صلى الله عليه وسلم: \" اجلسوا \" ودخل هو وأتى بالجونية، فعزلت في بيت [في النخل] أميمة ابنة النعمان بن شرحبيل ومعها داية، فلما دخل عليها رسول الله - صلى الله عليه وسلم - قال: \" هبي لي نفسك \" قالت: وهل تهب الملكة نفسها للسوقة؟ قال أبي: وقال غير أبي حميد: امرأة من بني الجون، يقال لها أميمة قالت: أعوذ بالله منك، قال: \" لقد عذت بمعاذ \" ثم خرج علينا فقال: \" يا أبا أسيد اكسها رازقيتين وألحقها بأهلها».\nقلت: حديث أبي أسيد وحده رواه الطبراني باختصار.\nرواه كله أحمد، ورجاله رجال الصحيح.",
     "takhrij": "قلت: حديث أبي أسيد وحده رواه الطبراني باختصار.\nرواه كله أحمد، ورجاله رجال الصحيح.",
@@ -1207,13 +1347,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: حديث أبي أسيد وحده رواه الطبراني باختصار.\nرواه كله أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: حديث أبي أسيد وحده رواه الطبراني باختصار.\nرواه كله أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: حديث أبي أسيد وحده رواه الطبراني باختصار.\nرواه كله أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7787,
       "qudsi": 7787
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1227,8 +1371,8 @@
     },
     "chapter_title": {
       "ar": "باب متعة الطلاق",
-      "ms": "باب متعة الطلاق",
-      "en": "باب متعة الطلاق"
+      "ms": "Bab perceraian sementara",
+      "en": "Bab mengenai perceraian sementara"
     },
     "arabic": "وعن سويد بن غفلة قال: «كانت عائشة بنت خليفة الخثعمية عند الحسن بن علي فلما أصيب علي وبويع للحسن بالخلافة دخل عليها، فقالت: ليهنك الخلافة، فقال لها: أتظهرين الشماتة بقتل علي، انطلقي فأنت طالق ثلاثا، فتقنعت بسلع لها، وجلست في ناحية البيت وقالت: أما والله ما أردت ما ذهبت إليه، فأقامت حتى انقضت عدتها، ثم تحولت عنه، فبعث إليها ببقية بقيت لها من صداقها عليه وبمتعة عشرة آلاف فلما جاءها الرسول بذلك قالت:\nمتاع قليل من حبيب مفارق.\nفلما رجع الرسول إلى الحسن فأخبره بما قالت بكى الحسن بن علي وقال: لولا أني سمعت جدي رسول الله - صلى الله عليه وسلم - أو سمعت أبي يحدث عن جدي أنه قال: \" إذا طلق الرجل امرأته ثلاثا عند الأقراء أو طلقها ثلاثا مبهمة، لم تحل له حتى تنكح زوجا غيره \" لراجعتها».\nرواه الطبراني، وفي رجاله ضعف، وقد وثقوا.",
     "takhrij": "رواه الطبراني، وفي رجاله ضعف، وقد وثقوا.",
@@ -1238,13 +1382,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفي رجاله ضعف، وقد وثقوا.",
-        "grade_ar": "رواه الطبراني، وفي رجاله ضعف، وقد وثقوا."
+        "grade_ar": "رواه الطبراني، وفي رجاله ضعف، وقد وثقوا.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7788,
       "qudsi": 7788
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1258,8 +1406,8 @@
     },
     "chapter_title": {
       "ar": "باب متعة الطلاق",
-      "ms": "باب متعة الطلاق",
-      "en": "باب متعة الطلاق"
+      "ms": "Bab perceraian sementara",
+      "en": "Bab mengenai perceraian sementara"
     },
     "arabic": "وعن أبي إسحاق قال: متع الحسن بن علي - رضي الله عنهما - امرأة بعشرين ألفا فلما أتيت بها ووضعتها بين يديها قالت:\nمتاع قليل من حبيب مفارق ..",
     "takhrij": "",
@@ -1283,8 +1431,8 @@
     },
     "chapter_title": {
       "ar": "باب متعة الطلاق",
-      "ms": "باب متعة الطلاق",
-      "en": "باب متعة الطلاق"
+      "ms": "Bab perceraian sementara",
+      "en": "Bab mengenai perceraian sementara"
     },
     "arabic": "وفي رواية: متع الحسن بن علي - رضي الله عنهما - امرأتين بعشرين ألفا وزقاق من عسل فقالت إحداهما: وأراها حنيفة: متاع قليل من حبيب مفارق ..\nرواه\nكله الطبراني، ورجال الأول رجال الصحيح.",
     "takhrij": "رواه",
@@ -1294,13 +1442,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه",
-        "grade_ar": "رواه"
+        "grade_ar": "رواه",
+        "grade_ms": "",
+        "grade_en": ""
       }
     ],
     "numbering": {
       "universal": 7790,
       "qudsi": 7790
-    }
+    },
+    "takhrij_ms": "",
+    "takhrij_en": ""
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1314,8 +1466,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "عن أنس - رضي الله عنه - «أن رسول الله - صلى الله عليه وسلم - سئل عن رجل كانت تحته امرأة فطلقها ثلاثا فتزوجها بعده رجل فطلقها قبل أن يدخل بها أتحل لزوجها الأول؟ قال: فقال رسول الله - صلى الله عليه وسلم: \" لا حتى يذوق الآخر ما ذاق الأول من عسيلتها وذاقت من عسيلته \".\nرواه أحمد، والبزار، وأبو يعلى إلا أنه قال: فمات عنها قبل أن يدخل بها»، والطبراني في الأوسط، ورجاله رجال الصحيح خلا محمد بن دينار الطاحي، وقد وثقه أبو حاتم، وأبو زرعة وابن حبان، وفيه كلام لا يضر.",
     "takhrij": "رواه أحمد، والبزار، وأبو يعلى إلا أنه قال: فمات عنها قبل أن يدخل بها»، والطبراني في الأوسط، ورجاله رجال الصحيح خلا محمد بن دينار الطاحي، وقد وثقه أبو حاتم، وأبو زرعة وابن حبان، وفيه كلام لا يضر.",
@@ -1325,13 +1477,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والبزار، وأبو يعلى إلا أنه قال: فمات عنها قبل أن يدخل بها»، والطبراني في الأوسط، ورجاله رجال الصحيح خلا محمد بن دينار الطاحي، وقد وثقه أبو حاتم، وأبو زرعة وابن حبان، وفيه كلام لا يضر.",
-        "grade_ar": "رواه أحمد، والبزار، وأبو يعلى إلا أنه قال: فمات عنها قبل أن يدخل بها»، والطبراني في الأوسط، ورجاله رجال الصحيح خلا محمد بن دينار الطاحي، وقد وثقه أبو حاتم، وأبو زرعة وابن حبان، وفيه كلام لا يضر."
+        "grade_ar": "رواه أحمد، والبزار، وأبو يعلى إلا أنه قال: فمات عنها قبل أن يدخل بها»، والطبراني في الأوسط، ورجاله رجال الصحيح خلا محمد بن دينار الطاحي، وقد وثقه أبو حاتم، وأبو زرعة وابن حبان، وفيه كلام لا يضر.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7791,
       "qudsi": 7791
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1345,8 +1501,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن عبد الرحمن بن الزبير «أن رفاعة بن سموال طلق امرأته فأتت النبي - صلى الله عليه وسلم - فقالت: يا رسول الله قد تزوجني عبد الرحمن وما معه إلا مثل هذه وأومأت إلى هدبة من ثوبها فجعل رسول الله - صلى الله عليه وسلم - يعرض عن كلامها، ثم قال لها: \" تريدين أن ترجعي إلى رفاعة، لا حتى تذوقي عسيلته ويذوق عسيلتك».\nرواه البزار، والطبراني، ورجالهما ثقات، وقد رواه مالك في الموطأ مرسلا، وهو هنا متصل.",
     "takhrij": "رواه البزار، والطبراني، ورجالهما ثقات، وقد رواه مالك في الموطأ مرسلا، وهو هنا متصل.",
@@ -1356,13 +1512,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني، ورجالهما ثقات، وقد رواه مالك في الموطأ مرسلا، وهو هنا متصل.",
-        "grade_ar": "رواه البزار، والطبراني، ورجالهما ثقات، وقد رواه مالك في الموطأ مرسلا، وهو هنا متصل."
+        "grade_ar": "رواه البزار، والطبراني، ورجالهما ثقات، وقد رواه مالك في الموطأ مرسلا، وهو هنا متصل.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi thiqah. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Includes trustworthy (thiqah) narrators. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7792,
       "qudsi": 7792
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi thiqah. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Includes trustworthy (thiqah) narrators. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1376,8 +1536,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن عبيد الله والفضل بن العباس - رضي الله عنهما - «أن الغميصاء أو الرميصاء جاءت تشكو زوجها إلى رسول الله - صلى الله عليه وسلم - فقالت: إنه لا يصل إليها، قال: فقال: كذبت يا رسول الله إني لأفعل، ولكنها تريد أن ترجع إلى زوجها الأول قال: فقال رسول الله - صلى الله عليه وسلم: \" لا تحل له حتى يذوق عسيلتها».\nرواه أبو يعلى، ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، ورجاله رجال الصحيح.",
@@ -1387,13 +1547,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7793,
       "qudsi": 7793
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1407,8 +1571,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن ابن عمر أن رسول الله - صلى الله عليه وسلم - قال: «المطلقة ثلاثا لا تحل لزوجها الأول حتى تنكح زوجا غيره ويخالطها ويذوق من عسيلتها».\nرواه الطبراني، وأبو يعلى إلا أنه قال بمثل حديث عائشة، وهو بنحو هذا، ورجال أبي يعلى رجال الصحيح.",
     "takhrij": "رواه الطبراني، وأبو يعلى إلا أنه قال بمثل حديث عائشة، وهو بنحو هذا، ورجال أبي يعلى رجال الصحيح.",
@@ -1418,13 +1582,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وأبو يعلى إلا أنه قال بمثل حديث عائشة، وهو بنحو هذا، ورجال أبي يعلى رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وأبو يعلى إلا أنه قال بمثل حديث عائشة، وهو بنحو هذا، ورجال أبي يعلى رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وأبو يعلى إلا أنه قال بمثل حديث عائشة، وهو بنحو هذا، ورجال أبي يعلى رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7794,
       "qudsi": 7794
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1438,8 +1606,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن عائشة\nقالت: «كانت امرأة من بني قريظة يقال لها: تميمة تحت عبد الرحمن بن الزبير فطلقها فتزوجها رفاعة من بني قريظة، ثم فارقها فأرادت أن ترجع إلى عبد الرحمن بن الزبير فقالت: يا رسول الله ما ذاك منه إلا كهدبة ثوبي هذا!! فقال: \" والله يا تميمة لا ترجعين إلى عبد الرحمن حتى يذوق عسيلتك رجل غيره \"، قالت: يا رسول الله إنه [كان] قد جاءني هبة».\nقلت: هو في الصحيح خلا تسميتها: تميمة.\nرواه الطبراني في الكبير، والأوسط، وفيه ابن إسحاق، وهو مدلس.",
     "takhrij": "قلت: هو في الصحيح خلا تسميتها: تميمة.\nرواه الطبراني في الكبير، والأوسط، وفيه ابن إسحاق، وهو مدلس.",
@@ -1449,13 +1617,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هو في الصحيح خلا تسميتها: تميمة.\nرواه الطبراني في الكبير، والأوسط، وفيه ابن إسحاق، وهو مدلس.",
-        "grade_ar": "قلت: هو في الصحيح خلا تسميتها: تميمة.\nرواه الطبراني في الكبير، والأوسط، وفيه ابن إسحاق، وهو مدلس."
+        "grade_ar": "قلت: هو في الصحيح خلا تسميتها: تميمة.\nرواه الطبراني في الكبير، والأوسط، وفيه ابن إسحاق، وهو مدلس.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7795,
       "qudsi": 7795
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1469,8 +1641,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن ابن مسعود في التي تطلق ثلاثا قبل أن يدخل بها لا تحل له حتى تنكح زوجا غيره.\nرواه الطبراني، ورجاله رجال الصحيح خلا عاصم بن أبي النجود، وهو ثقة، وفيه ضعف.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح خلا عاصم بن أبي النجود، وهو ثقة، وفيه ضعف.",
@@ -1480,13 +1652,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح خلا عاصم بن أبي النجود، وهو ثقة، وفيه ضعف.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح خلا عاصم بن أبي النجود، وهو ثقة، وفيه ضعف."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح خلا عاصم بن أبي النجود، وهو ثقة، وفيه ضعف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7796,
       "qudsi": 7796
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1500,8 +1676,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن ابن مسعود أنه كان يقول: لا يحلها لزوجها وطء سيدها.\nرواه الطبراني ورجاله رجال الصحيح، إلا أن ابن جريج قال: أخبرت عن عاصم ومسروق وإبراهيم النخعي، ولم يسم من أخبره.",
     "takhrij": "رواه الطبراني ورجاله رجال الصحيح، إلا أن ابن جريج قال: أخبرت عن عاصم ومسروق وإبراهيم النخعي، ولم يسم من أخبره.",
@@ -1511,13 +1687,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح، إلا أن ابن جريج قال: أخبرت عن عاصم ومسروق وإبراهيم النخعي، ولم يسم من أخبره.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح، إلا أن ابن جريج قال: أخبرت عن عاصم ومسروق وإبراهيم النخعي، ولم يسم من أخبره."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح، إلا أن ابن جريج قال: أخبرت عن عاصم ومسروق وإبراهيم النخعي، ولم يسم من أخبره.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7797,
       "qudsi": 7797
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1531,8 +1711,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وعن عائشة أن النبي - صلى الله عليه وسلم - قال: «العسيلة: الجماع».\nرواه أحمد، وأبو يعلى، وفيه أبو عبد الملك المكي، ولم أعرفه بغير هذا الحديث، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وأبو يعلى، وفيه أبو عبد الملك المكي، ولم أعرفه بغير هذا الحديث، وبقية رجاله رجال الصحيح.",
@@ -1542,13 +1722,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو يعلى، وفيه أبو عبد الملك المكي، ولم أعرفه بغير هذا الحديث، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وأبو يعلى، وفيه أبو عبد الملك المكي، ولم أعرفه بغير هذا الحديث، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وأبو يعلى، وفيه أبو عبد الملك المكي، ولم أعرفه بغير هذا الحديث، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7798,
       "qudsi": 7798
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1562,8 +1746,8 @@
     },
     "chapter_title": {
       "ar": "باب متى تحل المبتوتة",
-      "ms": "باب متى تحل المبتوتة",
-      "en": "باب متى تحل المبتوتة"
+      "ms": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai",
+      "en": "Bab bila dibolehkan bersuami lagi perempuan yang telah bercerai"
     },
     "arabic": "وفي رواية عند أبي يعلى عن عائشة أن النبي - صلى الله عليه وسلم - إنما عنى بالعسيلة النكاح ..",
     "takhrij": "",
@@ -1587,8 +1771,8 @@
     },
     "chapter_title": {
       "ar": "باب التخيير",
-      "ms": "باب التخيير",
-      "en": "باب التخيير"
+      "ms": "Bab memberi pilihan",
+      "en": "Bab memberi pilihan"
     },
     "arabic": "عن ابن عمر «أن النبي - صلى الله عليه وسلم - حين خير نساءه كانت التي اختارت نفسها امرأة من بني هلال».\nرواه الطبراني في الأوسط، وفيه عاصم بن عمر العمري وثقه ابن حبان، وضعفه الجمهور، وقال الترمذي: متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عاصم بن عمر العمري وثقه ابن حبان، وضعفه الجمهور، وقال الترمذي: متروك.",
@@ -1598,13 +1782,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عاصم بن عمر العمري وثقه ابن حبان، وضعفه الجمهور، وقال الترمذي: متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عاصم بن عمر العمري وثقه ابن حبان، وضعفه الجمهور، وقال الترمذي: متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عاصم بن عمر العمري وثقه ابن حبان، وضعفه الجمهور، وقال الترمذي: متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7800,
       "qudsi": 7800
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1618,8 +1806,8 @@
     },
     "chapter_title": {
       "ar": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "ms": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "en": "باب تخيير الأمة إذا عتقت وهي تحت العبد"
+      "ms": "Bab memberi pilihan kepada budak perempuan ketika ia telah diasingkan dan masih dalam pembangkahan hamba laki-lakinya",
+      "en": "Bab memberi pilihan kepada budak perempuan ketika telah diasingkan dan masih dalam pembangkahan pembangkah hamba laki-lakinya"
     },
     "arabic": "عن عمرو بن أمية قال: سمعت رجالا يتحدثون عن النبي - صلى الله عليه وسلم - أنه قال: «إذا عتقت الأمة فهي بالخيار ما لم يطأها، إن شاءت فارقته وإن وطئها فلا خيار لها، ولا تستطيع فراقه».\nرواه أحمد متصلا هكذا ومرسلا من طريق آخر، وفي المتصل الفضل بن عمرو بن أمية، وهو مستور وابن لهيعة حديثه حسن، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد متصلا هكذا ومرسلا من طريق آخر، وفي المتصل الفضل بن عمرو بن أمية، وهو مستور وابن لهيعة حديثه حسن، وبقية رجاله ثقات.",
@@ -1629,13 +1817,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد متصلا هكذا ومرسلا من طريق آخر، وفي المتصل الفضل بن عمرو بن أمية، وهو مستور وابن لهيعة حديثه حسن، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد متصلا هكذا ومرسلا من طريق آخر، وفي المتصل الفضل بن عمرو بن أمية، وهو مستور وابن لهيعة حديثه حسن، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد متصلا هكذا ومرسلا من طريق آخر، وفي المتصل الفضل بن عمرو بن أمية، وهو مستور وابن لهيعة حديثه حسن، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7801,
       "qudsi": 7801
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1649,8 +1841,8 @@
     },
     "chapter_title": {
       "ar": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "ms": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "en": "باب تخيير الأمة إذا عتقت وهي تحت العبد"
+      "ms": "Bab memberi pilihan kepada budak perempuan ketika ia telah diasingkan dan masih dalam pembangkahan hamba laki-lakinya",
+      "en": "Bab memberi pilihan kepada budak perempuan ketika telah diasingkan dan masih dalam pembangkahan pembangkah hamba laki-lakinya"
     },
     "arabic": "وعن ابن عباس «أن زوج بريرة كان عبدا أسود يسمى مغيثا قال: فكنت أراه\nيتبعها في سكك المدينة يعصر عينيه، قال: فقضى فيها النبي - صلى الله عليه وسلم - أربع قضيات: قضى أن الولاء لمن أعتق وخيرها وأمرها أن تعتد عدة الحرة، قال: وتصدق عليها بصدقة فأهدت منها إلى عائشة فذكرت ذلك للنبي - صلى الله عليه وسلم - فقال: \" هو عليها صدقة وإلينا هدية».\nقلت: في الصحيح بعضه.\nرواه أحمد، والطبراني في الأوسط بنحوه، ورجال أحمد رجال الصحيح.",
     "takhrij": "قلت: في الصحيح بعضه.\nرواه أحمد، والطبراني في الأوسط بنحوه، ورجال أحمد رجال الصحيح.",
@@ -1660,13 +1852,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: في الصحيح بعضه.\nرواه أحمد، والطبراني في الأوسط بنحوه، ورجال أحمد رجال الصحيح.",
-        "grade_ar": "قلت: في الصحيح بعضه.\nرواه أحمد، والطبراني في الأوسط بنحوه، ورجال أحمد رجال الصحيح."
+        "grade_ar": "قلت: في الصحيح بعضه.\nرواه أحمد، والطبراني في الأوسط بنحوه، ورجال أحمد رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7802,
       "qudsi": 7802
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1680,8 +1876,8 @@
     },
     "chapter_title": {
       "ar": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "ms": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "en": "باب تخيير الأمة إذا عتقت وهي تحت العبد"
+      "ms": "Bab memberi pilihan kepada budak perempuan ketika ia telah diasingkan dan masih dalam pembangkahan hamba laki-lakinya",
+      "en": "Bab memberi pilihan kepada budak perempuan ketika telah diasingkan dan masih dalam pembangkahan pembangkah hamba laki-lakinya"
     },
     "arabic": "«وعن ابن عباس قال: أرادت عائشة أن تشتري بريرة فتعتقها فقال مواليها: لا، إلا أن تجعلي لنا الولاء، فذكرت ذلك للنبي - صلى الله عليه وسلم - فقال: \" اشتريها فأعتقيها \" فقال رسول الله - صلى الله عليه وسلم: \" ما بال أقوام يشترطون شرطا ليس في كتاب الله، إن من اشترط شرطا ليس في كتاب الله فهو باطل \".\nقال: وكانت تحت عبد يدعى مغيثا لبني المغيرة، وجعل لها رسول الله - صلى الله عليه وسلم - الخيار.\nقال: وحدث ابن عباس: أن رسول الله - صلى الله عليه وسلم - جعل عدتها عدة الحرة».\nقلت: في الصحيح بعضه.\nرواه الطبراني في الأوسط، وفيه محمد بن جامع العطار، وهو ضعيف.",
     "takhrij": "قلت: في الصحيح بعضه.\nرواه الطبراني في الأوسط، وفيه محمد بن جامع العطار، وهو ضعيف.",
@@ -1691,13 +1887,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: في الصحيح بعضه.\nرواه الطبراني في الأوسط، وفيه محمد بن جامع العطار، وهو ضعيف.",
-        "grade_ar": "قلت: في الصحيح بعضه.\nرواه الطبراني في الأوسط، وفيه محمد بن جامع العطار، وهو ضعيف."
+        "grade_ar": "قلت: في الصحيح بعضه.\nرواه الطبراني في الأوسط، وفيه محمد بن جامع العطار، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7803,
       "qudsi": 7803
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1711,8 +1911,8 @@
     },
     "chapter_title": {
       "ar": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "ms": "باب تخيير الأمة إذا عتقت وهي تحت العبد",
-      "en": "باب تخيير الأمة إذا عتقت وهي تحت العبد"
+      "ms": "Bab memberi pilihan kepada budak perempuan ketika ia telah diasingkan dan masih dalam pembangkahan hamba laki-lakinya",
+      "en": "Bab memberi pilihan kepada budak perempuan ketika telah diasingkan dan masih dalam pembangkahan pembangkah hamba laki-lakinya"
     },
     "arabic": "وعن ابن جريج قال: أخبرت أن ابن مسعود قال: إن عتقت عند عبد فلم تعلم أن لها الخيار، ولم تختر حتى عتق زوجها أو حتى يموت أو تموت توارثا.\nرواه الطبراني، وإسناده منقطع، ورجاله رجال الصحيح - والله تعالى أعلم بالصواب، وهو الكريم الوهاب، وهو معتق الرقاب وفاتح الأبواب.",
     "takhrij": "رواه الطبراني، وإسناده منقطع، ورجاله رجال الصحيح - والله تعالى أعلم بالصواب، وهو الكريم الوهاب، وهو معتق الرقاب وفاتح الأبواب.",
@@ -1722,13 +1922,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وإسناده منقطع، ورجاله رجال الصحيح - والله تعالى أعلم بالصواب، وهو الكريم الوهاب، وهو معتق الرقاب وفاتح الأبواب.",
-        "grade_ar": "رواه الطبراني، وإسناده منقطع، ورجاله رجال الصحيح - والله تعالى أعلم بالصواب، وهو الكريم الوهاب، وهو معتق الرقاب وفاتح الأبواب."
+        "grade_ar": "رواه الطبراني، وإسناده منقطع، ورجاله رجال الصحيح - والله تعالى أعلم بالصواب، وهو الكريم الوهاب، وهو معتق الرقاب وفاتح الأبواب.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7804,
       "qudsi": 7804
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1742,8 +1946,8 @@
     },
     "chapter_title": {
       "ar": "باب الأمة تباع ولها زوج",
-      "ms": "باب الأمة تباع ولها زوج",
-      "en": "باب الأمة تباع ولها زوج"
+      "ms": "Bab budak perempuan dapat dijual dan mempunyai suaminya",
+      "en": "Bab budak perempuan boleh dijual dan mempunyai suaminya"
     },
     "arabic": "عن ابن مسعود في الأمة تباع ولها زوج قال: بيعها طلاقها.\nرواه الطبراني، ورجاله رجال الصحيح، إلا أن إبراهيم لم يسمع من ابن مسعود.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح، إلا أن إبراهيم لم يسمع من ابن مسعود.",
@@ -1753,13 +1957,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح، إلا أن إبراهيم لم يسمع من ابن مسعود.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح، إلا أن إبراهيم لم يسمع من ابن مسعود."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح، إلا أن إبراهيم لم يسمع من ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7805,
       "qudsi": 7805
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1773,8 +1981,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "عن أبي بن كعب قال: «قلت للنبي - صلى الله عليه وسلم: {وأولات الأحمال أجلهن أن يضعن حملهن} [الطلاق: 4] للمطلقة ثلاثا أو المتوفى عنها؟ قال: \" للمطلقة ثلاثا والمتوفى عنها».\nرواه عبد الله بن أحمد، وفيه المثنى بن الصباح، وثقه ابن معين، وضعفه الجمهور.",
     "takhrij": "رواه عبد الله بن أحمد، وفيه المثنى بن الصباح، وثقه ابن معين، وضعفه الجمهور.",
@@ -1784,13 +1992,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه عبد الله بن أحمد، وفيه المثنى بن الصباح، وثقه ابن معين، وضعفه الجمهور.",
-        "grade_ar": "رواه عبد الله بن أحمد، وفيه المثنى بن الصباح، وثقه ابن معين، وضعفه الجمهور."
+        "grade_ar": "رواه عبد الله بن أحمد، وفيه المثنى بن الصباح، وثقه ابن معين، وضعفه الجمهور.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 7806,
       "qudsi": 7806
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1804,8 +2016,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن أبي بن كعب قال: نازعني عمر بن الخطاب في المتوفى عنها وهي حامل، فقلت: تزوج إذا وضعت، فقالت أم الطفيل أم ولدي لعمر ولي: «قد أمر رسول الله - صلى الله عليه وسلم - سبيعة الأسلمية أن تنكح إذا وضعت».\nرواه أحمد، وإسناده حسن إلا أن بسر بن سعيد لم يدرك أبي بن كعب.",
     "takhrij": "رواه أحمد، وإسناده حسن إلا أن بسر بن سعيد لم يدرك أبي بن كعب.",
@@ -1815,13 +2027,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وإسناده حسن إلا أن بسر بن سعيد لم يدرك أبي بن كعب.",
-        "grade_ar": "رواه أحمد، وإسناده حسن إلا أن بسر بن سعيد لم يدرك أبي بن كعب."
+        "grade_ar": "رواه أحمد، وإسناده حسن إلا أن بسر بن سعيد لم يدرك أبي بن كعب.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Its chain is hasan (good). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7807,
       "qudsi": 7807
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its chain is hasan (good). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1835,8 +2051,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن أم الطفيل امرأة أبي بن كعب: أنها سمعت عمر بن الخطاب، وأبي بن كعب يختصمان، فقالت أم الطفيل: «أفلا يسأل عمر بن الخطاب سبيعة الأسلمية؟! توفي عنها زوجها وهي حامل، فوضعت بعد ذلك بأيام، فأنكحها رسول الله صلى الله عليه وسلم».\nرواه أحمد والطبراني أتم منه، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد والطبراني أتم منه، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
@@ -1846,13 +2062,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني أتم منه، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد والطبراني أتم منه، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد والطبراني أتم منه، وفيه ابن لهيعة، وحديثه حسن، وفيه ضعف، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7808,
       "qudsi": 7808
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1866,8 +2086,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن عبد الله بن مسعود «أن سبيعة الأسلمية بنت الحارث وضعت حملها بعد وفاة زوجها بعد خمس عشرة ليلة، فدخل عليها أبو السنابل فقال: كأنك تحدثين نفسك بالباءة؟ ما لك ذلك حتى ينقضي أبعد الأجلين، فانطلقت إلى رسول الله - صلى الله عليه\nوسلم - فأخبرته بما قال أبو السنابل، فقال رسول الله - صلى الله عليه وسلم: \" كذب أبو السنابل، إذا أتاك أحد ترضينه فأتي به \" أو قال: \" فأتيني \" فأخبرها أن عدتها قد انقضت».\nرواه أحمد ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد ورجاله رجال الصحيح.",
@@ -1877,13 +2097,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7809,
       "qudsi": 7809
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1897,8 +2121,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن عبد الله بن عتبة أن سبيعة الأسلمية بنت الحارث قال: فذكر الحديث أو نحوه، وقال فيه: \" «إذا أتاك كفؤ فأتيني أو أنبئيني به» \". ولم يذكر ابن مسعود.\nرواه أحمد ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد ورجاله رجال الصحيح.",
@@ -1908,13 +2132,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7810,
       "qudsi": 7810
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1928,8 +2156,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن عائشة قالت: «طلقت امرأة على عهد رسول الله - صلى الله عليه وسلم - فمكثت عشرين ليلة ثم وضعت حملها، فأتت النبي - صلى الله عليه وسلم - فأخبرته فقال: \" استفلحي بأمرك \"، أي تزوجي».\nرواه الطبراني في الأوسط بإسنادين، [و] رجال أحدهما ثقات.",
     "takhrij": "رواه الطبراني في الأوسط بإسنادين، [و] رجال أحدهما ثقات.",
@@ -1939,13 +2167,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط بإسنادين، [و] رجال أحدهما ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط بإسنادين، [و] رجال أحدهما ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط بإسنادين، [و] رجال أحدهما ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7811,
       "qudsi": 7811
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1959,8 +2191,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن أنس أن رسول الله - صلى الله عليه وسلم - قال: \" «لا يحل لامرأة تؤمن بالله واليوم الآخر أن تحد على ميت فوق ثلاث إلا على زوج» \".\nرواه البزار وفيه زمعة بن صالح، وهو ضعيف، وقد وثق.",
     "takhrij": "رواه البزار وفيه زمعة بن صالح، وهو ضعيف، وقد وثق.",
@@ -1970,13 +2202,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وفيه زمعة بن صالح، وهو ضعيف، وقد وثق.",
-        "grade_ar": "رواه البزار وفيه زمعة بن صالح، وهو ضعيف، وقد وثق."
+        "grade_ar": "رواه البزار وفيه زمعة بن صالح، وهو ضعيف، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7812,
       "qudsi": 7812
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1990,8 +2226,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن عائشة «أن رسول الله - صلى الله عليه وسلم - جعل عدة بريرة عدة الحرة».\nرواه البزار وفيه حميد بن الربيع، وثقه أحمد وغيره، وضعفه جماعة.\nوقد تقدم حديث أبي بكر من طريق ابن عباس في باب تخيير الأمة.",
     "takhrij": "رواه البزار وفيه حميد بن الربيع، وثقه أحمد وغيره، وضعفه جماعة.",
@@ -2001,13 +2237,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وفيه حميد بن الربيع، وثقه أحمد وغيره، وضعفه جماعة.",
-        "grade_ar": "رواه البزار وفيه حميد بن الربيع، وثقه أحمد وغيره، وضعفه جماعة."
+        "grade_ar": "رواه البزار وفيه حميد بن الربيع، وثقه أحمد وغيره، وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7813,
       "qudsi": 7813
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2021,8 +2261,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن ابن عباس قال: نهيت المتوفى عنها زوجها عن الطيب والزينة.\nرواه الطبراني ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني ورجاله رجال الصحيح.",
@@ -2032,13 +2272,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7814,
       "qudsi": 7814
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2052,8 +2296,8 @@
     },
     "chapter_title": {
       "ar": "باب العدة",
-      "ms": "باب العدة",
-      "en": "باب العدة"
+      "ms": "Bab Idah (masa tunggu pasca cerai)",
+      "en": "Bab masa tunggu pasca cerai"
     },
     "arabic": "وعن ابن مسعود أن المرأة إذا طلقت، وهم يحسبون أن الحيضة قد أدبرت عنها، ولم يتبين ذلك أنها تنتظر سنة، فإن لم تحض فيها اعتدت بعد السنة ثلاثة أشهر، فإن حاضت في الثلاثة أشهر [اعتدت بالحيض، وإن حاضت] ولم يتم حيضها بعدما اعتدت تلك الثلاثة الأشهر التي بعد السنة فلا تعجل عليها حتى تعلم أتم حيضها أم لا؟.\nرواه الطبراني ورجاله رجال الصحيح، إلا أن عبد الكريم الجزري قال: حدثني أصحاب ابن مسعود، ولم يسم أحدا منهم.\nباب في المعتدة تنتقل أو تخرج من بيتها.",
     "takhrij": "رواه الطبراني ورجاله رجال الصحيح، إلا أن عبد الكريم الجزري قال: حدثني أصحاب ابن مسعود، ولم يسم أحدا منهم.",
@@ -2063,13 +2307,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح، إلا أن عبد الكريم الجزري قال: حدثني أصحاب ابن مسعود، ولم يسم أحدا منهم.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح، إلا أن عبد الكريم الجزري قال: حدثني أصحاب ابن مسعود، ولم يسم أحدا منهم."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح، إلا أن عبد الكريم الجزري قال: حدثني أصحاب ابن مسعود، ولم يسم أحدا منهم.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7815,
       "qudsi": 7815
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2094,13 +2342,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والبزار إلا أنه قال: قال لفاطمة بنت قيس، وفيه محمد بن عمرو، وحديثه حسن.",
-        "grade_ar": "رواه أبو يعلى، والبزار إلا أنه قال: قال لفاطمة بنت قيس، وفيه محمد بن عمرو، وحديثه حسن."
+        "grade_ar": "رواه أبو يعلى، والبزار إلا أنه قال: قال لفاطمة بنت قيس، وفيه محمد بن عمرو، وحديثه حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7816,
       "qudsi": 7816
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2125,13 +2377,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هو في الصحيح من حديث جابر نفسه، وهنا من حديثه عن خالته.\nرواه الطبراني ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: هو في الصحيح من حديث جابر نفسه، وهنا من حديثه عن خالته.\nرواه الطبراني ورجاله رجال الصحيح."
+        "grade_ar": "قلت: هو في الصحيح من حديث جابر نفسه، وهنا من حديثه عن خالته.\nرواه الطبراني ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7817,
       "qudsi": 7817
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2156,13 +2412,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7818,
       "qudsi": 7818
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2176,8 +2436,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستبراء.",
-      "ms": "باب الاستبراء.",
-      "en": "باب الاستبراء."
+      "ms": "Bab Taharuf",
+      "en": "Bab Taharuf"
     },
     "arabic": "عن أبي هريرة «عن النبي - صلى الله عليه وسلم - أنه نهى في وقعة أوطاس أن يقع الرجل على حامل حتى تضع».\nرواه الطبراني في الصغير والأوسط وفيه بقية والحجاج بن أرطاة وكلاهما مدلس.",
     "takhrij": "رواه الطبراني في الصغير والأوسط وفيه بقية والحجاج بن أرطاة وكلاهما مدلس.",
@@ -2187,13 +2447,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط وفيه بقية والحجاج بن أرطاة وكلاهما مدلس.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط وفيه بقية والحجاج بن أرطاة وكلاهما مدلس."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط وفيه بقية والحجاج بن أرطاة وكلاهما مدلس.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7819,
       "qudsi": 7819
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2207,8 +2471,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستبراء.",
-      "ms": "باب الاستبراء.",
-      "en": "باب الاستبراء."
+      "ms": "Bab Taharuf",
+      "en": "Bab Taharuf"
     },
     "arabic": "وعن ابن عباس قال: «نهى رسول الله - صلى الله عليه وسلم - يوم حنين عن بيع الخمس حتى يقسم، وعن أن توطأ النساء حتى يضعن ما في بطونهن إذا كن حبالى».\nرواه الطبراني في الأوسط وفيه عصمة بن المتوكل وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط وفيه عصمة بن المتوكل وهو ضعيف.",
@@ -2218,13 +2482,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط وفيه عصمة بن المتوكل وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط وفيه عصمة بن المتوكل وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط وفيه عصمة بن المتوكل وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7820,
       "qudsi": 7820
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2238,8 +2506,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستبراء.",
-      "ms": "باب الاستبراء.",
-      "en": "باب الاستبراء."
+      "ms": "Bab Taharuf",
+      "en": "Bab Taharuf"
     },
     "arabic": "وعن ابن عباس قال: «نهى رسول الله - صلى الله عليه وسلم - أن توطأ الحامل حتى تضع».\nرواه الطبراني في الأوسط ورجاله ثقات.\nوقد تقدمت أحاديث في النهي عن وطء الحبالى حتى يضعن في باب النكاح.",
     "takhrij": "رواه الطبراني في الأوسط ورجاله ثقات.",
@@ -2249,13 +2517,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7821,
       "qudsi": 7821
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2269,8 +2541,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستبراء.",
-      "ms": "باب الاستبراء.",
-      "en": "باب الاستبراء."
+      "ms": "Bab Taharuf",
+      "en": "Bab Taharuf"
     },
     "arabic": "وعن ابن مسعود قال: تستبرئ الأمة بحيضة.\nرواه الطبراني ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني ورجاله رجال الصحيح.",
@@ -2280,13 +2552,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7822,
       "qudsi": 7822
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2300,8 +2576,8 @@
     },
     "chapter_title": {
       "ar": "باب الخلع",
-      "ms": "باب الخلع",
-      "en": "باب الخلع"
+      "ms": "Bab Xal'ah",
+      "en": "Bab Xal'ah"
     },
     "arabic": "عن عبد الله بن عمرو وسهل بن أبي حثمة قال: «كانت حبيبة [بنت سهل] تحت ثابت بن قيس بن شماس الأنصاري فكرهته، وكان رجلا دميما، فجاءت إلى النبي - صلى الله عليه وسلم - فقالت: يا رسول الله إني لأراه فلولا مخافة الله - عز وجل - لبزقت في وجهه، فقال رسول الله - صلى الله عليه وسلم: \" أتردين عليه حديقته التي أصدقك؟ \" قالت: نعم، فأرسل إليه فردت عليه حديقته، وفرق بينهما، فكان ذلك أول خلع كان في الإسلام».\nرواه أحمد، والبزار، والطبراني، وفيه الحجاج بن أرطاة، وهو\nمدلس.",
     "takhrij": "رواه أحمد، والبزار، والطبراني، وفيه الحجاج بن أرطاة، وهو",
@@ -2311,13 +2587,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والبزار، والطبراني، وفيه الحجاج بن أرطاة، وهو",
-        "grade_ar": "رواه أحمد، والبزار، والطبراني، وفيه الحجاج بن أرطاة، وهو"
+        "grade_ar": "رواه أحمد، والبزار، والطبراني، وفيه الحجاج بن أرطاة، وهو",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7823,
       "qudsi": 7823
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2331,8 +2611,8 @@
     },
     "chapter_title": {
       "ar": "باب الخلع",
-      "ms": "باب الخلع",
-      "en": "باب الخلع"
+      "ms": "Bab Xal'ah",
+      "en": "Bab Xal'ah"
     },
     "arabic": "وعن أنس قال: جاءت امرأة ثابت بن شماس، وهو ثابت بن قيس بن شماس إلى رسول الله - صلى الله عليه وسلم - فقالت كلاما كأنها كرهته، فقال رسول الله - صلى الله عليه وسلم: \" تردين عليه حديقته؟ \" قالت: نعم، فأرسل النبي - صلى الله عليه وسلم - إلى ثابت: \" خذ منها ذلك \" أحسبه قال: \" وطلقها \".\nرواه البزار وفيه أبو جعفر الرازي وهو ثقة وفيه ضعف.",
     "takhrij": "رواه البزار وفيه أبو جعفر الرازي وهو ثقة وفيه ضعف.",
@@ -2342,13 +2622,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وفيه أبو جعفر الرازي وهو ثقة وفيه ضعف.",
-        "grade_ar": "رواه البزار وفيه أبو جعفر الرازي وهو ثقة وفيه ضعف."
+        "grade_ar": "رواه البزار وفيه أبو جعفر الرازي وهو ثقة وفيه ضعف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7824,
       "qudsi": 7824
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi thiqah. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Includes trustworthy (thiqah) narrators. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2362,8 +2646,8 @@
     },
     "chapter_title": {
       "ar": "باب الخلع",
-      "ms": "باب الخلع",
-      "en": "باب الخلع"
+      "ms": "Bab Xal'ah",
+      "en": "Bab Xal'ah"
     },
     "arabic": "وعن عقبة بن عامر قال: قال رسول الله - صلى الله عليه وسلم: \" «إن المختلعات والمنتزعات هن المنافقات» \".\nرواه الطبراني، وفيه قيس بن الربيع، وثقه الثوري وشعبة وفيه ضعف، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، وفيه قيس بن الربيع، وثقه الثوري وشعبة وفيه ضعف، وبقية رجاله رجال الصحيح.",
@@ -2373,13 +2657,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه قيس بن الربيع، وثقه الثوري وشعبة وفيه ضعف، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وفيه قيس بن الربيع، وثقه الثوري وشعبة وفيه ضعف، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وفيه قيس بن الربيع، وثقه الثوري وشعبة وفيه ضعف، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7825,
       "qudsi": 7825
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2393,8 +2681,8 @@
     },
     "chapter_title": {
       "ar": "باب في الزوجين يسلم أحدهما",
-      "ms": "باب في الزوجين يسلم أحدهما",
-      "en": "باب في الزوجين يسلم أحدهما"
+      "ms": "Bab dalam pasangan suami isteri apabila salah seorang melepaskan yang lain",
+      "en": "Bab dalam pasangan suami isteri apabila salah seorang melepaskan yang lain"
     },
     "arabic": "عن ابن أبي مليكة قال: لما كان يوم فتح مكة هرب عكرمة بن أبي جهل فركب البحر، فخب بهم البحر، فجعلت الصراري ومن في البحر يدعون الله عز وجل، ويستغيثون به، فقال: ما هذا؟ فقيل: مكان لا ينفع فيه إلا الله عز وجل، فقال عكرمة: فهذا إله محمد الذي يدعونا إليه، ارجعوا بنا، فرجعوا، فرجع وأسلم، وكانت امرأته قد أسلمت قبله فكانا على نكاحهما.\nرواه الطبراني وهو مرسل ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني وهو مرسل ورجاله رجال الصحيح.",
@@ -2404,13 +2692,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وهو مرسل ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني وهو مرسل ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني وهو مرسل ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7826,
       "qudsi": 7826
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2424,8 +2716,8 @@
     },
     "chapter_title": {
       "ar": "باب في الزوجين يسلم أحدهما",
-      "ms": "باب في الزوجين يسلم أحدهما",
-      "en": "باب في الزوجين يسلم أحدهما"
+      "ms": "Bab dalam pasangan suami isteri apabila salah seorang melepaskan yang lain",
+      "en": "Bab dalam pasangan suami isteri apabila salah seorang melepaskan yang lain"
     },
     "arabic": "وعن الشعبي أن زينب بنت رسول الله - صلى الله عليه وسلم - أسلمت وزوجها مشرك: أبو العاص بن الربيع ثم أسلم بعد ذلك بحين فلم يجددا نكاحا.\nرواه الطبراني، وفيه جابر الجعفي، وهو ضعيف وقد وثق.",
     "takhrij": "رواه الطبراني، وفيه جابر الجعفي، وهو ضعيف وقد وثق.",
@@ -2435,13 +2727,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه جابر الجعفي، وهو ضعيف وقد وثق.",
-        "grade_ar": "رواه الطبراني، وفيه جابر الجعفي، وهو ضعيف وقد وثق."
+        "grade_ar": "رواه الطبراني، وفيه جابر الجعفي، وهو ضعيف وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7827,
       "qudsi": 7827
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2455,8 +2751,8 @@
     },
     "chapter_title": {
       "ar": "باب الظهار",
-      "ms": "باب الظهار",
-      "en": "باب الظهار"
+      "ms": "Bab Zihar",
+      "en": "Bab Zihar"
     },
     "arabic": "عن ابن عباس قال: «كان الرجل إذا قال لامرأته في الجاهلية: أنت علي كظهر أمي حرمت عليه، وكان أول من ظاهر في الإسلام رجل كان تحته ابنة عم له يقال لها: خويلة، فظاهر منها، فأسقط في يده، وقال: ألا قد حرمت علي، وقالت له مثل ذلك، قال: فانطلقي إلى النبي - صلى الله عليه وسلم - فسليه، فأتت النبي - صلى الله عليه وسلم - فجعلت تشتكي إلى النبي - صلى الله عليه وسلم - فأنزل الله - تبارك وتعالى: {قد سمع الله قول التي تجادلك في زوجها وتشتكي إلى الله} [المجادلة: 1] إلى قوله: {فتحرير رقبة من قبل أن يتماسا} [المجادلة: 3]\nفقالت: أنا رقبة، ما له غيري، قال: فصيام شهرين متتابعين، قالت: والله إنه ليشرب في اليوم ثلاث مرات، قال: {فمن لم يستطع فإطعام ستين مسكينا} [المجادلة: 4] قالت: بأبي وأمي ما هي إلا أكلة إلى مثلها، لا نقدر على غيرها، فدعا النبي - صلى الله عليه وسلم - بشطر وسق ثلاثين صاعا، والوسق: ستون صاعا، فقال: \" ليطعمه ستين مسكينا وليراجعك» \".\nرواه البزار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
@@ -2466,13 +2762,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه أبو حمزة الثمالي، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7828,
       "qudsi": 7828
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2486,8 +2786,8 @@
     },
     "chapter_title": {
       "ar": "باب الظهار",
-      "ms": "باب الظهار",
-      "en": "باب الظهار"
+      "ms": "Bab Zihar",
+      "en": "Bab Zihar"
     },
     "arabic": "وعن أبي سلمة، ومحمد بن عبد الرحمن بن ثوبان، «أن سلمان بن صخر البياضي جعل امرأته عليه كظهر أمه إن غشيها حتى يمضي رمضان، فلما مضى النصف من رمضان سمنت وتربعت حتى أعجبته فغشيها ليلا، فأتى النبي - صلى الله عليه وسلم - فسأله عن ذلك فقال: \" أعتق رقبة \" قال: لا أجد، قال: \" صم شهرين متتابعين \" قال: لا أستطيع، قال: \" أطعم ستين مسكينا \" قال: لا أجد، فأتى رسول الله - صلى الله عليه وسلم - بعرق فيه خمسة عشر صاعا، أو ستة عشر صاعا من تمر قال: \" خذ هذا فتصدق به على ستين مسكينا» \".\nقلت: رواه أبو داود وغيره غير قوله: إن غشيها.\nرواه الطبراني وهو مرسل ورجاله ثقات.",
     "takhrij": "قلت: رواه أبو داود وغيره غير قوله: إن غشيها.\nرواه الطبراني وهو مرسل ورجاله ثقات.",
@@ -2497,13 +2797,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه أبو داود وغيره غير قوله: إن غشيها.\nرواه الطبراني وهو مرسل ورجاله ثقات.",
-        "grade_ar": "قلت: رواه أبو داود وغيره غير قوله: إن غشيها.\nرواه الطبراني وهو مرسل ورجاله ثقات."
+        "grade_ar": "قلت: رواه أبو داود وغيره غير قوله: إن غشيها.\nرواه الطبراني وهو مرسل ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7829,
       "qudsi": 7829
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2517,8 +2821,8 @@
     },
     "chapter_title": {
       "ar": "باب الظهار",
-      "ms": "باب الظهار",
-      "en": "باب الظهار"
+      "ms": "Bab Zihar",
+      "en": "Bab Zihar"
     },
     "arabic": "وعن ابن عباس قال: «كان الظهار في الجاهلية يحرم النساء، فكان أول ظهار في الإسلام أوس بن الصامت، وكانت امرأته خويلة بنت خويلد، وكان الرجل ضعيفا، وكانت المرأة جلدة، فلما أن تكلم بالظهار، قال: لا أراك إلا قد حرمت علي، فانطلقي إلى رسول الله - صلى الله عليه وسلم - لعلك تبتغي شيئا يردك علي، فانطلقت، وجلس ينتظرها عند قرني البئر، فأتت النبي - صلى الله عليه وسلم - وماشطة تمشط رأسه فقالت: يا رسول الله إن أوس بن الصامت من قد علمت في ضعف رأيه، وعجز مقدرته، وقد ظاهر مني يا رسول الله، وأحق من عطف عليه بخير إن كان أنا أو عطف عليه بخير إن كان عنده، وهو بعد ظاهر مني يا رسول الله، فأبتغي شيئا يردني إليه بأبي أنت وأمي، قال: \" يا خويلة، ما أمرنا بشيء من أمرك، وإن نؤمر فسأخبرك \" فبينا ماشطته قد فرغت من شق رأسه، وأخذت في الشق الآخر، أنزل الله عز وجل، وكان إذا\nنزل عليه الوحي يربد لذلك وجهه، حتى يجد برده، فإذا سري عنه عاد وجهه أبيض كالقلب، ثم تكلم بما أمر به من الوحي، فقالت ماشطته: يا خويلة إني لأظنه الآن في شأنك، فأخذها أفكل استقبلتها رعدة، ثم قالت: اللهم إني أعوذ بك أن تنزل بي إلا خيرا، فإني لم أبغ من رسولك إلا خيرا، فلما سري عنه قال: \" يا خويلة قد أنزل الله فيك وفي صاحبك \" فقرأ: {قد سمع الله قول التي تجادلك في زوجها وتشتكي إلى الله والله يسمع تحاوركما} [المجادلة: 1] إلى قوله: {ثم يعودون لما قالوا فتحرير رقبة من قبل أن يتماسا} [المجادلة: 3] فقالت: يا رسول الله والله ما له خادم غيري، ولا لي خادم غيره، قال: {فمن لم يجد فصيام شهرين متتابعين} [المجادلة: 4] فقالت: والله إنه إذا لم يأكل في اليوم مرتين يسدر بصره، قال: {فمن لم يستطع فإطعام ستين مسكينا} [المجادلة: 4] فقالت: والله ما لنا اليوم وقية، قال: \" فمريه فلينطلق إلى فلان فليأخذ منه شطر وسق من تمر، فليتصدق به على ستين مسكينا وليراجعك \" قالت: فجئت، فلما رآني قال: ما وراءك؟ قلت: خيرا وأنت دميم، أمرت أن تأتي فلانا فتأخذ منه شطر وسق فتصدق به على ستين مسكينا، وتراجعني، فانطلق يسعى حتى جاء به، قالت: وعهدي به قبل ذلك لا يستطيع أن يحمل على ظهره خمسة آصع من التمر للضعف».\nقلت: لابن عباس حديث في الظهار غير هذا رواه الترمذي.\nرواه الطبراني، والبزار بنحوه باختصار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
     "takhrij": "قلت: لابن عباس حديث في الظهار غير هذا رواه الترمذي.\nرواه الطبراني، والبزار بنحوه باختصار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
@@ -2528,13 +2832,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لابن عباس حديث في الظهار غير هذا رواه الترمذي.\nرواه الطبراني، والبزار بنحوه باختصار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
-        "grade_ar": "قلت: لابن عباس حديث في الظهار غير هذا رواه الترمذي.\nرواه الطبراني، والبزار بنحوه باختصار، وفيه أبو حمزة الثمالي، وهو ضعيف."
+        "grade_ar": "قلت: لابن عباس حديث في الظهار غير هذا رواه الترمذي.\nرواه الطبراني، والبزار بنحوه باختصار، وفيه أبو حمزة الثمالي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7830,
       "qudsi": 7830
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2548,8 +2856,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "عن أبي هريرة قال: «هجر رسول الله - صلى الله عليه وسلم - نساءه، قال شعبة: أحسبه قال: شهرا، فأتاه عمر بن الخطاب - رضي الله عنه - وهو في غرفة على حصير قد أثر الحصير في ظهره، فقال: يا رسول الله كسرى يشربون في الفضة والذهب وأنت هكذا؟ فقال النبي - صلى الله عليه وسلم: \" إنهم عجلت طيباتهم في الحياة الدنيا \"، ثم قال النبي - صلى الله عليه وسلم: \" الشهر\n[تسعة وعشرون] هكذا وهكذا \"، وكسر في الثالثة الإبهام».\nرواه أحمد، وفيه داود بن فراهيج، وثقه ابن حبان، وضعفه ابن معين وغيره.",
     "takhrij": "رواه أحمد، وفيه داود بن فراهيج، وثقه ابن حبان، وضعفه ابن معين وغيره.",
@@ -2559,13 +2867,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه داود بن فراهيج، وثقه ابن حبان، وضعفه ابن معين وغيره.",
-        "grade_ar": "رواه أحمد، وفيه داود بن فراهيج، وثقه ابن حبان، وضعفه ابن معين وغيره."
+        "grade_ar": "رواه أحمد، وفيه داود بن فراهيج، وثقه ابن حبان، وضعفه ابن معين وغيره.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 7831,
       "qudsi": 7831
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2579,8 +2891,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "«وعن ابن عباس أنه قال: كنت أريد أن أسأل عمر بن الخطاب عن قول الله - عز وجل: {وإن تظاهرا عليه} [التحريم: 4] فكنت أهابه، حتى حججنا معه حجة فقلت: لئن لم أسأله في الحجة لا أسأله، فلما قضينا حجنا أدركناه وهو ببطن مر وقد تخلف لبعض حاجته، فقال: مرحبا بك يا ابن عم رسول الله - صلى الله عليه وسلم - ما حاجتك؟ قلت: شيء كنت أريد أن أسألك عنه - يا أمير المؤمنين - فكنت أهابك، فقال: سلني عما شئت، فإنا لم نكن نعلم شيئا حتى تعلمناه، فقلت: أخبرني عن قول الله عز وجل: {وإن تظاهرا عليه} [التحريم: 4] من هما؟ قال: لا تسأل أحدا أعلم بذلك مني، كنا بمكة لا يكلم أحدنا امرأته إنما هي خادم البيت، فإذا كان له حاجة، سفع برجلها فقضى حاجته، فلما قدمنا المدينة تعلمن من نساء الأنصار فجعلن يكلمننا ويراجعننا، وإني أمرت غلمانا لي ببعض الحاجة، فقالت امرأتي: بل اصنع كذا وكذا، فقمت إليها بقضيب فضربتها به، فقالت: يا عجبا لك يا ابن الخطاب، تريد أن لا تكلم؟! فإن رسول الله - صلى الله عليه وسلم - تكلمه نساؤه، فخرجت، فدخلت على حفصة فقلت: يا بنية انظري لا تكلمي رسول الله - صلى الله عليه وسلم - ولا تسأليه فإن رسول الله - صلى الله عليه وسلم - ليس عنده دينار ولا درهم يعطيكهن، فما كانت لك من حاجة حتى دهن رأسك فسليني، وكان رسول الله - صلى الله عليه وسلم - إذا صلى الصبح جلس في مصلاه، وجلس الناس حوله حتى تطلع الشمس، ثم دخل على نسائه امرأة امرأة يسلم عليهن ويدعو لهن، فإذا كان يوم إحداهن جلس عندها، وإنها أهديت لحفصة بنت عمر عكة عسل من الطائف - أو من مكة - فكان رسول الله - صلى الله عليه وسلم - إذا دخل يسلم عليها حبسته حتى تلعقه منه أو تسقيه منها، وأن عائشة أنكرت احتباسه عندها، فقالت لجويرية عندها حبشية، يقال لها: خضراء: إذا دخل على حفصة فادخلي عليها فانظري ما يصنع، فأخبرتها الجارية بشأن العسل، فأرسلت عائشة إلى صواحباتها فأخبرتهن، وقالت: إذا دخل عليكن فقلن: إنا نجد\nمنك ريح مغافير، ثم إنه دخل على عائشة فقالت: يا رسول الله أطعمت شيئا منذ اليوم؟ فإني أجد منك ريح مغافير، وكان رسول الله - صلى الله عليه وسلم - أشد شيء عليه أن يوجد منه ريح شيء، فقال: \" هو عسل والله لا أطعمه أبدا \" حتى [إذا] كان يوم حفصة قالت: يا رسول الله إن لي حاجة إلى أبي، إن نفقة لي عنده، فأذن لي أن آتيه فأذن لها، ثم إنه أرسل إلى جاريته مارية، فأدخلها بيت حفصة، فوقع عليها، فأتت حفصة فوجدت الباب مغلقا، فجلست عند الباب، فخرج رسول الله - صلى الله عليه وسلم - وهو فرع ووجهه يقطر عرقا وحفصة تبكي، فقال: \" ما يبكيك؟ \" فقالت: إنما أذنت لي من أجل هذا، أدخلت أمتك بيتي، ثم وقعت عليها على فراشي، ما كنت تصنع هذا بامرأة منهن!! أما والله ما يحل لك هذا يا رسول الله؟! فقال: \" والله ما صدقت أليس هي جاريتي قد أحلها الله لي؟ أشهدك أنها علي حرام، ألتمس بذلك رضاك، انظري لا تخبري بذلك امرأة منهن فهي عندك أمانة \" فلما خرج رسول الله - صلى الله عليه وسلم - قرعت حفصة الجدار الذي بينها وبين عائشة فقالت: ألا أبشري فإن رسول الله - صلى الله عليه وسلم - قد حرم أمته، فقد أراحنا الله منها، فقالت عائشة: أما والله إنه كان يريبني أنه كان يقتل من أجلها، فأنزل الله عز وجل: {يا أيها النبي لم تحرم ما أحل الله لك} [التحريم: 1] ثم قرأ رسول الله - صلى الله عليه وسلم: وإن تظاهرا عليه فهي عائشة وحفصة، وزعموا أنهما كانتا لا تكتم إحداهما الأخرى شيئا.\nوكان لي أخ من الأنصار إذا حضرت وغاب في بعض ضيعته حدثته بما قال رسول الله - صلى الله عليه وسلم - وإذا غبت في بعض ضيعتي حدثني، فأتاني يوما وقد كنا نتخوف جبلة بن الأيهم الغساني فقال: ما دريت ما كان؟ فقلت: وما ذاك؟ لعله جبلة بن الأيهم الغساني تذكر؟ قال: لا ولكنه أشد من ذلك إن رسول الله - صلى الله عليه وسلم - صلى الصبح فلم يجلس كما كان يجلس، ولم يدخل على أزواجه كما كان يصنع، وقد اعتزل في مشربته، وقد ترك الناس يموجون، ولا يدرون ما شأنه، فأتيت والناس في المسجد يموجون ولا يدرون، فقال: يا أيها الناس كما\nأنتم، ثم أتى رسول الله - صلى الله عليه وسلم - وهو في مشربته قد جعلت له عجلة فرقى عليها، فقال لغلام له أسود وكان يحجبه: استأذن لعمر بن الخطاب فاستأذن لي، فدخلت ورسول الله - صلى الله عليه وسلم - في مشربته فيها حصير وأهب معلقة، وقد أفضى لجنبه إلى الحصير فأثر الحصير في جنبه، وتحت رأسه وسادة من أدم محشوة ليفا، فلما رأيته بكيت، فقال: \" ما يبكيك؟ \" فقلت: يا رسول الله فارس والروم يضطجع أحدهم في الديباج والحرير فقال: \" إنهم عجلت لهم طيباتهم، والآخرة لنا \" فقلت: يا رسول الله ما شأنك؟ فإني تركت الناس يموج بعضهم في بعض، فعن خبر أتاك، فقال: أعتزلهن فقال: \" لا ولكن كان بيني وبين أزواجي شيء، فأحببت أن لا أدخل عليهن شهرا \" ثم خرجت على الناس فقلت: يا أيها الناس ارجعوا فإن رسول الله - صلى الله عليه وسلم - كان بينه وبين أزواجه شيء فأحب أن يعتزل.\nثم دخلت على حفصة فقلت: يا بنية أتكلمين رسول الله - صلى الله عليه وسلم - وتغيظينه وتغارين عليه؟ فقالت: لا أكلمه بعد بشيء يكرهه، ثم دخلت على أم سلمة، وكانت خالتي، فقلت لها كما قلت لحفصة فقالت: عجبا لك يا عمر بن الخطاب كل شيء تكلمت فيه حتى تريد أن تدخل بين رسول الله - صلى الله عليه وسلم - وبين أزواجه، وما يمنعنا أن نغار على رسول الله - صلى الله عليه وسلم - وأزواجكم يغرن عليكم، فأنزل الله عز وجل: {يا أيها النبي قل لأزواجك إن كنتن تردن الحياة الدنيا وزينتها فتعالين أمتعكن وأسرحكن سراحا جميلا} [الأحزاب: 28] حتى فرغ منها».\nقلت: لعمر حديث في الصحيح باختصار كثير.\nرواه الطبراني في الأوسط، وفيه عبد الله بن صالح كاتب الليث قال عبد الملك بن شعيب بن الليث: ثقة مأمون، وضعفه أحمد وغيره.",
     "takhrij": "قلت: لعمر حديث في الصحيح باختصار كثير.\nرواه الطبراني في الأوسط، وفيه عبد الله بن صالح كاتب الليث قال عبد الملك بن شعيب بن الليث: ثقة مأمون، وضعفه أحمد وغيره.",
@@ -2590,13 +2902,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لعمر حديث في الصحيح باختصار كثير.\nرواه الطبراني في الأوسط، وفيه عبد الله بن صالح كاتب الليث قال عبد الملك بن شعيب بن الليث: ثقة مأمون، وضعفه أحمد وغيره.",
-        "grade_ar": "قلت: لعمر حديث في الصحيح باختصار كثير.\nرواه الطبراني في الأوسط، وفيه عبد الله بن صالح كاتب الليث قال عبد الملك بن شعيب بن الليث: ثقة مأمون، وضعفه أحمد وغيره."
+        "grade_ar": "قلت: لعمر حديث في الصحيح باختصار كثير.\nرواه الطبراني في الأوسط، وفيه عبد الله بن صالح كاتب الليث قال عبد الملك بن شعيب بن الليث: ثقة مأمون، وضعفه أحمد وغيره.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7832,
       "qudsi": 7832
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2610,8 +2926,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن ابن عباس قال: كان إيلاء الجاهلية السنة والسنتين، ثم وقت الله الإيلاء، فمن كان إيلاؤه دون أربعة أشهر فليس بإيلاء.\nرواه الطبراني ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني ورجاله رجال الصحيح.",
@@ -2621,13 +2937,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7833,
       "qudsi": 7833
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2641,8 +2961,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن أبي موسى «أن رسول الله - صلى الله عليه وسلم - قال في الذي يولي من امرأته: \" إن شاء راجعها في الأربعة أشهر، فإن هو عزم الطلاق فعليها ما على المطلقة من العدة» \".\nرواه الطبراني وفيه يوسف بن خالد السمتي، وهو ضعيف.",
     "takhrij": "رواه الطبراني وفيه يوسف بن خالد السمتي، وهو ضعيف.",
@@ -2652,13 +2972,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه يوسف بن خالد السمتي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني وفيه يوسف بن خالد السمتي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني وفيه يوسف بن خالد السمتي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7834,
       "qudsi": 7834
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2672,8 +2996,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن إبراهيم\nأن رجلا - يقال له: عبد الله بن أنيس - آلى من امرأته، فمضت أربعة أشهر قبل أن يجامعها، ثم جامعها بعد الأربعة أشهر ولا يذكر يمينه، فأتى علقمة بن قيس، فذكر ذلك له، فأتيا ابن مسعود فسألاه، فقال: قد بانت منك، فاخطبها إلى نفسها، فخطبها إلى نفسها وأصدقها رطلا من فضة.\nرواه الطبراني وإسناده رجاله رجال الصحيح إلا أنه منقطع؛ إبراهيم لم يدرك ابن مسعود.",
     "takhrij": "رواه الطبراني وإسناده رجاله رجال الصحيح إلا أنه منقطع؛ إبراهيم لم يدرك ابن مسعود.",
@@ -2683,13 +3007,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وإسناده رجاله رجال الصحيح إلا أنه منقطع؛ إبراهيم لم يدرك ابن مسعود.",
-        "grade_ar": "رواه الطبراني وإسناده رجاله رجال الصحيح إلا أنه منقطع؛ إبراهيم لم يدرك ابن مسعود."
+        "grade_ar": "رواه الطبراني وإسناده رجاله رجال الصحيح إلا أنه منقطع؛ إبراهيم لم يدرك ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7835,
       "qudsi": 7835
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2703,8 +3031,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن وبرة عن رجل منهم قال: آلى من امرأته عشرة أيام فسأل عنها ابن مسعود فقال: إن مضت أربعة أشهر فهو إيلاء.\nرواه الطبراني وفيه راو لم يسم.",
     "takhrij": "رواه الطبراني وفيه راو لم يسم.",
@@ -2714,13 +3042,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه راو لم يسم.",
-        "grade_ar": "رواه الطبراني وفيه راو لم يسم."
+        "grade_ar": "رواه الطبراني وفيه راو لم يسم.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7836,
       "qudsi": 7836
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2734,8 +3066,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن عبد الرحمن بن الأسود أن ابن عم له آلى من امرأته عشرة أيام، ثم خرج، فقدم وقد مضت أربعة أشهر فوقع بأهله، فلقي رجلا فذكره يمينه، فأتى ابن مسعود فسأله، فأحلفه بالله - عز وجل - ما علمت، ثم أرسل إلى امرأته فأحلفها بالله - عز وجل - ما علمت، ثم أمره فخطبها إلى نفسها.\nرواه الطبراني، و [وبرة بن] عبد الرحمن لم يسمع من ابن مسعود، وليث بن أبي سليم مدلس.",
     "takhrij": "رواه الطبراني، و [وبرة بن] عبد الرحمن لم يسمع من ابن مسعود، وليث بن أبي سليم مدلس.",
@@ -2745,13 +3077,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، و [وبرة بن] عبد الرحمن لم يسمع من ابن مسعود، وليث بن أبي سليم مدلس.",
-        "grade_ar": "رواه الطبراني، و [وبرة بن] عبد الرحمن لم يسمع من ابن مسعود، وليث بن أبي سليم مدلس."
+        "grade_ar": "رواه الطبراني، و [وبرة بن] عبد الرحمن لم يسمع من ابن مسعود، وليث بن أبي سليم مدلس.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7837,
       "qudsi": 7837
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2765,8 +3101,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن أبي قلابة قال: آلى النعمان من امرأته، وكان جالسا عند ابن مسعود، فضرب فخذه، وقال: إذا مضت أربعة أشهر فاعترف بتطليقة.\nرواه الطبراني ورجاله رجال الصحيح، إلا أن أبا قلابة لم يدرك ابن مسعود.",
     "takhrij": "رواه الطبراني ورجاله رجال الصحيح، إلا أن أبا قلابة لم يدرك ابن مسعود.",
@@ -2776,13 +3112,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله رجال الصحيح، إلا أن أبا قلابة لم يدرك ابن مسعود.",
-        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح، إلا أن أبا قلابة لم يدرك ابن مسعود."
+        "grade_ar": "رواه الطبراني ورجاله رجال الصحيح، إلا أن أبا قلابة لم يدرك ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7838,
       "qudsi": 7838
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2796,8 +3136,8 @@
     },
     "chapter_title": {
       "ar": "باب الإيلاء",
-      "ms": "باب الإيلاء",
-      "en": "باب الإيلاء"
+      "ms": "Bab Iliyah",
+      "en": "Bab Iliyah"
     },
     "arabic": "وعن قتادة أن عليا، وابن عباس، وابن مسعود قالوا: إذا مضت الأشهر الأربعة فهي تطليقة، وهي أحق بنفسها. وقال علي وابن مسعود: تعتد عدة المطلقة.\nرواه الطبراني، وقتادة لم يدرك عليا، ولا ابن مسعود، ولم يسمع من ابن عباس، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، وقتادة لم يدرك عليا، ولا ابن مسعود، ولم يسمع من ابن عباس، وبقية رجاله رجال الصحيح.",
@@ -2807,13 +3147,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وقتادة لم يدرك عليا، ولا ابن مسعود، ولم يسمع من ابن عباس، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وقتادة لم يدرك عليا، ولا ابن مسعود، ولم يسمع من ابن عباس، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وقتادة لم يدرك عليا، ولا ابن مسعود، ولم يسمع من ابن عباس، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7839,
       "qudsi": 7839
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2827,8 +3171,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "عن ابن عباس قال: «لما نزلت: {والذين يرمون المحصنات ثم لم يأتوا بأربعة شهداء فاجلدوهم ثمانين جلدة ولا تقبلوا لهم شهادة أبدا وأولئك هم الفاسقون} [النور: 4] قال سعد بن عبادة وهو سيد الأنصار: أهكذا أنزلت يا رسول الله؟ فقال رسول الله - صلى الله عليه وسلم: \" يا معشر الأنصار ألا تسمعون ما يقول سيدكم؟ \" قالوا: يا رسول الله لا تلمه، فإنه رجل غيور، والله ما تزوج امرأة قط إلا بكرا، ولا طلق امرأة قط فاجترأ رجل منا أن يتزوجها من شدة غيرته، فقال سعد: والله يا رسول الله إني لأعلم أنها\nحق، وأنها من عند الله، ولكن قد تعجبت أن لو وجدت لكاع قد تفخذها رجل، لم يكن لي أن أهيجه، ولا أن أحركه، حتى آتي بأربعة شهداء، فوالله لا آتي بهم حتى يقضي حاجته؟! قال: فما لبثوا إلا يسيرا حتى جاء هلال بن أمية، وهو أحد الثلاثة الذين تيب عليهم، فجاء من أرضه عشاء، فوجد عند أهله رجلا، فرأى بعينيه وسمع بأذنيه، فلم يهجه حتى أصبح، فغدا على رسول الله - صلى الله عليه وسلم - فقال: يا رسول الله إني جئت أهلي عشاء، فوجدت عندها رجلا فرأيت بعيني وسمعت بأذني، فكره رسول الله - صلى الله عليه وسلم - ما جاء به، واشتد عليه، واجتمعت الأنصار وقالوا: قد ابتلينا بما قال سعد بن عبادة الآن يضرب رسول الله - صلى الله عليه وسلم - هلال بن أمية، ويبطل شهادته في المسلمين، فقال: والله إني لأرجو أن يجعل الله لي منها مخرجا، فقال هلال: يا رسول الله إني أرى ما اشتد عليك بما جئت به، والله إني لصادق فوالله إن رسول الله - صلى الله عليه وسلم - ليريد أن يأمر بضربه، إذ نزل على رسول الله - صلى الله عليه وسلم - الوحي، وكان إذا نزل عليه عرفوا ذلك في تربد جلده، فأمسكوا عنه حتى فرغ الوحي، فنزلت: {والذين يرمون أزواجهم ولم يكن لهم شهداء إلا أنفسهم} [النور: 6] الآية»، فذكر الحديث.\nقلت: حديث ابن عباس في الصحيح باختصار، وقد رواه أبو يعلى والسياق له وأحمد باختصار عنه، ومداره على عباد بن منصور وهو ضعيف.",
     "takhrij": "قلت: حديث ابن عباس في الصحيح باختصار، وقد رواه أبو يعلى والسياق له وأحمد باختصار عنه، ومداره على عباد بن منصور وهو ضعيف.",
@@ -2838,13 +3182,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: حديث ابن عباس في الصحيح باختصار، وقد رواه أبو يعلى والسياق له وأحمد باختصار عنه، ومداره على عباد بن منصور وهو ضعيف.",
-        "grade_ar": "قلت: حديث ابن عباس في الصحيح باختصار، وقد رواه أبو يعلى والسياق له وأحمد باختصار عنه، ومداره على عباد بن منصور وهو ضعيف."
+        "grade_ar": "قلت: حديث ابن عباس في الصحيح باختصار، وقد رواه أبو يعلى والسياق له وأحمد باختصار عنه، ومداره على عباد بن منصور وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7840,
       "qudsi": 7840
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2858,8 +3206,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "وعن حذيفة قال: قال رسول الله - صلى الله عليه وسلم: \" «يا أبا بكر أرأيت لو وجدت مع أم رومان رجلا ما كنت صانعا به؟ \" قال: كنت فاعلا به شرا، ثم قال: \" يا عمر أرأيت لو وجدت رجلا ما كنت صانعا؟ \" قال: كنت والله قاتله، قال: \" فأنت يا سهيل بن بيضاء؟ \" قال: لعن الله الأبعد فهو خبيث ولعن الله البعدى فهي خبيثة، ولعن الله أول الثلاثة ذكره، فقال: \" يا ابن بيضاء تأولت القرآن {والذين يرمون أزواجهم} [النور: 6] إلى آخر الآية».\nرواه الطبراني في الأوسط عن شيخه موسى بن إسحاق ولم أعرفه، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الأوسط عن شيخه موسى بن إسحاق ولم أعرفه، وبقية رجاله رجال الصحيح.",
@@ -2869,13 +3217,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط عن شيخه موسى بن إسحاق ولم أعرفه، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الأوسط عن شيخه موسى بن إسحاق ولم أعرفه، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الأوسط عن شيخه موسى بن إسحاق ولم أعرفه، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7841,
       "qudsi": 7841
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2889,8 +3241,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "«وعن عاصم بن عدي أنه كان عند رسول الله - صلى الله عليه وسلم - فلما نزلت هذه الآية: {ثم لم يأتوا بأربعة شهداء} [النور: 4] قلت: يا رسول الله حتى يأتوا بأربعة شهداء، قد قضى الخبيث حاجته؟!\nقال: فما قام حتى جاء ابن عمه أخي أبيه، وامرأته معه، تحمل صبيا وهي تقول: هو منك، وهو يقول: ليس مني، فأنزلت آية اللعان، قال: فأنا أول من تكلم به وأول من ابتلي به».\nقلت: لعاصم حديث رواه النسائي في اللعان غير هذا.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
     "takhrij": "قلت: لعاصم حديث رواه النسائي في اللعان غير هذا.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
@@ -2900,13 +3252,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لعاصم حديث رواه النسائي في اللعان غير هذا.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: لعاصم حديث رواه النسائي في اللعان غير هذا.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: لعاصم حديث رواه النسائي في اللعان غير هذا.\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7842,
       "qudsi": 7842
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2920,8 +3276,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "وعن ابن عباس قال: «تزوج رجل من الأنصار امرأة من بلعجلان فبات عندها ليلة، فلما أصبح لم يجدها عذراء، فرفع شأنهما إلى النبي - صلى الله عليه وسلم - فدعا الجارية، فقالت: بلى كنت عذراء، فأمر بهما فتلاعنا وأعطاها المهر».\nرواه البزار ورجاله ثقات.",
     "takhrij": "رواه البزار ورجاله ثقات.",
@@ -2931,13 +3287,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار ورجاله ثقات.",
-        "grade_ar": "رواه البزار ورجاله ثقات."
+        "grade_ar": "رواه البزار ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7843,
       "qudsi": 7843
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2951,8 +3311,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "قال الطبراني: خولة بنت عاصم [وهي الملاعنة] التي فرق النبي - صلى الله عليه وسلم - بينها وبين زوجها.",
     "takhrij": "",
@@ -2976,8 +3336,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "وعن ابن جريج قال: قال علي وابن مسعود: إن قذفها زوجها وقد طلقها وله عليها رجعة تلاعنا، وإن قذفها وقد طلقها وبتها لم يلاعنها.\nرواه الطبراني وإسناده منقطع ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني وإسناده منقطع ورجاله رجال الصحيح.",
@@ -2987,13 +3347,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وإسناده منقطع ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني وإسناده منقطع ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني وإسناده منقطع ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7845,
       "qudsi": 7845
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3007,8 +3371,8 @@
     },
     "chapter_title": {
       "ar": "باب اللعان",
-      "ms": "باب اللعان",
-      "en": "باب اللعان"
+      "ms": "Bab Lajnah",
+      "en": "Bab Lajnah"
     },
     "arabic": "وعن ابن مسعود قال: لا يجتمع المتلاعنان أبدا.\nرواه الطبراني وفيه قيس بن الربيع، وثقه شعبة وغيره، وفيه ضعف، وبقية رجاله ثقات.\nوقد تقدم عن علي وابن مسعود أن عصبة ابن الملاعنة عصبة أمه وأنها ترثه ويرثها.",
     "takhrij": "رواه الطبراني وفيه قيس بن الربيع، وثقه شعبة وغيره، وفيه ضعف، وبقية رجاله ثقات.",
@@ -3018,13 +3382,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه قيس بن الربيع، وثقه شعبة وغيره، وفيه ضعف، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني وفيه قيس بن الربيع، وثقه شعبة وغيره، وفيه ضعف، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني وفيه قيس بن الربيع، وثقه شعبة وغيره، وفيه ضعف، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7846,
       "qudsi": 7846
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3038,8 +3406,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "عن سعد بن معبد أن يحنس وصفية كانا من الخمس، فولدت غلاما، فادعاه الزاني ويحنس، فاختصما إلى عثمان بن عفان فدفعهما إلى علي بن أبي طالب فقال علي - عليه السلام: أقضي فيها بقضاء رسول الله - صلى الله عليه وسلم: \" «الولد للفراش، وللعاهر الحجر \". وجلدها خمسين خمسين» \".\nرواه أحمد والبزار، وفيه الحجاج بن أرطاة، وهو مدلس، وبقية رجال أحمد ثقات.",
     "takhrij": "رواه أحمد والبزار، وفيه الحجاج بن أرطاة، وهو مدلس، وبقية رجال أحمد ثقات.",
@@ -3049,13 +3417,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والبزار، وفيه الحجاج بن أرطاة، وهو مدلس، وبقية رجال أحمد ثقات.",
-        "grade_ar": "رواه أحمد والبزار، وفيه الحجاج بن أرطاة، وهو مدلس، وبقية رجال أحمد ثقات."
+        "grade_ar": "رواه أحمد والبزار، وفيه الحجاج بن أرطاة، وهو مدلس، وبقية رجال أحمد ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7847,
       "qudsi": 7847
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3069,8 +3441,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن سعد بن أبي وقاص «أن النبي - صلى الله عليه وسلم - قضى بالولد للفراش».\nرواه البزار وفيه عبد العزيز بن عمران وهو متروك.",
     "takhrij": "رواه البزار وفيه عبد العزيز بن عمران وهو متروك.",
@@ -3080,13 +3452,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وفيه عبد العزيز بن عمران وهو متروك.",
-        "grade_ar": "رواه البزار وفيه عبد العزيز بن عمران وهو متروك."
+        "grade_ar": "رواه البزار وفيه عبد العزيز بن عمران وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7848,
       "qudsi": 7848
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3100,8 +3476,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن ابن عمر أن النبي - صلى الله عليه وسلم - قال: \" «الولد للفراش وللعاهر الحجر» \".\nرواه البزار، وفيه سنان بن الحارث، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار، وفيه سنان بن الحارث، ولم أعرفه، وبقية رجاله ثقات.",
@@ -3111,13 +3487,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه سنان بن الحارث، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه البزار، وفيه سنان بن الحارث، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه البزار، وفيه سنان بن الحارث، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7849,
       "qudsi": 7849
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3131,8 +3511,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن الحسن قال: بلغني «أن رسول الله - صلى الله عليه وسلم - قضى أن الولد للفراش وبفي العاهر الحجر».\nرواه أحمد مرسلا، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد مرسلا، ورجاله رجال الصحيح.",
@@ -3142,13 +3522,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد مرسلا، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد مرسلا، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد مرسلا، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7850,
       "qudsi": 7850
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3162,8 +3546,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "«وعن ابنة زمعة قالت: أتيت النبي - صلى الله عليه وسلم - فقلت: إن أبي مات وترك أم ولد له،\nوإنا كنا نظنها برجل، وإنها ولدت فخرج ولدها يشبه الرجل الذي ظنناها به، قال: فقال لها: \" أما أنت فاحتجبي منه فليس بأخيك وله الميراث» \".\nرواه أحمد وتابعيه لم يسم، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد وتابعيه لم يسم، وبقية رجاله ثقات.",
@@ -3173,13 +3557,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد وتابعيه لم يسم، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد وتابعيه لم يسم، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد وتابعيه لم يسم، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7851,
       "qudsi": 7851
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3193,8 +3581,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "«وعن زينب الأسدية أنها قالت: أتيت رسول الله - صلى الله عليه وسلم - فقلت: يا رسول الله إن أبي مات وترك جارية فولدت غلاما، وإنا كنا نتهمها؟ فقال: \" ائتوني به \" فلما أتوه به نظر إليه، ثم قال لها: \" إن الميراث له، وأما أنت فاحتجبي منه» \".\nرواه الطبراني، وفيه القاسم بن محمد بن أبي شيبة، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه القاسم بن محمد بن أبي شيبة، وهو ضعيف.",
@@ -3204,13 +3592,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه القاسم بن محمد بن أبي شيبة، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه القاسم بن محمد بن أبي شيبة، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه القاسم بن محمد بن أبي شيبة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7852,
       "qudsi": 7852
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3224,8 +3616,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن محمد بن إسحاق قال: ادعى نصر بن الحجاج بن علاط السلمي عبد الله بن رب‍اح مولى خالد بن الوليد فقام عبد الرحمن بن خالد بن الوليد فقال: مولاي ولد على فراش مولاي، وقال نصر: أخي أوصاني بمنزله قال: فطالت خصومتهم، فدخلوا معه على معاوية - وفهر تحت رأسه - فادعيا، فقال معاوية: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «الولد للفراش وللعاهر الحجر» \".\nقال نصر: فأين قضاؤك هذا يا معاوية في زياد؟ فقال معاوية: قضاء رسول الله - صلى الله عليه وسلم - خير من قضاء معاوية، فكان عبد الله بن رباح لا يجيب نصرا إلى ما يدعي، فقال نصر:\nأبا خالد خذ مثل مالي وراثة وخذني أخا عند الهزاهز شاهدا\nأبا خالد مالي ثراء ومنصب سبي وأعراق تهزك صاعدا\nأبا خالد لا تجعلن بناتنا إماء لمخزوم وكن مواجدا\nأبا خالد إن كنت تخشى ابن خالد فلم يكن الحجاج يرهب خالدا\nأبا خالد لا نحن نار ولا هم جنان ترى فيها العيون رواكدا\nرواه أبو يعلى، وإسناده منقطع، ورجاله ثقات.",
     "takhrij": "رواه أبو يعلى، وإسناده منقطع، ورجاله ثقات.",
@@ -3235,13 +3627,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وإسناده منقطع، ورجاله ثقات.",
-        "grade_ar": "رواه أبو يعلى، وإسناده منقطع، ورجاله ثقات."
+        "grade_ar": "رواه أبو يعلى، وإسناده منقطع، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7853,
       "qudsi": 7853
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3255,8 +3651,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن ابن عباس أن النبي - صلى الله عليه وسلم - قال: \" «الولد للفراش وللعاهر الحجر» \".\nرواه الطبراني وفيه يحيى بن عباد السعدي، وهو ضعيف وقال داود بن شبيب: وكان من خيار الناس، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني وفيه يحيى بن عباد السعدي، وهو ضعيف وقال داود بن شبيب: وكان من خيار الناس، وبقية رجاله ثقات.",
@@ -3266,13 +3662,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه يحيى بن عباد السعدي، وهو ضعيف وقال داود بن شبيب: وكان من خيار الناس، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني وفيه يحيى بن عباد السعدي، وهو ضعيف وقال داود بن شبيب: وكان من خيار الناس، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني وفيه يحيى بن عباد السعدي، وهو ضعيف وقال داود بن شبيب: وكان من خيار الناس، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7854,
       "qudsi": 7854
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3286,8 +3686,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن البراء وزيد بن أرقم قالا: «كنا مع رسول الله - صلى الله عليه وسلم - يوم غدير خم، ونحن نرفع غصن الشجرة عن رأسه فقال: \" إن الصدقة لا تحل لي ولا لأهل بيتي، لعن الله من ادعى إلى غير أبيه، ولعن الله من تولى غير مواليه، الولد [لصاحب] الفراش\nوللعاهر الحجر، ليس لوارث وصية» \".\nرواه الطبراني وفيه موسى بن عثمان الحضرمي وهو ضعيف.",
     "takhrij": "رواه الطبراني وفيه موسى بن عثمان الحضرمي وهو ضعيف.",
@@ -3297,13 +3697,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه موسى بن عثمان الحضرمي وهو ضعيف.",
-        "grade_ar": "رواه الطبراني وفيه موسى بن عثمان الحضرمي وهو ضعيف."
+        "grade_ar": "رواه الطبراني وفيه موسى بن عثمان الحضرمي وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7855,
       "qudsi": 7855
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3317,8 +3721,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن الحسين بن علي قال: قال رسول الله - صلى الله عليه وسلم: \" «الولد للفراش» \".\nرواه الطبراني في الأوسط، وفيه ضرار بن صرد، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه ضرار بن صرد، وهو ضعيف.",
@@ -3328,13 +3732,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه ضرار بن صرد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه ضرار بن صرد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه ضرار بن صرد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7856,
       "qudsi": 7856
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3348,8 +3756,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن ابن الزبير «عن النبي - صلى الله عليه وسلم - أنه جعل لابن وليدة زمعة الميراث لأنه ولد على فراش زمعة».\nقلت: رواه النسائي باختصار.\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "قلت: رواه النسائي باختصار.\nرواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -3359,13 +3767,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه النسائي باختصار.\nرواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "قلت: رواه النسائي باختصار.\nرواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "قلت: رواه النسائي باختصار.\nرواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7857,
       "qudsi": 7857
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3379,8 +3791,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن عبادة بن الصامت قال: «إن من قضاء رسول الله - صلى الله عليه وسلم - أن الولد للفراش وللعاهر الحجر».\nرواه الطبراني وأحمد في حديث طويل، وإسناده منقطع.",
     "takhrij": "رواه الطبراني وأحمد في حديث طويل، وإسناده منقطع.",
@@ -3390,13 +3802,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وأحمد في حديث طويل، وإسناده منقطع.",
-        "grade_ar": "رواه الطبراني وأحمد في حديث طويل، وإسناده منقطع."
+        "grade_ar": "رواه الطبراني وأحمد في حديث طويل، وإسناده منقطع.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7858,
       "qudsi": 7858
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3410,8 +3826,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "«وعن أبي مسعود قال: إني لبين يدي رسول الله - صلى الله عليه وسلم - يوم الحج الأكبر، وإن زبد ناقته ليقع على ظهري، فسمعته يقول: \" أدوا إلى كل ذي حق حقه، الولد للفراش وللعاهر الحجر، ومن تولى غير مواليه، أو ادعى إلى غير أبيه، فعليه لعنة الله والملائكة والناس أجمعين، لا يقبل منه صرف ولا عدل» \".\nرواه الطبراني وفيه من لا يعرف.",
     "takhrij": "رواه الطبراني وفيه من لا يعرف.",
@@ -3421,13 +3837,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه من لا يعرف.",
-        "grade_ar": "رواه الطبراني وفيه من لا يعرف."
+        "grade_ar": "رواه الطبراني وفيه من لا يعرف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7859,
       "qudsi": 7859
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3441,8 +3861,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن وائلة بن الأسقع قال: قال رسول الله - صلى الله عليه وسلم: \" «الولد للفراش وللعاهر الحجر، وليس للمرأة أن تنتهك شيئا من مالها إلا بإذن زوجها» \".\nرواه الطبراني وفيه جناح مولى الوليد، وهو ضعيف.",
     "takhrij": "رواه الطبراني وفيه جناح مولى الوليد، وهو ضعيف.",
@@ -3452,13 +3872,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه جناح مولى الوليد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني وفيه جناح مولى الوليد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني وفيه جناح مولى الوليد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7860,
       "qudsi": 7860
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3472,8 +3896,8 @@
     },
     "chapter_title": {
       "ar": "باب الولد للفراش",
-      "ms": "باب الولد للفراش",
-      "en": "باب الولد للفراش"
+      "ms": "Bab anak sah bagi tempat tidur",
+      "en": "Bab anak sah bagi tempat tidur"
     },
     "arabic": "وعن أبي وائل «أن عبد الله بن حذافة قال: يا رسول الله من أبي؟ قال: \" أبوك حذافة الولد للفراش وللعاهر الحجر \"، قال: لو دعوتني إلى حبشي لاتبعته، فقالت أمه: عرضتني، فقال: إني أحب أن أستريح».\nرواه الطبراني وهو مرسل ورجاله ثقات.",
     "takhrij": "رواه الطبراني وهو مرسل ورجاله ثقات.",
@@ -3483,13 +3907,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وهو مرسل ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني وهو مرسل ورجاله ثقات."
+        "grade_ar": "رواه الطبراني وهو مرسل ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7861,
       "qudsi": 7861
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3503,8 +3931,8 @@
     },
     "chapter_title": {
       "ar": "باب: فيمن يبرأ من ولده أو والده",
-      "ms": "باب: فيمن يبرأ من ولده أو والده",
-      "en": "باب: فيمن يبرأ من ولده أو والده"
+      "ms": "Bab dalam orang yang melepaskan anaknya atau bapanya",
+      "en": "Bab dalam orang yang melepaskan anaknya atau bapanya"
     },
     "arabic": "عن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم: \" «من انتفى من ولده ليفضحه في الدنيا، فضحه الله - تبارك وتعالى - يوم القيامة على رءوس الأشهاد قصاص بقصاص» \".\nرواه أحمد، والطبراني في الكبير، والأوسط، ورجال الطبراني رجال الصحيح خلا عبد الله بن أحمد، وهو ثقة إمام.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، والأوسط، ورجال الطبراني رجال الصحيح خلا عبد الله بن أحمد، وهو ثقة إمام.",
@@ -3514,13 +3942,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، والأوسط، ورجال الطبراني رجال الصحيح خلا عبد الله بن أحمد، وهو ثقة إمام.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، والأوسط، ورجال الطبراني رجال الصحيح خلا عبد الله بن أحمد، وهو ثقة إمام."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، والأوسط، ورجال الطبراني رجال الصحيح خلا عبد الله بن أحمد، وهو ثقة إمام.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7862,
       "qudsi": 7862
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -3534,8 +3966,8 @@
     },
     "chapter_title": {
       "ar": "باب: فيمن يبرأ من ولده أو والده",
-      "ms": "باب: فيمن يبرأ من ولده أو والده",
-      "en": "باب: فيمن يبرأ من ولده أو والده"
+      "ms": "Bab dalam orang yang melepaskan anaknya atau bapanya",
+      "en": "Bab dalam orang yang melepaskan anaknya atau bapanya"
     },
     "arabic": "وعن معاذ بن أنس عن النبي - صلى الله عليه وسلم - أنه قال: «إن لله تعالى عبادا لا يكلمهم الله يوم القيامة، ولا يزكيهم، ولا ينظر إليهم \" قيل: من\nأولئك يا رسول الله؟ قال: \" متبرئ من والديه راغب عنهما، ومتبرئ من ولده، ورجل أنعم عليه قوم فكفر نعمتهم وتبرأ منهم».\nرواه أحمد والطبراني وزاد: \" «ولهم عذاب أليم» \".\nوفيه زبان بن فائد، ضعفه أحمد، وابن معين، وقال أبو حاتم: صالح.",
     "takhrij": "رواه أحمد والطبراني وزاد: \" «ولهم عذاب أليم» \".",
@@ -3545,12 +3977,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني وزاد: \" «ولهم عذاب أليم» \".",
-        "grade_ar": "رواه أحمد والطبراني وزاد: \" «ولهم عذاب أليم» \"."
+        "grade_ar": "رواه أحمد والطبراني وزاد: \" «ولهم عذاب أليم» \".",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7863,
       "qudsi": 7863
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani."
   }
 ]

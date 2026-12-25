@@ -4,195 +4,251 @@
     "title_ar": "20 - 1 - 1 -",
     "hadith_count": 9,
     "first_hadith": 8075,
-    "last_hadith": 8083
+    "last_hadith": 8083,
+    "title_ms": "20-1-1-",
+    "title_en": "20-1-1-"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب في آنية الخمر",
     "hadith_count": 4,
     "first_hadith": 8084,
-    "last_hadith": 8087
+    "last_hadith": 8087,
+    "title_ms": "Tentang bekas anggur",
+    "title_en": "Bab mengenai bekas anggur"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب في الغبيراء والفضيخ والخليطين والطلاء",
     "hadith_count": 13,
     "first_hadith": 8088,
-    "last_hadith": 8100
+    "last_hadith": 8100,
+    "title_ms": "Tentang orang ghibar, fuzikh, khalitun dan talab",
+    "title_en": "Bab mengenai orang ghibar, fuzikh, khalitun dan talab"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب فيما يسكر",
     "hadith_count": 8,
     "first_hadith": 8101,
-    "last_hadith": 8108
+    "last_hadith": 8108,
+    "title_ms": "Tentang apa yang menyebabkan kesemutan",
+    "title_en": "Bab mengenai apa yang memukau"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب فيما أسكر كثيره",
     "hadith_count": 2,
     "first_hadith": 8109,
-    "last_hadith": 8110
+    "last_hadith": 8110,
+    "title_ms": "Tentang apa yang memukau sekalian",
+    "title_en": "Bab mengenai apa yang memukau semuanya"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب ما جاء في الأوعية",
     "hadith_count": 29,
     "first_hadith": 8111,
-    "last_hadith": 8139
+    "last_hadith": 8139,
+    "title_ms": "Tentang apa yang datang dalam bekas",
+    "title_en": "Bab mengenai apa yang datang dalam bekas"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب جواز الانتباذ في كل وعاء",
     "hadith_count": 19,
     "first_hadith": 8140,
-    "last_hadith": 8158
+    "last_hadith": 8158,
+    "title_ms": "Tentang kewajaran menyalahkan dalam setiap bekas",
+    "title_en": "Bab mengenai kewajaran menyalahkan dalam setiap bekas"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب فيمن يشرب من العصير الحلو ونحوه",
     "hadith_count": 13,
     "first_hadith": 8159,
-    "last_hadith": 8171
+    "last_hadith": 8171,
+    "title_ms": "Tentang siapa yang minum jus manis dan sejenisnya",
+    "title_en": "Bab mengenai siapa yang minum jus manis dan sejenisnya"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب ما جاء في الخمر ومن يشربها",
     "hadith_count": 34,
     "first_hadith": 8172,
-    "last_hadith": 8205
+    "last_hadith": 8205,
+    "title_ms": "Tentang apa yang datang dalam anggur dan siapa yang meminumnya",
+    "title_en": "Bab mengenai apa yang datang dalam anggur dan siapa yang meminumnya"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب في مدمن الخمر",
     "hadith_count": 8,
     "first_hadith": 8206,
-    "last_hadith": 8213
+    "last_hadith": 8213,
+    "title_ms": "Tentang peminum anggur",
+    "title_en": "Bab mengenai peminang anggur"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب فيمن يستحل الخمر",
     "hadith_count": 3,
     "first_hadith": 8214,
-    "last_hadith": 8216
+    "last_hadith": 8216,
+    "title_ms": "Tentang siapa yang menghalalkan anggur",
+    "title_en": "Bab mengenai siapa yang menghalalkan anggur"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب فيمن ترك الخمر والحرير لله",
     "hadith_count": 2,
     "first_hadith": 8217,
-    "last_hadith": 8218
+    "last_hadith": 8218,
+    "title_ms": "Tentang siapa yang meninggalkan anggur dan sutera untuk Allah",
+    "title_en": "Bab mengenai siapa yang meninggalkan anggur dan sutera untuk Allah"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب الشرب في آنية الذهب والفضة",
     "hadith_count": 10,
     "first_hadith": 8219,
-    "last_hadith": 8228
+    "last_hadith": 8228,
+    "title_ms": "Tentang minum dalam bekas emas dan perak",
+    "title_en": "Bab mengenai minum dalam bekas emas dan perak"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب الشرب في الزجاج",
     "hadith_count": 1,
     "first_hadith": 8229,
-    "last_hadith": 8229
+    "last_hadith": 8229,
+    "title_ms": "Tentang minum dalam kaca",
+    "title_en": "Bab mengenai minum dalam kaca"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب الشرب في النحاس",
     "hadith_count": 1,
     "first_hadith": 8230,
-    "last_hadith": 8230
+    "last_hadith": 8230,
+    "title_ms": "Tentang minum dalam perunggu",
+    "title_en": "Bab mengenai minum dalam perunggu"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب اختناث الأسقية والشرب من الإداوة وثلمة القدح",
     "hadith_count": 6,
     "first_hadith": 8231,
-    "last_hadith": 8236
+    "last_hadith": 8236,
+    "title_ms": "Tentang merapatkan giring dan minum dalam idawa dan thalamah qudhah",
+    "title_en": "Bab mengenai merapikan giring dan minum dalam idawa dan thalamah qudhah"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب النفخ في الشراب وغير ذلك",
     "hadith_count": 3,
     "first_hadith": 8237,
-    "last_hadith": 8239
+    "last_hadith": 8239,
+    "title_ms": "Tentang meniup ke dalam minuman dan yang lain",
+    "title_en": "Bab mengenai meniup ke dalam minuman dan yang lain"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب أي الشراب أطيب",
     "hadith_count": 1,
     "first_hadith": 8240,
-    "last_hadith": 8240
+    "last_hadith": 8240,
+    "title_ms": "Tentang minuman mana yang lebih sedap",
+    "title_en": "Bab mengenai minuman mana yang lebih sedap"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب الشرب قائما",
     "hadith_count": 12,
     "first_hadith": 8241,
-    "last_hadith": 8252
+    "last_hadith": 8252,
+    "title_ms": "Tentang minum berdiri",
+    "title_en": "Bab mengenai minum berdiri"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب المؤمن يشرب في معاء واحد",
     "hadith_count": 2,
     "first_hadith": 8253,
-    "last_hadith": 8254
+    "last_hadith": 8254,
+    "title_ms": "Tentang orang beriman minum dalam satu bekas",
+    "title_en": "Bab mengenai orang beriman minum dalam satu bekas"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب كيفية الشرب والتسمية والحمد",
     "hadith_count": 8,
     "first_hadith": 8255,
-    "last_hadith": 8262
+    "last_hadith": 8262,
+    "title_ms": "Tentang cara minum dan menyebut dan memuji",
+    "title_en": "Bab mengenai cara minum dan menyebut dan memuji"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب البداءة بالأكابر",
     "hadith_count": 2,
     "first_hadith": 8263,
-    "last_hadith": 8264
+    "last_hadith": 8264,
+    "title_ms": "Tentang memulakan dengan orang tua",
+    "title_en": "Bab mengenai memulakan dengan orang tua"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب الأيمن فالأيمن",
     "hadith_count": 1,
     "first_hadith": 8265,
-    "last_hadith": 8265
+    "last_hadith": 8265,
+    "title_ms": "Tentang yang kanan maka yang kanan",
+    "title_en": "Bab mengenai yang kanan maka yang kanan"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب بمن يبدأ إذا فرغ الشراب ثم جيء بشراب غيره",
     "hadith_count": 2,
     "first_hadith": 8266,
-    "last_hadith": 8267
+    "last_hadith": 8267,
+    "title_ms": "Tentang siapa yang memulakan apabila minuman habis kemudian datang minuman lain",
+    "title_en": "Bab mengenai siapa yang memulakan apabila minuman habis kemudian datang minuman lain"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب ساقي القوم آخرهم",
     "hadith_count": 4,
     "first_hadith": 8268,
-    "last_hadith": 8271
+    "last_hadith": 8271,
+    "title_ms": "Tentang piring orang terakhir",
+    "title_en": "Bab mengenai piring orang terakhir"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب المج في الإناء رجاء البركة",
     "hadith_count": 1,
     "first_hadith": 8272,
-    "last_hadith": 8272
+    "last_hadith": 8272,
+    "title_ms": "Tentang giring bagi bekas memohon keberkatan",
+    "title_en": "Bab mengenai giring bagi bekas memohon keberkatan"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب شرب حلب النساء",
     "hadith_count": 1,
     "first_hadith": 8273,
-    "last_hadith": 8273
+    "last_hadith": 8273,
+    "title_ms": "Tentang minum susu perempuan",
+    "title_en": "Bab mengenai minum susu perempuan"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب تخمير الآنية",
     "hadith_count": 1,
     "first_hadith": 8274,
-    "last_hadith": 8274
+    "last_hadith": 8274,
+    "title_ms": "Tentang mengangginkan bekas",
+    "title_en": "Bab mengenai mengangginkan bekas"
   }
 ]

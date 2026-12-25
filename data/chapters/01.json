@@ -4,510 +4,656 @@
     "title_ar": "باب فيمن شهد أن لا إله إلا الله",
     "hadith_count": 43,
     "first_hadith": 1,
-    "last_hadith": 43
+    "last_hadith": 43,
+    "title_ms": "باب tentang orang yang bersaksi tiada tuhan melainkan Allah",
+    "title_en": "Hadith about the witness that there is no god but Allah"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب في ما يحرم دم المرء وماله",
     "hadith_count": 20,
     "first_hadith": 44,
-    "last_hadith": 63
+    "last_hadith": 63,
+    "title_ms": "باب tentang darah orang dan hartanya yang dilarang",
+    "title_en": "Hadith about the prohibition of a person's blood and property"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب منه",
     "hadith_count": 25,
     "first_hadith": 64,
-    "last_hadith": 302
+    "last_hadith": 302,
+    "title_ms": "Bab Berkaitan (Sambungan)",
+    "title_en": "Related Chapter (Continuation)"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب منه فيما كتب بالأمان لمن فعله",
     "hadith_count": 6,
     "first_hadith": 67,
-    "last_hadith": 72
+    "last_hadith": 72,
+    "title_ms": "باب tentang amanah yang ditulis atas nama pelakunya",
+    "title_en": "Hadith about the security written on the doer of it"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب الإسلام يجب ما قبله",
     "hadith_count": 6,
     "first_hadith": 73,
-    "last_hadith": 78
+    "last_hadith": 78,
+    "title_ms": "باب tentang Islam yang menetapkan perkara sebelum itu",
+    "title_en": "Hadith about Islam that established matters before it"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب",
     "hadith_count": 30,
     "first_hadith": 79,
-    "last_hadith": 284
+    "last_hadith": 284,
+    "title_ms": "Bab (Berkaitan)",
+    "title_en": "Chapter (Related)"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب في الوسوسة",
     "hadith_count": 14,
     "first_hadith": 80,
-    "last_hadith": 93
+    "last_hadith": 93,
+    "title_ms": "باب tentang waswasah",
+    "title_en": "Hadith about whisperings"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب لا يقبل إيمان بلا عمل، ولا عمل بلا إيمان",
     "hadith_count": 1,
     "first_hadith": 95,
-    "last_hadith": 95
+    "last_hadith": 95,
+    "title_ms": "باب tentang tak diterima iman tanpa amal atau amal tanpa iman",
+    "title_en": "Hadith about faith not accepted without deeds or deeds without faith"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب في أصول الدين وبيان فرائضه",
     "hadith_count": 1,
     "first_hadith": 96,
-    "last_hadith": 96
+    "last_hadith": 96,
+    "title_ms": "باب tentang asasuddin dan penjelasan kewajipannya",
+    "title_en": "Hadith about the pillars of religion and the explanation of its obligations"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب منه ثان",
     "hadith_count": 21,
     "first_hadith": 116,
-    "last_hadith": 136
+    "last_hadith": 136,
+    "title_ms": "Bab Berkaitan (Bahagian Kedua)",
+    "title_en": "Related Chapter (Part II)"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب فيما بني عليه الإسلام",
     "hadith_count": 4,
     "first_hadith": 137,
-    "last_hadith": 140
+    "last_hadith": 140,
+    "title_ms": "باب tentang apa yang dibina diatasnya Islam",
+    "title_en": "Hadith about what Islam is built upon"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب منه ثالث",
     "hadith_count": 4,
     "first_hadith": 141,
-    "last_hadith": 144
+    "last_hadith": 144,
+    "title_ms": "Bab Berkaitan (Bahagian Ketiga)",
+    "title_en": "Related Chapter (Part III)"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب في الإيمان بالله واليوم الآخر",
     "hadith_count": 2,
     "first_hadith": 145,
-    "last_hadith": 146
+    "last_hadith": 146,
+    "title_ms": "باب tentang iman kepada Allah dan hari akhir",
+    "title_en": "Hadith about faith in Allah and the Hereafter"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب في حق الله تعالى على العباد",
     "hadith_count": 6,
     "first_hadith": 148,
-    "last_hadith": 153
+    "last_hadith": 153,
+    "title_ms": "باب tentang hak Allah alTaala terhadap hamba",
+    "title_en": "Hadith about Allah's right upon the servants"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب في طاعة المخلوقات لله تعالى",
     "hadith_count": 1,
     "first_hadith": 157,
-    "last_hadith": 157
+    "last_hadith": 157,
+    "title_ms": "باب tentang taat kepada makhluk untuk Allah alTaala",
+    "title_en": "Hadith about obedience to creations for Allah alTaala"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب تجديد الإيمان",
     "hadith_count": 2,
     "first_hadith": 158,
-    "last_hadith": 159
+    "last_hadith": 159,
+    "title_ms": "باب tentang meneguhkan iman",
+    "title_en": "Hadith about renewing faith"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب في الإسلام والإيمان",
     "hadith_count": 22,
     "first_hadith": 160,
-    "last_hadith": 181
+    "last_hadith": 181,
+    "title_ms": "باب tentang Islam dan Iman",
+    "title_en": "Hadith about Islam and Faith"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب في كمال الإيمان",
     "hadith_count": 5,
     "first_hadith": 184,
-    "last_hadith": 188
+    "last_hadith": 188,
+    "title_ms": "باب tentang keutamaan iman",
+    "title_en": "Hadith about the perfection of faith"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب في حقيقة الإيمان وكماله",
     "hadith_count": 2,
     "first_hadith": 189,
-    "last_hadith": 190
+    "last_hadith": 190,
+    "title_ms": "باب tentang hakikat iman dan keutamaannya",
+    "title_en": "Hadith about the essence and perfection of faith"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب منه في كمال الإيمان",
     "hadith_count": 4,
     "first_hadith": 193,
-    "last_hadith": 196
+    "last_hadith": 196,
+    "title_ms": "باب tentang keutamaan iman",
+    "title_en": "Hadith about the perfection of faith"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب في خصال الإيمان",
     "hadith_count": 2,
     "first_hadith": 197,
-    "last_hadith": 198
+    "last_hadith": 198,
+    "title_ms": "باب tentang ciri-ciri iman",
+    "title_en": "Hadith about the qualities of faith"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب أي العمل أفضل وأي الدين أحب إلى الله",
     "hadith_count": 13,
     "first_hadith": 199,
-    "last_hadith": 211
+    "last_hadith": 211,
+    "title_ms": "باب tentang apa pekerjaan yang terbaik dan agama yang paling dicintai Allah",
+    "title_en": "Hadith about which deed is best and which religion is most beloved to Allah"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب في نية المؤمن وعمل المنافق",
     "hadith_count": 1,
     "first_hadith": 212,
-    "last_hadith": 212
+    "last_hadith": 212,
+    "title_ms": "باب tentang niat orang beriman dan amal orang kafir",
+    "title_en": "Hadith about the intention of the believer and the deed of the hypocrite"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب في قوله خير دينكم أيسره ونحو ذلك",
     "hadith_count": 10,
     "first_hadith": 213,
-    "last_hadith": 222
+    "last_hadith": 222,
+    "title_ms": "باب tentang firman \"Agama yang terbaik bagi kalian yang paling mudah\" dan sebagainya",
+    "title_en": "Hadith about the saying \"Your best religion is the easiest\" and similar matters"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب دخول الإيمان في القلب قبل القرآن",
     "hadith_count": 1,
     "first_hadith": 223,
-    "last_hadith": 223
+    "last_hadith": 223,
+    "title_ms": "باب tentang iman yang masuk dalam hati sebelum alQuran",
+    "title_en": "Hadith about faith entering the heart before the Quran"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب في قلب المؤمن وغيره",
     "hadith_count": 2,
     "first_hadith": 224,
-    "last_hadith": 225
+    "last_hadith": 225,
+    "title_ms": "باب tentang hati orang beriman dan yang lain",
+    "title_en": "Hadith about the heart of the believer and others"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب زيادة إيمان المؤمنين بعضهم على بعض",
     "hadith_count": 2,
     "first_hadith": 226,
-    "last_hadith": 227
+    "last_hadith": 227,
+    "title_ms": "باب tentang peningkatan iman antara orang-orang beriman",
+    "title_en": "Hadith about the increase of faith among the believers"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب في إيمان الملائكة",
     "hadith_count": 1,
     "first_hadith": 228,
-    "last_hadith": 228
+    "last_hadith": 228,
+    "title_ms": "باب tentang iman malaikat",
+    "title_en": "Hadith about the faith of angels"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب في الإسراء",
     "hadith_count": 6,
     "first_hadith": 229,
-    "last_hadith": 234
+    "last_hadith": 234,
+    "title_ms": "باب tentang Isra",
+    "title_en": "Hadith about the Isra"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب منه في الإسراء",
     "hadith_count": 12,
     "first_hadith": 235,
-    "last_hadith": 246
+    "last_hadith": 246,
+    "title_ms": "باب tentang Isra",
+    "title_en": "Hadith about the Isra"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب في الرؤية",
     "hadith_count": 4,
     "first_hadith": 247,
-    "last_hadith": 250
+    "last_hadith": 250,
+    "title_ms": "باب tentang pandangan",
+    "title_en": "Hadith about vision"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب في التفكر في الله تعالى والكلام",
     "hadith_count": 2,
     "first_hadith": 260,
-    "last_hadith": 261
+    "last_hadith": 261,
+    "title_ms": "باب tentang berfikir kepada Allah alTaala dan perkataan",
+    "title_en": "Hadith about pondering over Allah alTaala and speech"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب منزلة المؤمن عند ربه",
     "hadith_count": 7,
     "first_hadith": 262,
-    "last_hadith": 268
+    "last_hadith": 268,
+    "title_ms": "باب tentang kedudukan orang beriman di hadapan Tuhannya",
+    "title_en": "Hadith about the status of the believer before his Lord"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب أفضل الناس مؤمن بين كريمين",
     "hadith_count": 1,
     "first_hadith": 269,
-    "last_hadith": 269
+    "last_hadith": 269,
+    "title_ms": "باب tentang orang terbaik di kalangan orang-orang beriman yang mulia",
+    "title_en": "Hadith about the best among believers who are of noble character"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب المؤمن غر كريم",
     "hadith_count": 1,
     "first_hadith": 270,
-    "last_hadith": 270
+    "last_hadith": 270,
+    "title_ms": "باب tentang orang beriman yang mulia",
+    "title_en": "Hadith about the noble believer"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب في مثل المؤمن",
     "hadith_count": 2,
     "first_hadith": 271,
-    "last_hadith": 272
+    "last_hadith": 272,
+    "title_ms": "باب tentang orang beriman",
+    "title_en": "Hadith about the believer"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب إن الله لا ينام",
     "hadith_count": 1,
     "first_hadith": 273,
-    "last_hadith": 273
+    "last_hadith": 273,
+    "title_ms": "باب tentang Allah tidak tidur",
+    "title_en": "Hadith about Allah not sleeping"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب من سرته حسنته فهو مؤمن",
     "hadith_count": 4,
     "first_hadith": 285,
-    "last_hadith": 288
+    "last_hadith": 288,
+    "title_ms": "باب tentang jika kamu menyukai kebaikannya maka dia beriman",
+    "title_en": "Hadith about if you like his goodness then he is a believer"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب في النصيحة",
     "hadith_count": 7,
     "first_hadith": 289,
-    "last_hadith": 295
+    "last_hadith": 295,
+    "title_ms": "باب tentang keikhlasan",
+    "title_en": "Hadith about sincerity"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب فيمن حبهم إيمان",
     "hadith_count": 4,
     "first_hadith": 296,
-    "last_hadith": 299
+    "last_hadith": 299,
+    "title_ms": "Mengenai orang yang menggemari mereka kerana iman",
+    "title_en": "Mengenai orang yang menggemari mereka kerana iman"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب من الإيمان الحب لله والبغض لله",
     "hadith_count": 10,
     "first_hadith": 303,
-    "last_hadith": 312
+    "last_hadith": 312,
+    "title_ms": "Mengenai cinta dan membenci kerana Allah",
+    "title_en": "Mengenai cinta dan membenci kerana Allah"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب في المنجيات والمهلكات",
     "hadith_count": 4,
     "first_hadith": 313,
-    "last_hadith": 316
+    "last_hadith": 316,
+    "title_ms": "Mengenai pelindung dan penghancur",
+    "title_en": "Mengenai pelindung dan penghancur"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب ما جاء في الحياء",
     "hadith_count": 7,
     "first_hadith": 317,
-    "last_hadith": 323
+    "last_hadith": 323,
+    "title_ms": "Mengenai apa yang diterangkan mengenai kefasikan",
+    "title_en": "Mengenai apa yang diterangkan mengenai kefasikan"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب ما جاء أن الصدق من الإيمان",
     "hadith_count": 10,
     "first_hadith": 324,
-    "last_hadith": 333
+    "last_hadith": 333,
+    "title_ms": "Mengenai apa yang diterangkan bahawa kejujuran adalah daripada iman",
+    "title_en": "Mengenai apa yang diterangkan bahawa kejujuran adalah daripada iman"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب فيمن أسلم من أهل الكتاب وغيرهم",
     "hadith_count": 1,
     "first_hadith": 334,
-    "last_hadith": 334
+    "last_hadith": 334,
+    "title_ms": "Mengenai siapa yang masuk Islam daripada ahli kitab dan yang lain",
+    "title_en": "Mengenai siapa yang masuk Islam daripada ahli kitab dan yang lain"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب الإسلام بالنسب",
     "hadith_count": 1,
     "first_hadith": 335,
-    "last_hadith": 335
+    "last_hadith": 335,
+    "title_ms": "Mengenai Islam berdasarkan nama keturunan",
+    "title_en": "Mengenai Islam berdasarkan nama keturunan"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب فيمن أسلم على يديه أحد",
     "hadith_count": 1,
     "first_hadith": 336,
-    "last_hadith": 336
+    "last_hadith": 336,
+    "title_ms": "Mengenai siapa yang masuk Islam dengan kedua belah tangannya",
+    "title_en": "Mengenai siapa yang masuk Islam dengan kedua belah tangannya"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب فيمن عمل خيرا ثم أسلم",
     "hadith_count": 2,
     "first_hadith": 337,
-    "last_hadith": 338
+    "last_hadith": 338,
+    "title_ms": "Mengenai siapa yang melakukan kebaikan lalu masuk Islam",
+    "title_en": "Mengenai siapa yang melakukan kebaikan lalu masuk Islam"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب فيمن أحسن بعد إسلامه أو أساء",
     "hadith_count": 1,
     "first_hadith": 339,
-    "last_hadith": 339
+    "last_hadith": 339,
+    "title_ms": "Mengenai siapa yang berbuat baik setelah Islam atau berbuat jahat",
+    "title_en": "Mengenai siapa yang berbuat baik setelah Islam atau berbuat jahat"
   },
   {
     "chapter_number": 50,
     "title_ar": "باب لا يؤمن عبد حتى يحب لأخيه ما يحب لنفسه",
     "hadith_count": 1,
     "first_hadith": 340,
-    "last_hadith": 340
+    "last_hadith": 340,
+    "title_ms": "Mengenai anak hamba yang tidak beriman sehingga mencintai saudaranya apa yang dia cintai untuk dirinya sendiri",
+    "title_en": "Mengenai anak hamba yang tidak beriman sehingga mencintai saudaranya apa yang dia cintai untuk dirinya sendiri"
   },
   {
     "chapter_number": 51,
     "title_ar": "باب لا إيمان لمن لا أمانة له",
     "hadith_count": 3,
     "first_hadith": 341,
-    "last_hadith": 343
+    "last_hadith": 343,
+    "title_ms": "Mengenai tiada iman bagi yang tiada amanah",
+    "title_en": "Mengenai tiada iman bagi yang tiada amanah"
   },
   {
     "chapter_number": 52,
     "title_ar": "باب لا يفتك مؤمن",
     "hadith_count": 2,
     "first_hadith": 344,
-    "last_hadith": 345
+    "last_hadith": 345,
+    "title_ms": "Mengenai tidak boleh membinasa seorang yang beriman",
+    "title_en": "Mengenai tidak boleh membinasa seorang yang beriman"
   },
   {
     "chapter_number": 53,
     "title_ar": "باب فيمن يخالف كمال الإيمان",
     "hadith_count": 1,
     "first_hadith": 346,
-    "last_hadith": 346
+    "last_hadith": 346,
+    "title_ms": "Mengenai siapa yang menentang keutamaan iman",
+    "title_en": "Mengenai siapa yang menentang keutamaan iman"
   },
   {
     "chapter_number": 54,
     "title_ar": "باب ليس المؤمن بالطعان ولا اللعان",
     "hadith_count": 1,
     "first_hadith": 347,
-    "last_hadith": 347
+    "last_hadith": 347,
+    "title_ms": "Mengenai tidak beriman yang pelit dan tidak beriman yang mencurik",
+    "title_en": "Tidak beriman bagi mereka yang pelit dan tidak beriman bagi mereka yang mencurik"
   },
   {
     "chapter_number": 55,
     "title_ar": "باب فيمن ادعى غير نسبه أو تولى غير مواليه",
     "hadith_count": 5,
     "first_hadith": 348,
-    "last_hadith": 352
+    "last_hadith": 352,
+    "title_ms": "Mengenai siapa yang mengaku bukan keturunan mereka atau berpura-pura bukan budak mereka",
+    "title_en": "Mengenai siapa yang mengaku bukan keturunan mereka atau berpura-pura bukan budak mereka"
   },
   {
     "chapter_number": 56,
     "title_ar": "باب ما جاء في الكبر",
     "hadith_count": 12,
     "first_hadith": 353,
-    "last_hadith": 364
+    "last_hadith": 364,
+    "title_ms": "Mengenai apa yang diterangkan mengenai kesombongan",
+    "title_en": "Mengenai apa yang diterangkan mengenai kesombongan"
   },
   {
     "chapter_number": 57,
     "title_ar": "باب في قوله لا يزني الزاني حين يزني وهو مؤمن ونحو هذا",
     "hadith_count": 10,
     "first_hadith": 365,
-    "last_hadith": 374
+    "last_hadith": 374,
+    "title_ms": "Mengenai perkataannya, \"Apabila seorang laki-laki berdusta, sesungguhnya dia tidak seorang yang beriman\" dan yang serupa itu",
+    "title_en": "Mengenai perkataannya, \"Apabila seorang laki-laki berdusta, sesungguhnya dia tidak seorang yang beriman\" dan yang serupa itu"
   },
   {
     "chapter_number": 58,
     "title_ar": "باب ما جاء في الرياء",
     "hadith_count": 1,
     "first_hadith": 375,
-    "last_hadith": 375
+    "last_hadith": 375,
+    "title_ms": "Mengenai apa yang diterangkan mengenai tawadhu",
+    "title_en": "Mengenai apa yang diterangkan mengenai tawadhu"
   },
   {
     "chapter_number": 59,
     "title_ar": "باب الشح يمحق الإسلام",
     "hadith_count": 1,
     "first_hadith": 376,
-    "last_hadith": 376
+    "last_hadith": 376,
+    "title_ms": "Mengenai sombong itu akan menghancurakkan Islam",
+    "title_en": "Mengenai sombong itu akan menghancurakkan Islam"
   },
   {
     "chapter_number": 60,
     "title_ar": "باب في الحقد وغير ذلك",
     "hadith_count": 1,
     "first_hadith": 377,
-    "last_hadith": 377
+    "last_hadith": 377,
+    "title_ms": "Mengenai dendam dan yang lain",
+    "title_en": "Mengenai dendam dan yang lain"
   },
   {
     "chapter_number": 61,
     "title_ar": "باب في المكر والخديعة",
     "hadith_count": 1,
     "first_hadith": 378,
-    "last_hadith": 378
+    "last_hadith": 378,
+    "title_ms": "Mengenai kecurangan dan kecuri",
+    "title_en": "Mengenai kecurangan dan kecuri"
   },
   {
     "chapter_number": 62,
     "title_ar": "باب في الكبائر",
     "hadith_count": 23,
     "first_hadith": 379,
-    "last_hadith": 401
+    "last_hadith": 401,
+    "title_ms": "Mengenai dosa besar",
+    "title_en": "Mengenai dosa besar"
   },
   {
     "chapter_number": 63,
     "title_ar": "باب لا يكفر أحد من أهل القبلة بذنب",
     "hadith_count": 7,
     "first_hadith": 402,
-    "last_hadith": 408
+    "last_hadith": 408,
+    "title_ms": "Mengenai tidak boleh ada yang mengasingkan sesuatu daripada ahli kuburan kerana dosa",
+    "title_en": "Mengenai tidak boleh ada yang mengasingkan sesuatu daripada ahli kuburan kerana dosa"
   },
   {
     "chapter_number": 64,
     "title_ar": "باب في ضعف اليقين",
     "hadith_count": 2,
     "first_hadith": 409,
-    "last_hadith": 410
+    "last_hadith": 410,
+    "title_ms": "Mengenai apa yang diterangkan mengenai lemahnya yakin",
+    "title_en": "Mengenai apa yang diterangkan mengenai lemahnya yakin"
   },
   {
     "chapter_number": 65,
     "title_ar": "باب في النفاق وعلاماته وذكر المنافقين",
     "hadith_count": 8,
     "first_hadith": 411,
-    "last_hadith": 418
+    "last_hadith": 418,
+    "title_ms": "Mengenai kekufuran dan tanda-tandanya serta menyebut kekufuran",
+    "title_en": "Mengenai kekufuran dan tanda-tandanya serta menyebut kekufuran"
   },
   {
     "chapter_number": 66,
     "title_ar": "باب في نية المؤمن والمنافق وعملهما",
     "hadith_count": 1,
     "first_hadith": 419,
-    "last_hadith": 419
+    "last_hadith": 419,
+    "title_ms": "Mengenai niat orang yang beriman dan kekufuran serta perbuatan mereka",
+    "title_en": "Mengenai niat orang yang beriman dan kekufuran serta perbuatan mereka"
   },
   {
     "chapter_number": 67,
     "title_ar": "باب منه في المنافقين",
     "hadith_count": 22,
     "first_hadith": 420,
-    "last_hadith": 441
+    "last_hadith": 441,
+    "title_ms": "Mengenai dia dari kekufuran",
+    "title_en": "Mengenai dia dari kekufuran"
   },
   {
     "chapter_number": 68,
     "title_ar": "باب تحشر كل نفس على هواها",
     "hadith_count": 2,
     "first_hadith": 442,
-    "last_hadith": 443
+    "last_hadith": 443,
+    "title_ms": "Mengenai setiap jiwa akan digiring kepada keinginannya",
+    "title_en": "Mengenai setiap jiwa akan digiring kepada keinginannya"
   },
   {
     "chapter_number": 69,
     "title_ar": "باب البراءة من النفاق",
     "hadith_count": 1,
     "first_hadith": 444,
-    "last_hadith": 444
+    "last_hadith": 444,
+    "title_ms": "Mengenai pembebasan daripada kekufuran",
+    "title_en": "Mengenai pembebasan daripada kekufuran"
   },
   {
     "chapter_number": 70,
     "title_ar": "باب في إبليس وجنوده",
     "hadith_count": 3,
     "first_hadith": 445,
-    "last_hadith": 447
+    "last_hadith": 447,
+    "title_ms": "Mengenai iblis dan pasukannya",
+    "title_en": "Mengenai iblis dan pasukannya"
   },
   {
     "chapter_number": 71,
     "title_ar": "باب فيمن يغويهم الشيطان",
     "hadith_count": 4,
     "first_hadith": 448,
-    "last_hadith": 451
+    "last_hadith": 451,
+    "title_ms": "Mengenai siapa yang mengikut mereka iblis",
+    "title_en": "Mengenai siapa yang mengikut mereka iblis"
   },
   {
     "chapter_number": 72,
     "title_ar": "باب في شيطان المؤمن",
     "hadith_count": 1,
     "first_hadith": 452,
-    "last_hadith": 452
+    "last_hadith": 452,
+    "title_ms": "Mengenai iblis orang yang beriman",
+    "title_en": "Mengenai iblis orang yang beriman"
   },
   {
     "chapter_number": 73,
     "title_ar": "باب في أهل الجاهلية",
     "hadith_count": 19,
     "first_hadith": 453,
-    "last_hadith": 471
+    "last_hadith": 471,
+    "title_ms": "Mengenai ahli jahiliyah",
+    "title_en": "Mengenai ahli jahiliyah"
   }
 ]

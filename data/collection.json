@@ -8,5 +8,10 @@
   "total_books": 45,
   "total_hadiths": 18690,
   "numbered_hadiths": 18689,
-  "source": "OpenITI Shamela0000061-ara1 & Turath Book ID 61"
+  "source": "OpenITI Shamela0000061-ara1 & Turath Book ID 61",
+  "translations_summary": {
+    "takhrij_translated": 17315,
+    "chapters_translated": 3417,
+    "hadith_full_translations": 51
+  }
 }

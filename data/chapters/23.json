@@ -4,342 +4,440 @@
     "title_ar": "23 - 1 - 1 -",
     "hadith_count": 45,
     "first_hadith": 8907,
-    "last_hadith": 8951
+    "last_hadith": 8951,
+    "title_ms": "23 - 1 - 1 -",
+    "title_en": "23 - 1 - 1 -"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب إمرة معاوية",
     "hadith_count": 1,
     "first_hadith": 8952,
-    "last_hadith": 8952
+    "last_hadith": 8952,
+    "title_ms": "Bab perintah Muawiyah",
+    "title_en": "Bab perintah Muawiyah"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب إمرة بني العباس",
     "hadith_count": 7,
     "first_hadith": 8953,
-    "last_hadith": 8959
+    "last_hadith": 8959,
+    "title_ms": "Bab perintah Bani Abas",
+    "title_en": "Bab perintah Bani Abas"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب كيف بدأت الإمامة وما تصير إليه والخلافة والملك",
     "hadith_count": 7,
     "first_hadith": 8960,
-    "last_hadith": 8966
+    "last_hadith": 8966,
+    "title_ms": "Bab bagaimana mulanya perintah dan apa yang akan menjadi kepadanya dan khilafah dan kerajaan",
+    "title_en": "Bab bagaimana mulanya perintah dan apa yang akan menjadi kepadanya dan khilafah dan kerajaan"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب الخلفاء الاثني عشر",
     "hadith_count": 6,
     "first_hadith": 8967,
-    "last_hadith": 8972
+    "last_hadith": 8972,
+    "title_ms": "Bab khulafau ath-thinalaasyrah",
+    "title_en": "Bab khulafau ath-thinalaasyrah"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب الخلافة في قريش والناس تبع لهم",
     "hadith_count": 24,
     "first_hadith": 8973,
-    "last_hadith": 8996
+    "last_hadith": 8996,
+    "title_ms": "Bab khilafah dalam Quraisy dan orang ramai mengikuti mereka",
+    "title_en": "Bab khilafah dalam Quraisy dan orang ramai mengikuti mereka"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب في العدل والجور",
     "hadith_count": 10,
     "first_hadith": 8997,
-    "last_hadith": 9006
+    "last_hadith": 9006,
+    "title_ms": "Bab tentang keadilan dan kezaliman",
+    "title_en": "Bab tentang keadilan dan kezaliman"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب الاستخلاف ووصية المتولي",
     "hadith_count": 3,
     "first_hadith": 9007,
-    "last_hadith": 9009
+    "last_hadith": 9009,
+    "title_ms": "Bab istixlaf dan wasiat orang yang berkhilafah",
+    "title_en": "Bab istixlaf dan wasiat orang yang berkhilafah"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب النهي عن مبايعة خليفتين",
     "hadith_count": 2,
     "first_hadith": 9010,
-    "last_hadith": 9011
+    "last_hadith": 9011,
+    "title_ms": "Bab larangan membaiki dua orang khulafa",
+    "title_en": "Bab larangan membaiki dua orang khulafa"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب كيف يدعى الإمام",
     "hadith_count": 2,
     "first_hadith": 9012,
-    "last_hadith": 9013
+    "last_hadith": 9013,
+    "title_ms": "Bab bagaimana dipanggil imam",
+    "title_en": "Bab bagaimana dipanggil imam"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب كراهة الولاية ولمن تستحب",
     "hadith_count": 19,
     "first_hadith": 9014,
-    "last_hadith": 9032
+    "last_hadith": 9032,
+    "title_ms": "Bab kebencian kepada wilayah dan untuk siapa ia disukai",
+    "title_en": "Bab kebencian kepada wilayah dan untuk siapa ia disukai"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب فيمن ولي شيئا",
     "hadith_count": 14,
     "first_hadith": 9033,
-    "last_hadith": 9046
+    "last_hadith": 9046,
+    "title_ms": "Bab tentang siapa yang berkhilaf pada sesuatu",
+    "title_en": "Bab tentang siapa yang berkhilaf pada sesuatu"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب كلكم راع ومسؤول",
     "hadith_count": 7,
     "first_hadith": 9047,
-    "last_hadith": 9053
+    "last_hadith": 9053,
+    "title_ms": "Bab setiap anda gembala dan bertanggungjawab",
+    "title_en": "Bab setiap anda gembala dan bertanggungjawab"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب أخذ حق الضعيف من القوي",
     "hadith_count": 5,
     "first_hadith": 9054,
-    "last_hadith": 9058
+    "last_hadith": 9058,
+    "title_ms": "Bab Ukhaqhu Alwadi' min Alqawi",
+    "title_en": "Menuntut hak orang lemah daripada orang yang kuat"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب الإمام الضعيف عن الحق",
     "hadith_count": 1,
     "first_hadith": 9059,
-    "last_hadith": 9059
+    "last_hadith": 9059,
+    "title_ms": "Bab imam yang lemah terhadap kebenaran",
+    "title_en": "Bab imam yang lemah terhadap kebenaran"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب ملك النساء",
     "hadith_count": 2,
     "first_hadith": 9060,
-    "last_hadith": 9061
+    "last_hadith": 9061,
+    "title_ms": "Bab kerajaan wanita",
+    "title_en": "Bab kerajaan wanita"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب بطانة الأمير",
     "hadith_count": 1,
     "first_hadith": 9062,
-    "last_hadith": 9062
+    "last_hadith": 9062,
+    "title_ms": "Bab pangkat ketua amir",
+    "title_en": "Bab pangkat ketua amir"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب الوزراء",
     "hadith_count": 1,
     "first_hadith": 9063,
-    "last_hadith": 9063
+    "last_hadith": 9063,
+    "title_ms": "Bab perdana menteri",
+    "title_en": "Bab perdana menteri"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب فيمن أبلغ حاجة إلى السلطان",
     "hadith_count": 1,
     "first_hadith": 9064,
-    "last_hadith": 9064
+    "last_hadith": 9064,
+    "title_ms": "Bab tentang siapa yang mempunyai keperluan kepada sultan",
+    "title_en": "Bab tentang siapa yang mempunyai keperluan kepada sultan"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب فيمن احتجب عن ذوي الحاجة",
     "hadith_count": 3,
     "first_hadith": 9065,
-    "last_hadith": 9067
+    "last_hadith": 9067,
+    "title_ms": "Bab tentang siapa yang menyembunyikan diri daripada mereka yang memerlukan",
+    "title_en": "Bab tentang siapa yang menyembunyikan diri daripada mereka yang memerlukan"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب حق الرعية والنصح لها",
     "hadith_count": 12,
     "first_hadith": 9068,
-    "last_hadith": 9079
+    "last_hadith": 9079,
+    "title_ms": "Bab hak orang awam dan nasihat kepada mereka",
+    "title_en": "Bab hak orang awam dan nasihat kepada mereka"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب عطية الإمام ومعرفته لحق الرعية",
     "hadith_count": 1,
     "first_hadith": 9080,
-    "last_hadith": 9080
+    "last_hadith": 9080,
+    "title_ms": "Bab pemberian imam dan pengetahuannya akan hak orang awam",
+    "title_en": "Bab pemberian imam dan pengetahuannya akan hak orang awam"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب فيمن يشق على الرعية",
     "hadith_count": 1,
     "first_hadith": 9081,
-    "last_hadith": 9081
+    "last_hadith": 9081,
+    "title_ms": "Bab tentang siapa yang menyukakan orang awam",
+    "title_en": "Bab tentang siapa yang menyukakan orang awam"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب الغض عن الرعية، وعن تتبع عوراتهم",
     "hadith_count": 3,
     "first_hadith": 9082,
-    "last_hadith": 9084
+    "last_hadith": 9084,
+    "title_ms": "Bab menutup pandangan terhadap orang awam dan mengikuti kekeliruan mereka",
+    "title_en": "Bab menutup pandangan terhadap orang awam dan mengikuti kekeliruan mereka"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب إكرام السلطان",
     "hadith_count": 5,
     "first_hadith": 9085,
-    "last_hadith": 9089
+    "last_hadith": 9089,
+    "title_ms": "Bab penghormatan kepada sultan",
+    "title_en": "Bab penghormatan kepada sultan"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب لزوم الجماعة وطاعة الأئمة والنهي عن قتالهم",
     "hadith_count": 38,
     "first_hadith": 9090,
-    "last_hadith": 9127
+    "last_hadith": 9127,
+    "title_ms": "Bab wajib mengikuti kumpulan dan mematuhi para imam dan larangan memerangi mereka",
+    "title_en": "Bab wajib mengikuti kumpulan dan mematuhi para imam dan larangan memerangi mereka"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب لزوم الجماعة والنهي عن الخروج عن الأمة وقتالهم",
     "hadith_count": 13,
     "first_hadith": 9128,
-    "last_hadith": 9140
+    "last_hadith": 9140,
+    "title_ms": "Bab wajib mengikuti kumpulan dan larangan keluar daripada kaum dan memerangi mereka",
+    "title_en": "Bab wajib mengikuti kumpulan dan larangan keluar daripada kaum dan memerangi mereka"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب لا طاعة في معصية",
     "hadith_count": 20,
     "first_hadith": 9141,
-    "last_hadith": 9160
+    "last_hadith": 9160,
+    "title_ms": "Bab tiada ketaatan dalam keingkaran",
+    "title_en": "Bab tiada ketaatan dalam keingkaran"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب النصيحة للأئمة وكيفيتها",
     "hadith_count": 3,
     "first_hadith": 9161,
-    "last_hadith": 9163
+    "last_hadith": 9163,
+    "title_ms": "Bab nasihat kepada para imam dan bagaimana caranya",
+    "title_en": "Bab nasihat kepada para imam dan bagaimana caranya"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب الكلام بالحق عند الأئمة",
     "hadith_count": 4,
     "first_hadith": 9164,
-    "last_hadith": 9167
+    "last_hadith": 9167,
+    "title_ms": "باب الكلام بالحق عند الأئمة",
+    "title_en": "Talking the Truth with the Imams"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب فيما للإمام من بيت المال",
     "hadith_count": 6,
     "first_hadith": 9168,
-    "last_hadith": 9173
+    "last_hadith": 9173,
+    "title_ms": "باب فيما للإمام من بيت المال",
+    "title_en": "What the Imam Has from the Public Fund"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب فيمن شد سلطانه بالمعصية",
     "hadith_count": 1,
     "first_hadith": 9174,
-    "last_hadith": 9174
+    "last_hadith": 9174,
+    "title_ms": "باب فيمن شد سلطانه بالمعصية",
+    "title_en": "Regarding Those Who Strengthen Their Authority through Sin"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب فيمن استعمل على المسلمين أحدا محاباة",
     "hadith_count": 1,
     "first_hadith": 9175,
-    "last_hadith": 9175
+    "last_hadith": 9175,
+    "title_ms": "باب فيمن استعمل على المسلمين أحدا محاباة",
+    "title_en": "Regarding the Appointment of a Friend in Service to the Muslims"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب فيمن يستعمل أهل الظلم على الناس",
     "hadith_count": 1,
     "first_hadith": 9176,
-    "last_hadith": 9176
+    "last_hadith": 9176,
+    "title_ms": "باب فيمن يستعمل أهل الظلم على الناس",
+    "title_en": "Regarding the Employment of Wrongdoers over the People"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب في عمال السوء وأعوان الظلمة",
     "hadith_count": 11,
     "first_hadith": 9177,
-    "last_hadith": 9187
+    "last_hadith": 9187,
+    "title_ms": "باب في عمال السوء وأعوان الظلمة",
+    "title_en": "Regarding the Bad Servants and Accomplices of Unrighteousness"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب الزجر عن الظلم",
     "hadith_count": 5,
     "first_hadith": 9188,
-    "last_hadith": 9192
+    "last_hadith": 9192,
+    "title_ms": "باب الزجر عن الظلم",
+    "title_en": "Deterrence from Unrighteousness"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب غضب السلطان",
     "hadith_count": 1,
     "first_hadith": 9193,
-    "last_hadith": 9193
+    "last_hadith": 9193,
+    "title_ms": "باب غضب السلطان",
+    "title_en": "The Sultan's Anger"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب في أئمة الظلم والجور وأئمة الضلالة",
     "hadith_count": 58,
     "first_hadith": 9194,
-    "last_hadith": 9251
+    "last_hadith": 9251,
+    "title_ms": "باب في أئمة الظلم والجور وأئمة الضلالة",
+    "title_en": "Regarding the Imams of Unrighteousness and Oppression, and of Error"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب ولاية المناصب غير أهلها",
     "hadith_count": 1,
     "first_hadith": 9252,
-    "last_hadith": 9252
+    "last_hadith": 9252,
+    "title_ms": "باب ولاية المناصب غير أهلها",
+    "title_en": "Appointment of Unqualified Positions"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب إمارة السفهاء والصبيان",
     "hadith_count": 2,
     "first_hadith": 9253,
-    "last_hadith": 9254
+    "last_hadith": 9254,
+    "title_ms": "باب إمارة السفهاء والصبيان",
+    "title_en": "Governance by the Fools and Children"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب ملك جهجاه",
     "hadith_count": 1,
     "first_hadith": 9255,
-    "last_hadith": 9255
+    "last_hadith": 9255,
+    "title_ms": "باب ملك جهجاه",
+    "title_en": "Rulership over Both Worlds"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب في أبواب السلطان والتقرب منها",
     "hadith_count": 3,
     "first_hadith": 9256,
-    "last_hadith": 9258
+    "last_hadith": 9258,
+    "title_ms": "باب في أبواب السلطان والتقرب منها",
+    "title_en": "Regarding the Doors of Authority and Approaching Them"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب الكلام عند الأئمة",
     "hadith_count": 2,
     "first_hadith": 9259,
-    "last_hadith": 9260
+    "last_hadith": 9260,
+    "title_ms": "باب الكلام عند الأئمة",
+    "title_en": "Speech with the Imams"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب فيمن يصدق الأمراء بكذبهم ويعينهم على ظلمهم",
     "hadith_count": 6,
     "first_hadith": 9261,
-    "last_hadith": 9266
+    "last_hadith": 9266,
+    "title_ms": "باب فيمن يصدق الأمراء بكذبهم ويعينهم على ظلمهم",
+    "title_en": "Regarding Those Who Believe the Rulers in Their Lies and Aid Them in Unrighteousness"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب فيمن يرائي الأمراء",
     "hadith_count": 2,
     "first_hadith": 9267,
-    "last_hadith": 9268
+    "last_hadith": 9268,
+    "title_ms": "باب فيمن يرائي الأمراء",
+    "title_en": "Regarding Those Who Flatter the Rulers"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب في الإمام الكذاب",
     "hadith_count": 1,
     "first_hadith": 9269,
-    "last_hadith": 9269
+    "last_hadith": 9269,
+    "title_ms": "باب في الإمام الكذاب",
+    "title_en": "Regarding the Lying Imam"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب النهي عن سب الأئمة",
     "hadith_count": 2,
     "first_hadith": 9270,
-    "last_hadith": 9271
+    "last_hadith": 9271,
+    "title_ms": "باب النهي عن سب الأئمة",
+    "title_en": "Prohibition of Slander against the Imams"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب قلوب الملوك بيد الله تعالى فلا تسبوهم",
     "hadith_count": 1,
     "first_hadith": 9272,
-    "last_hadith": 9272
+    "last_hadith": 9272,
+    "title_ms": "باب قلوب الملوك بيد الله تعالى فلا تسبوهم",
+    "title_en": "The Hearts of Kings are in the Hand of Allah So Do Not Slander Them"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب هدايا الأمراء",
     "hadith_count": 1,
     "first_hadith": 9273,
-    "last_hadith": 9273
+    "last_hadith": 9273,
+    "title_ms": "باب هدايا الأمراء",
+    "title_en": "About the gifts of rulers"
   }
 ]

@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "عن عائشة أن النبي - صلى الله عليه وسلم - قال: «لا يبقى بعدي من النبوة إلا المبشرات \". قالوا: يا رسول الله، ما المبشرات؟ قال: \" الرؤيا الصالحة يراها العبد أو ترى له».\nرواه أحمد، والبزار، إلا أنه قال: \" يراها الرجل الصالح \"، ورجال أحمد رجال الصحيح.",
     "takhrij": "رواه أحمد، والبزار، إلا أنه قال: \" يراها الرجل الصالح \"، ورجال أحمد رجال الصحيح.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والبزار، إلا أنه قال: \" يراها الرجل الصالح \"، ورجال أحمد رجال الصحيح.",
-        "grade_ar": "رواه أحمد، والبزار، إلا أنه قال: \" يراها الرجل الصالح \"، ورجال أحمد رجال الصحيح."
+        "grade_ar": "رواه أحمد، والبزار، إلا أنه قال: \" يراها الرجل الصالح \"، ورجال أحمد رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 11714,
       "qudsi": 11714
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -42,8 +46,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن ابن عباس أن النبي - صلى الله عليه وسلم - قال: «الرؤيا الصالحة جزء من سبعين جزءا من النبوة».\nرواه أحمد، وأبو يعلى، والبزار، والطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وأبو يعلى، والبزار، والطبراني، ورجاله رجال الصحيح.",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو يعلى، والبزار، والطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وأبو يعلى، والبزار، والطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وأبو يعلى، والبزار، والطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11715,
       "qudsi": 11715
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -73,8 +81,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «الرؤيا الصالحة جزء من ستة وأربعين جزءا من النبوة» \".\nرواه أبو يعلى، والطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، والطبراني، ورجاله رجال الصحيح.",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، والطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، والطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11716,
       "qudsi": 11716
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -104,8 +116,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن سليمان بن عريب، عن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: «رؤيا الرجل - أحسبه قال - المؤمن بشرى من الله هي جزء من ستة وأربعين جزءا من النبوة». قال: فحدثت به ابن عباس،\nفقال ابن عباس: قال العباس بن عبد المطلب: قال رسول الله - صلى الله عليه وسلم -: «جزء من خمسين جزءا من النبوة». قلت: حديث أبي هريرة في الصحيح خاليا عن حديث العباس.\nرواه البزار، والطبراني في الأوسط، والكبير، وأبو يعلى شبه المرفوع، ولكنه قال: \" ستين جزءا \"، وفيه ابن إسحاق وهو مدلس، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار، والطبراني في الأوسط، والكبير، وأبو يعلى شبه المرفوع، ولكنه قال: \" ستين جزءا \"، وفيه ابن إسحاق وهو مدلس، وبقية رجاله ثقات.",
@@ -115,13 +127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الأوسط، والكبير، وأبو يعلى شبه المرفوع، ولكنه قال: \" ستين جزءا \"، وفيه ابن إسحاق وهو مدلس، وبقية رجاله ثقات.",
-        "grade_ar": "رواه البزار، والطبراني في الأوسط، والكبير، وأبو يعلى شبه المرفوع، ولكنه قال: \" ستين جزءا \"، وفيه ابن إسحاق وهو مدلس، وبقية رجاله ثقات."
+        "grade_ar": "رواه البزار، والطبراني في الأوسط، والكبير، وأبو يعلى شبه المرفوع، ولكنه قال: \" ستين جزءا \"، وفيه ابن إسحاق وهو مدلس، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11717,
       "qudsi": 11717
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -135,8 +151,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: «من رآني في المنام فقد رآني، فإن الشيطان لا يتمثل بي» - وقال ابن فضيل مرة: \" «لا يتخيل بي» \" - «وإن رؤيا العبد المؤمن الصادقة الصالحة جزء من سبعين جزءا من النبوة». قلت: هو في الصحيح غير قوله: \" سبعين جزءا \".\nرواه أحمد، وفيه كليب بن شهاب وهو ثقة وفيه كلام لا يضر.",
     "takhrij": "رواه أحمد، وفيه كليب بن شهاب وهو ثقة وفيه كلام لا يضر.",
@@ -146,13 +162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه كليب بن شهاب وهو ثقة وفيه كلام لا يضر.",
-        "grade_ar": "رواه أحمد، وفيه كليب بن شهاب وهو ثقة وفيه كلام لا يضر."
+        "grade_ar": "رواه أحمد، وفيه كليب بن شهاب وهو ثقة وفيه كلام لا يضر.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11718,
       "qudsi": 11718
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -166,8 +186,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن جابر أنه سمع رسول الله - صلى الله عليه وسلم - يقول: «رؤيا الرجل المؤمن جزء من النبوة».\nرواه أحمد، وفيه ابن لهيعة وحديثه حسن وفيه ضعف.",
     "takhrij": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن وفيه ضعف.",
@@ -177,13 +197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن وفيه ضعف.",
-        "grade_ar": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن وفيه ضعف."
+        "grade_ar": "رواه أحمد، وفيه ابن لهيعة وحديثه حسن وفيه ضعف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11719,
       "qudsi": 11719
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -197,8 +221,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن أبي الطفيل قال: قال رسول الله - صلى الله عليه وسلم -: «لا نبوة بعدي إلا المبشرات \". قالوا: يا رسول الله، ما المبشرات؟ قال: \" الرؤيا الحسنة - أو قال: الصالحة -».\nرواه أحمد، والطبراني، ورجاله ثقات.",
     "takhrij": "رواه أحمد، والطبراني، ورجاله ثقات.",
@@ -208,13 +232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، والطبراني، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، والطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11720,
       "qudsi": 11720
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -228,8 +256,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن حذيفة بن أسيد قال: قال رسول الله - صلى الله عليه وسلم -: «ذهبت النبوة فلا نبوة بعدي إلا المبشرات \". قيل: وما المبشرات؟ قال: \" الرؤيا الصالحة يراها الرجل أو ترى له».\nرواه الطبراني، والبزار، ورجال الطبراني ثقات.",
     "takhrij": "رواه الطبراني، والبزار، ورجال الطبراني ثقات.",
@@ -239,13 +267,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، والبزار، ورجال الطبراني ثقات.",
-        "grade_ar": "رواه الطبراني، والبزار، ورجال الطبراني ثقات."
+        "grade_ar": "رواه الطبراني، والبزار، ورجال الطبراني ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11721,
       "qudsi": 11721
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -259,8 +291,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن سمرة «أن رسول الله - صلى الله عليه وسلم - كان يقول لنا: \" إن أبا بكر تأول الرؤيا، وإن الرؤيا الصالحة حظ من النبوة».\nرواه الطبراني، والبزار، إلا أنه قال: \" يتأول الرؤيا \"، وفي إسناد الطبراني من لم أعرفه، وإسناد البزار ساقط.",
     "takhrij": "رواه الطبراني، والبزار، إلا أنه قال: \" يتأول الرؤيا \"، وفي إسناد الطبراني من لم أعرفه، وإسناد البزار ساقط.",
@@ -270,13 +302,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، والبزار، إلا أنه قال: \" يتأول الرؤيا \"، وفي إسناد الطبراني من لم أعرفه، وإسناد البزار ساقط.",
-        "grade_ar": "رواه الطبراني، والبزار، إلا أنه قال: \" يتأول الرؤيا \"، وفي إسناد الطبراني من لم أعرفه، وإسناد البزار ساقط."
+        "grade_ar": "رواه الطبراني، والبزار، إلا أنه قال: \" يتأول الرؤيا \"، وفي إسناد الطبراني من لم أعرفه، وإسناد البزار ساقط.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11722,
       "qudsi": 11722
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -290,8 +326,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن عبد الله بن مسعود قال: قال رسول الله - صلى الله عليه وسلم -: «الرؤيا الصادقة أو الصالحة جزء من ستة وسبعين جزءا من النبوة».\nرواه الطبراني في الكبير والصغير، وقال فيه: «جزء من سبعين جزءا»، والبزار، ورجال الصغير رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير والصغير، وقال فيه: «جزء من سبعين جزءا»، والبزار، ورجال الصغير رجال الصحيح.",
@@ -301,13 +337,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والصغير، وقال فيه: «جزء من سبعين جزءا»، والبزار، ورجال الصغير رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير والصغير، وقال فيه: «جزء من سبعين جزءا»، والبزار، ورجال الصغير رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير والصغير، وقال فيه: «جزء من سبعين جزءا»، والبزار، ورجال الصغير رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 11723,
       "qudsi": 11723
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -321,8 +361,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن عبد الله بن مسعود قال: «الرؤيا الصالحة جزء من سبعين جزءا من النبوة، وإن السموم التي خلقت منها الجن جزء من سبعين جزءا من نار جهنم» وإن ناركم هذه جزء من سبعين جزءا من نار جهنم.\nرواه الطبراني عن شيخه عبد الله بن محمد بن سعيد بن أبي مريم وهو ضعيف، وله طرق تقدمت في المشي إلى المساجد وانتظار\nالصلاة بعد الصلاة.",
     "takhrij": "رواه الطبراني عن شيخه عبد الله بن محمد بن سعيد بن أبي مريم وهو ضعيف، وله طرق تقدمت في المشي إلى المساجد وانتظار",
@@ -332,13 +372,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني عن شيخه عبد الله بن محمد بن سعيد بن أبي مريم وهو ضعيف، وله طرق تقدمت في المشي إلى المساجد وانتظار",
-        "grade_ar": "رواه الطبراني عن شيخه عبد الله بن محمد بن سعيد بن أبي مريم وهو ضعيف، وله طرق تقدمت في المشي إلى المساجد وانتظار"
+        "grade_ar": "رواه الطبراني عن شيخه عبد الله بن محمد بن سعيد بن أبي مريم وهو ضعيف، وله طرق تقدمت في المشي إلى المساجد وانتظار",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11724,
       "qudsi": 11724
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -352,8 +396,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن أنس بن مالك قال: قال رسول الله - صلى الله عليه وسلم -: «رؤيا المؤمن جزء واحد من سبعين جزءا من النبوة».\nرواه الطبراني في الأوسط، وفيه محمد بن عبيد الله العرزمي وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن عبيد الله العرزمي وهو ضعيف.",
@@ -363,13 +407,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن عبيد الله العرزمي وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن عبيد الله العرزمي وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن عبيد الله العرزمي وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11725,
       "qudsi": 11725
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -383,8 +431,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: «رؤيا العبد المؤمن جزء من أربعين جزءا من النبوة». قلت: له في الصحيح حديث «من ستة وأربعين وخمسة وأربعين».\nرواه البزار، وفيه عبد الله بن عيسى الخزاز، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه عبد الله بن عيسى الخزاز، وهو ضعيف.",
@@ -394,13 +442,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه عبد الله بن عيسى الخزاز، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه عبد الله بن عيسى الخزاز، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه عبد الله بن عيسى الخزاز، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11726,
       "qudsi": 11726
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -414,8 +466,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن عوف بن مالك قال: قال رسول الله - صلى الله عليه وسلم -: «رؤيا المؤمن جزء من ستة وأربعين جزءا من النبوة».\nرواه البزار، وفيه يزيد بن أبي يزيد مولى بسر بن أرطاة، ولم أعرفه، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه البزار، وفيه يزيد بن أبي يزيد مولى بسر بن أرطاة، ولم أعرفه، وبقية رجاله رجال الصحيح.",
@@ -425,13 +477,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه يزيد بن أبي يزيد مولى بسر بن أرطاة، ولم أعرفه، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه البزار، وفيه يزيد بن أبي يزيد مولى بسر بن أرطاة، ولم أعرفه، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه البزار، وفيه يزيد بن أبي يزيد مولى بسر بن أرطاة، ولم أعرفه، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11727,
       "qudsi": 11727
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -445,8 +501,8 @@
     },
     "chapter_title": {
       "ar": "باب الرؤيا الصالحة",
-      "ms": "باب الرؤيا الصالحة",
-      "en": "باب الرؤيا الصالحة"
+      "ms": "Bab mimpi yang baik",
+      "en": "Chapter on good dreams"
     },
     "arabic": "وعن عبادة بن الصامت أن رسول الله - صلى الله عليه وسلم - قال: «رؤيا المؤمن كلام يكلم به العبد ربه في المنام».\nرواه الطبراني، وفيه من لم أعرفه. وتأتي أحاديث من هذا في باب من رأى ما يحب.",
     "takhrij": "رواه الطبراني، وفيه من لم أعرفه. وتأتي أحاديث من هذا في باب من رأى ما يحب.",
@@ -456,13 +512,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه من لم أعرفه. وتأتي أحاديث من هذا في باب من رأى ما يحب.",
-        "grade_ar": "رواه الطبراني، وفيه من لم أعرفه. وتأتي أحاديث من هذا في باب من رأى ما يحب."
+        "grade_ar": "رواه الطبراني، وفيه من لم أعرفه. وتأتي أحاديث من هذا في باب من رأى ما يحب.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11728,
       "qudsi": 11728
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -476,8 +536,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن كذب في حلمه",
-      "ms": "باب فيمن كذب في حلمه",
-      "en": "باب فيمن كذب في حلمه"
+      "ms": "Bab tentang orang yang dusta dalam mimpi",
+      "en": "Chapter on the one who lies in a dream"
     },
     "arabic": "عن ابن عمر أن رسول الله - صلى الله عليه وسلم - قال: «أفرى الفرى، من ادعى إلى غير أبيه، وأفرى الفرى أرى عينيه ما لم تر ومن غير تخوم الأرض».\nرواه أحمد، وفيه أبو عثمان العباس بن الفضل البصري وهو متروك.",
     "takhrij": "رواه أحمد، وفيه أبو عثمان العباس بن الفضل البصري وهو متروك.",
@@ -487,13 +547,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه أبو عثمان العباس بن الفضل البصري وهو متروك.",
-        "grade_ar": "رواه أحمد، وفيه أبو عثمان العباس بن الفضل البصري وهو متروك."
+        "grade_ar": "رواه أحمد، وفيه أبو عثمان العباس بن الفضل البصري وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 11729,
       "qudsi": 11729
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -507,8 +571,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن كذب في حلمه",
-      "ms": "باب فيمن كذب في حلمه",
-      "en": "باب فيمن كذب في حلمه"
+      "ms": "Bab tentang orang yang dusta dalam mimpi",
+      "en": "Chapter on the one who lies in a dream"
     },
     "arabic": "وعن علي، عن النبي - صلى الله عليه وسلم - أنه قال: «من كذب في الرؤيا متعمدا كلف عقد شعيرة يوم القيامة». قلت: روى الترمذي غير قوله: \" متعمدا \".\nرواه أحمد، وفيه عبد الأعلى بن عامر الثعلبي وهو ضعيف.",
     "takhrij": "رواه أحمد، وفيه عبد الأعلى بن عامر الثعلبي وهو ضعيف.",
@@ -518,13 +582,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عبد الأعلى بن عامر الثعلبي وهو ضعيف.",
-        "grade_ar": "رواه أحمد، وفيه عبد الأعلى بن عامر الثعلبي وهو ضعيف."
+        "grade_ar": "رواه أحمد، وفيه عبد الأعلى بن عامر الثعلبي وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11730,
       "qudsi": 11730
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -538,8 +606,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن كذب في حلمه",
-      "ms": "باب فيمن كذب في حلمه",
-      "en": "باب فيمن كذب في حلمه"
+      "ms": "Bab tentang orang yang dusta dalam mimpi",
+      "en": "Chapter on the one who lies in a dream"
     },
     "arabic": "وعن أبي شريح الخزاعي أن رسول الله - صلى الله عليه وسلم - قال: «إن من أعتى الناس على الله من قتل غير قاتله، أو طلب بدم الجاهلية في الإسلام، أو بصر عينيه في النوم ما لم تبصر». قلت: هو في الصحيح غير قوله: \" أو بصر عينيه \".\nرواه أحمد، والطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، والطبراني، ورجاله رجال الصحيح.",
@@ -549,13 +617,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، والطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، والطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11731,
       "qudsi": 11731
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -569,8 +641,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن رأى ما يحب أو غيره",
-      "ms": "باب فيمن رأى ما يحب أو غيره",
-      "en": "باب فيمن رأى ما يحب أو غيره"
+      "ms": "Bab tentang orang yang melihat apa yang dia inginkan atau yang lain",
+      "en": "Chapter on the one who sees what he desires or others"
     },
     "arabic": "عن عبد الله بن عمر أن النبي - صلى الله عليه وسلم - قال: «الرؤيا الصالحة جزء من سبعين جزءا من النبوة، فمن رأى خيرا فليحمد الله - تبارك وتعالى -[عليه] وليذكرها، ومن رأى غير ذلك فليستعذ بالله - تبارك وتعالى - من شر رؤياه ولا يذكرها فإنها لا تضره».\nرواه أحمد، والطبراني\nفي الأوسط، ورجاله رجال الصحيح غير سليمان بن داود الهاشمي وهو ثقة.",
     "takhrij": "رواه أحمد، والطبراني",
@@ -580,13 +652,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني",
-        "grade_ar": "رواه أحمد، والطبراني"
+        "grade_ar": "رواه أحمد، والطبراني",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 11732,
       "qudsi": 11732
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -600,8 +676,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن رأى ما يحب أو غيره",
-      "ms": "باب فيمن رأى ما يحب أو غيره",
-      "en": "باب فيمن رأى ما يحب أو غيره"
+      "ms": "Bab tentang orang yang melihat apa yang dia inginkan atau yang lain",
+      "en": "Chapter on the one who sees what he desires or others"
     },
     "arabic": "وعن عبد الله بن عمرو، عن رسول الله - صلى الله عليه وسلم - أنه قال: لهم البشرى في الحياة الدنيا قال: «الرؤيا الصالحة يبشرها المؤمن على جزء من تسعة وأربعين جزءا من النبوة، فمن رأى ذلك فليخبر بها، ومن رأى سوى ذلك فإنما هو من الشيطان ليحزنه، فلينفث عن يساره ثلاثا، وليسكت ولا يخبر بها».\nرواه أحمد من طريق ابن لهيعة، عن دراج، وحديثهما حسن، وفيهما ضعف، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد من طريق ابن لهيعة، عن دراج، وحديثهما حسن، وفيهما ضعف، وبقية رجاله ثقات.",
@@ -611,13 +687,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد من طريق ابن لهيعة، عن دراج، وحديثهما حسن، وفيهما ضعف، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد من طريق ابن لهيعة، عن دراج، وحديثهما حسن، وفيهما ضعف، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد من طريق ابن لهيعة، عن دراج، وحديثهما حسن، وفيهما ضعف، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11733,
       "qudsi": 11733
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -631,8 +711,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن رأى ما يحب أو غيره",
-      "ms": "باب فيمن رأى ما يحب أو غيره",
-      "en": "باب فيمن رأى ما يحب أو غيره"
+      "ms": "Bab tentang orang yang melihat apa yang dia inginkan atau yang lain",
+      "en": "Chapter on the one who sees what he desires or others"
     },
     "arabic": "وعن أم سلمة قالت: قال رسول الله - صلى الله عليه وسلم -: «إذا رأى أحدكم في منامه ما يكره فلينفث عن يساره ثلاثا وليستعذ مما رأى».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -642,13 +722,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11734,
       "qudsi": 11734
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -662,8 +746,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن رأى ما يحب أو غيره",
-      "ms": "باب فيمن رأى ما يحب أو غيره",
-      "en": "باب فيمن رأى ما يحب أو غيره"
+      "ms": "Bab tentang orang yang melihat apa yang dia inginkan atau yang lain",
+      "en": "Chapter on the one who sees what he desires or others"
     },
     "arabic": "وعن أنس بن مالك «أن رجلا جاء إلى رسول الله - صلى الله عليه وسلم - فقال: يا رسول الله، إني أرى الرؤيا تمرضني؟ فقال رسول الله - صلى الله عليه وسلم -: \" الرؤيا الحسنة من الله والسيئة من الشيطان، فإذا رأى أحدكم ذلك فلينفث عن يساره ثلاثا، وليتعوذ بالله من شرها فإنها لا تضره».\nرواه الطبراني في الأوسط، وفيه كثير بن سليم وهو ضعيف، وقد وثقه ابن حبان وذكره في الضعفاء، والله أعلم.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه كثير بن سليم وهو ضعيف، وقد وثقه ابن حبان وذكره في الضعفاء، والله أعلم.",
@@ -673,13 +757,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه كثير بن سليم وهو ضعيف، وقد وثقه ابن حبان وذكره في الضعفاء، والله أعلم.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه كثير بن سليم وهو ضعيف، وقد وثقه ابن حبان وذكره في الضعفاء، والله أعلم."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه كثير بن سليم وهو ضعيف، وقد وثقه ابن حبان وذكره في الضعفاء، والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11735,
       "qudsi": 11735
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -693,8 +781,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يدل على صدق الرؤيا",
-      "ms": "باب ما يدل على صدق الرؤيا",
-      "en": "باب ما يدل على صدق الرؤيا"
+      "ms": "Bab yang menunjukkan keaslian mimpi",
+      "en": "Chapter indicating the authenticity of dreams"
     },
     "arabic": "عن أنس قال: «كان رسول الله - صلى الله عليه وسلم - تعجبه الرؤيا الحسنة، وربما قال: \" هل رأى أحد منكم رؤيا؟ \". قال: فإذا رأى الرجل رؤيا سأل عنه، فإن كان ليس به بأس كان أعجب لرؤياه [إليه]. قال: فجاءت امرأة فقالت: يا رسول الله، رأيت كأني دخلت الجنة، سمعت فيها وجبة ارتجت لها الجنة، فنظرت فإذا قد جيء بفلان [بن فلان] وفلان [بن فلان] حتى عدت اثني عشر رجلا - وقد بعث رسول الله - صلى الله عليه وسلم - سرية قبل ذلك - فجيء بهم، عليهم ثياب طلس تشخب أوداجهم، فقيل: اذهبوا بهم إلى أرض البيدخ - أو قال: نهر البيدخ - فغمسوا فيه، فخرجوا منه وجوههم كالقمر ليلة البدر، ثم أتوا بكراسي من ذهب، فقعدوا عليها، وأتي بصحفة - أو كلمة نحوها - فيها بسرة، فأكلوا منها [فما يقلبونها لشق إلا أكلوا] من فاكهة ما أرادوا وأكلت معهم، فجاء البشير من تلك السرية فقال: يا رسول الله، كان من أمرنا كذا وكذا، وأصيب فلان وفلان حتى عد الاثني عشر الذين عدتهم المرأة. قال رسول\nالله - صلى الله عليه وسلم -: \" علي بالمرأة \". فجاءت، فقال: \" قصي على هذا رؤياك \". فقصت، فقال: هو كما قالت لرسول الله - صلى الله عليه وسلم -».\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -704,13 +792,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11736,
       "qudsi": 11736
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -724,8 +816,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "عن ابن عباس قال: رؤيا الأنبياء وحي.\nرواه الطبراني عن شيخه عبد الله بن محمد بن أبي مريم وهو ضعيف، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني عن شيخه عبد الله بن محمد بن أبي مريم وهو ضعيف، وبقية رجاله رجال الصحيح.",
@@ -735,13 +827,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني عن شيخه عبد الله بن محمد بن أبي مريم وهو ضعيف، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني عن شيخه عبد الله بن محمد بن أبي مريم وهو ضعيف، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني عن شيخه عبد الله بن محمد بن أبي مريم وهو ضعيف، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11737,
       "qudsi": 11737
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -755,8 +851,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن عبد الرحمن بن عائش، عن بعض أصحاب النبي - صلى الله عليه وسلم - «أن رسول الله - صلى الله عليه وسلم - خرج عليهم ذات غداة وهو طيب النفس مشرق الوجه، أو مسفر الوجه، فقلنا: يا رسول الله، إنا نراك مسفر الوجه أو مشرق الوجه؟ فقال: \" ما يمنعني، وأتاني ربي الليلة في أحسن صورة فقال: يا محمد، فقلت: لبيك ربي وسعديك، قال: فيم يختصم الملأ الأعلى؟ قلت: لا أدري أي رب. قال ذاك مرتين أو ثلاثا، قال: فوضع كفيه بين كتفي فوجدت بردها بين ثديي حتى تجلى لي ما في السماوات وما في الأرض. ثم تلا هذه الآية: \" {وكذلك نري إبراهيم ملكوت السماوات والأرض} [الأنعام: 75] \" الآية. [ثم] قال: يا محمد، فيم يختصم الملأ الأعلى؟ قلت: في الكفارات، قال: وما الكفارات؟ قلت: المشي على الأقدام [إلى الجماعات]، والجلوس في المسجد خلاف الصلوات، وإبلاغ الوضوء في المكاره، فمن فعل ذلك عاش بخير ومات بخير، وكان من خطيئته كيوم ولدته أمه، ومن الدرجات طيب الكلام، وبذل السلام، وإطعام الطعام، والصلاة بالليل والناس نيام. وقال: يا محمد، إذا صليت فقل: اللهم إني أسألك الطيبات، وترك المنكرات، وحب المساكين، وأن تتوب علي، وإذا أردت في الناس فتنة فتوفني غير مفتون».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -766,13 +862,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11738,
       "qudsi": 11738
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -786,8 +886,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن عبد الرحمن بن عائش قال: قال رسول الله - صلى الله عليه وسلم -: «رأيت ربي في أحسن صورة، فقال: يا محمد، فيم يختصم الملأ الأعلى؟ قلت: أنت أعلم أي رب. فوضع كفه بين كتفي فوجدت بردها بين ثديي، فعلمت ما في السماوات وما في الأرض. ثم تلا: \" وكذلك {نري إبراهيم ملكوت السماوات والأرض وليكون من الموقنين} [الأنعام: 75] \". ثم قال: فيم يختصم الملأ الأعلى يا محمد؟ فقلت: في الكفارات، قال: وما هن؟ قلت: المشي على الأقدام إلى الجمعات،\nوالجلوس في المساجد خلاف الصلوات، وإسباغ الوضوء أماكنه في المكاره \". قال: \" وقال الله - عز وجل -: من يفعل ذلك يعش بخير ويمت بخير ويكون من ذنوبه كيوم ولدته أمه، ومن الدرجات إطعام الطعام، وبذل السلام، وأن تقوم بالليل والناس نيام. ثم قال: يا محمد، قل: اللهم إني أسألك فعل الطيبات، وترك المنكرات، وحب المساكين، وأن تغفر لي، وترحمني، وتتوب علي، وإذا أردت بقوم فتنة فتوفني غير مفتون \". فقال النبي - صلى الله عليه وسلم -: \" تعلموهن، فوالذي نفسي بيده إنهن الحق».",
     "takhrij": "",
@@ -811,8 +911,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وفي رواية «أن رسول الله - صلى الله عليه وسلم - غدا مستبشرا على أصحابه يعرفون السرور في وجهه»، فذكر نحوه، وقال فيه: «وإذا صليت يا محمد فقل»، وقال فيه: «والدرجات: الصوم وطيب الكلام»",
     "takhrij": "",
@@ -836,8 +936,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وفي رواية عن خالد بن اللجلاج قال: سمعت عبد الرحمن بن عائش يقول: «خرج علينا رسول الله - صلى الله عليه وسلم - ذات غداة». قال: فذكر نحو الذي قبل هذه الرواية.\nرواه كله الطبراني، ورجال الحديث الذي فيه: خرج علينا رسول الله - صلى الله عليه وسلم - ثقات، وكذلك الرواية الأولى، وفي الرواية الوسطى معاوية بن عمران الجرمي، ولم أعرفه. وقد سئل الإمام أحمد، عن حديث عبد الرحمن بن عائش، عن النبي - صلى الله عليه وسلم - بهذا الحديث، فذكر أنه صواب، هذا معناه.",
     "takhrij": "رواه كله الطبراني، ورجال الحديث الذي فيه: خرج علينا رسول الله - صلى الله عليه وسلم - ثقات، وكذلك الرواية الأولى، وفي الرواية الوسطى معاوية بن عمران الجرمي، ولم أعرفه. وقد سئل الإمام أحمد، عن حديث عبد الرحمن بن عائش، عن النبي - صلى الله عليه وسلم - بهذا الحديث، فذكر أنه صواب، هذا معناه.",
@@ -847,13 +947,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه كله الطبراني، ورجال الحديث الذي فيه: خرج علينا رسول الله - صلى الله عليه وسلم - ثقات، وكذلك الرواية الأولى، وفي الرواية الوسطى معاوية بن عمران الجرمي، ولم أعرفه. وقد سئل الإمام أحمد، عن حديث عبد الرحمن بن عائش، عن النبي - صلى الله عليه وسلم - بهذا الحديث، فذكر أنه صواب، هذا معناه.",
-        "grade_ar": "رواه كله الطبراني، ورجال الحديث الذي فيه: خرج علينا رسول الله - صلى الله عليه وسلم - ثقات، وكذلك الرواية الأولى، وفي الرواية الوسطى معاوية بن عمران الجرمي، ولم أعرفه. وقد سئل الإمام أحمد، عن حديث عبد الرحمن بن عائش، عن النبي - صلى الله عليه وسلم - بهذا الحديث، فذكر أنه صواب، هذا معناه."
+        "grade_ar": "رواه كله الطبراني، ورجال الحديث الذي فيه: خرج علينا رسول الله - صلى الله عليه وسلم - ثقات، وكذلك الرواية الأولى، وفي الرواية الوسطى معاوية بن عمران الجرمي، ولم أعرفه. وقد سئل الإمام أحمد، عن حديث عبد الرحمن بن عائش، عن النبي - صلى الله عليه وسلم - بهذا الحديث، فذكر أنه صواب، هذا معناه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi thiqah. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Includes trustworthy (thiqah) narrators. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11741,
       "qudsi": 11741
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi thiqah. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Includes trustworthy (thiqah) narrators. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -867,8 +971,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن ثوبان قال: «خرج إلينا رسول الله - صلى الله عليه وسلم - بعد صلاة الصبح، فقال: \" إن ربي أتاني الليلة في أحسن صورة فقال: يا محمد، هل تدري فيم يختصم الملأ الأعلى؟ \". قال: \" قلت: لا \". قال: ثم ذكر شيئا قال: \" فخيل لي ما بين السماء والأرض \". قال: \" قلت: نعم، يختصمون في الكفارات والدرجات، فأما الدرجات: فإطعام الطعام، وبذل السلام، وقيام الليل والناس نيام، وأما الكفارات: فمشي على الأقدام إلى الجماعات، وإسباغ الوضوء في المكروهات، وجلوس في المساجد خلف الصلوات، ثم قال: يا محمد، قل تسمع، وسل تعطه \". قال: \" قلت: فعلمني. قال: قل: اللهم إني أسألك فعل الخيرات، وترك المنكرات، وحب المساكين، وأن تغفر لي وترحمني، وإذا أردت فتنة في قوم فتوفني إليك وأنا غير مفتون، اللهم إني أسألك حبك، وحب من يحبك، وحبا يبلغني حبك».\nرواه البزار\nمن طريق أبي يحيى، عن أبي أسماء الرحبي، وأبو يحيى لم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار",
@@ -878,13 +982,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار",
-        "grade_ar": "رواه البزار"
+        "grade_ar": "رواه البزار",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 11742,
       "qudsi": 11742
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -898,8 +1006,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن ابن عمر «أن رسول الله - صلى الله عليه وسلم - تلبث عن أصحابه في صلاة الصبح حتى قالوا: طلعت الشمس - أو تطلع - ثم خرج فصلى بهم صلاة الصبح فقال: \" اثبتوا على مصافكم \". ثم أقبل عليهم، فقال لهم: \" هل تدرون ما حبسني عنكم؟ \". قالوا: الله ورسوله أعلم. قال: \" إني صليت في مصلاي فضرب على أذني، فجاءني ربي - تبارك وتعالى - في أحسن صورة، فقال: يا محمد، فقلت: لبيك ربي وسعديك. قال: فيم يختصم الملأ الأعلى؟ قلت: لا أدري يا رب. فوضع يده بين كتفي حتى وجدت بردها بين ثديي، فعلمت ما سألني عنه، ثم قال: يا محمد، قلت: لبيك ربي وسعديك. قال: فيم يختصم الملأ الأعلى؟ قلت: في الكفارات والدرجات. قال: وما الكفارات والدرجات؟ قلت: الكفارات: إسباع الوضوء عند الكريهات، ومشي على الأقدام إلى الجماعات، وجلوس في المساجد خلف الصلوات، وأما الدرجات: فإطعام الطعام، وطيب الكلام، والسجود بالليل والناس نيام. فقال لي ربي - تبارك وتعالى -: سلني يا محمد. قلت: أسألك فعل الخيرات، وترك المنكرات، وحب المساكين، وأسألك أن تغفر لي وترحمني، وإذا أردت بقوم فتنة فتوفني غير مفتون. اللهم إني أسألك حبك وحب عمل يقربني إلى حبك. اللهم إني أسألك إيمانا يباشر قلبي حتى أعلم أنه لا يصيبني إلا ما كتب لي، ورضا بما قضيت لي».\nرواه البزار، وفيه سعيد بن سنان وهو ضعيف، وقد وثقه بعضهم، ولم يلتفت إليه في ذلك. قلت: وقد تقدمت أحاديث من هذا الباب في إسباغ الوضوء والصلاة وغير ذلك.",
     "takhrij": "رواه البزار، وفيه سعيد بن سنان وهو ضعيف، وقد وثقه بعضهم، ولم يلتفت إليه في ذلك. قلت: وقد تقدمت أحاديث من هذا الباب في إسباغ الوضوء والصلاة وغير ذلك.",
@@ -909,13 +1017,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه سعيد بن سنان وهو ضعيف، وقد وثقه بعضهم، ولم يلتفت إليه في ذلك. قلت: وقد تقدمت أحاديث من هذا الباب في إسباغ الوضوء والصلاة وغير ذلك.",
-        "grade_ar": "رواه البزار، وفيه سعيد بن سنان وهو ضعيف، وقد وثقه بعضهم، ولم يلتفت إليه في ذلك. قلت: وقد تقدمت أحاديث من هذا الباب في إسباغ الوضوء والصلاة وغير ذلك."
+        "grade_ar": "رواه البزار، وفيه سعيد بن سنان وهو ضعيف، وقد وثقه بعضهم، ولم يلتفت إليه في ذلك. قلت: وقد تقدمت أحاديث من هذا الباب في إسباغ الوضوء والصلاة وغير ذلك.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11743,
       "qudsi": 11743
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -929,8 +1041,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن أبي أمامة، عن النبي - صلى الله عليه وسلم - قال: «أتاني ربي في أحسن صورة، فقال: يا محمد، قلت: لبيك وسعديك، قال: فيم يختصم الملأ الأعلى؟ قلت: لا أدري. فوضع يده بين ثديي، فعلمت في مقامي ذلك ما سألني عنه من أمر الدنيا والآخرة. قال: فيم يختصم الملأ الأعلى؟ قلت: في الدرجات، والكفارات، فأما الدرجات: فإبلاغ الوضوء في السبرات، وانتظار الصلاة بعد الصلاة. قال: صدقت، من فعل ذلك عاش بخير ومات بخير، وكان من خطيئته كيوم ولدته أمه. وأما الكفارات: فإطعام الطعام، وإفشاء السلام، وطيب الكلام، والصلاة بالليل والناس نيام. ثم قال: اللهم إني أسألك عمل الحسنات، وترك السيئات، وحب المساكين ومغفرة، وأن تتوب علي، وإذا\nأردت بقوم فتنة فنجني غير مفتون».\nرواه الطبراني، وفيه ليث بن أبي سليم وهو حسن الحديث على ضعفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني، وفيه ليث بن أبي سليم وهو حسن الحديث على ضعفه، وبقية رجاله ثقات.",
@@ -940,13 +1052,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه ليث بن أبي سليم وهو حسن الحديث على ضعفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه ليث بن أبي سليم وهو حسن الحديث على ضعفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه ليث بن أبي سليم وهو حسن الحديث على ضعفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11744,
       "qudsi": 11744
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -960,8 +1076,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن أم الطفيل امرأة أبي بن كعب قالت: سمعت رسول الله - صلى الله عليه وسلم - يقول: «رأيت ربي في المنام في صورة شاب موفر في خف، عليه نعلان من ذهب، على وجهه فراش من ذهب» قال الحديث.\nرواه الطبراني، وقال ابن حبان: إنه حديث منكر لأن عمارة بن عامر بن حزم الأنصاري لم يسمع من أم الطفيل، ذكره في ترجمة عمارة في الثقات.",
     "takhrij": "رواه الطبراني، وقال ابن حبان: إنه حديث منكر لأن عمارة بن عامر بن حزم الأنصاري لم يسمع من أم الطفيل، ذكره في ترجمة عمارة في الثقات.",
@@ -971,13 +1087,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وقال ابن حبان: إنه حديث منكر لأن عمارة بن عامر بن حزم الأنصاري لم يسمع من أم الطفيل، ذكره في ترجمة عمارة في الثقات.",
-        "grade_ar": "رواه الطبراني، وقال ابن حبان: إنه حديث منكر لأن عمارة بن عامر بن حزم الأنصاري لم يسمع من أم الطفيل، ذكره في ترجمة عمارة في الثقات."
+        "grade_ar": "رواه الطبراني، وقال ابن حبان: إنه حديث منكر لأن عمارة بن عامر بن حزم الأنصاري لم يسمع من أم الطفيل، ذكره في ترجمة عمارة في الثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 11745,
       "qudsi": 11745
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -991,8 +1111,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن عبد الرحمن بن سمرة قال: خرج رسول الله - صلى الله عليه وسلم - فقال: «إني رأيت البارحة عجبا، رأيت رجلا من أمتي قد احتوشته ملائكة، فجاءه وضوءه فاستنقذه من ذلك. ورأيت رجلا من أمتي قد سلط عليه عذاب القبر، فجاءته صلاته فاستنقذته من ذلك. ورأيت رجلا من أمتي قد احتوشته الشياطين، فجاءه ذكر الله فخلصه منهم. ورأيت رجلا من أمتي يلهث من العطش، فجاءه صيام رمضان فسقاه. ورأيت رجلا من أمتي من بين يديه ظلمة ومن خلفه ظلمة، وعن يمينه ظلمة، وعن شماله ظلمة، ومن فوقه ظلمة، ومن تحته ظلمة، فجاءه حجه، وعمرته، فاستخرجاه من الظلمة. ورأيت رجلا من أمتي جاءه ملك الموت ليقبض روحه، فجاءته صلة الرحم، فقالت: إن هذا كان واصلا لرحمه فكلمهم، وكلموه وصار معهم. ورأيت رجلا من أمتي يتقي وهج النار عن وجهه، فجاءته صدقته، فصارت ظلا على رأسه وسترا عن وجهه. ورأيت رجلا من أمتي جاءته زبانية العذاب، فجاءه أمره بالمعروف ونهيه عن المنكر، فاستنقذه من ذلك. ورأيت رجلا من أمتي هوى في النار، فجاءته دموعه التي بكى من خشية الله فأخرجته من النار. ورأيت رجلا من أمتي قد هوت صحيفته إلى شماله، فجاءه خوفه من الله فأخذ صحيفته في يمينه. ورأيت رجلا من أمتي قد خف ميزانه، فجاءه إقراضه فثقل ميزانه. ورأيت رجلا من أمتي يرعد كما ترعد الزعفة، فجاءه حسن ظنه بالله فسكن رعدته. ورأيت رجلا من أمتي يزحف على الصراط مرة ويجثو مرة ويتعلق مرة، فجاءته صلاته علي فأخذت بيده فأقامته على الصراط حتى جاوز. ورأيت رجلا من أمتي انتهى إلى أبواب الجنة\nفغلقت الأبواب دونه، فجاءته شهادة أن لا إله إلا الله فأخذت بيده فأدخلته الجنة».\nرواه الطبراني بإسنادين، في أحدهما سليمان بن أحمد الواسطي، وفي الآخر خالد بن عبد الرحمن المخزومي، وكلاهما ضعيف.",
     "takhrij": "رواه الطبراني بإسنادين، في أحدهما سليمان بن أحمد الواسطي، وفي الآخر خالد بن عبد الرحمن المخزومي، وكلاهما ضعيف.",
@@ -1002,13 +1122,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني بإسنادين، في أحدهما سليمان بن أحمد الواسطي، وفي الآخر خالد بن عبد الرحمن المخزومي، وكلاهما ضعيف.",
-        "grade_ar": "رواه الطبراني بإسنادين، في أحدهما سليمان بن أحمد الواسطي، وفي الآخر خالد بن عبد الرحمن المخزومي، وكلاهما ضعيف."
+        "grade_ar": "رواه الطبراني بإسنادين، في أحدهما سليمان بن أحمد الواسطي، وفي الآخر خالد بن عبد الرحمن المخزومي، وكلاهما ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11746,
       "qudsi": 11746
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1022,8 +1146,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن جابر بن عبد الله: أن رسول الله - صلى الله عليه وسلم - قال: «رأيت كأني أتيت بكتلة تمر، فعجمتها في فمي، فوجدت فيها نواة آذتني فلفظتها، ثم أخذت أخرى، فعجمتها في فمي، فوجدت فيها نواة فلفظتها، ثم أخذت أخرى فوجدت فيها نواة فلفظتها \". فقال أبو بكر: دعني فلأعبرها قال: \" عبرها \". قال: هو جيشك الذي بعثت، فيسلمون ويغنمون، فيلقون رجلا فينشدهم ذمتك فيدعونه، ثم يلقون رجلا فينشدهم ذمتك فيدعونه، ثم يلقون رجلا فينشدهم ذمتك فيدعونه. قال: \" كذلك قال الملك».\nرواه أحمد، وفيه مجالد بن سعيد وهو ثقة وفيه كلام.",
     "takhrij": "رواه أحمد، وفيه مجالد بن سعيد وهو ثقة وفيه كلام.",
@@ -1033,13 +1157,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه مجالد بن سعيد وهو ثقة وفيه كلام.",
-        "grade_ar": "رواه أحمد، وفيه مجالد بن سعيد وهو ثقة وفيه كلام."
+        "grade_ar": "رواه أحمد، وفيه مجالد بن سعيد وهو ثقة وفيه كلام.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11747,
       "qudsi": 11747
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1053,8 +1181,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن سمرة بن جندب «أن رجلا قال: قال رسول الله - صلى الله عليه وسلم -: \" رأيت كأن دلوا دلي من السماء، فجاء أبو بكر فأخذ بعراقيها فشرب شربا ضعيفا - أو قال: وفيه ضعف - ثم جاء عمر فأخذ بعراقيها فشرب حتى تضلع، ثم جاء عثمان فأخذ بعراقيها فشرب فانتشطت منه فانتضح عليه منها شيء».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -1064,13 +1192,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11748,
       "qudsi": 11748
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1084,8 +1216,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن جعدة «أن النبي - صلى الله عليه وسلم - رأى لرجل رؤيا قال: فبعث إليه فجاء، قال: فجعل يقصها عليه، قال: وكان الرجل عظيم البطن، قال: فجعل يقول بأصبعه في بطنه: \" لو كان هذا في غير هذا لكان خيرا لك».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -1095,13 +1227,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11749,
       "qudsi": 11749
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1115,8 +1251,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن أنس قال: قال رسول الله - صلى الله عليه وسلم -: «رأيت فيما يرى النائم كأن ضبة سيفي انكسرت، وكأني مردف كبشا، فأولت أن كسر ضبة سيفي قتل رجل من قومي، وأني مردف كبشا أن أقتل كبش القوم \". فقتل رسول الله - صلى الله عليه وسلم - طلحة بن أبي طلحة صاحب لواء المشركين، وقتل حمزة بن عبد المطلب».\nرواه البزار، وأحمد باختصار، وفيه علي بن يزيد، وهو ثقة سيئ الحفظ، وبقية رجالهما ثقات.",
     "takhrij": "رواه البزار، وأحمد باختصار، وفيه علي بن يزيد، وهو ثقة سيئ الحفظ، وبقية رجالهما ثقات.",
@@ -1126,13 +1262,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وأحمد باختصار، وفيه علي بن يزيد، وهو ثقة سيئ الحفظ، وبقية رجالهما ثقات.",
-        "grade_ar": "رواه البزار، وأحمد باختصار، وفيه علي بن يزيد، وهو ثقة سيئ الحفظ، وبقية رجالهما ثقات."
+        "grade_ar": "رواه البزار، وأحمد باختصار، وفيه علي بن يزيد، وهو ثقة سيئ الحفظ، وبقية رجالهما ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11750,
       "qudsi": 11750
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1146,8 +1286,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن ابن عباس قال: «تنفل رسول الله - صلى الله عليه وسلم - سيفه ذا الفقار يوم بدر وهو الذي رأى فيه الرؤيا يوم أحد، قال: \" رأيت كأن في سيفي ذي الفقار فلا، فأولته قتلا يكون فيكم، ورأيت أني مردف كبشا، فأولته كبش الكتيبة، ورأيت أني في درع حصينة، فأولته المدينة، ورأيت بقرا تذبح، فبقر والله خير فبقر والله خير \". فكان الذي قال\nرسول الله - صلى الله عليه وسلم» -.\nرواه البزار والطبراني بغير سياقه. وقد تقدمت طريقه في وقعة أحد، وفي إسناد هذا عبد الرحمن بن أبي الزناد وهو ضعيف.",
     "takhrij": "رواه البزار والطبراني بغير سياقه. وقد تقدمت طريقه في وقعة أحد، وفي إسناد هذا عبد الرحمن بن أبي الزناد وهو ضعيف.",
@@ -1157,13 +1297,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار والطبراني بغير سياقه. وقد تقدمت طريقه في وقعة أحد، وفي إسناد هذا عبد الرحمن بن أبي الزناد وهو ضعيف.",
-        "grade_ar": "رواه البزار والطبراني بغير سياقه. وقد تقدمت طريقه في وقعة أحد، وفي إسناد هذا عبد الرحمن بن أبي الزناد وهو ضعيف."
+        "grade_ar": "رواه البزار والطبراني بغير سياقه. وقد تقدمت طريقه في وقعة أحد، وفي إسناد هذا عبد الرحمن بن أبي الزناد وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11751,
       "qudsi": 11751
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1177,8 +1321,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن أبي سعيد الخدري قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: «إني رأيت ليلة القدر، ثم أنسيتها، ثم رأيت في يدي سوارين من ذهب فكرهتهما فنفختهما فطارا، فأولتهما الكذابين صاحب اليمن وصاحب اليمامة». قلت: في الصحيح منه رؤية ليلة القدر.\nرواه البزار وأحمد، ورجالهما ثقات.",
     "takhrij": "رواه البزار وأحمد، ورجالهما ثقات.",
@@ -1188,13 +1332,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وأحمد، ورجالهما ثقات.",
-        "grade_ar": "رواه البزار وأحمد، ورجالهما ثقات."
+        "grade_ar": "رواه البزار وأحمد، ورجالهما ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11752,
       "qudsi": 11752
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1208,8 +1356,8 @@
     },
     "chapter_title": {
       "ar": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "ms": "باب فيما رآه النبي صلى الله عليه وسلم في المنام",
-      "en": "باب فيما رآه النبي صلى الله عليه وسلم في المنام"
+      "ms": "Bab tentang apa yang dilihat Nabi shallallahu 'alaihi wasallam dalam mimpi",
+      "en": "Chapter on what the Prophet saw in a dream"
     },
     "arabic": "وعن ابن عمر قال: «رأى رسول الله - صلى الله عليه وسلم - كأن في ساعديه سوارين من ذهب فنفخهما فطارا، فقال: \" هما كذابا أمتي صاحب اليمن، وصاحب اليمامة، وليسا بضاري أمتي شيئا».\nرواه الطبراني، وأبو يعلى، وفيه حسين بن قيس وهو متروك.",
     "takhrij": "رواه الطبراني، وأبو يعلى، وفيه حسين بن قيس وهو متروك.",
@@ -1219,13 +1367,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وأبو يعلى، وفيه حسين بن قيس وهو متروك.",
-        "grade_ar": "رواه الطبراني، وأبو يعلى، وفيه حسين بن قيس وهو متروك."
+        "grade_ar": "رواه الطبراني، وأبو يعلى، وفيه حسين بن قيس وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 11753,
       "qudsi": 11753
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1239,8 +1391,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "عن أبي قتادة قال: قال رسول الله - صلى الله عليه وسلم -: «من رآني فقد رآني الحق».\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -1250,13 +1402,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11754,
       "qudsi": 11754
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1270,8 +1426,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن أبي مالك الأشجعي، عن أبيه قال: قال رسول الله - صلى الله عليه وسلم -: «من رآني في المنام فقد رآني».\nرواه أحمد، والبزار، والطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، والبزار، والطبراني، ورجاله رجال الصحيح.",
@@ -1281,13 +1437,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والبزار، والطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، والبزار، والطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، والبزار، والطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11755,
       "qudsi": 11755
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1301,8 +1461,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن أبي قتادة، عن رسول الله - صلى الله عليه وسلم - قال: «الرؤيا الصالحة من الله، والحلم من الشيطان، فمن رأى شيئا يكرهه فلينفث عن شماله ثلاث مرات، وليتعوذ بالله من الشيطان فإنها لا تضره، وإن الشيطان لا يتراءى بي». قلت: هو في الصحيح باختصار.\nرواه الطبراني في الأوسط، وإسناده حسن.",
     "takhrij": "رواه الطبراني في الأوسط، وإسناده حسن.",
@@ -1312,13 +1472,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وإسناده حسن.",
-        "grade_ar": "رواه الطبراني في الأوسط، وإسناده حسن."
+        "grade_ar": "رواه الطبراني في الأوسط، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 11756,
       "qudsi": 11756
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1332,8 +1496,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن أبي سعيد الخدري قال: قال رسول الله - صلى الله عليه وسلم -: «من رآني في المنام فقد رآني، فإن الشيطان لا يتمثل بي ولا بالكعبة».\nرواه الطبراني في الصغير والأوسط، وفيه محمد بن أبي السري، وثقه ابن معين، وغيره، وفيه لين، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن أبي السري، وثقه ابن معين، وغيره، وفيه لين، وبقية رجاله رجال الصحيح.",
@@ -1343,13 +1507,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن أبي السري، وثقه ابن معين، وغيره، وفيه لين، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن أبي السري، وثقه ابن معين، وغيره، وفيه لين، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن أبي السري، وثقه ابن معين، وغيره، وفيه لين، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11757,
       "qudsi": 11757
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1363,8 +1531,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن عبد الله بن عمرو قال: قال رسول الله - صلى الله عليه وسلم -: «من رآني من المنام فقد رآني في اليقظة، ولا يتمثل الشيطان بي».\nرواه الطبراني في الأوسط والكبير، ولفظه: «من رآني في المنام فكأنما رآني في اليقظة، من رآني فقد رأى الحق، فإن الشيطان لا يتمثل بي»، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط والكبير، ولفظه: «من رآني في المنام فكأنما رآني في اليقظة، من رآني فقد رأى الحق، فإن الشيطان لا يتمثل بي»، ورجاله ثقات.",
@@ -1374,13 +1542,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والكبير، ولفظه: «من رآني في المنام فكأنما رآني في اليقظة، من رآني فقد رأى الحق، فإن الشيطان لا يتمثل بي»، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط والكبير، ولفظه: «من رآني في المنام فكأنما رآني في اليقظة، من رآني فقد رأى الحق، فإن الشيطان لا يتمثل بي»، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط والكبير، ولفظه: «من رآني في المنام فكأنما رآني في اليقظة، من رآني فقد رأى الحق، فإن الشيطان لا يتمثل بي»، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11758,
       "qudsi": 11758
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1394,8 +1566,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن أبي بكرة أن النبي - صلى الله عليه وسلم - قال: «من رآني في المنام\nفقد رآني في اليقظة» فذكر الحديث.\nرواه الطبراني، وفيه الحكم بن ظهير وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه الحكم بن ظهير وهو ضعيف.",
@@ -1405,13 +1577,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه الحكم بن ظهير وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه الحكم بن ظهير وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه الحكم بن ظهير وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11759,
       "qudsi": 11759
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1425,8 +1601,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن مالك بن عبد الله الخثعمي، عن رسول الله - صلى الله عليه وسلم - قال مثل حديث أبي قتادة أن النبي - صلى الله عليه وسلم - قال: «من رآني في المنام فسيراني في اليقظة، ولا يتمثل الشيطان بي \"».\nرواه الطبراني، وفيه من لم أعرفه.",
     "takhrij": "رواه الطبراني، وفيه من لم أعرفه.",
@@ -1436,13 +1612,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11760,
       "qudsi": 11760
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1456,8 +1636,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: «كان رسول الله - صلى الله عليه وسلم - لا يخيل على من رآه».\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1467,13 +1647,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11761,
       "qudsi": 11761
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1487,8 +1671,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن خزيمة بن ثابت قال: «رأيت في المنام كأني أسجد على جبهة النبي - صلى الله عليه وسلم - فأخبرت بذلك رسول الله - صلى الله عليه وسلم - فقال: \" إن الروح ليلقى الروح \". فأقنع النبي - صلى الله عليه وسلم - رأسه هكذا، فوضع جبهته على جبهة النبي - صلى الله عليه وسلم» -.\nرواه أحمد بأسانيد، أحدها هذا وهو متصل.",
     "takhrij": "رواه أحمد بأسانيد، أحدها هذا وهو متصل.",
@@ -1498,13 +1682,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد بأسانيد، أحدها هذا وهو متصل.",
-        "grade_ar": "رواه أحمد بأسانيد، أحدها هذا وهو متصل."
+        "grade_ar": "رواه أحمد بأسانيد، أحدها هذا وهو متصل.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 11762,
       "qudsi": 11762
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1518,8 +1706,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "رواه الطبراني، وقال: فقال له النبي - صلى الله عليه وسلم -: «اجلس، واسجد، واصنع كما رأيت»، ورجالهما ثقات.",
     "takhrij": "رواه الطبراني، وقال: فقال له النبي - صلى الله عليه وسلم -: «اجلس، واسجد، واصنع كما رأيت»، ورجالهما ثقات.",
@@ -1529,13 +1717,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وقال: فقال له النبي - صلى الله عليه وسلم -: «اجلس، واسجد، واصنع كما رأيت»، ورجالهما ثقات.",
-        "grade_ar": "رواه الطبراني، وقال: فقال له النبي - صلى الله عليه وسلم -: «اجلس، واسجد، واصنع كما رأيت»، ورجالهما ثقات."
+        "grade_ar": "رواه الطبراني، وقال: فقال له النبي - صلى الله عليه وسلم -: «اجلس، واسجد، واصنع كما رأيت»، ورجالهما ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11763,
       "qudsi": 11763
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1549,8 +1741,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن ابن شهاب، عن عمارة بن خزيمة بن ثابت الأنصاري - وخزيمة الذي جعل رسول الله - صلى الله عليه وسلم - شهادته شهادة رجلين - قال ابن شهاب: فأخبرني عمارة بن خزيمة، عن عمه - وكان من أصحاب النبي - صلى الله عليه وسلم - «أن خزيمة بن ثابت رأى في النوم أنه سجد على جبهة رسول الله - صلى الله عليه وسلم - فجاء رسول الله - صلى الله عليه وسلم - فذكر ذلك له، فاضطجع رسول الله - صلى الله عليه وسلم - فسجد على جبهته».\nرواه أحمد عن شيخه عامر بن صالح الزبيري، وثقه أحمد وأبو حاتم، وضعفه جماعة، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد عن شيخه عامر بن صالح الزبيري، وثقه أحمد وأبو حاتم، وضعفه جماعة، وبقية رجاله ثقات.",
@@ -1560,13 +1752,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد عن شيخه عامر بن صالح الزبيري، وثقه أحمد وأبو حاتم، وضعفه جماعة، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد عن شيخه عامر بن صالح الزبيري، وثقه أحمد وأبو حاتم، وضعفه جماعة، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد عن شيخه عامر بن صالح الزبيري، وثقه أحمد وأبو حاتم، وضعفه جماعة، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11764,
       "qudsi": 11764
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1580,8 +1776,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن خزيمة بن ثابت «أنه رأى في منامه أنه يقبل النبي - صلى الله عليه وسلم - فأخبره بذلك، فقام له النبي - صلى الله عليه وسلم - فقبل جبهته».\nرواه أحمد، وفيه عمارة بن عثمان، ولم يرو عنه غير أبي جعفر الخطمي، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه عمارة بن عثمان، ولم يرو عنه غير أبي جعفر الخطمي، وبقية رجاله رجال الصحيح.",
@@ -1591,13 +1787,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عمارة بن عثمان، ولم يرو عنه غير أبي جعفر الخطمي، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه عمارة بن عثمان، ولم يرو عنه غير أبي جعفر الخطمي، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه عمارة بن عثمان، ولم يرو عنه غير أبي جعفر الخطمي، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11765,
       "qudsi": 11765
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1611,8 +1811,8 @@
     },
     "chapter_title": {
       "ar": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "ms": "باب رؤية النبي صلى الله عليه وسلم في النوم",
-      "en": "باب رؤية النبي صلى الله عليه وسلم في النوم"
+      "ms": "Bab Nabi shallallahu 'alaihi wasallam yang muncul dalam tidur",
+      "en": "Chapter on the Prophet appearing in sleep"
     },
     "arabic": "وعن المثنى - يعني ابن سعيد - قال: سمعت أنسا يقول: قل ليلة تأتي علي إلا وأنا أرى فيها خليلي - صلى الله عليه وسلم - وأنس يقول ذلك وتدمع عيناه.\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -1622,13 +1822,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 11766,
       "qudsi": 11766
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1642,8 +1846,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "عن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: «لا تقص الرؤيا إلا على عالم أو ناصح».\nرواه الطبراني في الصغير، وفيه إسماعيل بن عمرو البجلي، وثقه ابن حبان وغيره، وضعفه\nجماعة.",
     "takhrij": "رواه الطبراني في الصغير، وفيه إسماعيل بن عمرو البجلي، وثقه ابن حبان وغيره، وضعفه",
@@ -1653,13 +1857,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، وفيه إسماعيل بن عمرو البجلي، وثقه ابن حبان وغيره، وضعفه",
-        "grade_ar": "رواه الطبراني في الصغير، وفيه إسماعيل بن عمرو البجلي، وثقه ابن حبان وغيره، وضعفه"
+        "grade_ar": "رواه الطبراني في الصغير، وفيه إسماعيل بن عمرو البجلي، وثقه ابن حبان وغيره، وضعفه",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 11767,
       "qudsi": 11767
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1673,8 +1881,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن أبي الطفيل، عن النبي - صلى الله عليه وسلم - قال: «رأيت فيما يرى النائم غنما سودا تتبعها غنم عفر، فأولت أن الغنم السود العرب والعفر العجم».\nرواه البزار، وفيه علي بن زيد وهو ثقة سيئ الحفظ، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه البزار، وفيه علي بن زيد وهو ثقة سيئ الحفظ، وبقية رجاله رجال الصحيح.",
@@ -1684,13 +1892,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه علي بن زيد وهو ثقة سيئ الحفظ، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه البزار، وفيه علي بن زيد وهو ثقة سيئ الحفظ، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه البزار، وفيه علي بن زيد وهو ثقة سيئ الحفظ، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 11768,
       "qudsi": 11768
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1704,8 +1916,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: «اللبن في المنام فطرة».\nرواه البزار، وفيه محمد بن مروان، وهو ثقة، وفيه لين، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار، وفيه محمد بن مروان، وهو ثقة، وفيه لين، وبقية رجاله ثقات.",
@@ -1715,13 +1927,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه محمد بن مروان، وهو ثقة، وفيه لين، وبقية رجاله ثقات.",
-        "grade_ar": "رواه البزار، وفيه محمد بن مروان، وهو ثقة، وفيه لين، وبقية رجاله ثقات."
+        "grade_ar": "رواه البزار، وفيه محمد بن مروان، وهو ثقة، وفيه لين، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 11769,
       "qudsi": 11769
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1735,8 +1951,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن أنس قال: «كان رسول الله - صلى الله عليه وسلم - يعبر على الأسماء».\nرواه البزار، وفيه من لم أعرفه.",
     "takhrij": "رواه البزار، وفيه من لم أعرفه.",
@@ -1746,13 +1962,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه من لم أعرفه.",
-        "grade_ar": "رواه البزار، وفيه من لم أعرفه."
+        "grade_ar": "رواه البزار، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11770,
       "qudsi": 11770
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1766,8 +1986,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن أبي بكرة أن النبي - صلى الله عليه وسلم - قال: «من رآني في المنام فقد رآني في اليقظة، ومن رأى أنه يشرب لبنا فهي الفطرة، ومن رأى أن عليه درعا من حديد فهي حصانة دينه، ومن رأى أنه يبني بيتا فهو عمل يعمله، ومن رأى أنه غرق فهو في النار».\nرواه الطبراني، وفيه الحكم بن ظهير وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه الحكم بن ظهير وهو متروك.",
@@ -1777,13 +1997,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه الحكم بن ظهير وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه الحكم بن ظهير وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه الحكم بن ظهير وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 11771,
       "qudsi": 11771
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1797,8 +2021,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن ابن زميل الجهني قال: «كان رسول الله - صلى الله عليه وسلم - إذا صلى الصبح قال وهو ثان رجله: \" سبحان الله وبحمده، وأستغفر الله إنه كان توابا \" سبعين مرة، ثم يقول: سبعين بسبعمائة، لا خير لمن كانت ذنوبه في يوم واحد أكثر من سبعمائة، ثم يستقبل الناس بوجهه، وكانت تعجبه الرؤيا فيقول: \" هل رأى أحد منكم شيئا؟ \". قال ابن زميل: فقلت: أنا يا رسول الله، قال: \" خيرا تلقاه وشرا توقاه، وخير لنا وشر على أعدائنا، والحمد لله رب العالمين اقصص رؤياك \". فقلت: رأيت جميع الناس على طريق رحب سهل لاحب، والناس [على الجادة] منطلقون، فبينا هم كذلك إذ أشفى ذلك الطريق على مرج لم تر عيناي مثله، يرف رفيفا ويقطر نداه، فيه من أنواع الكلإ، فكأني بالرعلة الأولى حين أشفوا على المرج، كبروا، ثم ركبوا رواحلهم في الطريق، فمنهم المرتقي، ومنهم الآخذ الضغث، ومضوا على ذلك. قال: ثم قدم عظم الناس، فلما أشفوا على المرج كبروا، فقالوا: خير المنزل. فكأني أنظر إليهم يميلون يمينا وشمالا، فلما رأيت ذلك لزمت الطريق حتى آتي أقصى المرج، فإذا أنا بك يا رسول الله على منبر فيه سبع درجات، وأنت في أعلاها درجة، فإذا عن يمينك رجل آدم شثن، أقنى إذا هو تكلم، يسمو فيفرع الرجال طولا، وإذا عن يسارك\nرجل تار ربعة أحمر كثير خيلان الوجه، كأنما حمم شعره بالماء، إذا هو تكلم أصغيتم له إكراما له، وإذا أمامكم شيخ أشبه الناس بك خلقا، ووجها، كلهم يؤمونه يريدونه، فإذا أمام ذلك ناقة عجفاء شارف، وإذا أنت يا رسول الله كأنك تتقيها. قال: فانتقع لون رسول الله - صلى الله عليه وسلم - ساعة ثم سري عنه، فقال: \" أما ما رأيت من الطريق السهل الرحب اللاحب فذلك ما حملتم عليه من الهدى فأنتم عليه، وأما المرج الذي رأيت فالدنيا وغضارة عيشها، مضيت أنا وأصحابي لم نتعلق بها [شيئا] ولم تتعلق بنا، ثم جاءت الرعلة الثانية بعدنا، وهم أكثر منا، ضعافا فمنهم المربع، ومنهم الآخذ الضغث، ونحوه على ذلك، ثم جاء عظيم الناس فمالوا في المرج يمينا وشمالا [فإنا لله وإنا إليه راجعون]. وأما أنت فمضيت على طريق صالحة فلم تزل عليها حتى تلقاني. وأما المنبر الذي رأيت فيه سبع درجات وأنا في أعلاها درجة فالدنيا، سبعة آلاف سنة، وأنا في آخرها ألفا. وأما الرجل الذي رأيت عن يميني الآدم الشثن فذاك موسى - عليه السلام - إذا تكلم يعلو الرجال بفضل كلام الله إياه. والذي رأيت عن يساري التار الربعة الكثير خيلان الوجه كأنه حمم وجهه بالماء فذاك عيسى ابن مريم - عليه السلام - تكرمه لإكرام الله إياه. وأما الشيخ الذي رأيت أشبه الناس بي خلقا ووجها فذاك أبونا إبراهيم - عليه السلام - كلنا نؤمه ونقتدي به. وأما الناقة التي رأيت ورأيتني أتقيها فهي الساعة، علينا تقوم، لا نبي بعدي ولا أمة بعد أمتي \". قال: فما سأل رسول الله - صلى الله عليه وسلم - عن رؤيا بعدها إلا أن يجيء الرجل فيحدثه بها متبرعا».\nرواه الطبراني، وفيه سليمان بن عطاء القرشي وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه سليمان بن عطاء القرشي وهو ضعيف.",
@@ -1808,13 +2032,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه سليمان بن عطاء القرشي وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه سليمان بن عطاء القرشي وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه سليمان بن عطاء القرشي وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11772,
       "qudsi": 11772
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1828,8 +2056,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن عبد الله بن عمرو أنه قال: «رأيت فيما يرى النائم لكأن في إحدى إصبعي سمنا وفي الأخرى عسلا، فأنا ألعقهما، فلما أصبحت ذكرت ذلك للنبي - صلى الله عليه وسلم - فقال: \" تقرأ الكتابين التوراة والفرقان \"، فكان يقرؤهما».\nرواه أحمد، وفيه ابن لهيعة، وفيه ضعف.",
     "takhrij": "رواه أحمد، وفيه ابن لهيعة، وفيه ضعف.",
@@ -1839,13 +2067,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه ابن لهيعة، وفيه ضعف.",
-        "grade_ar": "رواه أحمد، وفيه ابن لهيعة، وفيه ضعف."
+        "grade_ar": "رواه أحمد، وفيه ابن لهيعة، وفيه ضعف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11773,
       "qudsi": 11773
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1859,8 +2091,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن زكريا بن إبراهيم بن عبد الله بن مطيع، عن أبيه، عن جده قال: «رأى مطيع بن الأسود في منامه أنه أهدي إليه جراب تمر، فذكر ذلك للنبي - صلى الله عليه وسلم - فقال: \" هل بأحد من فتياتك حمل؟ \". قال: نعم بامرأة من بني ليث وهي أم عبد الله. قال: \" إنها ستلد غلاما \". فولدت غلاما فأتى به النبي - صلى الله عليه وسلم -\nفسماه عبد الله، وحنكه بتمرة، ودعا له بالبركة».\nرواه الطبراني، عن زكريا، عن إبراهيم، ولم أعرفهما.",
     "takhrij": "رواه الطبراني، عن زكريا، عن إبراهيم، ولم أعرفهما.",
@@ -1870,13 +2102,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، عن زكريا، عن إبراهيم، ولم أعرفهما.",
-        "grade_ar": "رواه الطبراني، عن زكريا، عن إبراهيم، ولم أعرفهما."
+        "grade_ar": "رواه الطبراني، عن زكريا، عن إبراهيم، ولم أعرفهما.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 11774,
       "qudsi": 11774
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1890,8 +2126,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن أبي بكرة أن النبي - صلى الله عليه وسلم - قال: «هل أحد منكم رأى رؤيا؟ \". فقالت عائشة: يا رسول الله، رأيت ثلاثة أقمار هوين في حجرتي، فقال لها: \" إن صدقت رؤياك دفن في بيتك - أراه قال - أفضل أهل الجنة \". فقبض رسول الله - صلى الله عليه وسلم - وهو أفضل أقمارها، ثم قبض أبو بكر، ثم قبض عمر، فدفنوا في بيتها».\nرواه الطبراني، وفيه عمر بن سعيد الأبح وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه عمر بن سعيد الأبح وهو ضعيف.",
@@ -1901,13 +2137,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عمر بن سعيد الأبح وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه عمر بن سعيد الأبح وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه عمر بن سعيد الأبح وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 11775,
       "qudsi": 11775
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1921,8 +2161,8 @@
     },
     "chapter_title": {
       "ar": "باب تعبير الرؤيا",
-      "ms": "باب تعبير الرؤيا",
-      "en": "باب تعبير الرؤيا"
+      "ms": "Bab menjelaskan mimpi",
+      "en": "Chapter on interpreting dreams"
     },
     "arabic": "وعن أيوب، عن نافع، عن ابن عمر، أو محمد بن سيرين، عن عائشة أنها قالت: «رأيت كأن ثلاثة أقمار سقطن في حجرتي، فقال أبو بكر: إن صدقت رؤياك دفن في بيتك خير أهل الأرض ثلاثة. فلما مات النبي - صلى الله عليه وسلم - قال لها أبو بكر: خير أقمارك يا عائشة. ودفن في بيتها أبو بكر، وعمر».\nرواه الطبراني في الكبير، وهذا سياقه، والأوسط عن عائشة من غير شك، ورجال الكبير رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، وهذا سياقه، والأوسط عن عائشة من غير شك، ورجال الكبير رجال الصحيح.",
@@ -1932,12 +2172,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وهذا سياقه، والأوسط عن عائشة من غير شك، ورجال الكبير رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، وهذا سياقه، والأوسط عن عائشة من غير شك، ورجال الكبير رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، وهذا سياقه، والأوسط عن عائشة من غير شك، ورجال الكبير رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 11776,
       "qudsi": 11776
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   }
 ]

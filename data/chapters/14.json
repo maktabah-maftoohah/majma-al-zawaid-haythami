@@ -4,146 +4,188 @@
     "title_ar": "باب الحث على الوصية",
     "hadith_count": 3,
     "first_hadith": 7078,
-    "last_hadith": 7080
+    "last_hadith": 7080,
+    "title_ms": "Bab Ath-thahabbu Alwasi'",
+    "title_en": "Pentingnya meninggalkan wasiat"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب ما يكتب في الوصية",
     "hadith_count": 1,
     "first_hadith": 7081,
-    "last_hadith": 7081
+    "last_hadith": 7081,
+    "title_ms": "Bab Makihtu Fialwasi'",
+    "title_en": "Penduduk daripada wasiat"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب فيمن حاف في وصيته",
     "hadith_count": 1,
     "first_hadith": 7082,
-    "last_hadith": 7082
+    "last_hadith": 7082,
+    "title_ms": "Bab Fiman Haf Fiwasi'tih",
+    "title_en": "Pengharaman dalam wasiatnya"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب فيمن تصرف في مرضه بأكثر من الثلث",
     "hadith_count": 7,
     "first_hadith": 7083,
-    "last_hadith": 7089
+    "last_hadith": 7089,
+    "title_ms": "Bab Fiman Tawsa Fii Mardahun Abadharan Althalath",
+    "title_en": "Penggunaan lebih daripada seper tiga dalam perubatan"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب استحباب الوصية بأكثر من الثلث لمن لا وارث له",
     "hadith_count": 1,
     "first_hadith": 7090,
-    "last_hadith": 7090
+    "last_hadith": 7090,
+    "title_ms": "Bab Istisbat Alwasi' Abadharan Althalath Laman Ya'aru'lah",
+    "title_en": "Perintah meninggalkan wasiat lebih daripada seper tiga kepada yang tiada penerus"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب الوصية بالثلث",
     "hadith_count": 7,
     "first_hadith": 7091,
-    "last_hadith": 7097
+    "last_hadith": 7097,
+    "title_ms": "Bab Alwasi' Billalath",
+    "title_en": "Penggunaan seper tiga bagi wasiat"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب فيمن أوصى بسهم من ماله",
     "hadith_count": 2,
     "first_hadith": 7098,
-    "last_hadith": 7099
+    "last_hadith": 7099,
+    "title_ms": "Bab Fiman Awasah Sahmin Min Malih",
+    "title_en": "Menyisihkan seper tiga daripada harta"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب فيمن ينخلع من ماله",
     "hadith_count": 1,
     "first_hadith": 7100,
-    "last_hadith": 7100
+    "last_hadith": 7100,
+    "title_ms": "Bab Fiman Yanhal'at Min Malih",
+    "title_en": "Melarang sesuatu daripada hartanya"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب فيمن يترك ورثته أغنياء",
     "hadith_count": 1,
     "first_hadith": 7101,
-    "last_hadith": 7101
+    "last_hadith": 7101,
+    "title_ms": "Bab Fiman Yurturuthati 'aghiya'M",
+    "title_en": "Pengharaman meninggalkan penerusnya kaya"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب لا وصية لوارث",
     "hadith_count": 1,
     "first_hadith": 7102,
-    "last_hadith": 7102
+    "last_hadith": 7102,
+    "title_ms": "Bab Lawayasi' Lya'aru'",
+    "title_en": "Haram meninggalkan penerus"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب لا وصية لقاتل",
     "hadith_count": 1,
     "first_hadith": 7103,
-    "last_hadith": 7103
+    "last_hadith": 7103,
+    "title_ms": "باب tiada wasiat untuk pembunuh",
+    "title_en": "No bequest for a killer"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب الوصية إلى أهل الخير",
     "hadith_count": 3,
     "first_hadith": 7104,
-    "last_hadith": 7106
+    "last_hadith": 7106,
+    "title_ms": "باب الوصية إلى أهل الخير",
+    "title_en": "Bequest to the people of goodness"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب في الوصي يشتري لنفسه من مال التركة أو يستقرض",
     "hadith_count": 1,
     "first_hadith": 7107,
-    "last_hadith": 7107
+    "last_hadith": 7107,
+    "title_ms": "باب في الوصي يشتري لنفسه من مال التركة أو يستقرض",
+    "title_en": "About the executor buying for himself from the estate or borrowing"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب وصية رسول الله صلى الله عليه وسلم",
     "hadith_count": 15,
     "first_hadith": 7108,
-    "last_hadith": 7122
+    "last_hadith": 7122,
+    "title_ms": "باب وصية رسول الله صلى الله عليه وسلم",
+    "title_en": "Bequest of the Messenger of Allah, peace and blessings be upon him"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب وصية نوح عليه السلام",
     "hadith_count": 2,
     "first_hadith": 7123,
-    "last_hadith": 7124
+    "last_hadith": 7124,
+    "title_ms": "باب وصية نوح عليه السلام",
+    "title_en": "Bequest of Nuh, peace be upon him"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب وصية أبي بكر الصديق رضي الله عنه",
     "hadith_count": 1,
     "first_hadith": 7125,
-    "last_hadith": 7125
+    "last_hadith": 7125,
+    "title_ms": "باب وصية أبي بكر الصديق رضي الله عنه",
+    "title_en": "Bequest of Abu Bakr al-Siddiq, may Allah be pleased with him"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب وصية عمر رضي الله عنه",
     "hadith_count": 2,
     "first_hadith": 7126,
-    "last_hadith": 7127
+    "last_hadith": 7127,
+    "title_ms": "باب وصية عمر رضي الله عنه",
+    "title_en": "Bequest of Umar, may Allah be pleased with him"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب وصية العباس رضي الله عنه",
     "hadith_count": 1,
     "first_hadith": 7128,
-    "last_hadith": 7128
+    "last_hadith": 7128,
+    "title_ms": "باب وصية العباس رضي الله عنه",
+    "title_en": "Bequest of Abbas, may Allah be pleased with him"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب وصية سعد رضي الله عنه",
     "hadith_count": 1,
     "first_hadith": 7129,
-    "last_hadith": 7129
+    "last_hadith": 7129,
+    "title_ms": "باب وصية سعد رضي الله عنه",
+    "title_en": "Bequest of Sa'd, may Allah be pleased with him"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب وصية معاذ رضي الله عنه",
     "hadith_count": 1,
     "first_hadith": 7130,
-    "last_hadith": 7130
+    "last_hadith": 7130,
+    "title_ms": "باب وصية معاذ رضي الله عنه",
+    "title_en": "Bequest of Mu'adh, may Allah be pleased with him"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب وصية قيس بن عاصم رضي الله عنه",
     "hadith_count": 1,
     "first_hadith": 7131,
-    "last_hadith": 7131
+    "last_hadith": 7131,
+    "title_ms": "باب وصية قيس بن عاصم رضي الله عنه",
+    "title_en": "Bequest of Qais bin Asim, may Allah be pleased with him"
   }
 ]

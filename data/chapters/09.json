@@ -4,160 +4,206 @@
     "title_ar": "باب في عشر ذي الحجة",
     "hadith_count": 5,
     "first_hadith": 5929,
-    "last_hadith": 5933
+    "last_hadith": 5933,
+    "title_ms": "Malam-Malam Dua puluh Sya'ban",
+    "title_en": "20th of Shawwal"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب فضل الأضحية وشهود ذبحها",
     "hadith_count": 6,
     "first_hadith": 5934,
-    "last_hadith": 5939
+    "last_hadith": 5939,
+    "title_ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+    "title_en": "Attributes of the Quraysh and their Hadiths"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب في الأضحية",
     "hadith_count": 3,
     "first_hadith": 5940,
-    "last_hadith": 5942
+    "last_hadith": 5942,
+    "title_ms": "Pendengaran tentang Ketaatannya kepada Rasulullah",
+    "title_en": "Saying about His Obedience to the Messenger of Allah"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب ما يستحب من الألوان",
     "hadith_count": 2,
     "first_hadith": 5943,
-    "last_hadith": 5944
+    "last_hadith": 5944,
+    "title_ms": "Pendengaran tentang Sifat Nabi dalam Hal-Hal yang Baik",
+    "title_en": "Saying About the Prophet's Nature in Certain Good Matters"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب فضل الضأن",
     "hadith_count": 2,
     "first_hadith": 5945,
-    "last_hadith": 5946
+    "last_hadith": 5946,
+    "title_ms": "Pendengaran tentang Sifat-Sifat yang Baik dalam Islam",
+    "title_en": "Saying About Good Attributes in Islam"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب ما يجتنب من العيوب",
     "hadith_count": 3,
     "first_hadith": 5947,
-    "last_hadith": 5949
+    "last_hadith": 5949,
+    "title_ms": "Pendengaran tentang Sifat-Sifat yang Buruk dalam Islam",
+    "title_en": "Saying About Bad Attributes in Islam"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب تفرقة الضحايا",
     "hadith_count": 2,
     "first_hadith": 5950,
-    "last_hadith": 5951
+    "last_hadith": 5951,
+    "title_ms": "TABTARUQAH SYAHADAH",
+    "title_en": "TABSEPARATION OF SACRIFICE"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب ما يجزئ في الأضحية",
     "hadith_count": 5,
     "first_hadith": 5952,
-    "last_hadith": 5956
+    "last_hadith": 5956,
+    "title_ms": "TABMASA YANG BERKADAR",
+    "title_en": "ZAKAR WHICH IS ACCEPTABLE"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب في البقرة والبدنة",
     "hadith_count": 4,
     "first_hadith": 5957,
-    "last_hadith": 5960
+    "last_hadith": 5960,
+    "title_ms": "TABBAHYUQ DAN BUDANAH",
+    "title_en": "TABTHE COW AND OTHER ANIMALS"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب ما ينبغي من اللبس وغيره في العيد",
     "hadith_count": 1,
     "first_hadith": 5961,
-    "last_hadith": 5961
+    "last_hadith": 5961,
+    "title_ms": "TABBAYAH YANG PAKAI BERSAMA-SAMA DALAM KENAID",
+    "title_en": "TABWHAT IS RECOMMENDED TO WEAR DURING EID"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب الاشتراك في الأضحية",
     "hadith_count": 2,
     "first_hadith": 5962,
-    "last_hadith": 5963
+    "last_hadith": 5963,
+    "title_ms": "TABSYUKARAKAN DALAM SYAHADAH",
+    "title_en": "TABSHARING THE SACRIFICE"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب فيمن يشتري الأضحية ثم يستبدل بها",
     "hadith_count": 1,
     "first_hadith": 5964,
-    "last_hadith": 5964
+    "last_hadith": 5964,
+    "title_ms": "TABBADAN YANG BELI SYAHADAH LAGI MENGUBALNYA",
+    "title_en": "TABWHOM BUYS A SACRIFICE THEN REPLACES IT"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب النحر يوم ينحرون والفطر يوم يفطرون",
     "hadith_count": 1,
     "first_hadith": 5965,
-    "last_hadith": 5965
+    "last_hadith": 5965,
+    "title_ms": "TABQORQAN YAH YAMINAN YAH YAMUQAN",
+    "title_en": "TABTHE DAY OF SACRIFICE WHEN SACRIFICES ARE DONE AND DAY OF FASTING WHEN FASTING IS BROKEN"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب أضحية رسول الله صلى الله عليه وسلم",
     "hadith_count": 13,
     "first_hadith": 5966,
-    "last_hadith": 5978
+    "last_hadith": 5978,
+    "title_ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+    "title_en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب فيمن أوصى بأن يضحى عنه",
     "hadith_count": 1,
     "first_hadith": 5979,
-    "last_hadith": 5979
+    "last_hadith": 5979,
+    "title_ms": "TABBADAN YANG WAASHA UNTUK SYAHADAH DARINYA",
+    "title_en": "TABWHOM TESTIFIED TO HAVE A SACRIFICE MADE FOR HIM"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب النهي عن التضحية بالليل",
     "hadith_count": 1,
     "first_hadith": 5980,
-    "last_hadith": 5980
+    "last_hadith": 5980,
+    "title_ms": "TABNAHI MENYALIN DALAM MALAM",
+    "title_en": "TABPROHIBITION OF SACRIFICE AT NIGHT"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب فيمن ذبح قبل الصلاة",
     "hadith_count": 6,
     "first_hadith": 5981,
-    "last_hadith": 5986
+    "last_hadith": 5986,
+    "title_ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+    "title_en": "TABWHOM SLED BEFORE PRAYER"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب متى يخرج وقت الذبح في الأضحى",
     "hadith_count": 2,
     "first_hadith": 5987,
-    "last_hadith": 5988
+    "last_hadith": 5988,
+    "title_ms": "TABMASA WAKTU YANG KELUAR BAYAHAN DALAM AYAHU",
+    "title_en": "TABWHEN THE TIME OF SACRIFICE IS OUT IN EID"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب الإعانة على الذبح",
     "hadith_count": 1,
     "first_hadith": 5989,
-    "last_hadith": 5989
+    "last_hadith": 5989,
+    "title_ms": "TABSAYANATATATAN DALAM BAYAHAN",
+    "title_en": "TABSUPPORT IN SACRIFICE"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب الأكل من الأضحية",
     "hadith_count": 2,
     "first_hadith": 5990,
-    "last_hadith": 5991
+    "last_hadith": 5991,
+    "title_ms": "TABMAKAN MENAKAN BAYAHAN",
+    "title_en": "TABEATING FROM THE SACRIFICE"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب النهي عن إمساك لحوم الأضاحي بعد ثلاث",
     "hadith_count": 1,
     "first_hadith": 5992,
-    "last_hadith": 5992
+    "last_hadith": 5992,
+    "title_ms": "TABNAHI MEMANPAKKAN BAYAHAN SETELAH TIGA HARI",
+    "title_en": "TABPROHIBITION OF RETAINING MEAT OF SACRIFICE AFTER THREE DAYS"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب جواز الأكل بعد ثلاث",
     "hadith_count": 9,
     "first_hadith": 5993,
-    "last_hadith": 6001
+    "last_hadith": 6001,
+    "title_ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+    "title_en": "TABPERMISSION TO EAT AFTER THREE DAYS"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب في الفرعة والعتيرة",
     "hadith_count": 7,
     "first_hadith": 6002,
-    "last_hadith": 6008
+    "last_hadith": 6008,
+    "title_ms": "TABBAHYUQ DAN ALMATATATATAN",
+    "title_en": "TABTHE GROUP AND THE FLOCK"
   }
 ]

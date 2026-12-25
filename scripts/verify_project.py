@@ -25,11 +25,11 @@ def test_project():
     
     # Check required files exist and are non-empty (except .nojekyll)
     required_files = [
-        'index.html', '404.html', 'AGENTS.md', '.nojekyll', 'manifest.webmanifest', 
-        'sw.js', 'icon.svg', 'robots.txt', 'sitemap.xml', 'js/app.js', 
-        'css/main.css', 'data/books.json', 'data/collection.json', 
-        'data/search-index.json', 'data/numbering_index.json', 
-        'data/editions/manifest.json', 'assets/og-banner.jpg', 
+        'index.html', '404.html', 'flipbook.html', 'AGENTS.md', '.nojekyll', 'manifest.webmanifest',
+        'sw.js', 'icon.svg', 'robots.txt', 'sitemap.xml', 'js/app.js', 'js/i18n.js', 'js/flipbook.js',
+        'css/main.css', 'css/flipbook.css', 'data/books.json', 'data/collection.json',
+        'data/search-index.json', 'data/numbering_index.json', 'data/flipbook-manifest.json',
+        'data/editions/manifest.json', 'assets/og-banner.jpg',
         'assets/logo.svg', 'assets/logo-mark.svg', 'assets/icon-192.png', 'assets/icon-512.png'
     ]
     
@@ -67,7 +67,7 @@ def test_project():
     
     # Scan js/, css/, index.html, 404.html for forbidden "github.com" links and absolute root paths
     forbidden_paths = ['href="/', 'src="/', "fetch('/", 'fetch("/', "github.com"]
-    forbidden_files = ['js/', 'css/', 'index.html', '404.html']
+    forbidden_files = ['js/', 'css/', 'index.html', '404.html', 'flipbook.html']
     
     for file_path in forbidden_files:
         fp = root / file_path

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'maktabah-majma-al-zawaid-v1';
+const CACHE_NAME = 'maktabah-majma-al-zawaid-v2';
 const FILES_TO_CACHE = [
   './',
   './index.html',
@@ -7,7 +7,12 @@ const FILES_TO_CACHE = [
   './js/app.js',
   './manifest.webmanifest',
   './data/collection.json',
-  './data/books.json'
+  './data/books.json',
+  './js/i18n.js',
+  './flipbook.html',
+  './css/flipbook.css',
+  './js/flipbook.js',
+  './data/flipbook-manifest.json'
 ];
 
 // Install event - cache files

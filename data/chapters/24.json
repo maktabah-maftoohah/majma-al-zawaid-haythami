@@ -4,923 +4,1187 @@
     "title_ar": "كتاب الجهاد",
     "hadith_count": 1,
     "first_hadith": 9274,
-    "last_hadith": 9274
+    "last_hadith": 9274,
+    "title_ms": "كتاب الجهاد",
+    "title_en": "The Book of Jihad"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب ما جاء في الهجرة",
     "hadith_count": 11,
     "first_hadith": 9275,
-    "last_hadith": 9285
+    "last_hadith": 9285,
+    "title_ms": "باب ما جاء في الهجرة",
+    "title_en": "What Has Been Sent Regarding the Hijrah (Migration)"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب هجرة الباتة والبادية",
     "hadith_count": 1,
     "first_hadith": 9286,
-    "last_hadith": 9286
+    "last_hadith": 9286,
+    "title_ms": "باب هجرة الباتة والبادية",
+    "title_en": "Hijrah of the Settlers and the Nomads"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب فيمن أقام الدين في غير أرض الله التي هاجر إليها حيث كان",
     "hadith_count": 3,
     "first_hadith": 9287,
-    "last_hadith": 9289
+    "last_hadith": 9289,
+    "title_ms": "باب فيمن أقام الدين في غير أرض الله التي هاجر إليها حيث كان",
+    "title_en": "Regarding Those Who Established the Deen in a Land Other Than the Land to Which They Hijrah (As Was Mentioned)"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب النهي عن مساكنة الكفار",
     "hadith_count": 1,
     "first_hadith": 9290,
-    "last_hadith": 9290
+    "last_hadith": 9290,
+    "title_ms": "باب النهي عن مساكنة الكفار",
+    "title_en": "Prohibition of Living among the Kafir"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب كراهة موت المهاجر بأرض خرج منها",
     "hadith_count": 2,
     "first_hadith": 9291,
-    "last_hadith": 9292
+    "last_hadith": 9292,
+    "title_ms": "باب كراهة موت المهاجر بأرض خرج منها",
+    "title_en": "Dislike of the Hijrah Dying in the Land He Left"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب فيمن بدا بعد الهجرة بغير إذن ولا سبب",
     "hadith_count": 8,
     "first_hadith": 9293,
-    "last_hadith": 9300
+    "last_hadith": 9300,
+    "title_ms": "باب فيمن بدا بعد الهجرة بغير إذن ولا سبب",
+    "title_en": "Regarding Those Who Stay After Hijrah Without Permission or Reason"
   },
   {
     "chapter_number": 8,
     "title_ar": "باب فضل المهاجرين",
     "hadith_count": 1,
     "first_hadith": 9301,
-    "last_hadith": 9301
+    "last_hadith": 9301,
+    "title_ms": "باب فضل المهاجرين",
+    "title_en": "The Merit of the Muhaajirin (Emigrants)"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب في فقراء المهاجرين",
     "hadith_count": 1,
     "first_hadith": 9302,
-    "last_hadith": 9302
+    "last_hadith": 9302,
+    "title_ms": "باب في فقراء المهاجرين",
+    "title_en": "Regarding the Poor of the Emigrants"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب فيمن لم يهاجر وأقام الدين وشرائعه",
     "hadith_count": 2,
     "first_hadith": 9303,
-    "last_hadith": 9304
+    "last_hadith": 9304,
+    "title_ms": "باب فيمن لم يهاجر وأقام الدين وشرائعه",
+    "title_en": "Regarding Those Who Did Not Hijrah but Established the Deen and Its Laws"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب الأمير في السفر",
     "hadith_count": 3,
     "first_hadith": 9305,
-    "last_hadith": 9308
+    "last_hadith": 9308,
+    "title_ms": "باب الأمير في السفر",
+    "title_en": "The Ruler on Travel"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب ما يفعل إذا أراد سفرا",
     "hadith_count": 1,
     "first_hadith": 9309,
-    "last_hadith": 9309
+    "last_hadith": 9309,
+    "title_ms": "باب ما يفعل إذا أراد سفرا",
+    "title_en": "What to Do If He Wishes to Travel"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب النهي عن السفر بالقرآن إلى أرض العدو",
     "hadith_count": 1,
     "first_hadith": 9310,
-    "last_hadith": 9310
+    "last_hadith": 9310,
+    "title_ms": "باب النهي عن السفر بالقرآن إلى أرض العدو",
+    "title_en": "Prohibition of Traveling by the Quran to Land of the Enemy"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب مناجاة الرفاق وإجابتهم",
     "hadith_count": 1,
     "first_hadith": 9311,
-    "last_hadith": 9311
+    "last_hadith": 9311,
+    "title_ms": "باب مناجاة الرفاق وإجابتهم",
+    "title_en": "Fellowship of Friends and Their Response"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب وصية الأمير في السفر",
     "hadith_count": 2,
     "first_hadith": 9312,
-    "last_hadith": 9313
+    "last_hadith": 9313,
+    "title_ms": "باب وصية الأمير في سفر",
+    "title_en": "Advice of the Ruler on Travel"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب آداب السفر",
     "hadith_count": 2,
     "first_hadith": 9314,
-    "last_hadith": 9315
+    "last_hadith": 9315,
+    "title_ms": "باب آداب السفر",
+    "title_en": "Manners of Travel"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب الخروج من طريق والرجوع في غيره",
     "hadith_count": 1,
     "first_hadith": 9316,
-    "last_hadith": 9316
+    "last_hadith": 9316,
+    "title_ms": "باب keluar daripada jalan pulang pada yang lain",
+    "title_en": "Pelajaran keluar daripada jalan pulang pada yang lain"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب المرافقة",
     "hadith_count": 3,
     "first_hadith": 9317,
-    "last_hadith": 9319
+    "last_hadith": 9319,
+    "title_ms": "باب المرافقة",
+    "title_en": "Pelajaran menyertai"
   },
   {
     "chapter_number": 19,
     "title_ar": "باب ما جاء في الخيل",
     "hadith_count": 17,
     "first_hadith": 9320,
-    "last_hadith": 9336
+    "last_hadith": 9336,
+    "title_ms": "باب ما جاء في الخيل",
+    "title_en": "Pelajaran yang dikemaskini di dalam kuda"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب منه فيما جاء في الخيل وارتباطها",
     "hadith_count": 4,
     "first_hadith": 9337,
-    "last_hadith": 9340
+    "last_hadith": 9340,
+    "title_ms": "باب منه فيما جاء في الخيل وارتباطها",
+    "title_en": "Pelajaran daripada yang dikemaskini di dalam kuda dan hubungan dia"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب في خيل النبي صلى الله عليه وسلم",
     "hadith_count": 3,
     "first_hadith": 9341,
-    "last_hadith": 9343
+    "last_hadith": 9343,
+    "title_ms": "باب في خيل النبي صلى الله عليه وسلم",
+    "title_en": "Pelajaran di dalam kuda Nabi Muhammad S.A.W"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب ألوان الخيل وما يستحب منها وما يكره",
     "hadith_count": 4,
     "first_hadith": 9344,
-    "last_hadith": 9347
+    "last_hadith": 9347,
+    "title_ms": "باب ألوان الخيل وما يستحب منها وما يكره",
+    "title_en": "Pelajaran warna kuda yang perlu disukai dan yang perlu dihindari"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب تأديب الخيل",
     "hadith_count": 1,
     "first_hadith": 9348,
-    "last_hadith": 9348
+    "last_hadith": 9348,
+    "title_ms": "باب تأديب الخيل",
+    "title_en": "Pelajaran mendidik kuda"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب إكرام الخيل",
     "hadith_count": 1,
     "first_hadith": 9349,
-    "last_hadith": 9349
+    "last_hadith": 9349,
+    "title_ms": "باب إكرام الخيل",
+    "title_en": "Pelajaran mengagungkan kuda"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب الدعاء للخيل",
     "hadith_count": 1,
     "first_hadith": 9350,
-    "last_hadith": 9350
+    "last_hadith": 9350,
+    "title_ms": "باب الدعاء للخيل",
+    "title_en": "Pelajaran memohon anugerah bagi kuda"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب المسابقة والرهان وما يجوز فيه",
     "hadith_count": 13,
     "first_hadith": 9351,
-    "last_hadith": 9363
+    "last_hadith": 9363,
+    "title_ms": "باب المسابقة والرهان وما يجوز فيه",
+    "title_en": "Pelajaran perlombaan dan perjudian yang diizinkan"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب النهي عن الجلب والخبب",
     "hadith_count": 3,
     "first_hadith": 9364,
-    "last_hadith": 9366
+    "last_hadith": 9366,
+    "title_ms": "باب النهي عن الجلب والخبب",
+    "title_en": "Pelajaran melarang menggembala dan membakar"
   },
   {
     "chapter_number": 28,
     "title_ar": "24 - 11 - 10 - 1 -",
     "hadith_count": 2,
     "first_hadith": 9367,
-    "last_hadith": 9368
+    "last_hadith": 9368,
+    "title_ms": "24 - 11 - 10 - 1 -",
+    "title_en": "Pelajaran 24 - 11 - 10 - 1 -"
   },
   {
     "chapter_number": 29,
     "title_ar": "باب إنزاء الحمر على الخيل",
     "hadith_count": 1,
     "first_hadith": 9369,
-    "last_hadith": 9369
+    "last_hadith": 9369,
+    "title_ms": "باب إنزاء الحمر على الخيل",
+    "title_en": "Pelajaran menaiki lembu di atas kuda"
   },
   {
     "chapter_number": 30,
     "title_ar": "باب فيمن أطرق فرسا أو غيره",
     "hadith_count": 2,
     "first_hadith": 9370,
-    "last_hadith": 9371
+    "last_hadith": 9371,
+    "title_ms": "باب فيمن أطرق فرسا أو غيره",
+    "title_en": "Pelajaran bagi seseorang yang menyertai kuda atau yang lain"
   },
   {
     "chapter_number": 31,
     "title_ar": "باب كيف يعرف الفرس العتيق من غيره",
     "hadith_count": 1,
     "first_hadith": 9372,
-    "last_hadith": 9372
+    "last_hadith": 9372,
+    "title_ms": "باب كيف يعرف الفرس العتيق من غيره",
+    "title_en": "Pelajaran bagaimana mengenali kuda tua daripada yang lain"
   },
   {
     "chapter_number": 32,
     "title_ar": "باب سهم الفرس",
     "hadith_count": 1,
     "first_hadith": 9373,
-    "last_hadith": 9373
+    "last_hadith": 9373,
+    "title_ms": "باب سهم الفرس",
+    "title_en": "Pelajaran panah kuda"
   },
   {
     "chapter_number": 33,
     "title_ar": "باب ركوب ثلاثة على دابة",
     "hadith_count": 2,
     "first_hadith": 9374,
-    "last_hadith": 9375
+    "last_hadith": 9375,
+    "title_ms": "باب ركوب ثلاثة على دابة",
+    "title_en": "Pelajaran naik tiga orang di atas haiwan"
   },
   {
     "chapter_number": 34,
     "title_ar": "باب صاحب الدابة أحق بصدرها",
     "hadith_count": 1,
     "first_hadith": 9376,
-    "last_hadith": 9376
+    "last_hadith": 9376,
+    "title_ms": "باب صاحب الدابة أحق بصدرها",
+    "title_en": "Pelajaran pemilik haiwan berhak atas bahagian badan dia"
   },
   {
     "chapter_number": 35,
     "title_ar": "باب في دواب الغزاة وكراهية الأجراس",
     "hadith_count": 1,
     "first_hadith": 9377,
-    "last_hadith": 9377
+    "last_hadith": 9377,
+    "title_ms": "باب في دواب الغزاة وكراهية الأجراس",
+    "title_en": "Pelajaran haiwan tentera dan membenci lonceng"
   },
   {
     "chapter_number": 36,
     "title_ar": "باب كيف المشي",
     "hadith_count": 1,
     "first_hadith": 9378,
-    "last_hadith": 9378
+    "last_hadith": 9378,
+    "title_ms": "باب كيف المشي",
+    "title_en": "Pelajaran bagaimana berjalan"
   },
   {
     "chapter_number": 37,
     "title_ar": "باب ما جاء في القسي والرماح والسيوف",
     "hadith_count": 17,
     "first_hadith": 9379,
-    "last_hadith": 9395
+    "last_hadith": 9395,
+    "title_ms": "باب ما جاء في القسي والرماح والسيوف",
+    "title_en": "Pelajaran yang dikemaskini pada pucuk, bisu dan pedang"
   },
   {
     "chapter_number": 38,
     "title_ar": "باب فيمن رمى بسهم",
     "hadith_count": 8,
     "first_hadith": 9396,
-    "last_hadith": 9403
+    "last_hadith": 9403,
+    "title_ms": "باب فيمن رمى بسهم",
+    "title_en": "Pelajaran bagi seseorang yang melempar panah"
   },
   {
     "chapter_number": 39,
     "title_ar": "باب الإصابة في الرمي",
     "hadith_count": 1,
     "first_hadith": 9404,
-    "last_hadith": 9404
+    "last_hadith": 9404,
+    "title_ms": "باب الإصابة في الرمي",
+    "title_en": "Pelajaran mengenai serangan dalam melempar"
   },
   {
     "chapter_number": 40,
     "title_ar": "باب في الأوائل أول من رمى بسهم وغير ذلك",
     "hadith_count": 1,
     "first_hadith": 9405,
-    "last_hadith": 9405
+    "last_hadith": 9405,
+    "title_ms": "باب في الأوائل أول من رمى بسهم وغير ذلك",
+    "title_en": "Pelajaran mengenai yang pertama orang pertama yang melempar panah dan lain-lain"
   },
   {
     "chapter_number": 41,
     "title_ar": "باب ما جاء في السيف",
     "hadith_count": 2,
     "first_hadith": 9406,
-    "last_hadith": 9407
+    "last_hadith": 9407,
+    "title_ms": "باب ما جاء في السيف",
+    "title_en": "Pelajaran yang dikemaskini pada pedang"
   },
   {
     "chapter_number": 42,
     "title_ar": "باب آلات الحرب وتسميتها وما كان لرسول الله صلى الله عليه وسلم",
     "hadith_count": 1,
     "first_hadith": 9408,
-    "last_hadith": 9408
+    "last_hadith": 9408,
+    "title_ms": "باب آلات الحرب وتسميتها وما كان لرسول الله صلى الله عليه وسلم",
+    "title_en": "Pelajaran senjata dan namanya yang telah dimiliki oleh Rasulallah S.A.W"
   },
   {
     "chapter_number": 43,
     "title_ar": "باب فضل الجهاد",
     "hadith_count": 34,
     "first_hadith": 9409,
-    "last_hadith": 9442
+    "last_hadith": 9442,
+    "title_ms": "باب فضل الجهاد",
+    "title_en": "Pelajaran tentang kelebihan berjihad"
   },
   {
     "chapter_number": 44,
     "title_ar": "باب القرض للجهاد وفضله",
     "hadith_count": 1,
     "first_hadith": 9443,
-    "last_hadith": 9443
+    "last_hadith": 9443,
+    "title_ms": "باب القرض للجهاد وفضله",
+    "title_en": "Pelajaran mengenai pinjaman untuk berjihad dan kelebihan dia"
   },
   {
     "chapter_number": 45,
     "title_ar": "باب فضل المهاجرين على القاعدين",
     "hadith_count": 1,
     "first_hadith": 9444,
-    "last_hadith": 9444
+    "last_hadith": 9444,
+    "title_ms": "باب فضل المهاجرين على القاعدين",
+    "title_en": "Pelajaran tentang kelebihan musafir daripada orang yang berpihak"
   },
   {
     "chapter_number": 46,
     "title_ar": "باب الجهاد في المغرب",
     "hadith_count": 2,
     "first_hadith": 9445,
-    "last_hadith": 9446
+    "last_hadith": 9446,
+    "title_ms": "باب الجهاد في المغرب",
+    "title_en": "Pelajaran berjihad di dalam barat"
   },
   {
     "chapter_number": 47,
     "title_ar": "باب الجهاد في البحر",
     "hadith_count": 6,
     "first_hadith": 9447,
-    "last_hadith": 9452
+    "last_hadith": 9452,
+    "title_ms": "باب الجهاد في البحر",
+    "title_en": "Pelajaran berjihad di dalam lautan"
   },
   {
     "chapter_number": 48,
     "title_ar": "باب غزو الهند",
     "hadith_count": 1,
     "first_hadith": 9453,
-    "last_hadith": 9453
+    "last_hadith": 9453,
+    "title_ms": "باب غزو الهند",
+    "title_en": "Pelajaran menghancurkan India"
   },
   {
     "chapter_number": 49,
     "title_ar": "باب في المجاهدين ونفقتهم",
     "hadith_count": 2,
     "first_hadith": 9454,
-    "last_hadith": 9455
+    "last_hadith": 9455,
+    "title_ms": "باب في المجاهدين ونفقتهم",
+    "title_en": "Pelajaran mengenai yang berjihad dan nafyuk mereka"
   },
   {
     "chapter_number": 50,
     "title_ar": "باب فيمن خرج غازيا فمات",
     "hadith_count": 2,
     "first_hadith": 9456,
-    "last_hadith": 9457
+    "last_hadith": 9457,
+    "title_ms": "باب فيمن خرج غازيا فمات",
+    "title_en": "Pelajaran bagi seseorang yang keluar berjihad dan mati"
   },
   {
     "chapter_number": 51,
     "title_ar": "باب فيمن جهز غازيا أو خلفه في أهله",
     "hadith_count": 4,
     "first_hadith": 9458,
-    "last_hadith": 9461
+    "last_hadith": 9461,
+    "title_ms": "باب فيمن جهز غازيا أو خلفه في أهله",
+    "title_en": "Pelajaran bagi seseorang yang menghantar berjihad atau menemani mereka dalam keluarga dia"
   },
   {
     "chapter_number": 52,
     "title_ar": "باب إعانة المجاهدين",
     "hadith_count": 5,
     "first_hadith": 9462,
-    "last_hadith": 9466
+    "last_hadith": 9466,
+    "title_ms": "Tentang membantu Mujahidin",
+    "title_en": "Tentang membantu para Mujahidin"
   },
   {
     "chapter_number": 53,
     "title_ar": "باب فيمن لم يغز ولم يجهز غازيا",
     "hadith_count": 2,
     "first_hadith": 9467,
-    "last_hadith": 9468
+    "last_hadith": 9468,
+    "title_ms": "Tentang orang yang tidak pergi dan tidak menyiapkan diri untuk berjihad",
+    "title_en": "Tentang orang yang tidak pergi berperang dan tidak menyiapkan diri menjadi pejuang"
   },
   {
     "chapter_number": 54,
     "title_ar": "باب فضل الغدوة والروحة في سبيل الله",
     "hadith_count": 5,
     "first_hadith": 9469,
-    "last_hadith": 9473
+    "last_hadith": 9473,
+    "title_ms": "Tentang keutamaan Sholat pagi dan petang di jalan Allah",
+    "title_en": "Tentang kelebihan Solat pagi dan petang dalam mematuhi perintah Allah"
   },
   {
     "chapter_number": 55,
     "title_ar": "باب فضل الغبار في سبيل الله",
     "hadith_count": 12,
     "first_hadith": 9474,
-    "last_hadith": 9485
+    "last_hadith": 9485,
+    "title_ms": "Tentang keutamaan debu di jalan Allah",
+    "title_en": "Tentang kelebihan debu di jalan Allah"
   },
   {
     "chapter_number": 56,
     "title_ar": "باب الحرس في سبيل الله",
     "hadith_count": 7,
     "first_hadith": 9486,
-    "last_hadith": 9492
+    "last_hadith": 9492,
+    "title_ms": "Tentang perlindungan di jalan Allah",
+    "title_en": "Tentang perlindungan di jalan Allah"
   },
   {
     "chapter_number": 57,
     "title_ar": "باب التكبير على ساحل البحر",
     "hadith_count": 1,
     "first_hadith": 9493,
-    "last_hadith": 9493
+    "last_hadith": 9493,
+    "title_ms": "Tentang Takbir di pantai laut",
+    "title_en": "Tentang Takbir di pantai laut"
   },
   {
     "chapter_number": 58,
     "title_ar": "باب في الرباط",
     "hadith_count": 14,
     "first_hadith": 9494,
-    "last_hadith": 9507
+    "last_hadith": 9507,
+    "title_ms": "Tentang rantai",
+    "title_en": "Tentang rantai"
   },
   {
     "chapter_number": 59,
     "title_ar": "باب الخدمة في سبيل الله",
     "hadith_count": 1,
     "first_hadith": 9508,
-    "last_hadith": 9508
+    "last_hadith": 9508,
+    "title_ms": "Tentang kerja sama di jalan Allah",
+    "title_en": "Tentang kerja sama di jalan Allah"
   },
   {
     "chapter_number": 60,
     "title_ar": "باب أي الجهاد أفضل",
     "hadith_count": 2,
     "first_hadith": 9509,
-    "last_hadith": 9510
+    "last_hadith": 9510,
+    "title_ms": "Tentang j哪种 jihad lebih baik",
+    "title_en": "Tentang jihad mana yang lebih baik"
   },
   {
     "chapter_number": 61,
     "title_ar": "باب ما جاء في الشهادة وفضلها",
     "hadith_count": 21,
     "first_hadith": 9511,
-    "last_hadith": 9531
+    "last_hadith": 9531,
+    "title_ms": "Tentang apa yang datang di syahadat dan kelebihannya",
+    "title_en": "Tentang apa yang datang dalam syahadat dan kelebihannya"
   },
   {
     "chapter_number": 62,
     "title_ar": "باب في زوجة الشهيد",
     "hadith_count": 1,
     "first_hadith": 9532,
-    "last_hadith": 9532
+    "last_hadith": 9532,
+    "title_ms": "Tentang isteri martir",
+    "title_en": "Tentang isteri ahli syahid"
   },
   {
     "chapter_number": 63,
     "title_ar": "باب فيمن قتل في سبيل الله مقبلا وغير ذلك",
     "hadith_count": 1,
     "first_hadith": 9533,
-    "last_hadith": 9533
+    "last_hadith": 9533,
+    "title_ms": "Tentang orang yang terbunuh di jalan Allah menghadap ke hadapan dan yang lain",
+    "title_en": "Tentang orang yang terbunuh di jalan Allah menghadap ke hadapan dan yang lain"
   },
   {
     "chapter_number": 64,
     "title_ar": "باب في شهداء البر والبحر",
     "hadith_count": 1,
     "first_hadith": 9534,
-    "last_hadith": 9534
+    "last_hadith": 9534,
+    "title_ms": "Tentang syahid di darat dan laut",
+    "title_en": "Tentang ahli syahid di darat dan di laut"
   },
   {
     "chapter_number": 65,
     "title_ar": "باب تمني الشهادة",
     "hadith_count": 2,
     "first_hadith": 9535,
-    "last_hadith": 9536
+    "last_hadith": 9536,
+    "title_ms": "Tentang mengandaikan syahadat",
+    "title_en": "Tentang mengandaikan syahadat"
   },
   {
     "chapter_number": 66,
     "title_ar": "باب فيمن جرح أو نكب في سبيل الله أو سأل الله الشهادة",
     "hadith_count": 2,
     "first_hadith": 9537,
-    "last_hadith": 9538
+    "last_hadith": 9538,
+    "title_ms": "Tentang orang yang terluka atau dikubur di jalan Allah atau meminta kepada Allah syahadat",
+    "title_en": "Tentang orang yang terluka atau dikubur di jalan Allah atau meminta kepada Allah syahadat"
   },
   {
     "chapter_number": 67,
     "title_ar": "باب التعرض للشهادة",
     "hadith_count": 1,
     "first_hadith": 9539,
-    "last_hadith": 9539
+    "last_hadith": 9539,
+    "title_ms": "Tentang menghadapi syahadat",
+    "title_en": "Tentang menghadapi syahadat"
   },
   {
     "chapter_number": 68,
     "title_ar": "باب في أرواح الشهداء",
     "hadith_count": 5,
     "first_hadith": 9540,
-    "last_hadith": 9544
+    "last_hadith": 9544,
+    "title_ms": "Tentang jiwa-jiwa syahid",
+    "title_en": "Tentang jiwa-jiwa ahli syahid"
   },
   {
     "chapter_number": 69,
     "title_ar": "باب فيما تحصل به الشهادة",
     "hadith_count": 16,
     "first_hadith": 9545,
-    "last_hadith": 9560
+    "last_hadith": 9560,
+    "title_ms": "Tentang apa yang diperoleh melalui syahadat",
+    "title_en": "Tentang apa yang diperoleh melalui syahadat"
   },
   {
     "chapter_number": 70,
     "title_ar": "باب رب قتيل بين الصفين الله أعلم بنيته",
     "hadith_count": 1,
     "first_hadith": 9561,
-    "last_hadith": 9561
+    "last_hadith": 9561,
+    "title_ms": "Tentang jiwa yang terbunuh antara dua barisan Allah mengetahui niat mereka",
+    "title_en": "Tentang jiwa yang terbunuh antara dua barisan Allah mengetahui niat mereka"
   },
   {
     "chapter_number": 71,
     "title_ar": "باب فيمن يؤيد بهم الإسلام من الأشرار",
     "hadith_count": 8,
     "first_hadith": 9562,
-    "last_hadith": 9569
+    "last_hadith": 9569,
+    "title_ms": "Tentang orang yang membantu Islam oleh orang-orang jahat",
+    "title_en": "Tentang orang yang membantu Islam oleh orang-orang jahat"
   },
   {
     "chapter_number": 72,
     "title_ar": "باب الاستعانة بالمشركين",
     "hadith_count": 2,
     "first_hadith": 9570,
-    "last_hadith": 9571
+    "last_hadith": 9571,
+    "title_ms": "Tentang meminta bantuan orang-orang kafir",
+    "title_en": "Tentang meminta bantuan orang-orang kafir"
   },
   {
     "chapter_number": 73,
     "title_ar": "باب النهي عن قتال الترك والحبشة ما لم يعتدوا",
     "hadith_count": 5,
     "first_hadith": 9572,
-    "last_hadith": 9576
+    "last_hadith": 9576,
+    "title_ms": "Tentang larangan menyerang Turki dan Abyssinia kecuali jika mereka menzalimi",
+    "title_en": "Tentang larangan menyerang Turki dan Abyssinia kecuali jika mereka menzalimi"
   },
   {
     "chapter_number": 74,
     "title_ar": "باب كراهية تمني لقاء العدو",
     "hadith_count": 1,
     "first_hadith": 9577,
-    "last_hadith": 9577
+    "last_hadith": 9577,
+    "title_ms": "Tentang tidak menyukai mengandaikan pertemuan dengan musuh",
+    "title_en": "Tentang tidak menyukai mengandaikan pertemuan dengan musuh"
   },
   {
     "chapter_number": 75,
     "title_ar": "باب عرض الإسلام والدعاء إليه قبل القتال",
     "hadith_count": 18,
     "first_hadith": 9578,
-    "last_hadith": 9595
+    "last_hadith": 9595,
+    "title_ms": "Tentang menawarkan Islam dan berdoa kepadanya sebelum peperangan",
+    "title_en": "Tentang menawarkan Islam dan berdoa kepadanya sebelum peperangan"
   },
   {
     "chapter_number": 76,
     "title_ar": "باب منه في الدعاء إلى الإسلام وفرائضه وسننه",
     "hadith_count": 1,
     "first_hadith": 9596,
-    "last_hadith": 9596
+    "last_hadith": 9596,
+    "title_ms": "Tentang cara berdoa kepada Islam dan kewajibannya serta sunnahnya",
+    "title_en": "Tentang cara berdoa kepada Islam dan kewajibannya serta sunnahnya"
   },
   {
     "chapter_number": 77,
     "title_ar": "باب النهي عن قتل الرسل",
     "hadith_count": 4,
     "first_hadith": 9597,
-    "last_hadith": 9600
+    "last_hadith": 9600,
+    "title_ms": "Tentang larangan membunuh rasul",
+    "title_en": "Tentang larangan membunuh rasul"
   },
   {
     "chapter_number": 78,
     "title_ar": "باب ما نهي عن قتله من النساء وغير ذلك",
     "hadith_count": 17,
     "first_hadith": 9601,
-    "last_hadith": 9617
+    "last_hadith": 9617,
+    "title_ms": "Tentang apa yang dilarang dibunuh antaranya wanita dan yang lain",
+    "title_en": "Tentang apa yang dilarang dibunuh antaranya wanita dan yang lain"
   },
   {
     "chapter_number": 79,
     "title_ar": "باب تفاوت الرجال في الرأي والشجاعة",
     "hadith_count": 3,
     "first_hadith": 9618,
-    "last_hadith": 9620
+    "last_hadith": 9620,
+    "title_ms": "Tentang ketidaksetaraan lelaki dalam pendapat dan keberanian",
+    "title_en": "Tentang ketidaksetaraan lelaki dalam pendapat dan keberanian"
   },
   {
     "chapter_number": 80,
     "title_ar": "باب عرض المقاتلة ليعلم من بلغ منهم فيجاز",
     "hadith_count": 2,
     "first_hadith": 9621,
-    "last_hadith": 9622
+    "last_hadith": 9622,
+    "title_ms": "Tentang menawarkan peperangan untuk mengetahui siapa yang mampu kemudian dibalas",
+    "title_en": "Tentang menawarkan peperangan untuk mengetahui siapa yang mampu kemudian dibalas"
   },
   {
     "chapter_number": 81,
     "title_ar": "باب المشاورة في الحرب",
     "hadith_count": 2,
     "first_hadith": 9623,
-    "last_hadith": 9624
+    "last_hadith": 9624,
+    "title_ms": "Tentang bermusyawarah dalam perang",
+    "title_en": "Tentang bermusyawarah dalam perang"
   },
   {
     "chapter_number": 82,
     "title_ar": "باب الرأي والخديعة في الحرب",
     "hadith_count": 2,
     "first_hadith": 9625,
-    "last_hadith": 9626
+    "last_hadith": 9626,
+    "title_ms": "Tentang pendapat dan menipu dalam perang",
+    "title_en": "Tentang pendapat dan menipu dalam perang"
   },
   {
     "chapter_number": 83,
     "title_ar": "باب الحرب خدعة",
     "hadith_count": 10,
     "first_hadith": 9627,
-    "last_hadith": 9636
+    "last_hadith": 9636,
+    "title_ms": "Tentang perang adalah menipu",
+    "title_en": "Tentang perang adalah menipu"
   },
   {
     "chapter_number": 84,
     "title_ar": "باب بعث العيون",
     "hadith_count": 1,
     "first_hadith": 9637,
-    "last_hadith": 9637
+    "last_hadith": 9637,
+    "title_ms": "Tentang menghantarkan pasukan pengkhaymatan",
+    "title_en": "Tentang menghantarkan pasukan pengkhaymatan"
   },
   {
     "chapter_number": 85,
     "title_ar": "باب ما جاء في الرايات والألوية",
     "hadith_count": 8,
     "first_hadith": 9638,
-    "last_hadith": 9645
+    "last_hadith": 9645,
+    "title_ms": "Tentang apa yang datang tentang bendera dan pasukan",
+    "title_en": "Tentang apa yang datang tentang bendera dan pasukan"
   },
   {
     "chapter_number": 86,
     "title_ar": "باب استئذان الأبوين في الجهاد",
     "hadith_count": 5,
     "first_hadith": 9646,
-    "last_hadith": 9650
+    "last_hadith": 9650,
+    "title_ms": "Tentang meminta izin kepada bapa dan ibu dalam berjihad",
+    "title_en": "Tentang meminta izin kepada bapa dan ibu dalam berjihad"
   },
   {
     "chapter_number": 87,
     "title_ar": "باب الجهاد بالأجر",
     "hadith_count": 1,
     "first_hadith": 9651,
-    "last_hadith": 9651
+    "last_hadith": 9651,
+    "title_ms": "Bab Jihad dengan Pahala",
+    "title_en": "Fight with Reward"
   },
   {
     "chapter_number": 88,
     "title_ar": "باب فيمن يغزو بمال غيره",
     "hadith_count": 1,
     "first_hadith": 9652,
-    "last_hadith": 9652
+    "last_hadith": 9652,
+    "title_ms": "Bab tentang orang yang bergaji dengan harta orang lain",
+    "title_en": "Fight using someone else's money"
   },
   {
     "chapter_number": 89,
     "title_ar": "باب خروج النساء في الغزو",
     "hadith_count": 4,
     "first_hadith": 9653,
-    "last_hadith": 9656
+    "last_hadith": 9656,
+    "title_ms": "Bab wanita keluar untuk bergaji",
+    "title_en": "Women going out to fight"
   },
   {
     "chapter_number": 90,
     "title_ar": "باب اغزوا تغنموا وسافروا تصحوا",
     "hadith_count": 2,
     "first_hadith": 9657,
-    "last_hadith": 9658
+    "last_hadith": 9658,
+    "title_ms": "Bab berilah bergaji dan ambil harta, berselaraslah",
+    "title_en": "Fight, take booty; move, be safe"
   },
   {
     "chapter_number": 91,
     "title_ar": "باب لا يقبل من عبدة الأوثان إلا الإسلام أو يقتلوا",
     "hadith_count": 1,
     "first_hadith": 9659,
-    "last_hadith": 9659
+    "last_hadith": 9659,
+    "title_ms": "Bab tidak diterima daripada penganut berhala kecuali Islam atau dibunuh",
+    "title_en": "It is not accepted from polytheists unless they accept Islam or are killed"
   },
   {
     "chapter_number": 92,
     "title_ar": "باب في جزيرة العرب وإخراج الكفرة",
     "hadith_count": 5,
     "first_hadith": 9660,
-    "last_hadith": 9664
+    "last_hadith": 9664,
+    "title_ms": "Bab tentang Semenanjung Arab dan mengusir orang kafir",
+    "title_en": "About the Arabian Peninsula and driving out the disbelievers"
   },
   {
     "chapter_number": 93,
     "title_ar": "باب وقت القتال",
     "hadith_count": 3,
     "first_hadith": 9665,
-    "last_hadith": 9667
+    "last_hadith": 9667,
+    "title_ms": "Bab waktu perang",
+    "title_en": "Time of war"
   },
   {
     "chapter_number": 94,
     "title_ar": "باب قتال الرجل تحت راية قومه",
     "hadith_count": 1,
     "first_hadith": 9668,
-    "last_hadith": 9668
+    "last_hadith": 9668,
+    "title_ms": "Bab seorang laki-laki bertanding di bawah bendera rakan seperjuangan",
+    "title_en": "A soldier fighting under the standard of his nation"
   },
   {
     "chapter_number": 95,
     "title_ar": "باب الصف للقتال",
     "hadith_count": 3,
     "first_hadith": 9669,
-    "last_hadith": 9671
+    "last_hadith": 9671,
+    "title_ms": "Bab menyusun barisan perang",
+    "title_en": "Forming battle line"
   },
   {
     "chapter_number": 96,
     "title_ar": "باب الشعار في الحرب",
     "hadith_count": 2,
     "first_hadith": 9672,
-    "last_hadith": 9673
+    "last_hadith": 9673,
+    "title_ms": "Bab bendera perang",
+    "title_en": "War standard"
   },
   {
     "chapter_number": 97,
     "title_ar": "باب كيفية القتال",
     "hadith_count": 1,
     "first_hadith": 9674,
-    "last_hadith": 9674
+    "last_hadith": 9674,
+    "title_ms": "Bab bagaimana cara bertanding",
+    "title_en": "How to fight"
   },
   {
     "chapter_number": 98,
     "title_ar": "باب الصبر عند القتال",
     "hadith_count": 2,
     "first_hadith": 9675,
-    "last_hadith": 9676
+    "last_hadith": 9676,
+    "title_ms": "Bab kesabaran ketika bertanding",
+    "title_en": "Patience when fighting"
   },
   {
     "chapter_number": 99,
     "title_ar": "باب فيمن فر من اثنين",
     "hadith_count": 1,
     "first_hadith": 9677,
-    "last_hadith": 9677
+    "last_hadith": 9677,
+    "title_ms": "Bab tentang orang yang lari daripada dua orang",
+    "title_en": "A man who fled from two men"
   },
   {
     "chapter_number": 100,
     "title_ar": "باب المبارزة",
     "hadith_count": 1,
     "first_hadith": 9678,
-    "last_hadith": 9678
+    "last_hadith": 9678,
+    "title_ms": "Bab pertandingan satu lawan satu",
+    "title_en": "Sword duel"
   },
   {
     "chapter_number": 101,
     "title_ar": "باب فيمن يحمل على العدو وحده",
     "hadith_count": 1,
     "first_hadith": 9679,
-    "last_hadith": 9679
+    "last_hadith": 9679,
+    "title_ms": "Bab tentang orang yang menyerang musuh secara sendiri",
+    "title_en": "Attacking the enemy alone"
   },
   {
     "chapter_number": 102,
     "title_ar": "باب ما يقول عند القتال",
     "hadith_count": 2,
     "first_hadith": 9680,
-    "last_hadith": 9681
+    "last_hadith": 9681,
+    "title_ms": "Bab apa yang dikatakan ketika bertanding",
+    "title_en": "What is said during fighting"
   },
   {
     "chapter_number": 103,
     "title_ar": "باب الاستنصار بالدعاء",
     "hadith_count": 1,
     "first_hadith": 9682,
-    "last_hadith": 9682
+    "last_hadith": 9682,
+    "title_ms": "Bab meminta pertolongan dengan doa",
+    "title_en": "Seeking help through prayer"
   },
   {
     "chapter_number": 104,
     "title_ar": "باب التحريق في بلاد العدو",
     "hadith_count": 1,
     "first_hadith": 9683,
-    "last_hadith": 9683
+    "last_hadith": 9683,
+    "title_ms": "Bab pembakaran di tanah musuh",
+    "title_en": "Burning in enemy land"
   },
   {
     "chapter_number": 105,
     "title_ar": "باب الجوار",
     "hadith_count": 6,
     "first_hadith": 9684,
-    "last_hadith": 9689
+    "last_hadith": 9689,
+    "title_ms": "Bab pertigaan",
+    "title_en": "A truce"
   },
   {
     "chapter_number": 106,
     "title_ar": "باب ما جاء في الغدر",
     "hadith_count": 3,
     "first_hadith": 9690,
-    "last_hadith": 9692
+    "last_hadith": 9692,
+    "title_ms": "Bab tentang apa yang datang mengenai tipu-dusta",
+    "title_en": "About treachery"
   },
   {
     "chapter_number": 107,
     "title_ar": "باب رأس القتيل يحمل",
     "hadith_count": 2,
     "first_hadith": 9693,
-    "last_hadith": 9694
+    "last_hadith": 9694,
+    "title_ms": "Bab ketua mayat yang terbunuh",
+    "title_en": "Bearing the head of the slain"
   },
   {
     "chapter_number": 108,
     "title_ar": "باب في السلب",
     "hadith_count": 8,
     "first_hadith": 9695,
-    "last_hadith": 9702
+    "last_hadith": 9702,
+    "title_ms": "Bab tentang penuduhan",
+    "title_en": "Theft"
   },
   {
     "chapter_number": 109,
     "title_ar": "باب فداء أسرى المسلمين من أيدي العدو",
     "hadith_count": 2,
     "first_hadith": 9703,
-    "last_hadith": 9704
+    "last_hadith": 9704,
+    "title_ms": "Bab tebusan tawan ansor Muslim dari tangan musuh",
+    "title_en": "Freedoms of Muslim prisoners"
   },
   {
     "chapter_number": 110,
     "title_ar": "باب في أسرى العرب",
     "hadith_count": 2,
     "first_hadith": 9705,
-    "last_hadith": 9706
+    "last_hadith": 9706,
+    "title_ms": "Bab tawan ansor Arab",
+    "title_en": "Prisoners of war among the Arabs"
   },
   {
     "chapter_number": 111,
     "title_ar": "باب النهي عن قتل أسير غيره",
     "hadith_count": 1,
     "first_hadith": 9707,
-    "last_hadith": 9707
+    "last_hadith": 9707,
+    "title_ms": "Bab larangan membunuh tawan ansor orang lain",
+    "title_en": "Killing a prisoner of another is prohibited"
   },
   {
     "chapter_number": 112,
     "title_ar": "باب الإمام يقتل الأسير",
     "hadith_count": 1,
     "first_hadith": 9708,
-    "last_hadith": 9708
+    "last_hadith": 9708,
+    "title_ms": "Bab pemimpin membunuh tawan ansor",
+    "title_en": "A leader killing a prisoner of war"
   },
   {
     "chapter_number": 113,
     "title_ar": "باب فيمن يسلم من الأسرى",
     "hadith_count": 4,
     "first_hadith": 9709,
-    "last_hadith": 9712
+    "last_hadith": 9712,
+    "title_ms": "Bab tentang seseorang yang menyerah daripada tawan ansor",
+    "title_en": "Relinquishing prisoners of war"
   },
   {
     "chapter_number": 114,
     "title_ar": "باب ادعاء الأسير الإسلام",
     "hadith_count": 1,
     "first_hadith": 9713,
-    "last_hadith": 9713
+    "last_hadith": 9713,
+    "title_ms": "Bab seseorang mengaku Islam atas tawan ansor",
+    "title_en": "A prisoner declaring Islam"
   },
   {
     "chapter_number": 115,
     "title_ar": "باب فيمن يسلم على يديه أحد",
     "hadith_count": 5,
     "first_hadith": 9714,
-    "last_hadith": 9718
+    "last_hadith": 9718,
+    "title_ms": "Bab tentang seseorang yang menyerah dengan memegang kedua tangannya",
+    "title_en": "Hands bound"
   },
   {
     "chapter_number": 116,
     "title_ar": "باب المن على الأسير",
     "hadith_count": 2,
     "first_hadith": 9719,
-    "last_hadith": 9720
+    "last_hadith": 9720,
+    "title_ms": "Bab memikul tawan ansor",
+    "title_en": "Bearing the burden of a prisoner"
   },
   {
     "chapter_number": 117,
     "title_ar": "باب من أسلم على شيء فهو له",
     "hadith_count": 2,
     "first_hadith": 9721,
-    "last_hadith": 9722
+    "last_hadith": 9722,
+    "title_ms": "Bab sesiapa yang mengislamkan sesuatu ia miliknya",
+    "title_en": "His property becomes his"
   },
   {
     "chapter_number": 118,
     "title_ar": "باب في الطعام يصاب في أرض العدو",
     "hadith_count": 2,
     "first_hadith": 9723,
-    "last_hadith": 9724
+    "last_hadith": 9724,
+    "title_ms": "Bab tentang makanan dimakan di tanah musuh",
+    "title_en": "Food eaten in enemy land"
   },
   {
     "chapter_number": 119,
     "title_ar": "باب فيمن باع من ذلك شيئا",
     "hadith_count": 1,
     "first_hadith": 9725,
-    "last_hadith": 9725
+    "last_hadith": 9725,
+    "title_ms": "Bab tentang seseorang yang menjual sesuatu daripada itu",
+    "title_en": "Selling part of it"
   },
   {
     "chapter_number": 120,
     "title_ar": "باب النهي عن النهبة",
     "hadith_count": 8,
     "first_hadith": 9726,
-    "last_hadith": 9733
+    "last_hadith": 9733,
+    "title_ms": "Bab larangan pemerkasan",
+    "title_en": "Plundering is prohibited"
   },
   {
     "chapter_number": 121,
     "title_ar": "باب ما جاء في الغلول",
     "hadith_count": 15,
     "first_hadith": 9734,
-    "last_hadith": 9748
+    "last_hadith": 9748,
+    "title_ms": "Bab tentang apa yang datang mengenai harta rampasan",
+    "title_en": "Haram booty"
   },
   {
     "chapter_number": 122,
     "title_ar": "باب قسم الغنيمة",
     "hadith_count": 18,
     "first_hadith": 9749,
-    "last_hadith": 9766
+    "last_hadith": 9766,
+    "title_ms": "Bab Qisam al-Ghanimah",
+    "title_en": "Chapter on Sharing of Spoils of War"
   },
   {
     "chapter_number": 123,
     "title_ar": "باب فيمن غلب العدو على ماله ثم وجده",
     "hadith_count": 1,
     "first_hadith": 9767,
-    "last_hadith": 9767
+    "last_hadith": 9767,
+    "title_ms": "Bab tentang Orang yang Menyerang Musuhnya pada Ahiannya dan Menemukannya Kembali",
+    "title_en": "Chapter on One Who Attacks His Opponent's Property and Finds it Again"
   },
   {
     "chapter_number": 124,
     "title_ar": "باب ما جاء في الأرض",
     "hadith_count": 3,
     "first_hadith": 9768,
-    "last_hadith": 9770
+    "last_hadith": 9770,
+    "title_ms": "Bab Tentang Alam",
+    "title_en": "Chapter on the World and Its Signs"
   },
   {
     "chapter_number": 125,
     "title_ar": "باب تدوين العطاء",
     "hadith_count": 7,
     "first_hadith": 9771,
-    "last_hadith": 9777
+    "last_hadith": 9777,
+    "title_ms": "Bab tentang Al-Mithl (Hadits)",
+    "title_en": "Chapter on The Mithl (Hadith)"
   },
   {
     "chapter_number": 126,
     "title_ar": "باب الرضخ للنساء",
     "hadith_count": 2,
     "first_hadith": 9778,
-    "last_hadith": 9779
+    "last_hadith": 9779,
+    "title_ms": "Bab tentang Ketaatan Terhadap Perempuan",
+    "title_en": "Chapter on Submission to Women"
   },
   {
     "chapter_number": 127,
     "title_ar": "باب النفل",
     "hadith_count": 3,
     "first_hadith": 9780,
-    "last_hadith": 9782
+    "last_hadith": 9782,
+    "title_ms": "Bab tentang Al-Nafil (Sedekah Suka-suka)",
+    "title_en": "Chapter on Voluntary Charitable Giving"
   },
   {
     "chapter_number": 128,
     "title_ar": "باب خراج الأرض",
     "hadith_count": 1,
     "first_hadith": 9783,
-    "last_hadith": 9783
+    "last_hadith": 9783,
+    "title_ms": "Bab tentang Al-Kharaj (Pajak Tanah)",
+    "title_en": "Chapter on Land Tax"
   },
   {
     "chapter_number": 129,
     "title_ar": "باب ما يقطع من الأراضي والمياه",
     "hadith_count": 13,
     "first_hadith": 9784,
-    "last_hadith": 9796
+    "last_hadith": 9796,
+    "title_ms": "Bab tentang Pemotongan Tanah dan Air",
+    "title_en": "Chapter on the Cutting of Land and Waters"
   },
   {
     "chapter_number": 130,
     "title_ar": "باب ما جاء في الجزية",
     "hadith_count": 5,
     "first_hadith": 9797,
-    "last_hadith": 9801
+    "last_hadith": 9801,
+    "title_ms": "Bab tentang Al-Jizyah (Pajak Orang Yahudi dan Nasrani)",
+    "title_en": "Chapter on The Jizyah Tax"
   },
   {
     "chapter_number": 131,
     "title_ar": "باب القتال عن أهل الذمة",
     "hadith_count": 1,
     "first_hadith": 9802,
-    "last_hadith": 9802
+    "last_hadith": 9802,
+    "title_ms": "Bab tentang Perang untuk Orang-orang Milik",
+    "title_en": "Chapter on Warfare for the People of the Book (Ahil Al-Zimah)"
   },
   {
     "chapter_number": 132,
     "title_ar": "باب ما ينقض عهد أهل الذمة",
     "hadith_count": 2,
     "first_hadith": 9803,
-    "last_hadith": 9804
+    "last_hadith": 9804,
+    "title_ms": "Bab tentang Pemutusan Perjanjian Orang-orang Milik",
+    "title_en": "Chapter on the Breaking of Covenants of the People of the Book"
   }
 ]

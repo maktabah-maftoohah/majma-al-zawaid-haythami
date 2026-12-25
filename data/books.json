@@ -9,7 +9,9 @@
     "volume_start": 1,
     "page_start": 7,
     "chapter_count": 1,
-    "hadith_count": 1
+    "hadith_count": 1,
+    "summary_ms": "Mukadimah Pengarang (Khutbah al-Kitab) (خطبة الكتاب) — merangkumi 1 bab dan 1 hadis bermula Jilid 1 halaman 7.",
+    "summary_en": "Author's Introduction (Khutbah al-Kitab) (خطبة الكتاب) — comprising 1 chapters and 1 narrations starting at Vol. 1, p. 7."
   },
   {
     "book_number": 1,
@@ -21,7 +23,9 @@
     "volume_start": 1,
     "page_start": 13,
     "chapter_count": 73,
-    "hadith_count": 471
+    "hadith_count": 471,
+    "summary_ms": "Kitab Iman (كتاب الإيمان) — merangkumi 73 bab dan 471 hadis bermula Jilid 1 halaman 13.",
+    "summary_en": "Book of Faith (كتاب الإيمان) — comprising 73 chapters and 471 narrations starting at Vol. 1, p. 13."
   },
   {
     "book_number": 2,
@@ -33,7 +37,9 @@
     "volume_start": 1,
     "page_start": 118,
     "chapter_count": 107,
-    "hadith_count": 520
+    "hadith_count": 520,
+    "summary_ms": "Kitab Ilmu (كتاب العلم) — merangkumi 107 bab dan 520 hadis bermula Jilid 1 halaman 118.",
+    "summary_en": "Book of Knowledge (كتاب العلم) — comprising 107 chapters and 520 narrations starting at Vol. 1, p. 118."
   },
   {
     "book_number": 3,
@@ -45,7 +51,9 @@
     "volume_start": 1,
     "page_start": 202,
     "chapter_count": 114,
-    "hadith_count": 598
+    "hadith_count": 598,
+    "summary_ms": "Kitab Taharah (Bersuci) (كتاب الطهارة) — merangkumi 114 bab dan 598 hadis bermula Jilid 1 halaman 202.",
+    "summary_en": "Book of Purification (كتاب الطهارة) — comprising 114 chapters and 598 narrations starting at Vol. 1, p. 202."
   },
   {
     "book_number": 4,
@@ -57,7 +65,9 @@
     "volume_start": 1,
     "page_start": 287,
     "chapter_count": 349,
-    "hadith_count": 2119
+    "hadith_count": 2119,
+    "summary_ms": "Kitab Solat (كتاب الصلاة) — merangkumi 349 bab dan 2119 hadis bermula Jilid 1 halaman 287.",
+    "summary_en": "Book of Prayer (كتاب الصلاة) — comprising 349 chapters and 2119 narrations starting at Vol. 1, p. 287."
   },
   {
     "book_number": 5,
@@ -69,7 +79,9 @@
     "volume_start": 2,
     "page_start": 289,
     "chapter_count": 111,
-    "hadith_count": 597
+    "hadith_count": 597,
+    "summary_ms": "Kitab Jenazah (كتاب الجنائز) — merangkumi 111 bab dan 597 hadis bermula Jilid 2 halaman 289.",
+    "summary_en": "Book of Funerals (كتاب الجنائز) — comprising 111 chapters and 597 narrations starting at Vol. 2, p. 289."
   },
   {
     "book_number": 6,
@@ -81,7 +93,9 @@
     "volume_start": 3,
     "page_start": 61,
     "chapter_count": 89,
-    "hadith_count": 443
+    "hadith_count": 443,
+    "summary_ms": "Kitab Zakat (كتاب الزكاة) — merangkumi 89 bab dan 443 hadis bermula Jilid 3 halaman 61.",
+    "summary_en": "Book of Zakat (Almsgiving) (كتاب الزكاة) — comprising 89 chapters and 443 narrations starting at Vol. 3, p. 61."
   },
   {
     "book_number": 7,
@@ -93,7 +107,9 @@
     "volume_start": 3,
     "page_start": 138,
     "chapter_count": 65,
-    "hadith_count": 472
+    "hadith_count": 472,
+    "summary_ms": "Kitab Puasa (كتاب الصيام) — merangkumi 65 bab dan 472 hadis bermula Jilid 3 halaman 138.",
+    "summary_en": "Book of Fasting (كتاب الصيام) — comprising 65 chapters and 472 narrations starting at Vol. 3, p. 138."
   },
   {
     "book_number": 8,
@@ -105,7 +121,9 @@
     "volume_start": 3,
     "page_start": 203,
     "chapter_count": 185,
-    "hadith_count": 677
+    "hadith_count": 677,
+    "summary_ms": "Kitab Haji (كتاب الحج) — merangkumi 185 bab dan 677 hadis bermula Jilid 3 halaman 203.",
+    "summary_en": "Book of Pilgrimage (Hajj) (كتاب الحج) — comprising 185 chapters and 677 narrations starting at Vol. 3, p. 203."
   },
   {
     "book_number": 9,
@@ -117,7 +135,9 @@
     "volume_start": 4,
     "page_start": 15,
     "chapter_count": 23,
-    "hadith_count": 80
+    "hadith_count": 80,
+    "summary_ms": "Kitab Korban (كتاب الأضاحي) — merangkumi 23 bab dan 80 hadis bermula Jilid 4 halaman 15.",
+    "summary_en": "Book of Sacrifices (كتاب الأضاحي) — comprising 23 chapters and 80 narrations starting at Vol. 4, p. 15."
   },
   {
     "book_number": 10,
@@ -129,7 +149,9 @@
     "volume_start": 4,
     "page_start": 28,
     "chapter_count": 49,
-    "hadith_count": 201
+    "hadith_count": 201,
+    "summary_ms": "Kitab Buruan & Sembelihan (كتاب الصيد والذبائح) — merangkumi 49 bab dan 201 hadis bermula Jilid 4 halaman 28.",
+    "summary_en": "Book of Hunting & Slaughtering (كتاب الصيد والذبائح) — comprising 49 chapters and 201 narrations starting at Vol. 4, p. 28."
   },
   {
     "book_number": 11,
@@ -141,7 +163,9 @@
     "volume_start": 4,
     "page_start": 59,
     "chapter_count": 157,
-    "hadith_count": 682
+    "hadith_count": 682,
+    "summary_ms": "Kitab Jual Beli (Muamalat) (كتاب البيوع) — merangkumi 157 bab dan 682 hadis bermula Jilid 4 halaman 59.",
+    "summary_en": "Book of Commercial Transactions (كتاب البيوع) — comprising 157 chapters and 682 narrations starting at Vol. 4, p. 59."
   },
   {
     "book_number": 12,
@@ -153,7 +177,9 @@
     "volume_start": 4,
     "page_start": 176,
     "chapter_count": 20,
-    "hadith_count": 89
+    "hadith_count": 89,
+    "summary_ms": "Kitab Sumpah & Nazar (كتاب الأيمان والنذور) — merangkumi 20 bab dan 89 hadis bermula Jilid 4 halaman 176.",
+    "summary_en": "Book of Oaths & Vows (كتاب الأيمان والنذور) — comprising 20 chapters and 89 narrations starting at Vol. 4, p. 176."
   },
   {
     "book_number": 13,
@@ -165,7 +191,9 @@
     "volume_start": 4,
     "page_start": 191,
     "chapter_count": 28,
-    "hadith_count": 93
+    "hadith_count": 93,
+    "summary_ms": "Kitab Kehakiman & Hukum (كتاب الأحكام) — merangkumi 28 bab dan 93 hadis bermula Jilid 4 halaman 191.",
+    "summary_en": "Book of Judgments (كتاب الأحكام) — comprising 28 chapters and 93 narrations starting at Vol. 4, p. 191."
   },
   {
     "book_number": 14,
@@ -177,7 +205,9 @@
     "volume_start": 4,
     "page_start": 208,
     "chapter_count": 21,
-    "hadith_count": 54
+    "hadith_count": 54,
+    "summary_ms": "Kitab Wasiat (كتاب الوصايا) — merangkumi 21 bab dan 54 hadis bermula Jilid 4 halaman 208.",
+    "summary_en": "Book of Wills & Bequests (كتاب الوصايا) — comprising 21 chapters and 54 narrations starting at Vol. 4, p. 208."
   },
   {
     "book_number": 15,
@@ -189,7 +219,9 @@
     "volume_start": 4,
     "page_start": 222,
     "chapter_count": 27,
-    "hadith_count": 66
+    "hadith_count": 66,
+    "summary_ms": "Kitab Faraid (Pusaka) (كتاب الفرائض) — merangkumi 27 bab dan 66 hadis bermula Jilid 4 halaman 222.",
+    "summary_en": "Book of Inheritance (كتاب الفرائض) — comprising 27 chapters and 66 narrations starting at Vol. 4, p. 222."
   },
   {
     "book_number": 16,
@@ -201,7 +233,9 @@
     "volume_start": 4,
     "page_start": 233,
     "chapter_count": 21,
-    "hadith_count": 97
+    "hadith_count": 97,
+    "summary_ms": "Kitab Pembebasan Hamba (كتاب العتق) — merangkumi 21 bab dan 97 hadis bermula Jilid 4 halaman 233.",
+    "summary_en": "Book of Manumission (كتاب العتق) — comprising 21 chapters and 97 narrations starting at Vol. 4, p. 233."
   },
   {
     "book_number": 17,
@@ -213,7 +247,9 @@
     "volume_start": 4,
     "page_start": 249,
     "chapter_count": 84,
-    "hadith_count": 445
+    "hadith_count": 445,
+    "summary_ms": "Kitab Nikah (كتاب النكاح) — merangkumi 84 bab dan 445 hadis bermula Jilid 4 halaman 249.",
+    "summary_en": "Book of Marriage (كتاب النكاح) — comprising 84 chapters and 445 narrations starting at Vol. 4, p. 249."
   },
   {
     "book_number": 18,
@@ -225,7 +261,9 @@
     "volume_start": 4,
     "page_start": 332,
     "chapter_count": 26,
-    "hadith_count": 116
+    "hadith_count": 116,
+    "summary_ms": "Kitab Talak (كتاب الطلاق) — merangkumi 26 bab dan 116 hadis bermula Jilid 4 halaman 332.",
+    "summary_en": "Book of Divorce (كتاب الطلاق) — comprising 26 chapters and 116 narrations starting at Vol. 4, p. 332."
   },
   {
     "book_number": 19,
@@ -237,7 +275,9 @@
     "volume_start": 5,
     "page_start": 15,
     "chapter_count": 78,
-    "hadith_count": 210
+    "hadith_count": 210,
+    "summary_ms": "Kitab Makanan (كتاب الأطعمة) — merangkumi 78 bab dan 210 hadis bermula Jilid 5 halaman 15.",
+    "summary_en": "Book of Foods (كتاب الأطعمة) — comprising 78 chapters and 210 narrations starting at Vol. 5, p. 15."
   },
   {
     "book_number": 20,
@@ -249,7 +289,9 @@
     "volume_start": 5,
     "page_start": 50,
     "chapter_count": 28,
-    "hadith_count": 200
+    "hadith_count": 200,
+    "summary_ms": "Kitab Minuman (كتاب الأشربة) — merangkumi 28 bab dan 200 hadis bermula Jilid 5 halaman 50.",
+    "summary_en": "Book of Drinks (كتاب الأشربة) — comprising 28 chapters and 200 narrations starting at Vol. 5, p. 50."
   },
   {
     "book_number": 21,
@@ -261,7 +303,9 @@
     "volume_start": 5,
     "page_start": 83,
     "chapter_count": 58,
-    "hadith_count": 215
+    "hadith_count": 215,
+    "summary_ms": "Kitab Perubatan (كتاب الطب) — merangkumi 58 bab dan 215 hadis bermula Jilid 5 halaman 83.",
+    "summary_en": "Book of Medicine (كتاب الطب) — comprising 58 chapters and 215 narrations starting at Vol. 5, p. 83."
   },
   {
     "book_number": 22,
@@ -273,7 +317,9 @@
     "volume_start": 5,
     "page_start": 117,
     "chapter_count": 61,
-    "hadith_count": 416
+    "hadith_count": 416,
+    "summary_ms": "Kitab Pakaian & Perhiasan (كتاب اللباس) — merangkumi 61 bab dan 416 hadis bermula Jilid 5 halaman 117.",
+    "summary_en": "Book of Dress & Adornment (كتاب اللباس) — comprising 61 chapters and 416 narrations starting at Vol. 5, p. 117."
   },
   {
     "book_number": 23,
@@ -285,7 +331,9 @@
     "volume_start": 5,
     "page_start": 174,
     "chapter_count": 49,
-    "hadith_count": 367
+    "hadith_count": 367,
+    "summary_ms": "Kitab Khilafah & Pemerintahan (كتاب الخلافة) — merangkumi 49 bab dan 367 hadis bermula Jilid 5 halaman 174.",
+    "summary_en": "Book of Caliphate & Governance (كتاب الخلافة) — comprising 49 chapters and 367 narrations starting at Vol. 5, p. 174."
   },
   {
     "book_number": 24,
@@ -297,7 +345,9 @@
     "volume_start": 5,
     "page_start": 248,
     "chapter_count": 132,
-    "hadith_count": 530
+    "hadith_count": 530,
+    "summary_ms": "Kitab Jihad (كتاب الجهاد) — merangkumi 132 bab dan 530 hadis bermula Jilid 5 halaman 248.",
+    "summary_en": "Book of Jihad (كتاب الجهاد) — comprising 132 chapters and 530 narrations starting at Vol. 5, p. 248."
   },
   {
     "book_number": 25,
@@ -309,7 +359,9 @@
     "volume_start": 6,
     "page_start": 13,
     "chapter_count": 74,
-    "hadith_count": 591
+    "hadith_count": 591,
+    "summary_ms": "Kitab Peperangan & Sirah Nabawiyyah (كتاب المغازي والسير) — merangkumi 74 bab dan 591 hadis bermula Jilid 6 halaman 13.",
+    "summary_en": "Book of Expeditions & Sirah (كتاب المغازي والسير) — comprising 74 chapters and 591 narrations starting at Vol. 6, p. 13."
   },
   {
     "book_number": 26,
@@ -321,7 +373,9 @@
     "volume_start": 6,
     "page_start": 224,
     "chapter_count": 9,
-    "hadith_count": 73
+    "hadith_count": 73,
+    "summary_ms": "Kitab Memerangi Pemberontak (كتاب قتال أهل البغي) — merangkumi 9 bab dan 73 hadis bermula Jilid 6 halaman 224.",
+    "summary_en": "Book of Fighting Rebels (كتاب قتال أهل البغي) — comprising 9 chapters and 73 narrations starting at Vol. 6, p. 224."
   },
   {
     "book_number": 27,
@@ -333,7 +387,9 @@
     "volume_start": 6,
     "page_start": 245,
     "chapter_count": 55,
-    "hadith_count": 229
+    "hadith_count": 229,
+    "summary_ms": "Kitab Hudud & Diyat (كتاب الحدود والديات) — merangkumi 55 bab dan 229 hadis bermula Jilid 6 halaman 245.",
+    "summary_en": "Book of Prescribed Punishments & Blood-Money (كتاب الحدود والديات) — comprising 55 chapters and 229 narrations starting at Vol. 6, p. 245."
   },
   {
     "book_number": 28,
@@ -345,7 +401,9 @@
     "volume_start": 6,
     "page_start": 282,
     "chapter_count": 33,
-    "hadith_count": 103
+    "hadith_count": 103,
+    "summary_ms": "Kitab Diyat (Pampasan) (كتاب الديات) — merangkumi 33 bab dan 103 hadis bermula Jilid 6 halaman 282.",
+    "summary_en": "Book of Blood-Money (Diyat) (كتاب الديات) — comprising 33 chapters and 103 narrations starting at Vol. 6, p. 282."
   },
   {
     "book_number": 29,
@@ -357,7 +415,9 @@
     "volume_start": 6,
     "page_start": 302,
     "chapter_count": 135,
-    "hadith_count": 893
+    "hadith_count": 893,
+    "summary_ms": "Kitab Tafsir Al-Quran (كتاب التفسير) — merangkumi 135 bab dan 893 hadis bermula Jilid 6 halaman 302.",
+    "summary_en": "Book of Quranic Exegesis (Tafsir) (كتاب التفسير) — comprising 135 chapters and 893 narrations starting at Vol. 6, p. 302."
   },
   {
     "book_number": 30,
@@ -369,7 +429,9 @@
     "volume_start": 7,
     "page_start": 171,
     "chapter_count": 7,
-    "hadith_count": 63
+    "hadith_count": 63,
+    "summary_ms": "Kitab Ta'bir Mimpi (كتاب التعبير) — merangkumi 7 bab dan 63 hadis bermula Jilid 7 halaman 171.",
+    "summary_en": "Book of Dream Interpretation (كتاب التعبير) — comprising 7 chapters and 63 narrations starting at Vol. 7, p. 171."
   },
   {
     "book_number": 31,
@@ -381,7 +443,9 @@
     "volume_start": 7,
     "page_start": 184,
     "chapter_count": 31,
-    "hadith_count": 180
+    "hadith_count": 180,
+    "summary_ms": "Kitab Qadar (Takdir) (كتاب القدر) — merangkumi 31 bab dan 180 hadis bermula Jilid 7 halaman 184.",
+    "summary_en": "Book of Divine Decree (Qadar) (كتاب القدر) — comprising 31 chapters and 180 narrations starting at Vol. 7, p. 184."
   },
   {
     "book_number": 32,
@@ -393,7 +457,9 @@
     "volume_start": 7,
     "page_start": 219,
     "chapter_count": 105,
-    "hadith_count": 652
+    "hadith_count": 652,
+    "summary_ms": "Kitab Fitnah Akhir Zaman (كتاب الفتن) — merangkumi 105 bab dan 652 hadis bermula Jilid 7 halaman 219.",
+    "summary_en": "Book of Tribulations (Fitan) (كتاب الفتن) — comprising 105 chapters and 652 narrations starting at Vol. 7, p. 219."
   },
   {
     "book_number": 33,
@@ -405,7 +471,9 @@
     "volume_start": 8,
     "page_start": 13,
     "chapter_count": 183,
-    "hadith_count": 777
+    "hadith_count": 777,
+    "summary_ms": "Kitab Adab & Akhlak (كتاب الأدب) — merangkumi 183 bab dan 777 hadis bermula Jilid 8 halaman 13.",
+    "summary_en": "Book of Manners & Etiquette (كتاب الأدب) — comprising 183 chapters and 777 narrations starting at Vol. 8, p. 13."
   },
   {
     "book_number": 34,
@@ -417,7 +485,9 @@
     "volume_start": 8,
     "page_start": 135,
     "chapter_count": 60,
-    "hadith_count": 353
+    "hadith_count": 353,
+    "summary_ms": "Kitab Kebaikan & Silaturahim (كتاب البر والصلة) — merangkumi 60 bab dan 353 hadis bermula Jilid 8 halaman 135.",
+    "summary_en": "Book of Righteousness & Kinship (كتاب البر والصلة) — comprising 60 chapters and 353 narrations starting at Vol. 8, p. 135."
   },
   {
     "book_number": 35,
@@ -429,7 +499,9 @@
     "volume_start": 8,
     "page_start": 196,
     "chapter_count": 16,
-    "hadith_count": 72
+    "hadith_count": 72,
+    "summary_ms": "Kitab Kisah Para Nabi (كتاب فيه ذكر الأنبياء) — merangkumi 16 bab dan 72 hadis bermula Jilid 8 halaman 196.",
+    "summary_en": "Book of the Prophets (كتاب فيه ذكر الأنبياء) — comprising 16 chapters and 72 narrations starting at Vol. 8, p. 196."
   },
   {
     "book_number": 36,
@@ -441,7 +513,9 @@
     "volume_start": 8,
     "page_start": 213,
     "chapter_count": 68,
-    "hadith_count": 468
+    "hadith_count": 468,
+    "summary_ms": "Kitab Tanda-Tanda Kenabian (كتاب علامات النبوة) — merangkumi 68 bab dan 468 hadis bermula Jilid 8 halaman 213.",
+    "summary_en": "Book of Signs of Prophethood (كتاب علامات النبوة) — comprising 68 chapters and 468 narrations starting at Vol. 8, p. 213."
   },
   {
     "book_number": 37,
@@ -453,7 +527,9 @@
     "volume_start": 9,
     "page_start": 39,
     "chapter_count": 382,
-    "hadith_count": 2448
+    "hadith_count": 2448,
+    "summary_ms": "Kitab Keutamaan & Manaqib Sahabat (كتاب المناقب) — merangkumi 382 bab dan 2448 hadis bermula Jilid 9 halaman 39.",
+    "summary_en": "Book of Virtues (Manaqib) (كتاب المناقب) — comprising 382 chapters and 2448 narrations starting at Vol. 9, p. 39."
   },
   {
     "book_number": 38,
@@ -465,7 +541,9 @@
     "volume_start": 10,
     "page_start": 72,
     "chapter_count": 77,
-    "hadith_count": 447
+    "hadith_count": 447,
+    "summary_ms": "Kitab Zikir-Zikir (كتاب الأذكار) — merangkumi 77 bab dan 447 hadis bermula Jilid 10 halaman 72.",
+    "summary_en": "Book of Remembrances (Adhkar) (كتاب الأذكار) — comprising 77 chapters and 447 narrations starting at Vol. 10, p. 72."
   },
   {
     "book_number": 39,
@@ -477,7 +555,9 @@
     "volume_start": 10,
     "page_start": 145,
     "chapter_count": 44,
-    "hadith_count": 264
+    "hadith_count": 264,
+    "summary_ms": "Kitab Doa-Doa (كتاب الأدعية) — merangkumi 44 bab dan 264 hadis bermula Jilid 10 halaman 145.",
+    "summary_en": "Book of Supplications (Ad'iyah) (كتاب الأدعية) — comprising 44 chapters and 264 narrations starting at Vol. 10, p. 145."
   },
   {
     "book_number": 40,
@@ -489,7 +569,9 @@
     "volume_start": 10,
     "page_start": 187,
     "chapter_count": 53,
-    "hadith_count": 185
+    "hadith_count": 185,
+    "summary_ms": "Kitab Taubat (كتاب التوبة) — merangkumi 53 bab dan 185 hadis bermula Jilid 10 halaman 187.",
+    "summary_en": "Book of Repentance (كتاب التوبة) — comprising 53 chapters and 185 narrations starting at Vol. 10, p. 187."
   },
   {
     "book_number": 41,
@@ -501,7 +583,9 @@
     "volume_start": 10,
     "page_start": 217,
     "chapter_count": 137,
-    "hadith_count": 663
+    "hadith_count": 663,
+    "summary_ms": "Kitab Zuhud & Kelembutan Hati (كتاب الزهد) — merangkumi 137 bab dan 663 hadis bermula Jilid 10 halaman 217.",
+    "summary_en": "Book of Asceticism (Zuhd) (كتاب الزهد) — comprising 137 chapters and 663 narrations starting at Vol. 10, p. 217."
   },
   {
     "book_number": 42,
@@ -513,7 +597,9 @@
     "volume_start": 10,
     "page_start": 327,
     "chapter_count": 30,
-    "hadith_count": 262
+    "hadith_count": 262,
+    "summary_ms": "Kitab Hari Kebangkitan (كتاب البعث) — merangkumi 30 bab dan 262 hadis bermula Jilid 10 halaman 327.",
+    "summary_en": "Book of Resurrection (كتاب البعث) — comprising 30 chapters and 262 narrations starting at Vol. 10, p. 327."
   },
   {
     "book_number": 43,
@@ -525,7 +611,9 @@
     "volume_start": 10,
     "page_start": 384,
     "chapter_count": 15,
-    "hadith_count": 69
+    "hadith_count": 69,
+    "summary_ms": "Kitab Sifat Neraka (كتاب صفة النار) — merangkumi 15 bab dan 69 hadis bermula Jilid 10 halaman 384.",
+    "summary_en": "Book of Description of Hellfire (كتاب صفة النار) — comprising 15 chapters and 69 narrations starting at Vol. 10, p. 384."
   },
   {
     "book_number": 44,
@@ -537,6 +625,8 @@
     "volume_start": 10,
     "page_start": 395,
     "chapter_count": 37,
-    "hadith_count": 139
+    "hadith_count": 139,
+    "summary_ms": "Kitab Ahli Syurga (كتاب أهل الجنة) — merangkumi 37 bab dan 139 hadis bermula Jilid 10 halaman 395.",
+    "summary_en": "Book of the People of Paradise (كتاب أهل الجنة) — comprising 37 chapters and 139 narrations starting at Vol. 10, p. 395."
   }
 ]

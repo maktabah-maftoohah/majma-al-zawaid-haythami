@@ -4,195 +4,251 @@
     "title_ar": "باب في القضاء",
     "hadith_count": 13,
     "first_hadith": 6985,
-    "last_hadith": 6997
+    "last_hadith": 6997,
+    "title_ms": "Bab fil-Qada",
+    "title_en": "Regarding Fiqh (Legal Decision Making)"
   },
   {
     "chapter_number": 2,
     "title_ar": "باب في غضب الحاكم",
     "hadith_count": 2,
     "first_hadith": 6998,
-    "last_hadith": 6999
+    "last_hadith": 6999,
+    "title_ms": "Bab fil-Ghazabin-haakim",
+    "title_en": "Regarding the Anger of the Ruler"
   },
   {
     "chapter_number": 3,
     "title_ar": "باب لا يقضي القاضي إلا وهو شبعان ريان",
     "hadith_count": 1,
     "first_hadith": 7000,
-    "last_hadith": 7000
+    "last_hadith": 7000,
+    "title_ms": "Bab la-yaqadi-al-Qadi'ilalahushaban-rayan",
+    "title_en": "Regarding the Judge Only Being Decided When Well-Fed"
   },
   {
     "chapter_number": 4,
     "title_ar": "باب اجتهاد الحاكم",
     "hadith_count": 5,
     "first_hadith": 7001,
-    "last_hadith": 7005
+    "last_hadith": 7005,
+    "title_ms": "Bab Ijtimadul Hukam",
+    "title_en": "Solusi yang dicetuskan oleh hakim"
   },
   {
     "chapter_number": 5,
     "title_ar": "باب لا يقضي الحاكم في أمر قضاءين",
     "hadith_count": 1,
     "first_hadith": 7006,
-    "last_hadith": 7006
+    "last_hadith": 7006,
+    "title_ms": "Bab Lataqadail Hukam Fiamri Qaidhayne",
+    "title_en": "Hakim tidak boleh membiara dalam perkara yang sedang dibicarakan hakim"
   },
   {
     "chapter_number": 6,
     "title_ar": "باب التحكيم",
     "hadith_count": 1,
     "first_hadith": 7007,
-    "last_hadith": 7007
+    "last_hadith": 7007,
+    "title_ms": "Babat Tahkim",
+    "title_en": "Hukum yang dijatuhkan secara berganding"
   },
   {
     "chapter_number": 7,
     "title_ar": "باب استنابة الحاكم",
     "hadith_count": 2,
     "first_hadith": 7008,
-    "last_hadith": 7009
+    "last_hadith": 7009,
+    "title_ms": "Bab Istina'bal Hukam",
+    "title_en": "Hukum diambil oleh pihak yang lain"
   },
   {
     "chapter_number": 8,
     "title_ar": "13 - 7 - 2 -",
     "hadith_count": 1,
     "first_hadith": 7010,
-    "last_hadith": 7010
+    "last_hadith": 7010,
+    "title_ms": "27 - 26 - 1 -",
+    "title_en": "27-26-1"
   },
   {
     "chapter_number": 9,
     "title_ar": "باب أخذ حق الضعيف من القوي",
     "hadith_count": 4,
     "first_hadith": 7011,
-    "last_hadith": 7014
+    "last_hadith": 7014,
+    "title_ms": "Bab Ukhaqhu Alwadi' min Alqawi",
+    "title_en": "Menuntut hak orang lemah daripada orang yang kuat"
   },
   {
     "chapter_number": 10,
     "title_ar": "باب الرزق على الحكم",
     "hadith_count": 1,
     "first_hadith": 7015,
-    "last_hadith": 7015
+    "last_hadith": 7015,
+    "title_ms": "Bab Arrozqo Alhukam",
+    "title_en": "Royalti bagi hakim"
   },
   {
     "chapter_number": 11,
     "title_ar": "باب التسوية بين الخصمين",
     "hadith_count": 2,
     "first_hadith": 7016,
-    "last_hadith": 7017
+    "last_hadith": 7017,
+    "title_ms": "Bab Atsuywanah Baynal Khosmin",
+    "title_en": "Penyelarasan antara kedua-dua pihak yang bersengketa"
   },
   {
     "chapter_number": 12,
     "title_ar": "باب في الخصمين يتعدان ولم يأت أحدهما",
     "hadith_count": 1,
     "first_hadith": 7018,
-    "last_hadith": 7018
+    "last_hadith": 7018,
+    "title_ms": "Bab Fial Khosmin Yatu'dana Lamiyata Ahaduhuma",
+    "title_en": "Dalam sengketa kedua-dua pihak melanggar tetapi tiada seorang yang datang"
   },
   {
     "chapter_number": 13,
     "title_ar": "باب فيمن دعي إلى الحاكم فامتنع",
     "hadith_count": 4,
     "first_hadith": 7019,
-    "last_hadith": 7022
+    "last_hadith": 7022,
+    "title_ms": "Bab Fiman Daa'ya Alia Humata Mamanat",
+    "title_en": "Pabila dipanggil kepada hakim maka menolak"
   },
   {
     "chapter_number": 14,
     "title_ar": "باب لا يحل حكم الحاكم حراما",
     "hadith_count": 1,
     "first_hadith": 7023,
-    "last_hadith": 7023
+    "last_hadith": 7023,
+    "title_ms": "Bab Lahul Hikm AlHukam Harama",
+    "title_en": "Hukum tidak boleh dijatuhkan sesuatu yang haram"
   },
   {
     "chapter_number": 15,
     "title_ar": "باب في الرشا",
     "hadith_count": 10,
     "first_hadith": 7024,
-    "last_hadith": 7033
+    "last_hadith": 7033,
+    "title_ms": "Bab Fial Rosha",
+    "title_en": "Apabila diberi raswa"
   },
   {
     "chapter_number": 16,
     "title_ar": "باب: هدايا الأمراء",
     "hadith_count": 1,
     "first_hadith": 7034,
-    "last_hadith": 7034
+    "last_hadith": 7034,
+    "title_ms": "Bab Hidayyatul A'mara",
+    "title_en": "Hadiah daripada para pembeza"
   },
   {
     "chapter_number": 17,
     "title_ar": "باب في الشهود",
     "hadith_count": 9,
     "first_hadith": 7035,
-    "last_hadith": 7043
+    "last_hadith": 7043,
+    "title_ms": "Bab Fial Syuudhon",
+    "title_en": "Apabila para saksi"
   },
   {
     "chapter_number": 18,
     "title_ar": "باب شهادة النساء",
     "hadith_count": 2,
     "first_hadith": 7044,
-    "last_hadith": 7045
+    "last_hadith": 7045,
+    "title_ms": "Bab Syahadah An-Nisa'",
+    "title_en": "Saksi wanita"
   },
   {
     "chapter_number": 19,
     "title_ar": "13 - 15 - 3 -",
     "hadith_count": 7,
     "first_hadith": 7046,
-    "last_hadith": 7052
+    "last_hadith": 7052,
+    "title_ms": "27 - 25 - 5 -",
+    "title_en": "27-25-5"
   },
   {
     "chapter_number": 20,
     "title_ar": "باب فيمن كانت يده على شيء فادعاه غيره",
     "hadith_count": 1,
     "first_hadith": 7053,
-    "last_hadith": 7053
+    "last_hadith": 7053,
+    "title_ms": "Bab Fiman Kanda Yada'la Shan' Fada'a'ahu Gairuh",
+    "title_en": "Apabila tangan seseorang yang mempunyai sesuatu maka dia dituntut oleh yang lain"
   },
   {
     "chapter_number": 21,
     "title_ar": "باب في الخصمين يقيم كل واحد منهما بينة",
     "hadith_count": 2,
     "first_hadith": 7054,
-    "last_hadith": 7055
+    "last_hadith": 7055,
+    "title_ms": "Bab Fial Khosmin Yaqimu Kulluhumabidanha",
+    "title_en": "Apabila dalam sengketa kedua-dua pihak membuktikan"
   },
   {
     "chapter_number": 22,
     "title_ar": "باب الحبس",
     "hadith_count": 3,
     "first_hadith": 7056,
-    "last_hadith": 7058
+    "last_hadith": 7058,
+    "title_ms": "Bab Alhabs",
+    "title_en": "Penahanan"
   },
   {
     "chapter_number": 23,
     "title_ar": "باب جامع في الأحكام",
     "hadith_count": 1,
     "first_hadith": 7059,
-    "last_hadith": 7059
+    "last_hadith": 7059,
+    "title_ms": "Bab Jam' Fialahkama'",
+    "title_en": "Pengumpulan dalam hukum"
   },
   {
     "chapter_number": 24,
     "title_ar": "باب الشروط",
     "hadith_count": 3,
     "first_hadith": 7060,
-    "last_hadith": 7062
+    "last_hadith": 7062,
+    "title_ms": "Bab Ash-Syarain",
+    "title_en": "Syarat"
   },
   {
     "chapter_number": 25,
     "title_ar": "باب فيمن أعان في خصومة",
     "hadith_count": 3,
     "first_hadith": 7063,
-    "last_hadith": 7065
+    "last_hadith": 7065,
+    "title_ms": "Bab Fiman 'An Fakhosmah",
+    "title_en": "Pembantu dalam sengketa"
   },
   {
     "chapter_number": 26,
     "title_ar": "باب فيمن ظلم مسكينا",
     "hadith_count": 1,
     "first_hadith": 7066,
-    "last_hadith": 7066
+    "last_hadith": 7066,
+    "title_ms": "Bab Fiman Dzalama Musakuna",
+    "title_en": "Pembelaan terhadap musakun"
   },
   {
     "chapter_number": 27,
     "title_ar": "باب فيمن لم يدخله غضبه في باطل",
     "hadith_count": 1,
     "first_hadith": 7067,
-    "last_hadith": 7067
+    "last_hadith": 7067,
+    "title_ms": "Bab Fiman Lam Yadkhulahu Dughdhu Fii Bati'",
+    "title_en": "Pengundurannya dari kemarahan dalam yang tidak benar"
   },
   {
     "chapter_number": 28,
     "title_ar": "باب في الصلح",
     "hadith_count": 10,
     "first_hadith": 7068,
-    "last_hadith": 7077
+    "last_hadith": 7077,
+    "title_ms": "Bab Fial Sulh",
+    "title_en": "Perdamaian"
   }
 ]

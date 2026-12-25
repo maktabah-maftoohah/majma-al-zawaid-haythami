@@ -12,7 +12,7 @@
     "chapter_title": {
       "ar": "باب فيمن فر من توريث وارثه",
       "ms": "باب فيمن فر من توريث وارثه",
-      "en": "باب فيمن فر من توريث وارثه"
+      "en": "About one who abandoned the inheritance of their heir"
     },
     "arabic": "عن ابن عمر «أن غيلان بن سلمة الثقفي أسلم تحته عشر نسوة، فقال له النبي - صلى الله عليه وسلم: \" اختر منهن أربعا \". فلما كان عهد عمر طلق نساءه وقسم ماله بين بنيه، فبلغ ذلك عمر، فقال: إني أظن أن الشيطان فيما يسترق من السمع سمع بموتك فقذفه في نفسك ولعلك لا تمكث إلا قليلا، وايم الله لتراجعن نساءك أو لترجعن في مالك، أو لأورثهن ولآمرن بقبرك فيرجم كما رجم قبر أبي رغال».\nقلت: روى الترمذي وابن ماجه منه إلى قوله: واختر منهن أربعا.\nرواه أحمد، والبزار، وأبو يعلى، ورجال أحمد رجال الصحيح.",
     "takhrij": "قلت: روى الترمذي وابن ماجه منه إلى قوله: واختر منهن أربعا.\nرواه أحمد، والبزار، وأبو يعلى، ورجال أحمد رجال الصحيح.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى الترمذي وابن ماجه منه إلى قوله: واختر منهن أربعا.\nرواه أحمد، والبزار، وأبو يعلى، ورجال أحمد رجال الصحيح.",
-        "grade_ar": "قلت: روى الترمذي وابن ماجه منه إلى قوله: واختر منهن أربعا.\nرواه أحمد، والبزار، وأبو يعلى، ورجال أحمد رجال الصحيح."
+        "grade_ar": "قلت: روى الترمذي وابن ماجه منه إلى قوله: واختر منهن أربعا.\nرواه أحمد، والبزار، وأبو يعلى، ورجال أحمد رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7132,
       "qudsi": 7132
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -43,7 +47,7 @@
     "chapter_title": {
       "ar": "باب في علم الفرائض",
       "ms": "باب في علم الفرائض",
-      "en": "باب في علم الفرائض"
+      "en": "Regarding the knowledge of shares in inheritance"
     },
     "arabic": "عن عبد الله - يعني ابن مسعود - قال: قال رسول الله - صلى الله عليه وسلم: \" «تعلموا القرآن وعلموه الناس، وتعلموا العلم وعلموه الناس، وتعلموا الفرائض وعلموها الناس، فإني امرؤ مقبوض، وإن العلم سيقبض حتى يختلف الرجلان في الفريضة لا يجدان من يخبرهما» \".\nرواه أبو يعلى، والبزار، وفي إسناده من لم أعرفه.",
     "takhrij": "رواه أبو يعلى، والبزار، وفي إسناده من لم أعرفه.",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والبزار، وفي إسناده من لم أعرفه.",
-        "grade_ar": "رواه أبو يعلى، والبزار، وفي إسناده من لم أعرفه."
+        "grade_ar": "رواه أبو يعلى، والبزار، وفي إسناده من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7133,
       "qudsi": 7133
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -74,7 +82,7 @@
     "chapter_title": {
       "ar": "باب في علم الفرائض",
       "ms": "باب في علم الفرائض",
-      "en": "باب في علم الفرائض"
+      "en": "Regarding the knowledge of shares in inheritance"
     },
     "arabic": "وعن أبي بكرة قال: قال رسول الله - صلى الله عليه وسلم: \" «تعلموا القرآن وعلموه الناس، وتعلموا الفرائض وعلموها الناس، أوشك أن يأتي على الناس زمان يختصم الرجلان في الفريضة فلا يجدان من يقضي بينهما» \".\nرواه الطبراني في الأوسط، وفيه محمد بن عقبة السدوسي وثقه ابن حبان، وضعفه أبو حاتم، وسعيد بن (أبي) كعب ذكره ابن حبان في الثقات، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن عقبة السدوسي وثقه ابن حبان، وضعفه أبو حاتم، وسعيد بن (أبي) كعب ذكره ابن حبان في الثقات، وبقية رجاله ثقات.",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن عقبة السدوسي وثقه ابن حبان، وضعفه أبو حاتم، وسعيد بن (أبي) كعب ذكره ابن حبان في الثقات، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن عقبة السدوسي وثقه ابن حبان، وضعفه أبو حاتم، وسعيد بن (أبي) كعب ذكره ابن حبان في الثقات، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن عقبة السدوسي وثقه ابن حبان، وضعفه أبو حاتم، وسعيد بن (أبي) كعب ذكره ابن حبان في الثقات، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7134,
       "qudsi": 7134
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -105,7 +117,7 @@
     "chapter_title": {
       "ar": "باب في علم الفرائض",
       "ms": "باب في علم الفرائض",
-      "en": "باب في علم الفرائض"
+      "en": "Regarding the knowledge of shares in inheritance"
     },
     "arabic": "وعن عبد الله بن مسعود قال: «من قرأ منكم القرآن فليتعلم الفرائض، فإن لقيه أعرابي قال: يا مهاجر أتقرأ القرآن؟ فيقول: نعم. فيقول الأعرابي: وأنا أقرؤه. فيقول الأعرابي: أتفرض يا مهاجر؟ فإذا قال: نعم. قال: زيادة وخير. وإن قال: لا أحسبه. قال: فما فضلك علي يا مهاجر»؟!.\nرواه\nالطبراني، وفيه مهاجر بن كثير الصنعاني، وهو ضعيف.",
     "takhrij": "رواه",
@@ -115,13 +127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه",
-        "grade_ar": "رواه"
+        "grade_ar": "رواه",
+        "grade_ms": "",
+        "grade_en": ""
       }
     ],
     "numbering": {
       "universal": 7135,
       "qudsi": 7135
-    }
+    },
+    "takhrij_ms": "",
+    "takhrij_en": ""
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -136,7 +152,7 @@
     "chapter_title": {
       "ar": "باب في علم الفرائض",
       "ms": "باب في علم الفرائض",
-      "en": "باب في علم الفرائض"
+      "en": "Regarding the knowledge of shares in inheritance"
     },
     "arabic": "وعن القاسم بن عبد الرحمن قال: قال عبد الله بن مسعود: تعلموا الفرائض، فإنه يوشك أن يفتقر الرجل إلى علم كان يعلمه أو يبقى في قوم لا يعلمون.\nرواه الطبراني، وهو منقطع الإسناد.",
     "takhrij": "رواه الطبراني، وهو منقطع الإسناد.",
@@ -146,13 +162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وهو منقطع الإسناد.",
-        "grade_ar": "رواه الطبراني، وهو منقطع الإسناد."
+        "grade_ar": "رواه الطبراني، وهو منقطع الإسناد.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7136,
       "qudsi": 7136
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -167,7 +187,7 @@
     "chapter_title": {
       "ar": "باب في علم الفرائض",
       "ms": "باب في علم الفرائض",
-      "en": "باب في علم الفرائض"
+      "en": "Regarding the knowledge of shares in inheritance"
     },
     "arabic": "وعن أبي الزناد أنه أخذ هذه الرسالة من خارجة بن زيد بن ثابت: بسم الله الرحمن الرحيم لعبد الله أمير المؤمنين معاوية من زيد بن ثابت: سلام عليك أمير المؤمنين ورحمة الله، فإني أحمد إليك الله الذي لا إله إلا هو أما بعد: فإنك كنت تسألني عن ميراث الجد والإخوة والكلالة وكثير مما يقضى به في هذه الأمور لا يعلم مبلغها، وقد كنا نحضر من ذلك أمورا عند الخلفاء بعد رسول الله - صلى الله عليه وسلم - فوعينا منها ما شئنا أن نعي فنحن نفتي (به) بعد من استفتانا في المواريث.\nرواه الطبراني وجادة، وفيه عبد الرحمن بن أبي الزناد وثقه النسائي وغيره، وضعفه الجمهور.",
     "takhrij": "رواه الطبراني وجادة، وفيه عبد الرحمن بن أبي الزناد وثقه النسائي وغيره، وضعفه الجمهور.",
@@ -177,13 +197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وجادة، وفيه عبد الرحمن بن أبي الزناد وثقه النسائي وغيره، وضعفه الجمهور.",
-        "grade_ar": "رواه الطبراني وجادة، وفيه عبد الرحمن بن أبي الزناد وثقه النسائي وغيره، وضعفه الجمهور."
+        "grade_ar": "رواه الطبراني وجادة، وفيه عبد الرحمن بن أبي الزناد وثقه النسائي وغيره، وضعفه الجمهور.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7137,
       "qudsi": 7137
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -198,7 +222,7 @@
     "chapter_title": {
       "ar": "باب الإنصاف عند القسمة",
       "ms": "باب الإنصاف عند القسمة",
-      "en": "باب الإنصاف عند القسمة"
+      "en": "Justice in distribution"
     },
     "arabic": "عن أبي أمامة قال: قال رسول الله - صلى الله عليه وسلم: \" «اضمنوا لي ست خصال أضمن لكم الجنة \". قالوا: وما هن يا رسول الله؟ قال: \" لا تظلموا عند قسمة مواريثكم، وأنصفوا من أنفسكم» \". فذكر الحديث.\nوقد تقدم في الأحكام.",
     "takhrij": "",
@@ -223,7 +247,7 @@
     "chapter_title": {
       "ar": "باب فيما تركه رسول الله صلى الله عليه وسلم",
       "ms": "باب فيما تركه رسول الله صلى الله عليه وسلم",
-      "en": "باب فيما تركه رسول الله صلى الله عليه وسلم"
+      "en": "Regarding what the Messenger of Allah, peace and blessings be upon him, left behind"
     },
     "arabic": "عن حذيفة قال: قال رسول الله - صلى الله عليه وسلم: \" «ما تركناه صدقة» \".\nرواه البزار، ورجاله رجال الصحيح.",
     "takhrij": "رواه البزار، ورجاله رجال الصحيح.",
@@ -233,13 +257,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه البزار، ورجاله رجال الصحيح."
+        "grade_ar": "رواه البزار، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7139,
       "qudsi": 7139
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -254,7 +282,7 @@
     "chapter_title": {
       "ar": "باب العصبة",
       "ms": "باب العصبة",
-      "en": "باب العصبة"
+      "en": "About those who are collectively liable"
     },
     "arabic": "عن عمر قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «كل بني أنثى، فإن عصبتهم لأبيهم ما خلا بني فاطمة، فإني أنا عصبتهم، وأنا أبوهم» \".\nرواه الطبراني، وفيه بشر بن مهران، وهو متروك. قلت: وله طريق في المناقب.",
     "takhrij": "رواه الطبراني، وفيه بشر بن مهران، وهو متروك. قلت: وله طريق في المناقب.",
@@ -264,13 +292,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه بشر بن مهران، وهو متروك. قلت: وله طريق في المناقب.",
-        "grade_ar": "رواه الطبراني، وفيه بشر بن مهران، وهو متروك. قلت: وله طريق في المناقب."
+        "grade_ar": "رواه الطبراني، وفيه بشر بن مهران، وهو متروك. قلت: وله طريق في المناقب.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7140,
       "qudsi": 7140
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -285,7 +317,7 @@
     "chapter_title": {
       "ar": "باب العصبة",
       "ms": "باب العصبة",
-      "en": "باب العصبة"
+      "en": "About those who are collectively liable"
     },
     "arabic": "وعن فاطمة الكبرى قالت: قال رسول الله - صلى الله عليه وسلم: \" «لكل بني أنثى عصبة ينتمون إليه إلا ولد فاطمة، فأنا وليهم وأنا عصبتهم» \".\nرواه الطبراني، وفيه شيبة بن نعامة، وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه شيبة بن نعامة، وهو ضعيف.",
@@ -295,13 +327,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه شيبة بن نعامة، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه شيبة بن نعامة، وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه شيبة بن نعامة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7141,
       "qudsi": 7141
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -316,7 +352,7 @@
     "chapter_title": {
       "ar": "باب العصبة",
       "ms": "باب العصبة",
-      "en": "باب العصبة"
+      "en": "About those who are collectively liable"
     },
     "arabic": "وعن علي، وابن مسعود (قالا): عصبة\nابن الملاعنة عصبة أمه.\nرواه الطبراني، وفيه راو لم يسم ومحمد بن أبي ليلى، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، وفيه راو لم يسم ومحمد بن أبي ليلى، وبقية رجاله رجال الصحيح.",
@@ -326,13 +362,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه راو لم يسم ومحمد بن أبي ليلى، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، وفيه راو لم يسم ومحمد بن أبي ليلى، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، وفيه راو لم يسم ومحمد بن أبي ليلى، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7142,
       "qudsi": 7142
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -347,7 +387,7 @@
     "chapter_title": {
       "ar": "باب متى يرث المولود",
       "ms": "باب متى يرث المولود",
-      "en": "باب متى يرث المولود"
+      "en": "When the newborn inherits"
     },
     "arabic": "عن المسور بن مخرمة، وجابر قالا: قال رسول الله - صلى الله عليه وسلم: \" «لا يرث الصبي حتى يستهل صارخا واستهلاله أن يصيح أو يعطس أو يبكي» \".\nرواه الطبراني في الأوسط والكبير، وفيه عباس بن الوليد الخلال وثقه أبو مسهر، ومروان بن محمد، وقال أبو داود: لا أحدث عنه. وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الأوسط والكبير، وفيه عباس بن الوليد الخلال وثقه أبو مسهر، ومروان بن محمد، وقال أبو داود: لا أحدث عنه. وبقية رجاله رجال الصحيح.",
@@ -357,13 +397,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والكبير، وفيه عباس بن الوليد الخلال وثقه أبو مسهر، ومروان بن محمد، وقال أبو داود: لا أحدث عنه. وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الأوسط والكبير، وفيه عباس بن الوليد الخلال وثقه أبو مسهر، ومروان بن محمد، وقال أبو داود: لا أحدث عنه. وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الأوسط والكبير، وفيه عباس بن الوليد الخلال وثقه أبو مسهر، ومروان بن محمد، وقال أبو داود: لا أحدث عنه. وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7143,
       "qudsi": 7143
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -378,7 +422,7 @@
     "chapter_title": {
       "ar": "باب متى يرث المولود",
       "ms": "باب متى يرث المولود",
-      "en": "باب متى يرث المولود"
+      "en": "When the newborn inherits"
     },
     "arabic": "وعن ابن سيرين أن سعد بن عبادة قسم ماله بين بنيه في حياته، ثم مات فولد له ولد بعد ما مات فلقي عمرو أبا بكر، فقال: ما نمت الليلة من أجل ابن سعد هذا المولود، ولم يترك له شيئا. فقال له أبو بكر: وأنا والله ما نمت الليلة - أو كما قال - من أجله فانطلق بنا إلى قيس بن سعد فكلمه (في أخيه)، فأتياه فكلماه. فقال قيس: أما شيء أمضاه سعد فلا أرده أبدا، ولكن أشهدكما أن نصيبي له.\nرواه الطبراني من طرق رجالها كلها رجال الصحيح إلا أنها مرسلة لم يسمع أحد منهم من أبي بكر.",
     "takhrij": "رواه الطبراني من طرق رجالها كلها رجال الصحيح إلا أنها مرسلة لم يسمع أحد منهم من أبي بكر.",
@@ -388,13 +432,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني من طرق رجالها كلها رجال الصحيح إلا أنها مرسلة لم يسمع أحد منهم من أبي بكر.",
-        "grade_ar": "رواه الطبراني من طرق رجالها كلها رجال الصحيح إلا أنها مرسلة لم يسمع أحد منهم من أبي بكر."
+        "grade_ar": "رواه الطبراني من طرق رجالها كلها رجال الصحيح إلا أنها مرسلة لم يسمع أحد منهم من أبي بكر.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7144,
       "qudsi": 7144
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -409,7 +457,7 @@
     "chapter_title": {
       "ar": "باب متى يرث المولود",
       "ms": "باب متى يرث المولود",
-      "en": "باب متى يرث المولود"
+      "en": "When the newborn inherits"
     },
     "arabic": "وعن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم: \" «استهلال الصبي العطاس» \".\nرواه البزار، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
@@ -419,13 +467,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7145,
       "qudsi": 7145
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -440,7 +492,7 @@
     "chapter_title": {
       "ar": "باب فيمن ألحقت بقوم من ليس منهم",
       "ms": "باب فيمن ألحقت بقوم من ليس منهم",
-      "en": "باب فيمن ألحقت بقوم من ليس منهم"
+      "en": "About those who are attached to a group from outside their number"
     },
     "arabic": "عن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم: \" «اشتد غضب الله على امرأة أدخلت على قوم من ليس منهم يطلع على عوراتهم ويشركهم في أموالهم» \".\nرواه البزار، والطبراني في الأوسط، وفيه إبراهيم بن يزيد، وهو ضعيف.",
     "takhrij": "رواه البزار، والطبراني في الأوسط، وفيه إبراهيم بن يزيد، وهو ضعيف.",
@@ -450,13 +502,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الأوسط، وفيه إبراهيم بن يزيد، وهو ضعيف.",
-        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه إبراهيم بن يزيد، وهو ضعيف."
+        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه إبراهيم بن يزيد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7146,
       "qudsi": 7146
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -471,7 +527,7 @@
     "chapter_title": {
       "ar": "باب لا ترث ملة ملة",
       "ms": "باب لا ترث ملة ملة",
-      "en": "باب لا ترث ملة ملة"
+      "en": "No one inherits from another sect"
     },
     "arabic": "عن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم: \" «لا ترث ملة ملة» \".\nرواه البزار، والطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف عند الجمهور، ووثقه العجلي.",
     "takhrij": "رواه البزار، والطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف عند الجمهور، ووثقه العجلي.",
@@ -481,13 +537,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف عند الجمهور، ووثقه العجلي.",
-        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف عند الجمهور، ووثقه العجلي."
+        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه عمر بن راشد، وهو ضعيف عند الجمهور، ووثقه العجلي.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7147,
       "qudsi": 7147
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -502,7 +562,7 @@
     "chapter_title": {
       "ar": "باب لا ترث ملة ملة",
       "ms": "باب لا ترث ملة ملة",
-      "en": "باب لا ترث ملة ملة"
+      "en": "No one inherits from another sect"
     },
     "arabic": "وعن ابن عباس قال: «وقع مولى للنبي - صلى الله عليه وسلم - من نخلة فمات فأعطى النبي - صلى\nالله عليه وسلم - ميراثه أهل دينه».\nرواه البزار، وفيه الحسن بن عمارة، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه الحسن بن عمارة، وهو ضعيف.",
@@ -512,13 +572,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه الحسن بن عمارة، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه الحسن بن عمارة، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه الحسن بن عمارة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7148,
       "qudsi": 7148
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -533,7 +597,7 @@
     "chapter_title": {
       "ar": "باب لا ترث ملة ملة",
       "ms": "باب لا ترث ملة ملة",
-      "en": "باب لا ترث ملة ملة"
+      "en": "No one inherits from another sect"
     },
     "arabic": "وعن الحسن عن جابر، «قيل له: ذكر النبي - صلى الله عليه وسلم -؟ قال: نعم. قال: \" لا نرث أهل الكتاب، ولا يرثوننا إلا أن يرث الرجل عبده أو أمته وننكح نساءهم، ولا ينكحون نساءنا» \".\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -543,13 +607,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7149,
       "qudsi": 7149
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -564,7 +632,7 @@
     "chapter_title": {
       "ar": "باب لا ترث ملة ملة",
       "ms": "باب لا ترث ملة ملة",
-      "en": "باب لا ترث ملة ملة"
+      "en": "No one inherits from another sect"
     },
     "arabic": "وعن أنس قال: ورث أبا طالب عقيل وطالب، ولم يرثه علي. قال علي: فمن أجل ذلك تركنا نصيبنا من الشعب.\nرواه الطبراني في الأوسط، وفيه علي بن الحسين اللالي، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه علي بن الحسين اللالي، ولم أعرفه، وبقية رجاله ثقات.",
@@ -574,13 +642,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه علي بن الحسين اللالي، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه علي بن الحسين اللالي، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه علي بن الحسين اللالي، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7150,
       "qudsi": 7150
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -595,7 +667,7 @@
     "chapter_title": {
       "ar": "باب فيمن يسلم وبعض ورثته على غير دينه فيسلم قبل قسمة الميراث",
       "ms": "باب فيمن يسلم وبعض ورثته على غير دينه فيسلم قبل قسمة الميراث",
-      "en": "باب فيمن يسلم وبعض ورثته على غير دينه فيسلم قبل قسمة الميراث"
+      "en": "About one who converts to Islam while some of their heirs adhere to a different religion and convert before the inheritance is distributed"
     },
     "arabic": "عن حسان بن بلال أن يزيد بن قتادة حدث: أن رجلا من أهله مات، وهو على غير دين الإسلام قال: فورثته أختي دوني، وكانت على دينه، ثم إن أبي أسلم فشهد مع رسول الله - صلى الله عليه وسلم - حنينا فمات فأحرزت ميراثه، وكان ترك غلاما ونخلا، ثم إن أختي أسلمت فخاصمتني في الميراث إلى عثمان فحدثني عبد الله بن الأرقم: أن عمر قضى أنه من أسلم على ميراث قبل أن يقسم فله نصيبه فقضى به عثمان. فذهبت بذلك الأول وشاركتني في هذا.\nرواه الطبراني، ورجاله رجال الصحيح خلا حسان بن بلال، وهو ثقة.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح خلا حسان بن بلال، وهو ثقة.",
@@ -605,13 +677,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح خلا حسان بن بلال، وهو ثقة.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح خلا حسان بن بلال، وهو ثقة."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح خلا حسان بن بلال، وهو ثقة.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7151,
       "qudsi": 7151
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -626,7 +702,7 @@
     "chapter_title": {
       "ar": "باب فيمن يسلم وبعض ورثته على غير دينه فيسلم قبل قسمة الميراث",
       "ms": "باب فيمن يسلم وبعض ورثته على غير دينه فيسلم قبل قسمة الميراث",
-      "en": "باب فيمن يسلم وبعض ورثته على غير دينه فيسلم قبل قسمة الميراث"
+      "en": "About one who converts to Islam while some of their heirs adhere to a different religion and convert before the inheritance is distributed"
     },
     "arabic": "وعن ابن عباس، عن النبي - صلى الله عليه وسلم - قال: \" «كل ميراث أدرك الإسلام، ولم يقسم فهو على قسم الإسلام» \".\nرواه الطبراني، وفيه محمد بن الفضل بن عطية، وهو ضعيف جدا.",
     "takhrij": "رواه الطبراني، وفيه محمد بن الفضل بن عطية، وهو ضعيف جدا.",
@@ -636,13 +712,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه محمد بن الفضل بن عطية، وهو ضعيف جدا.",
-        "grade_ar": "رواه الطبراني، وفيه محمد بن الفضل بن عطية، وهو ضعيف جدا."
+        "grade_ar": "رواه الطبراني، وفيه محمد بن الفضل بن عطية، وهو ضعيف جدا.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7152,
       "qudsi": 7152
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -657,7 +737,7 @@
     "chapter_title": {
       "ar": "باب لا يتم بعد حلم",
       "ms": "باب لا يتم بعد حلم",
-      "en": "باب لا يتم بعد حلم"
+      "en": "Nothing is finalized after reconciliation"
     },
     "arabic": "عن أنس أن رسول الله - صلى الله عليه وسلم - قال: \" «لا يتم بعد حلم» \".\nرواه البزار، وفيه يحيى بن يزيد بن عبد الملك النوفلي، وهو ضعيف جدا.",
     "takhrij": "رواه البزار، وفيه يحيى بن يزيد بن عبد الملك النوفلي، وهو ضعيف جدا.",
@@ -667,13 +747,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه يحيى بن يزيد بن عبد الملك النوفلي، وهو ضعيف جدا.",
-        "grade_ar": "رواه البزار، وفيه يحيى بن يزيد بن عبد الملك النوفلي، وهو ضعيف جدا."
+        "grade_ar": "رواه البزار، وفيه يحيى بن يزيد بن عبد الملك النوفلي، وهو ضعيف جدا.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7153,
       "qudsi": 7153
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -688,7 +772,7 @@
     "chapter_title": {
       "ar": "باب لا يتم بعد حلم",
       "ms": "باب لا يتم بعد حلم",
-      "en": "باب لا يتم بعد حلم"
+      "en": "Nothing is finalized after reconciliation"
     },
     "arabic": "وعن حنظلة قال: قال رسول الله - صلى الله عليه وسلم: \" «لا يتم بعد حلم، ولا يتم على جارية إذا هي حاضت» \".\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -698,13 +782,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7154,
       "qudsi": 7154
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -719,7 +807,7 @@
     "chapter_title": {
       "ar": "باب إذا مات الرجل انقطع حقه من المال",
       "ms": "باب إذا مات الرجل انقطع حقه من المال",
-      "en": "باب إذا مات الرجل انقطع حقه من المال"
+      "en": "When a man dies, his claim to property ends"
     },
     "arabic": "عن عقبة بن عامر «أن غلاما أتى النبي - صلى الله عليه وسلم - فقال: يا رسول الله إن أمي ماتت وتركت حليا فأتصدق به عنها؟ قال: \" أمك أمرتك بذلك؟ \". قال: لا. قال: \" فأمسك\nعليك حلي أمك» \".\nرواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
@@ -729,13 +817,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه ابن لهيعة، وحديثه حسن، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7155,
       "qudsi": 7155
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -750,7 +842,7 @@
     "chapter_title": {
       "ar": "باب من ترك مالا فلأهله",
       "ms": "باب من ترك مالا فلأهله",
-      "en": "باب من ترك مالا فلأهله"
+      "en": "Whoever leaves property, it is for their family"
     },
     "arabic": "عن أنس قال: قال رسول الله - صلى الله عليه وسلم: \" «من ترك مالا فلأهله ومن ترك دنيا فعلى الله ورسوله» \".\nرواه أحمد، وأبو يعلى، وفيه أعين البصري، ذكره ابن أبي حاتم، ولم يجرحه، ولم يوثقه، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وأبو يعلى، وفيه أعين البصري، ذكره ابن أبي حاتم، ولم يجرحه، ولم يوثقه، وبقية رجاله رجال الصحيح.",
@@ -760,13 +852,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو يعلى، وفيه أعين البصري، ذكره ابن أبي حاتم، ولم يجرحه، ولم يوثقه، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وأبو يعلى، وفيه أعين البصري، ذكره ابن أبي حاتم، ولم يجرحه، ولم يوثقه، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وأبو يعلى، وفيه أعين البصري، ذكره ابن أبي حاتم، ولم يجرحه، ولم يوثقه، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7156,
       "qudsi": 7156
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -781,7 +877,7 @@
     "chapter_title": {
       "ar": "باب فيمن استلحق أحدا",
       "ms": "باب فيمن استلحق أحدا",
-      "en": "باب فيمن استلحق أحدا"
+      "en": "About one who caused a dispute over inheritance"
     },
     "arabic": "عن أنس بن مالك قال: قال رسول الله - صلى الله عليه وسلم: \" «ما استلحق قوم رجلا إلا ورثهم» \".\nرواه الطبراني في الأوسط، وفيه الهيثم بن عدي قال البخاري: كان يكذب.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه الهيثم بن عدي قال البخاري: كان يكذب.",
@@ -791,13 +887,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه الهيثم بن عدي قال البخاري: كان يكذب.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه الهيثم بن عدي قال البخاري: كان يكذب."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه الهيثم بن عدي قال البخاري: كان يكذب.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7157,
       "qudsi": 7157
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -812,7 +912,7 @@
     "chapter_title": {
       "ar": "باب فيمن استلحق أحدا",
       "ms": "باب فيمن استلحق أحدا",
-      "en": "باب فيمن استلحق أحدا"
+      "en": "About one who caused a dispute over inheritance"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم: \" «لا مساعاة في الإسلام، ومن ساعى في الجاهلية، فقد ألحق بعصبته ومن ادعى ولدا من غير رشدة فلا يرث، ولا يورث» \".\nرواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك.",
@@ -822,13 +922,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7158,
       "qudsi": 7158
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -843,7 +947,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الجد",
       "ms": "باب ما جاء في الجد",
-      "en": "باب ما جاء في الجد"
+      "en": "Regarding the paternal grandfather"
     },
     "arabic": "«عن عمر أنه سأل النبي - صلى الله عليه وسلم - كيف قسم الجد؟ قال: \" ما سؤالك عن ذلك يا عمر؟ إني أظنك تموت قبل أن تعلم ذلك \". فمات قبل أن يعلم ذلك».\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح إلا أن سعيد بن المسيب اختلف في سماعه من عمر.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح إلا أن سعيد بن المسيب اختلف في سماعه من عمر.",
@@ -853,13 +957,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح إلا أن سعيد بن المسيب اختلف في سماعه من عمر.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح إلا أن سعيد بن المسيب اختلف في سماعه من عمر."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح إلا أن سعيد بن المسيب اختلف في سماعه من عمر.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7159,
       "qudsi": 7159
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -874,7 +982,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الجد",
       "ms": "باب ما جاء في الجد",
-      "en": "باب ما جاء في الجد"
+      "en": "Regarding the paternal grandfather"
     },
     "arabic": "وعن أبي سعيد قال: «كنا نورثه على عهد رسول الله - صلى الله عليه وسلم - يعني الجد».\nرواه أبو يعلى والبزار، ورجال أبي يعلى رجال الصحيح.",
     "takhrij": "رواه أبو يعلى والبزار، ورجال أبي يعلى رجال الصحيح.",
@@ -884,13 +992,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى والبزار، ورجال أبي يعلى رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى والبزار، ورجال أبي يعلى رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى والبزار، ورجال أبي يعلى رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 7160,
       "qudsi": 7160
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -905,7 +1017,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الجد",
       "ms": "باب ما جاء في الجد",
-      "en": "باب ما جاء في الجد"
+      "en": "Regarding the paternal grandfather"
     },
     "arabic": "وعن عبادة بن الصامت قال: «إن من قضاء رسول الله - صلى الله عليه وسلم - أنه قضى أن للجدتين من الميراث بينهما السدس».\nرواه الطبراني في الكبير، وأحمد في أثناء حديث طويل، وإسنادهما منقطع؛ إسحاق بن يحيى لم يسمع من عبادة.",
     "takhrij": "رواه الطبراني في الكبير، وأحمد في أثناء حديث طويل، وإسنادهما منقطع؛ إسحاق بن يحيى لم يسمع من عبادة.",
@@ -915,13 +1027,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وأحمد في أثناء حديث طويل، وإسنادهما منقطع؛ إسحاق بن يحيى لم يسمع من عبادة.",
-        "grade_ar": "رواه الطبراني في الكبير، وأحمد في أثناء حديث طويل، وإسنادهما منقطع؛ إسحاق بن يحيى لم يسمع من عبادة."
+        "grade_ar": "رواه الطبراني في الكبير، وأحمد في أثناء حديث طويل، وإسنادهما منقطع؛ إسحاق بن يحيى لم يسمع من عبادة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7161,
       "qudsi": 7161
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -936,7 +1052,7 @@
     "chapter_title": {
       "ar": "باب في الكلالة",
       "ms": "باب في الكلالة",
-      "en": "باب في الكلالة"
+      "en": "Regarding the agnates (male relatives)"
     },
     "arabic": "عن ابن عباس، قال: أنا أول من أتى عمر حين طعن، فقال: احفظ عني ثلاثا، فإني أخاف أن لا يدركني الناس. أما أنا فلم أقض في الكلالة، ولم أستخلف على الناس خليفة، وكل مملوك له عتيق.\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -946,13 +1062,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7162,
       "qudsi": 7162
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -967,7 +1087,7 @@
     "chapter_title": {
       "ar": "باب في الكلالة",
       "ms": "باب في الكلالة",
-      "en": "باب في الكلالة"
+      "en": "Regarding the agnates (male relatives)"
     },
     "arabic": "وعن البراء بن عازب قال:\n«سئل رسول الله - صلى الله عليه وسلم - عن الكلالة فقال: \" يكفيك آية الصيف» \".\nرواه أبو يعلى، وفيه حجاج بن أرطاة، وهو مدلس.",
     "takhrij": "رواه أبو يعلى، وفيه حجاج بن أرطاة، وهو مدلس.",
@@ -977,13 +1097,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه حجاج بن أرطاة، وهو مدلس.",
-        "grade_ar": "رواه أبو يعلى، وفيه حجاج بن أرطاة، وهو مدلس."
+        "grade_ar": "رواه أبو يعلى، وفيه حجاج بن أرطاة، وهو مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la.",
+        "grade_en": "Narrated by Musnad Abu Ya'la."
       }
     ],
     "numbering": {
       "universal": 7163,
       "qudsi": 7163
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -998,7 +1122,7 @@
     "chapter_title": {
       "ar": "باب في الكلالة",
       "ms": "باب في الكلالة",
-      "en": "باب في الكلالة"
+      "en": "Regarding the agnates (male relatives)"
     },
     "arabic": "وعن سمرة بن جندب «أن رسول الله - صلى الله عليه وسلم - أتاه رجل يستفتيه في الكلالة: أنبئني يا رسول الله أكلالة الرجل يريد إخوة من أمه، وأبيه؟ فلم يقل له رسول الله - صلى الله عليه وسلم - شيئا غير أنه قرأ عليه آية الكلالة التي في سورة النساء، ثم عاد الرجل يسأله فكلما سأله قرأها حتى أكثر وصخب الرجل، فاشتد صخبه من حرص على أن يبين له النبي - صلى الله عليه وسلم - فقرأ عليه الآية، ثم قال له النبي - صلى الله عليه وسلم: \" إني والله لا أزيدك على ما أعطيت إني والله لا أزيدك على ما أعطيت حتى أزداد عليه \". فجلس الرجل حينئذ وسكت».\nرواه الطبراني، وفي إسناده ضعف.",
     "takhrij": "رواه الطبراني، وفي إسناده ضعف.",
@@ -1008,13 +1132,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفي إسناده ضعف.",
-        "grade_ar": "رواه الطبراني، وفي إسناده ضعف."
+        "grade_ar": "رواه الطبراني، وفي إسناده ضعف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7164,
       "qudsi": 7164
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1029,7 +1157,7 @@
     "chapter_title": {
       "ar": "باب في ابني عم أحدهما أخ لأم",
       "ms": "باب في ابني عم أحدهما أخ لأم",
-      "en": "باب في ابني عم أحدهما أخ لأم"
+      "en": "About the maternal uncle of one, who is the brother of the mother of another"
     },
     "arabic": "عن علي أنه أتي في فريضة ابني عم أحدهما أخ لأم، فقالوا: أعطاه ابن مسعود المال كله، فقال: يرحم الله ابن مسعود إن كان لفقيها لكني أعطيه سهم الأخ للأم (من قبل)، ثم أقسم المال بينهما.\nرواه الطبراني، وفيه الحارث، وهو ضعيف، وقد وثق.",
     "takhrij": "رواه الطبراني، وفيه الحارث، وهو ضعيف، وقد وثق.",
@@ -1039,13 +1167,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه الحارث، وهو ضعيف، وقد وثق.",
-        "grade_ar": "رواه الطبراني، وفيه الحارث، وهو ضعيف، وقد وثق."
+        "grade_ar": "رواه الطبراني، وفيه الحارث، وهو ضعيف، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7165,
       "qudsi": 7165
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1060,7 +1192,7 @@
     "chapter_title": {
       "ar": "باب في زوج وأخت لأب وأم",
       "ms": "باب في زوج وأخت لأب وأم",
-      "en": "باب في زوج وأخت لأب وأم"
+      "en": "About husband and sister for a father and mother"
     },
     "arabic": "«عن زيد بن ثابت أنه سئل عن زوج وأخت لأب وأم؟ فأعطى الزوج النصف والأخت النصف، وكلم في ذلك، فقال: حضرت رسول الله - صلى الله عليه وسلم - قضى بذلك».\nرواه أحمد، وفيه أبو بكر بن أبي مريم، وقد اختلط، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه أبو بكر بن أبي مريم، وقد اختلط، وبقية رجاله رجال الصحيح.",
@@ -1070,13 +1202,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه أبو بكر بن أبي مريم، وقد اختلط، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه أبو بكر بن أبي مريم، وقد اختلط، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه أبو بكر بن أبي مريم، وقد اختلط، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7166,
       "qudsi": 7166
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1091,7 +1227,7 @@
     "chapter_title": {
       "ar": "باب في أم وأخت وجد",
       "ms": "باب في أم وأخت وجد",
-      "en": "باب في أم وأخت وجد"
+      "en": "About mother and sister in the absence of a father"
     },
     "arabic": "عن الشعبي قال: أتى بي الحجاج موثقا، فلما أتي بي إلى باب القصر لقيني يزيد بن أبي مسلم فقال: إنا لله يا شعبي لما بين دفتيك من العلم وليس بيوم شفاعة بؤ للأمير بالشرك والنفاق على نفسك فبالحري أن تنجو. قال: فلقنني، ثم لقنني محمد بن الحجاج، فقال لي مثل مقالة يزيد، فلما أدخلت على الحجاج قال لي: يا شعبي، وأنت ممن خرج علينا وكبر؟ قلت: أصلح الله الأمير أحزن بنا المنزل وأجدب الجناب وضاق المسلك واكتحلنا السهر واستحلسنا الخوف ووقعنا في خزية لم نكن فيها بررة أتقياء، ولا فجرة\nأقوياء. قال: صدق والله ما بروا بخروجهم علينا، ولا قووا علينا إذ فجروا أطلقا عنه. قال: فاحتاج إلي في فريضة فبعث إلي قال: ما تقول في أم وأخت وجد؟ قلت: اختلف فيها خمسة من أصحاب رسول الله - صلى الله عليه وسلم - عبد الله بن مسعود، وعلي وعثمان، وزيد بن ثابت، وعبد الله بن عباس. قال: فما قال فيها ابن عباس؟ إن كان لمتقنا. قال: جعل الجد أبا، ولم يعط الأخت شيئا وأعطى الأم الثلث. قال: فما قال فيها ابن مسعود؟ قلت: جعلها من ستة أعطى الأخت ثلاثة وأعطى الجد اثنين وأعطى الأم سهما. قال: فما قال فيها أمير المؤمنين؟ قال: قلت: جعلها أثلاثا. قال: فما قال فيها أبو تراب؟ قلت: جعلها من ستة أعطى الأخت ثلاثة وأعطى الأم اثنين وأعطى الجد سهما \". قال: فما قال فيها زيد بن ثابت؟ قال: قلت: جعلها من سبعة أعطى الأم ثلاثة وأعطى الجد اثنين وأعطى الأخت اثنين. قال: اؤمر القاضي يمضيها على ما أمضاها أمير المؤمنين.\nرواه البزار ورجاله ثقات، والراوي عن الشعبي عباد بن موسى وليس هو الختلي الذي احتج به الشيخان، وإنما هو العكلي، وذكر الذهبي في الميزان: أنه تفرد عنه ابنه محمد بن عباد بن موسى بن راشد الملقب سندولا. وقد رواه البيهقي في سننه من رواية ابنه محمد بن عباد عنه فأدخل بينه وبين الشعبي أبا بكر الهذلي واسمه سلمى بن عبد الله ضعفه أحمد وابن معين وأبو زرعة وغيرهم، وكذبه غندر لكنه لم يتفرد عن عباد ابنه محمد، فإنه عند البزار والبيهقي من رواية عيسى بن يونس عنه. وفي رواية للبيهقي: حدثنا موسى بن عباد، حدثنا الشعبي. وعلى هذا فالحديث مضطرب الإسناد.",
     "takhrij": "رواه البزار ورجاله ثقات، والراوي عن الشعبي عباد بن موسى وليس هو الختلي الذي احتج به الشيخان، وإنما هو العكلي، وذكر الذهبي في الميزان: أنه تفرد عنه ابنه محمد بن عباد بن موسى بن راشد الملقب سندولا. وقد رواه البيهقي في سننه من رواية ابنه محمد بن عباد عنه فأدخل بينه وبين الشعبي أبا بكر الهذلي واسمه سلمى بن عبد الله ضعفه أحمد وابن معين وأبو زرعة وغيرهم، وكذبه غندر لكنه لم يتفرد عن عباد ابنه محمد، فإنه عند البزار والبيهقي من رواية عيسى بن يونس عنه. وفي رواية للبيهقي: حدثنا موسى بن عباد، حدثنا الشعبي. وعلى هذا فالحديث مضطرب الإسناد.",
@@ -1101,13 +1237,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار ورجاله ثقات، والراوي عن الشعبي عباد بن موسى وليس هو الختلي الذي احتج به الشيخان، وإنما هو العكلي، وذكر الذهبي في الميزان: أنه تفرد عنه ابنه محمد بن عباد بن موسى بن راشد الملقب سندولا. وقد رواه البيهقي في سننه من رواية ابنه محمد بن عباد عنه فأدخل بينه وبين الشعبي أبا بكر الهذلي واسمه سلمى بن عبد الله ضعفه أحمد وابن معين وأبو زرعة وغيرهم، وكذبه غندر لكنه لم يتفرد عن عباد ابنه محمد، فإنه عند البزار والبيهقي من رواية عيسى بن يونس عنه. وفي رواية للبيهقي: حدثنا موسى بن عباد، حدثنا الشعبي. وعلى هذا فالحديث مضطرب الإسناد.",
-        "grade_ar": "رواه البزار ورجاله ثقات، والراوي عن الشعبي عباد بن موسى وليس هو الختلي الذي احتج به الشيخان، وإنما هو العكلي، وذكر الذهبي في الميزان: أنه تفرد عنه ابنه محمد بن عباد بن موسى بن راشد الملقب سندولا. وقد رواه البيهقي في سننه من رواية ابنه محمد بن عباد عنه فأدخل بينه وبين الشعبي أبا بكر الهذلي واسمه سلمى بن عبد الله ضعفه أحمد وابن معين وأبو زرعة وغيرهم، وكذبه غندر لكنه لم يتفرد عن عباد ابنه محمد، فإنه عند البزار والبيهقي من رواية عيسى بن يونس عنه. وفي رواية للبيهقي: حدثنا موسى بن عباد، حدثنا الشعبي. وعلى هذا فالحديث مضطرب الإسناد."
+        "grade_ar": "رواه البزار ورجاله ثقات، والراوي عن الشعبي عباد بن موسى وليس هو الختلي الذي احتج به الشيخان، وإنما هو العكلي، وذكر الذهبي في الميزان: أنه تفرد عنه ابنه محمد بن عباد بن موسى بن راشد الملقب سندولا. وقد رواه البيهقي في سننه من رواية ابنه محمد بن عباد عنه فأدخل بينه وبين الشعبي أبا بكر الهذلي واسمه سلمى بن عبد الله ضعفه أحمد وابن معين وأبو زرعة وغيرهم، وكذبه غندر لكنه لم يتفرد عن عباد ابنه محمد، فإنه عند البزار والبيهقي من رواية عيسى بن يونس عنه. وفي رواية للبيهقي: حدثنا موسى بن عباد، حدثنا الشعبي. وعلى هذا فالحديث مضطرب الإسناد.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7167,
       "qudsi": 7167
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1122,7 +1262,7 @@
     "chapter_title": {
       "ar": "باب في الإخوة",
       "ms": "باب في الإخوة",
-      "en": "باب في الإخوة"
+      "en": "About the siblings"
     },
     "arabic": "عن علي، عن النبي - صلى الله عليه وسلم - قال: \" «يرث الرجل أخاه لأبيه وأمه دون أخوته لأبيه» \".\nرواه أبو يعلى، ولا أعرف معناه، وفيه الحارث، وهو ضعيف، وقد وثق.",
     "takhrij": "رواه أبو يعلى، ولا أعرف معناه، وفيه الحارث، وهو ضعيف، وقد وثق.",
@@ -1132,13 +1272,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ولا أعرف معناه، وفيه الحارث، وهو ضعيف، وقد وثق.",
-        "grade_ar": "رواه أبو يعلى، ولا أعرف معناه، وفيه الحارث، وهو ضعيف، وقد وثق."
+        "grade_ar": "رواه أبو يعلى، ولا أعرف معناه، وفيه الحارث، وهو ضعيف، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7168,
       "qudsi": 7168
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1153,7 +1297,7 @@
     "chapter_title": {
       "ar": "باب في الإخوة",
       "ms": "باب في الإخوة",
-      "en": "باب في الإخوة"
+      "en": "About the siblings"
     },
     "arabic": "وعن علي أنه قال: الإخوة من الأم لا يرثون دية أخيهم لأمهم إذا قتل.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، ورجاله رجال الصحيح.",
@@ -1163,13 +1307,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7169,
       "qudsi": 7169
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1184,7 +1332,7 @@
     "chapter_title": {
       "ar": "باب في العمة والخالة",
       "ms": "باب في العمة والخالة",
-      "en": "باب في العمة والخالة"
+      "en": "About the paternal and maternal aunt"
     },
     "arabic": "عن أبي سعيد الخدري «أن رسول الله - صلى الله عليه وسلم - ركب حمارا إلى قباء يستخبر في\nالعمة والخالة فأنزل الله عز وجل: \" لا ميراث لهما» \".\nرواه الطبراني في الصغير، وفيه يعقوب بن محمد الزهري، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الصغير، وفيه يعقوب بن محمد الزهري، وهو ضعيف.",
@@ -1194,13 +1342,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، وفيه يعقوب بن محمد الزهري، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الصغير، وفيه يعقوب بن محمد الزهري، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الصغير، وفيه يعقوب بن محمد الزهري، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7170,
       "qudsi": 7170
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1215,7 +1367,7 @@
     "chapter_title": {
       "ar": "باب ميراث ابن الملاعنة",
       "ms": "باب ميراث ابن الملاعنة",
-      "en": "باب ميراث ابن الملاعنة"
+      "en": "Inheritance of the son of the accuser"
     },
     "arabic": "عن ابن مسعود قال: ميراث ابن الملاعنة كله لأمه.\nرواه الطبراني، ورجاله رجال الصحيح إلا أن قتادة لم يدرك ابن مسعود.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح إلا أن قتادة لم يدرك ابن مسعود.",
@@ -1225,13 +1377,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح إلا أن قتادة لم يدرك ابن مسعود.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح إلا أن قتادة لم يدرك ابن مسعود."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح إلا أن قتادة لم يدرك ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7171,
       "qudsi": 7171
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1246,7 +1402,7 @@
     "chapter_title": {
       "ar": "باب ميراث ابن الملاعنة",
       "ms": "باب ميراث ابن الملاعنة",
-      "en": "باب ميراث ابن الملاعنة"
+      "en": "Inheritance of the son of the accuser"
     },
     "arabic": "وعن علي وابن مسعود قال: عصبة ابن الملاعنة عصبة أمه.\nرواه الطبراني، وفيه من لم يسم.",
     "takhrij": "رواه الطبراني، وفيه من لم يسم.",
@@ -1256,13 +1412,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه من لم يسم.",
-        "grade_ar": "رواه الطبراني، وفيه من لم يسم."
+        "grade_ar": "رواه الطبراني، وفيه من لم يسم.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7172,
       "qudsi": 7172
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1277,7 +1437,7 @@
     "chapter_title": {
       "ar": "باب ميراث القاتل",
       "ms": "باب ميراث القاتل",
-      "en": "باب ميراث القاتل"
+      "en": "Inheritance of the killer"
     },
     "arabic": "«عن عدي أنه كان بين امرأتين، فرمى إحداهما بحجر فقتلها فركب في ذلك إلى رسول الله - صلى الله عليه وسلم -، وهو بتبوك يسأله عن شأن المرأة المقتولة؟ فقال: \" يعقلها، ولا يرثها \".\nقال عدي: فكأني أنظر إلى رسول الله - صلى الله عليه وسلم - على ناقة حمراء جدعاء فقال: \" أيها الناس إن الأيدي ثلاثة: يد الله هي العليا، ويد المعطي الوسطى، ويد السائل السفلى فتعففوا ولو بحزم الحطب \". ثم رفع يديه فقال: \" اللهم هل بلغت»؟ \".\nرواه أبو يعلى بطوله، والطبراني باختصار، ورجاله رجال الصحيح إلا أن فيه راويا لم يسم.",
     "takhrij": "رواه أبو يعلى بطوله، والطبراني باختصار، ورجاله رجال الصحيح إلا أن فيه راويا لم يسم.",
@@ -1287,13 +1447,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى بطوله، والطبراني باختصار، ورجاله رجال الصحيح إلا أن فيه راويا لم يسم.",
-        "grade_ar": "رواه أبو يعلى بطوله، والطبراني باختصار، ورجاله رجال الصحيح إلا أن فيه راويا لم يسم."
+        "grade_ar": "رواه أبو يعلى بطوله، والطبراني باختصار، ورجاله رجال الصحيح إلا أن فيه راويا لم يسم.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7173,
       "qudsi": 7173
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1308,7 +1472,7 @@
     "chapter_title": {
       "ar": "باب ميراث القاتل",
       "ms": "باب ميراث القاتل",
-      "en": "باب ميراث القاتل"
+      "en": "Inheritance of the killer"
     },
     "arabic": "وعن عمر بن شيبة بن أبي كبير قال: «كنت أداعب امرأتي فانرمى يدي فماتت وذلك في غزوة رسول الله - صلى الله عليه وسلم - تبوك فأتيته فأخبرته خبر امرأتي التي أصبتها خطأ فقال: \" لا ترثها».\nرواه الطبراني. وعمر بن شيبة قال أبو حاتم: مجهول.",
     "takhrij": "رواه الطبراني. وعمر بن شيبة قال أبو حاتم: مجهول.",
@@ -1318,13 +1482,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وعمر بن شيبة قال أبو حاتم: مجهول.",
-        "grade_ar": "رواه الطبراني. وعمر بن شيبة قال أبو حاتم: مجهول."
+        "grade_ar": "رواه الطبراني. وعمر بن شيبة قال أبو حاتم: مجهول.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7174,
       "qudsi": 7174
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1339,7 +1507,7 @@
     "chapter_title": {
       "ar": "باب ميراث العقل",
       "ms": "باب ميراث العقل",
-      "en": "باب ميراث العقل"
+      "en": "Inheritance of the adult"
     },
     "arabic": "عن عبد الله بن عمرو «أن رسول الله - صلى الله عليه وسلم - قضى أن العقل بين ورثة القتيل على فرائضهم».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -1349,13 +1517,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7175,
       "qudsi": 7175
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1370,7 +1542,7 @@
     "chapter_title": {
       "ar": "باب ميراث العقل",
       "ms": "باب ميراث العقل",
-      "en": "باب ميراث العقل"
+      "en": "Inheritance of the adult"
     },
     "arabic": "وعن المغيرة بن شعبة أن أسعد بن زرارة قال لعمر بن الخطاب: «إن النبي - صلى الله عليه وسلم - كتب إلى الضحاك بن سفيان أن يورث امرأة أشيم الضبابي من دية زوجها».\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1380,13 +1552,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7176,
       "qudsi": 7176
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1401,7 +1577,7 @@
     "chapter_title": {
       "ar": "باب ميراث العقل",
       "ms": "باب ميراث العقل",
-      "en": "باب ميراث العقل"
+      "en": "Inheritance of the adult"
     },
     "arabic": "وعن المغيرة بن شعبة أن زرارة بن جزي قال لعمر بن الخطاب: «إن النبي - صلى الله عليه وسلم - كتب إلى الضحاك بن سفيان أن يورث امرأة أشيم الضبابي من دية زوجها».\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1411,13 +1587,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7177,
       "qudsi": 7177
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1432,7 +1612,7 @@
     "chapter_title": {
       "ar": "باب ميراث العقل",
       "ms": "باب ميراث العقل",
-      "en": "باب ميراث العقل"
+      "en": "Inheritance of the adult"
     },
     "arabic": "وعن أنس بن مالك رضي الله عنه أن قتل أشيم كان خطأ.\nرواه الطبراني، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح.",
@@ -1442,13 +1622,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7178,
       "qudsi": 7178
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1463,7 +1647,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "عن ابن عباس رفعه قال: \" «إن الولاء ليس بمنتقل، ولا بمتحول» \".\nرواه البزار، والطبراني، وفيه المغيرة بن جميل، وهو ضعيف.",
     "takhrij": "رواه البزار، والطبراني، وفيه المغيرة بن جميل، وهو ضعيف.",
@@ -1473,13 +1657,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني، وفيه المغيرة بن جميل، وهو ضعيف.",
-        "grade_ar": "رواه البزار، والطبراني، وفيه المغيرة بن جميل، وهو ضعيف."
+        "grade_ar": "رواه البزار، والطبراني، وفيه المغيرة بن جميل، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 7179,
       "qudsi": 7179
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1494,7 +1682,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "«وعن غيلان بن سلمة الثقفي أن نافعا أبا السائب كان عبدا لغيلان ففر إلى النبي - صلى الله عليه وسلم - يوم حاصر الطائف، فأسلم فأعتقه رسول الله - صلى الله عليه وسلم - فلما أسلم غيلان رد رسول الله - صلى الله عليه وسلم - ولاء نافع إليه».\nرواه البزار وقال: لا نعلم روى غيلان إلا هذا الحديث.\nقلت: وفيه عروة بن غيلان، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار وقال: لا نعلم روى غيلان إلا هذا الحديث.\nقلت: وفيه عروة بن غيلان، ولم أعرفه، وبقية رجاله ثقات.",
@@ -1504,13 +1692,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وقال: لا نعلم روى غيلان إلا هذا الحديث.\nقلت: وفيه عروة بن غيلان، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه البزار وقال: لا نعلم روى غيلان إلا هذا الحديث.\nقلت: وفيه عروة بن غيلان، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه البزار وقال: لا نعلم روى غيلان إلا هذا الحديث.\nقلت: وفيه عروة بن غيلان، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 7180,
       "qudsi": 7180
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1525,7 +1717,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "وعن عبد الله بن أبي أوفى قال: قال رسول الله - صلى الله عليه وسلم: \" «الولاء لحمة كلحمة النسب» \".\nرواه الطبراني، وفيه عبيد بن القاسم، وهو كذاب.",
     "takhrij": "رواه الطبراني، وفيه عبيد بن القاسم، وهو كذاب.",
@@ -1535,13 +1727,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عبيد بن القاسم، وهو كذاب.",
-        "grade_ar": "رواه الطبراني، وفيه عبيد بن القاسم، وهو كذاب."
+        "grade_ar": "رواه الطبراني، وفيه عبيد بن القاسم، وهو كذاب.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 7181,
       "qudsi": 7181
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1556,7 +1752,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "وعن عمر بن الخطاب قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" «يرث الولاء من يرث المال من والد أو ولد» \".\nقلت: رواه ابن ماجه وغيره بغير هذا السياق.\nرواه أحمد، وإسناده حسن.",
     "takhrij": "قلت: رواه ابن ماجه وغيره بغير هذا السياق.\nرواه أحمد، وإسناده حسن.",
@@ -1566,13 +1762,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه ابن ماجه وغيره بغير هذا السياق.\nرواه أحمد، وإسناده حسن.",
-        "grade_ar": "قلت: رواه ابن ماجه وغيره بغير هذا السياق.\nرواه أحمد، وإسناده حسن."
+        "grade_ar": "قلت: رواه ابن ماجه وغيره بغير هذا السياق.\nرواه أحمد، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Ahmad. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 7182,
       "qudsi": 7182
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1587,7 +1787,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "وعن علي بن أبي طالب، عن النبي - صلى الله عليه وسلم - قال: \" «الولاء لمن أعتق» \".\nرواه الطبراني في الأوسط، وفيه ابن لهيعة، وحديثه حسن.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه ابن لهيعة، وحديثه حسن.",
@@ -1597,13 +1797,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه ابن لهيعة، وحديثه حسن.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه ابن لهيعة، وحديثه حسن."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه ابن لهيعة، وحديثه حسن.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 7183,
       "qudsi": 7183
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1618,7 +1822,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "وعن ابن عباس أن النبي - صلى الله عليه وسلم - قال: \" «الولاء لمن أعتق» \".\nرواه الطبراني، وفيه النضر أبو عمر، وقد وثقه جماعة، وضعفه بعضهم، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني، وفيه النضر أبو عمر، وقد وثقه جماعة، وضعفه بعضهم، وبقية رجاله ثقات.",
@@ -1628,13 +1832,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه النضر أبو عمر، وقد وثقه جماعة، وضعفه بعضهم، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه النضر أبو عمر، وقد وثقه جماعة، وضعفه بعضهم، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه النضر أبو عمر، وقد وثقه جماعة، وضعفه بعضهم، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7184,
       "qudsi": 7184
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1649,7 +1857,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "«وعن سلمى ابنة حمزة أن مولاها مات وترك ابنته فورث النبي - صلى الله عليه وسلم - ابنته النصف وورث يعلى النصف، وكان ابن سلمى».\nرواه أحمد.",
     "takhrij": "رواه أحمد.",
@@ -1659,13 +1867,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد.",
-        "grade_ar": "رواه أحمد."
+        "grade_ar": "رواه أحمد.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 7185,
       "qudsi": 7185
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1680,7 +1892,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "ولها عند الطبراني قالت: «مات مولى لي وترك ابنته فقسم رسول الله - صلى الله عليه وسلم - ماله بيني وبين ابنته، فجعل لي النصف ولها النصف».\nرواه الطبراني بأسانيد، ورجال بعضها رجال الصحيح، وإسناد أحمد كذلك إلا أن قتادة لم يسمع من سلمى.",
     "takhrij": "رواه الطبراني بأسانيد، ورجال بعضها رجال الصحيح، وإسناد أحمد كذلك إلا أن قتادة لم يسمع من سلمى.",
@@ -1690,13 +1902,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني بأسانيد، ورجال بعضها رجال الصحيح، وإسناد أحمد كذلك إلا أن قتادة لم يسمع من سلمى.",
-        "grade_ar": "رواه الطبراني بأسانيد، ورجال بعضها رجال الصحيح، وإسناد أحمد كذلك إلا أن قتادة لم يسمع من سلمى."
+        "grade_ar": "رواه الطبراني بأسانيد، ورجال بعضها رجال الصحيح، وإسناد أحمد كذلك إلا أن قتادة لم يسمع من سلمى.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7186,
       "qudsi": 7186
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1711,7 +1927,7 @@
     "chapter_title": {
       "ar": "باب ما جاء في الولاء ومن يرثه",
       "ms": "باب ما جاء في الولاء ومن يرثه",
-      "en": "باب ما جاء في الولاء ومن يرثه"
+      "en": "Regarding alliance and who inherits from it"
     },
     "arabic": "وعن أبي موسى قال: «مات رجل وترك ابنته ومواليه الذين أعتقوه فقسم النبي - صلى الله عليه وسلم - ميراثه بين ابنته وبين مواليه».\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1721,13 +1937,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7187,
       "qudsi": 7187
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1741,8 +1961,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن تولى غير مواليه",
-      "ms": "باب فيمن تولى غير مواليه",
-      "en": "باب فيمن تولى غير مواليه"
+      "ms": "Tentang orang yang memperkara budaknya kepada orang yang bukan kewilayangannya",
+      "en": "About a person who transferred his slave to a non-relative"
     },
     "arabic": "عن جابر أن النبي - صلى الله عليه وسلم - قال: \" «من تولى غير مواليه، فقد خلع ربقة الإيمان من عنقه» \".\nرواه أحمد، ورجاله رجال الصحيح خلا خالد بن أبي حيان، وهو ثقة.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح خلا خالد بن أبي حيان، وهو ثقة.",
@@ -1752,13 +1972,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح خلا خالد بن أبي حيان، وهو ثقة.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح خلا خالد بن أبي حيان، وهو ثقة."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح خلا خالد بن أبي حيان، وهو ثقة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7188,
       "qudsi": 7188
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1772,8 +1996,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن تولى غير مواليه",
-      "ms": "باب فيمن تولى غير مواليه",
-      "en": "باب فيمن تولى غير مواليه"
+      "ms": "Tentang orang yang memperkara budaknya kepada orang yang bukan kewilayangannya",
+      "en": "About a person who transferred his slave to a non-relative"
     },
     "arabic": "وعن أبي أمامة بن ثعلبة أن النبي - صلى الله عليه وسلم - قال: \" «من تولى غير مواليه فعليه لعنة الله والملائكة والناس أجمعين لا يقبل الله منه صرفا، ولا عدلا» \".\nرواه الطبراني في الأوسط، وفيه عبد الله بن عطية، وقال الذهبي: لا أعلم من روى عنه إلا منيب. وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عبد الله بن عطية، وقال الذهبي: لا أعلم من روى عنه إلا منيب. وبقية رجاله ثقات.",
@@ -1783,13 +2007,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عبد الله بن عطية، وقال الذهبي: لا أعلم من روى عنه إلا منيب. وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن عطية، وقال الذهبي: لا أعلم من روى عنه إلا منيب. وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن عطية، وقال الذهبي: لا أعلم من روى عنه إلا منيب. وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7189,
       "qudsi": 7189
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1803,8 +2031,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن تولى غير مواليه",
-      "ms": "باب فيمن تولى غير مواليه",
-      "en": "باب فيمن تولى غير مواليه"
+      "ms": "Tentang orang yang memperkara budaknya kepada orang yang bukan kewilayangannya",
+      "en": "About a person who transferred his slave to a non-relative"
     },
     "arabic": "وعن جعفر بن محمد، عن أبيه عن جده قال: «وجدت مع قائم سيف رسول الله - صلى الله عليه وسلم: \" إن أشد الناس على الله عداء القاتل غير قاتله والضارب غير ضاربه، ومن جحد نعمة مواليه، فقد برئ مما أنزل الله على محمد - صلى الله عليه وسلم» - \".\nرواه أبو يعلى، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
@@ -1814,13 +2042,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، وفيه ابن إسحاق، وهو ثقة، ولكنه مدلس، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 7190,
       "qudsi": 7190
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1834,8 +2066,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أسلم على يديه أحد ولم يترك وارثا",
-      "ms": "باب فيمن أسلم على يديه أحد ولم يترك وارثا",
-      "en": "باب فيمن أسلم على يديه أحد ولم يترك وارثا"
+      "ms": "Tentang orang yang bersaksi atas tangan seseorang yang tidak meninggalkan ahli waris",
+      "en": "Regarding a witness testifying to the hands of someone who died without leaving a heir"
     },
     "arabic": "«عن عمرو بن العاص أنه أتى رسول الله - صلى الله عليه وسلم - فقال: إن رجلا أسلم على يدي وله مال وقد مات. قال: \" فلك ميراثه» \".\nرواه الطبراني من رواية بقية قال: حدثني كثير بن مرة، فإن كان سمع منه فالحديث صحيح.",
     "takhrij": "رواه الطبراني من رواية بقية قال: حدثني كثير بن مرة، فإن كان سمع منه فالحديث صحيح.",
@@ -1845,13 +2077,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني من رواية بقية قال: حدثني كثير بن مرة، فإن كان سمع منه فالحديث صحيح.",
-        "grade_ar": "رواه الطبراني من رواية بقية قال: حدثني كثير بن مرة، فإن كان سمع منه فالحديث صحيح."
+        "grade_ar": "رواه الطبراني من رواية بقية قال: حدثني كثير بن مرة، فإن كان سمع منه فالحديث صحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 7191,
       "qudsi": 7191
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1865,8 +2101,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعطى عطية ثم ورثها",
-      "ms": "باب فيمن أعطى عطية ثم ورثها",
-      "en": "باب فيمن أعطى عطية ثم ورثها"
+      "ms": "Tentang orang yang memberikan hadiah kemudian mewarisi hadiah tersebut",
+      "en": "About a person who gave a gift and then inherited it"
     },
     "arabic": "عن جابر بن عبد الله «أن رجلا من الأنصار أعطى أمه حديقة من نخل حياتها، فماتت فجاء إخوته فقالوا: نحن فيها شرع سواء. فأبى فاختصموا إلى رسول الله - صلى الله عليه وسلم - فقسمه بينهم ميراثا».\nقلت: رواه أبو داود بغير سياقه.\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "قلت: رواه أبو داود بغير سياقه.\nرواه أحمد، ورجاله رجال الصحيح.",
@@ -1876,13 +2112,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه أبو داود بغير سياقه.\nرواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: رواه أبو داود بغير سياقه.\nرواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: رواه أبو داود بغير سياقه.\nرواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7192,
       "qudsi": 7192
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1896,8 +2136,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعطى عطية ثم ورثها",
-      "ms": "باب فيمن أعطى عطية ثم ورثها",
-      "en": "باب فيمن أعطى عطية ثم ورثها"
+      "ms": "Tentang orang yang memberikan hadiah kemudian mewarisi hadiah tersebut",
+      "en": "About a person who gave a gift and then inherited it"
     },
     "arabic": "وعن عبد الله بن عمرو «أن رجلا قال: يا رسول الله إني أعطيت أمي حديقة في حياتها، وإنها توفيت، ولم تدع وارثا غيري؟ فقال رسول الله - صلى الله عليه وسلم - أحسبه قال: \" إن الله تبارك وتعالى رد عليك حديقتك وقبل صدقتك» \".\nرواه البزار، وإسناده حسن.",
     "takhrij": "رواه البزار، وإسناده حسن.",
@@ -1907,13 +2147,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وإسناده حسن.",
-        "grade_ar": "رواه البزار، وإسناده حسن."
+        "grade_ar": "رواه البزار، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 7193,
       "qudsi": 7193
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1927,8 +2171,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعطى عطية ثم ورثها",
-      "ms": "باب فيمن أعطى عطية ثم ورثها",
-      "en": "باب فيمن أعطى عطية ثم ورثها"
+      "ms": "Tentang orang yang memberikan hadiah kemudian mewarisi hadiah tersebut",
+      "en": "About a person who gave a gift and then inherited it"
     },
     "arabic": "وعن سنان بن مسلمة «أن رجلا من المهاجرين تصدق بأرض (له) عظيمة على أمه فماتت وليس لها وارث غيره، فأتى النبي - صلى الله عليه وسلم - فقال: إن أمي فلانة كانت من أحب الناس\nإلي وأعزه علي، وإني تصدقت عليها بأرض (لي) عظيمة فماتت وليس لها وارث غيري، فكيف تأمرني أن أصنع بها؟ فقال: \" أوجب الله أجرك ورد عليك أرضك، اصنع ما شئت» \".\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1938,13 +2182,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 7194,
       "qudsi": 7194
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1958,8 +2206,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعطى عطية ثم ورثها",
-      "ms": "باب فيمن أعطى عطية ثم ورثها",
-      "en": "باب فيمن أعطى عطية ثم ورثها"
+      "ms": "Tentang orang yang memberikan hadiah kemudian mewarisi hadiah tersebut",
+      "en": "About a person who gave a gift and then inherited it"
     },
     "arabic": "وعن عبادة - يعني ابن الصامت - «أن رجلا أتى النبي - صلى الله عليه وسلم - فقال: يا رسول الله كل شيء لي فهو صدقة إلا فرسي. وكانت له أرض فقبضها رسول الله - صلى الله عليه وسلم - فجعلها في الأوفاض، فجاء أبواه، فقالا: يا رسول الله أطعمنا من صدقة ابننا ما لنا شيء، وإنا لنطوف مع الأوفاض. فأخذها رسول الله - صلى الله عليه وسلم - ورجعها إليهما، فماتا فورثها ابنهما الذي كان تصدق بها، فأتى النبي - صلى الله عليه وسلم - فقال: يا رسول الله صدقتي التي كنت تصدقت بها فدفعتها إلى والدي فماتا فورثتهما أفحلال هي لي؟ قال: \" نعم فكلها هنيئا» \".\nرواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
     "takhrij": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
@@ -1969,13 +2217,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
-        "grade_ar": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة."
+        "grade_ar": "رواه الطبراني. وإسحاق بن يحيى لم يدرك عبادة.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 7195,
       "qudsi": 7195
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1989,8 +2241,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعطى عطية ثم ورثها",
-      "ms": "باب فيمن أعطى عطية ثم ورثها",
-      "en": "باب فيمن أعطى عطية ثم ورثها"
+      "ms": "Tentang orang yang memberikan hadiah kemudian mewarisi hadiah tersebut",
+      "en": "About a person who gave a gift and then inherited it"
     },
     "arabic": "وعن بشر بن محمد بن عبد الله بن زيد الذي أدى النداء عن أبيه قال: «تصدق عبد الله بن زيد بمال لم يكن له مال غيره، وكان يعيش فيه هو وولده فدفعه إلى رسول الله - صلى الله عليه وسلم - فجاء أبوه إلى رسول الله - صلى الله عليه وسلم - فقال: يا رسول الله إن عبد الله بن زيد تصدق بماله، وهو الذي كان يعيش فيه. فدعا رسول الله - صلى الله عليه وسلم - عبد الله بن زيد فقال: \" إن الله عز وجل قد قبل صدقتك فردها ميراثا على أبويك» \".\nقال بشير: فتوارثناها.\nرواه الطبراني. وبشير هذا لم أجد من ترجمه. وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني. وبشير هذا لم أجد من ترجمه. وبقية رجاله رجال الصحيح.",
@@ -2000,13 +2252,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني. وبشير هذا لم أجد من ترجمه. وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني. وبشير هذا لم أجد من ترجمه. وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني. وبشير هذا لم أجد من ترجمه. وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 7196,
       "qudsi": 7196
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2020,8 +2276,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أعطى عطية ثم ورثها",
-      "ms": "باب فيمن أعطى عطية ثم ورثها",
-      "en": "باب فيمن أعطى عطية ثم ورثها"
+      "ms": "Tentang orang yang memberikan hadiah kemudian mewarisi hadiah tersebut",
+      "en": "About a person who gave a gift and then inherited it"
     },
     "arabic": "وعن أبي هريرة «أن رجلا من الأنصار أتى رسول الله - صلى الله عليه وسلم - فقال: يا رسول الله مالي كله صدقة. قال: فافتقر أبواه حتى جلسا مع الأوفاض، ثم جاءا إلى رسول الله - صلى الله عليه وسلم - فقالا: يا رسول الله كان ابننا أكثر الأنصار مالا فتصدق بماله وافتقرنا حتى جلسنا مع الأوفاض. قال: \" صدقة ابنكما رد عليكما \".\nثم توفيا فأرسل رسول الله - صلى الله عليه وسلم - إلى ابنهما: \" أن اردد الصدقة، فإن الصدقة لا تورث، ولا تعتمر».\nرواه الطبراني في الأوسط، وفيه إسحاق بن عبد الله بن أبي فروة، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه إسحاق بن عبد الله بن أبي فروة، وهو متروك.",
@@ -2031,12 +2287,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه إسحاق بن عبد الله بن أبي فروة، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه إسحاق بن عبد الله بن أبي فروة، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه إسحاق بن عبد الله بن أبي فروة، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 7197,
       "qudsi": 7197
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   }
 ]

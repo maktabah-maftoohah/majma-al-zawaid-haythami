@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب في عشر ذي الحجة",
-      "ms": "باب في عشر ذي الحجة",
-      "en": "باب في عشر ذي الحجة"
+      "ms": "Malam-Malam Dua puluh Sya'ban",
+      "en": "20th of Shawwal"
     },
     "arabic": "عن أبي عبد الله مولى عبد الله بن عمرو قال: حدثنا عبد الله بن عمرو - ونحن نطوف بالبيت - قال: قال رسول الله - صلى الله عليه وسلم -: \" «ما من أيام العمل أحب إلى الله فيهن من هذه الأيام \". قيل: ولا الجهاد في سبيل الله؟ قال: \" ولا الجهاد في سبيل الله إلا من خرج بنفسه وماله، ثم لم يرجع حتى تهراق مهجة دمه» \". قال عبدة: هي أيام العشر.",
     "takhrij": "",
@@ -36,8 +36,8 @@
     },
     "chapter_title": {
       "ar": "باب في عشر ذي الحجة",
-      "ms": "باب في عشر ذي الحجة",
-      "en": "باب في عشر ذي الحجة"
+      "ms": "Malam-Malam Dua puluh Sya'ban",
+      "en": "20th of Shawwal"
     },
     "arabic": "وفي رواية: كنت عند رسول الله - صلى الله عليه وسلم - قال: فذكرت الأعمال فقال: \" «ما من أيام العمل فيهن أحب إلى الله من هذه العشر» \". فذكر نحوه.\nرواه أحمد، والطبراني في الكبير كل منهما بإسنادين، ورجال أحدهما ثقات.",
     "takhrij": "رواه أحمد، والطبراني في الكبير كل منهما بإسنادين، ورجال أحدهما ثقات.",
@@ -47,13 +47,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير كل منهما بإسنادين، ورجال أحدهما ثقات.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير كل منهما بإسنادين، ورجال أحدهما ثقات."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير كل منهما بإسنادين، ورجال أحدهما ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 5930,
       "qudsi": 5930
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -67,8 +71,8 @@
     },
     "chapter_title": {
       "ar": "باب في عشر ذي الحجة",
-      "ms": "باب في عشر ذي الحجة",
-      "en": "باب في عشر ذي الحجة"
+      "ms": "Malam-Malam Dua puluh Sya'ban",
+      "en": "20th of Shawwal"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: قال رسول الله - صلى الله عليه وسلم -: \" «ما من أيام العمل فيها أفضل من أيام العشر \". قيل: ولا الجهاد في سبيل الله؟ قال: \" ولا الجهاد في سبيل الله» \".\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -78,13 +82,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5931,
       "qudsi": 5931
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -98,8 +106,8 @@
     },
     "chapter_title": {
       "ar": "باب في عشر ذي الحجة",
-      "ms": "باب في عشر ذي الحجة",
-      "en": "باب في عشر ذي الحجة"
+      "ms": "Malam-Malam Dua puluh Sya'ban",
+      "en": "20th of Shawwal"
     },
     "arabic": "وعن ابن عباس - رضي الله عنهما - قال: قال رسول الله - صلى الله عليه وسلم -:\n\" «ما من أيام أعظم عند الله، ولا أحب إلى الله العمل فيهن من أيام العشر فأكثروا فيهن من التسبيح، والتهليل، والتحميد، والتكبير» \".\nقلت: هو في الصحيح باختصار التسبيح، وغيره.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "قلت: هو في الصحيح باختصار التسبيح، وغيره.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -109,13 +117,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هو في الصحيح باختصار التسبيح، وغيره.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: هو في الصحيح باختصار التسبيح، وغيره.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: هو في الصحيح باختصار التسبيح، وغيره.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5932,
       "qudsi": 5932
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -129,8 +141,8 @@
     },
     "chapter_title": {
       "ar": "باب في عشر ذي الحجة",
-      "ms": "باب في عشر ذي الحجة",
-      "en": "باب في عشر ذي الحجة"
+      "ms": "Malam-Malam Dua puluh Sya'ban",
+      "en": "20th of Shawwal"
     },
     "arabic": "وعن جابر أن رسول الله - صلى الله عليه وسلم - قال: \" «أفضل أيام الدنيا أيام العشر \" - يعني عشر ذي الحجة - قيل: ولا مثلهن في سبيل الله؟ قال: \" ولا مثلهن في سبيل الله إلا رجل عفر وجهه في التراب \". وذكر يوم عرفة فقال: \" يوم مباهاة» \" فذكر الحديث. وقد تقدم بطوله.\nرواه البزار، وإسناده حسن، ورجاله ثقات.",
     "takhrij": "رواه البزار، وإسناده حسن، ورجاله ثقات.",
@@ -140,13 +152,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وإسناده حسن، ورجاله ثقات.",
-        "grade_ar": "رواه البزار، وإسناده حسن، ورجاله ثقات."
+        "grade_ar": "رواه البزار، وإسناده حسن، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai). Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 5933,
       "qudsi": 5933
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -160,8 +176,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الأضحية وشهود ذبحها",
-      "ms": "باب فضل الأضحية وشهود ذبحها",
-      "en": "باب فضل الأضحية وشهود ذبحها"
+      "ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+      "en": "Attributes of the Quraysh and their Hadiths"
     },
     "arabic": "عن أبي سعيد قال: قال رسول الله - صلى الله عليه وسلم -: \" «يا فاطمة قومي إلى أضحيتك فاشهديها، فإن لك بكل قطرة تقطر من دمها أن يغفر لك ما سلف من ذنوبك \". قالت: يا رسول الله، ألنا خاصة أهل البيت، أو لنا وللمسلمين؟ قال: \" بل لنا وللمسلمين» \".\nرواه البزار، وفيه عطية بن قيس، وفيه كلام كثير، وقد وثق.",
     "takhrij": "رواه البزار، وفيه عطية بن قيس، وفيه كلام كثير، وقد وثق.",
@@ -171,13 +187,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه عطية بن قيس، وفيه كلام كثير، وقد وثق.",
-        "grade_ar": "رواه البزار، وفيه عطية بن قيس، وفيه كلام كثير، وقد وثق."
+        "grade_ar": "رواه البزار، وفيه عطية بن قيس، وفيه كلام كثير، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 5934,
       "qudsi": 5934
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -191,8 +211,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الأضحية وشهود ذبحها",
-      "ms": "باب فضل الأضحية وشهود ذبحها",
-      "en": "باب فضل الأضحية وشهود ذبحها"
+      "ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+      "en": "Attributes of the Quraysh and their Hadiths"
     },
     "arabic": "وعن عمران بن حصين رضي الله عنه قال: قال رسول الله - صلى الله عليه وسلم -: \" «يا فاطمة، قومي فاشهدي أضحيتك، فإنه يغفر لك بأول قطرة من دمها كل ذنب عملتيه وقولي: إن صلاتي ونسكي ومحياي ومماتي لله رب العالمين لا شريك له وبذلك أمرت وأنا من المسلمين \". قال عمران: يا رسول الله، هذا لك ولأهل بيتك خاصة - فأهل ذلك أنتم - أو للمسلمين عامة؟ قال: \" بل للمسلمين عامة» \".\nرواه الطبراني في الكبير، والأوسط، وفيه أبو حمزة الثمالي، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير، والأوسط، وفيه أبو حمزة الثمالي، وهو ضعيف.",
@@ -202,13 +222,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، والأوسط، وفيه أبو حمزة الثمالي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير، والأوسط، وفيه أبو حمزة الثمالي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير، والأوسط، وفيه أبو حمزة الثمالي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5935,
       "qudsi": 5935
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -222,8 +246,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الأضحية وشهود ذبحها",
-      "ms": "باب فضل الأضحية وشهود ذبحها",
-      "en": "باب فضل الأضحية وشهود ذبحها"
+      "ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+      "en": "Attributes of the Quraysh and their Hadiths"
     },
     "arabic": "وعن علي، عن النبي - صلى الله عليه وسلم - قال: \" «أيها الناس ضحوا واحتسبوا بدمائها، فإن الدم، وإن وقع في الأرض، فإنه يقع في حرز الله عز وجل» \".\nرواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك الحديث.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك الحديث.",
@@ -233,13 +257,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك الحديث.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك الحديث."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عمرو بن الحصين العقيلي، وهو متروك الحديث.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 5936,
       "qudsi": 5936
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -253,8 +281,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الأضحية وشهود ذبحها",
-      "ms": "باب فضل الأضحية وشهود ذبحها",
-      "en": "باب فضل الأضحية وشهود ذبحها"
+      "ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+      "en": "Attributes of the Quraysh and their Hadiths"
     },
     "arabic": "وعن حسن بن علي - رضي الله عنهما - قال: قال رسول الله - صلى الله عليه وسلم -: \" «من ضحى طيبة نفسه محتسبا لأضحيته كانت له حجابا من النار» \".\nرواه الطبراني في الكبير، وفيه سليمان بن عمرو النخعي، وهو كذاب.",
     "takhrij": "رواه الطبراني في الكبير، وفيه سليمان بن عمرو النخعي، وهو كذاب.",
@@ -264,13 +292,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه سليمان بن عمرو النخعي، وهو كذاب.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه سليمان بن عمرو النخعي، وهو كذاب."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه سليمان بن عمرو النخعي، وهو كذاب.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 5937,
       "qudsi": 5937
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -284,8 +316,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الأضحية وشهود ذبحها",
-      "ms": "باب فضل الأضحية وشهود ذبحها",
-      "en": "باب فضل الأضحية وشهود ذبحها"
+      "ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+      "en": "Attributes of the Quraysh and their Hadiths"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «ما أنفقت الورق في شيء أحب إلى الله من نحير ينحر في يوم عيد» \".\nرواه الطبراني في الكبير، وفيه إبراهيم بن يزيد الخوزي، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير، وفيه إبراهيم بن يزيد الخوزي، وهو ضعيف.",
@@ -295,13 +327,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه إبراهيم بن يزيد الخوزي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه إبراهيم بن يزيد الخوزي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه إبراهيم بن يزيد الخوزي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5938,
       "qudsi": 5938
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -315,8 +351,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الأضحية وشهود ذبحها",
-      "ms": "باب فضل الأضحية وشهود ذبحها",
-      "en": "باب فضل الأضحية وشهود ذبحها"
+      "ms": "Sifat-sifat Umat Quraysh dan Hadis-hadisnya",
+      "en": "Attributes of the Quraysh and their Hadiths"
     },
     "arabic": "وعن ابن عباس - رضي الله عنهما - قال: قال رسول الله - صلى الله عليه وسلم - في يوم أضحى: \" «ما عمل آدمي في هذا اليوم أفضل من دم يهراق إلا أن يكون رحما توصل» \".\nرواه الطبراني في الكبير، وفيه يحيى بن الحسن الخشني (*)، وهو ضعيف، وقد وثقه جماعة.",
     "takhrij": "رواه الطبراني في الكبير، وفيه يحيى بن الحسن الخشني (*)، وهو ضعيف، وقد وثقه جماعة.",
@@ -326,13 +362,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه يحيى بن الحسن الخشني (*)، وهو ضعيف، وقد وثقه جماعة.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه يحيى بن الحسن الخشني (*)، وهو ضعيف، وقد وثقه جماعة."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه يحيى بن الحسن الخشني (*)، وهو ضعيف، وقد وثقه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5939,
       "qudsi": 5939
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -346,8 +386,8 @@
     },
     "chapter_title": {
       "ar": "باب في الأضحية",
-      "ms": "باب في الأضحية",
-      "en": "باب في الأضحية"
+      "ms": "Pendengaran tentang Ketaatannya kepada Rasulullah",
+      "en": "Saying about His Obedience to the Messenger of Allah"
     },
     "arabic": "عن حبيب بن مخنف قال: «انتهيت إلى النبي - صلى الله عليه وسلم - يوم عرفة، وهو يقول: \" هل تعرفونها؟ \". قال: فما أدري ما رجعوا إليه. فقال النبي - صلى الله عليه وسلم -: \" على أهل كل بيت أن يذبحوا شاة في كل رجب، وكل أضحى شاة» \".\nرواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
     "takhrij": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
@@ -357,13 +397,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
-        "grade_ar": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف."
+        "grade_ar": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5940,
       "qudsi": 5940
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -377,8 +421,8 @@
     },
     "chapter_title": {
       "ar": "باب في الأضحية",
-      "ms": "باب في الأضحية",
-      "en": "باب في الأضحية"
+      "ms": "Pendengaran tentang Ketaatannya kepada Rasulullah",
+      "en": "Saying about His Obedience to the Messenger of Allah"
     },
     "arabic": "وعن أبي هريرة «أن رسول الله - صلى الله عليه وسلم - نهى عن العتيرة»، وكانت ذبيحة يذبحونها في رجب فنهاهم عنها وأمرهم بالأضحية.\nقلت: له في الصحيح وغيره النهي عن العتيرة فقط بغير سياقه أيضا.\nرواه البزار، وفيه ابن لهيعة، وحديثه حسن.",
     "takhrij": "قلت: له في الصحيح وغيره النهي عن العتيرة فقط بغير سياقه أيضا.\nرواه البزار، وفيه ابن لهيعة، وحديثه حسن.",
@@ -388,13 +432,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له في الصحيح وغيره النهي عن العتيرة فقط بغير سياقه أيضا.\nرواه البزار، وفيه ابن لهيعة، وحديثه حسن.",
-        "grade_ar": "قلت: له في الصحيح وغيره النهي عن العتيرة فقط بغير سياقه أيضا.\nرواه البزار، وفيه ابن لهيعة، وحديثه حسن."
+        "grade_ar": "قلت: له في الصحيح وغيره النهي عن العتيرة فقط بغير سياقه أيضا.\nرواه البزار، وفيه ابن لهيعة، وحديثه حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 5941,
       "qudsi": 5941
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -408,8 +456,8 @@
     },
     "chapter_title": {
       "ar": "باب في الأضحية",
-      "ms": "باب في الأضحية",
-      "en": "باب في الأضحية"
+      "ms": "Pendengaran tentang Ketaatannya kepada Rasulullah",
+      "en": "Saying about His Obedience to the Messenger of Allah"
     },
     "arabic": "وعن حذيفة بن أسيد قال: رأيت أبا بكر وعمر - رضي الله عنهما - وما يضحيان مخافة يستن [بهما] فحملني أهلي على الجفاء بعد أن علمت من السنة حتى إني لأضحي عن كل.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -419,13 +467,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5942,
       "qudsi": 5942
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -439,8 +491,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يستحب من الألوان",
-      "ms": "باب ما يستحب من الألوان",
-      "en": "باب ما يستحب من الألوان"
+      "ms": "Pendengaran tentang Sifat Nabi dalam Hal-Hal yang Baik",
+      "en": "Saying About the Prophet's Nature in Certain Good Matters"
     },
     "arabic": "عن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «دم عفراء أحب إلى الله من دم سوداوين» \".\nرواه أحمد، وفيه أبو ثفال قال البخاري: فيه نظر.",
     "takhrij": "رواه أحمد، وفيه أبو ثفال قال البخاري: فيه نظر.",
@@ -450,13 +502,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه أبو ثفال قال البخاري: فيه نظر.",
-        "grade_ar": "رواه أحمد، وفيه أبو ثفال قال البخاري: فيه نظر."
+        "grade_ar": "رواه أحمد، وفيه أبو ثفال قال البخاري: فيه نظر.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 5943,
       "qudsi": 5943
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -470,8 +526,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يستحب من الألوان",
-      "ms": "باب ما يستحب من الألوان",
-      "en": "باب ما يستحب من الألوان"
+      "ms": "Pendengaran tentang Sifat Nabi dalam Hal-Hal yang Baik",
+      "en": "Saying About the Prophet's Nature in Certain Good Matters"
     },
     "arabic": "وعن كبيرة بنت سفيان -، وكانت قد أدركت الجاهلية، وكانت من المبايعات - قالت: قلت: يا رسول الله، إني قد وأدت أربع بنين [لي] في الجاهلية؟ قال: \" «اعتقي أربع رقبات» \". قالت: فأعتقت أبا سعيد، وابنيه ميسرة، وجبيرا، وأم ميسر. قالت: وقال لنا رسول الله - صلى الله عليه وسلم -: \" «دم عفراء أزكى عند الله من دم سوداوين» \".\nرواه الطبراني في الكبير، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
@@ -481,13 +537,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه محمد بن سليمان بن مسمول، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه محمد بن سليمان بن مسمول، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5944,
       "qudsi": 5944
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -501,8 +561,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الضأن",
-      "ms": "باب فضل الضأن",
-      "en": "باب فضل الضأن"
+      "ms": "Pendengaran tentang Sifat-Sifat yang Baik dalam Islam",
+      "en": "Saying About Good Attributes in Islam"
     },
     "arabic": "عن أبي هريرة أن النبي - صلى الله عليه وسلم - قال: \" «الجذع من الضأن خير من السيد من المعز» \".\nقال داود: السيد: الجليل.\nرواه أحمد، وفيه أبو ثفال. قال البخاري: فيه نظر.",
     "takhrij": "رواه أحمد، وفيه أبو ثفال. قال البخاري: فيه نظر.",
@@ -512,13 +572,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه أبو ثفال. قال البخاري: فيه نظر.",
-        "grade_ar": "رواه أحمد، وفيه أبو ثفال. قال البخاري: فيه نظر."
+        "grade_ar": "رواه أحمد، وفيه أبو ثفال. قال البخاري: فيه نظر.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 5945,
       "qudsi": 5945
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -532,8 +596,8 @@
     },
     "chapter_title": {
       "ar": "باب فضل الضأن",
-      "ms": "باب فضل الضأن",
-      "en": "باب فضل الضأن"
+      "ms": "Pendengaran tentang Sifat-Sifat yang Baik dalam Islam",
+      "en": "Saying About Good Attributes in Islam"
     },
     "arabic": "وعن أبي هريرة\nقال: جاء [جبريل] إلى النبي - صلى الله عليه وسلم - يوم الأضحى فقال: \" كيف رأيت نسكنا هذا؟ فقال: يباهي بها أهل السماء. واعلم - يا محمد - أن الجذع من الضأن خير من السيد من المعز واعلم - يا محمد - أن الجذع من الضأن خير من السيد من البقر والإبل. ولو علم الله تبارك وتعالى أفضل منه لفدى به إبراهيم - صلى الله عليه وسلم -.\nرواه البزار، وفيه إسحاق الحنيني، وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه إسحاق الحنيني، وهو ضعيف.",
@@ -543,13 +607,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه إسحاق الحنيني، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه إسحاق الحنيني، وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه إسحاق الحنيني، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5946,
       "qudsi": 5946
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -563,8 +631,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجتنب من العيوب",
-      "ms": "باب ما يجتنب من العيوب",
-      "en": "باب ما يجتنب من العيوب"
+      "ms": "Pendengaran tentang Sifat-Sifat yang Buruk dalam Islam",
+      "en": "Saying About Bad Attributes in Islam"
     },
     "arabic": "عن حذيفة قال: «أمرنا رسول الله - صلى الله عليه وسلم - أن نستشرف العين، والأذن».\nرواه البزار، والطبراني في الأوسط، وفيه محمد بن كثير القرشي الملائي وثقه ابن معين، وضعفه جماعة.",
     "takhrij": "رواه البزار، والطبراني في الأوسط، وفيه محمد بن كثير القرشي الملائي وثقه ابن معين، وضعفه جماعة.",
@@ -574,13 +642,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الأوسط، وفيه محمد بن كثير القرشي الملائي وثقه ابن معين، وضعفه جماعة.",
-        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه محمد بن كثير القرشي الملائي وثقه ابن معين، وضعفه جماعة."
+        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه محمد بن كثير القرشي الملائي وثقه ابن معين، وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5947,
       "qudsi": 5947
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -594,8 +666,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجتنب من العيوب",
-      "ms": "باب ما يجتنب من العيوب",
-      "en": "باب ما يجتنب من العيوب"
+      "ms": "Pendengaran tentang Sifat-Sifat yang Buruk dalam Islam",
+      "en": "Saying About Bad Attributes in Islam"
     },
     "arabic": "وعن ابن مسعود قال: قال رسول الله صلى الله عليه وسلم: \" «لا نضحي بمقابلة، ولا مدابرة، ولا شرقاء، ولا خرقاء العين والأذن» \".\nرواه الطبراني في الكبير وفيه: عبد الغفار بن القاسم، وهو متروك.",
     "takhrij": "رواه الطبراني في الكبير وفيه: عبد الغفار بن القاسم، وهو متروك.",
@@ -605,13 +677,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير وفيه: عبد الغفار بن القاسم، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الكبير وفيه: عبد الغفار بن القاسم، وهو متروك."
+        "grade_ar": "رواه الطبراني في الكبير وفيه: عبد الغفار بن القاسم، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 5948,
       "qudsi": 5948
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -625,8 +701,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجتنب من العيوب",
-      "ms": "باب ما يجتنب من العيوب",
-      "en": "باب ما يجتنب من العيوب"
+      "ms": "Pendengaran tentang Sifat-Sifat yang Buruk dalam Islam",
+      "en": "Saying About Bad Attributes in Islam"
     },
     "arabic": "وعن أبي مسعود قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا يجوز من البدن العوراء، ولا العجفاء، ولا الجرباء، ولا المصطلمة أطباؤها» \".\nرواه الطبراني في الأوسط.\nوالأطباء - بالمهملة -: الضروع. أي المقطوعة ضروعها.\nوفيه علي بن عاصم بن صهيب، وفيه ضعف، وقد وثق.",
     "takhrij": "رواه الطبراني في الأوسط.",
@@ -636,13 +712,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط.",
-        "grade_ar": "رواه الطبراني في الأوسط."
+        "grade_ar": "رواه الطبراني في الأوسط.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5949,
       "qudsi": 5949
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -656,8 +736,8 @@
     },
     "chapter_title": {
       "ar": "باب تفرقة الضحايا",
-      "ms": "باب تفرقة الضحايا",
-      "en": "باب تفرقة الضحايا"
+      "ms": "TABTARUQAH SYAHADAH",
+      "en": "TABSEPARATION OF SACRIFICE"
     },
     "arabic": "«عن عبد الله بن زيد أنه شهد النبي - صلى الله عليه وسلم - عند المنحر هو ورجل من الأنصار فقسم رسول الله - صلى الله عليه وسلم - ضحايا فلم يصبه، ولا صاحبه شيء، وحلق رأسه في ثوبه وأعطى فقسم منه على رجال وقلم أظفاره فأعطى صاحبه من شعره، فإنه عندنا لمخضوب بالحناء والكتم».",
     "takhrij": "",
@@ -681,8 +761,8 @@
     },
     "chapter_title": {
       "ar": "باب تفرقة الضحايا",
-      "ms": "باب تفرقة الضحايا",
-      "en": "باب تفرقة الضحايا"
+      "ms": "TABTARUQAH SYAHADAH",
+      "en": "TABSEPARATION OF SACRIFICE"
     },
     "arabic": "وفي رواية: «أنه شهد النبي - صلى الله عليه وسلم - عند المنحر ورجل من قريش، وهو يقسم أضاحي فلم يصبه شيء، ولا صاحبه فحلق رسول الله - صلى الله عليه وسلم - رأسه في ثوب فأعطاه فقسم على رجال». - فذكر نحوه.\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -692,13 +772,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5951,
       "qudsi": 5951
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -712,8 +796,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجزئ في الأضحية",
-      "ms": "باب ما يجزئ في الأضحية",
-      "en": "باب ما يجزئ في الأضحية"
+      "ms": "TABMASA YANG BERKADAR",
+      "en": "ZAKAR WHICH IS ACCEPTABLE"
     },
     "arabic": "عن أم بلال أن رسول الله - صلى الله عليه وسلم - قال: \" «ضحوا بالجذع من الضأن، فإنه جائز» \".\nرواه أحمد، والطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، ورجاله ثقات.",
@@ -723,13 +807,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5952,
       "qudsi": 5952
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -743,8 +831,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجزئ في الأضحية",
-      "ms": "باب ما يجزئ في الأضحية",
-      "en": "باب ما يجزئ في الأضحية"
+      "ms": "TABMASA YANG BERKADAR",
+      "en": "ZAKAR WHICH IS ACCEPTABLE"
     },
     "arabic": "وعن ابن عباس «أن النبي - صلى الله عليه وسلم - بعث بغنم إلى سعد بن أبي وقاص يقسمها بين أصحابه»، وكانوا يتمتعون فبقي منها تيس، فضحى به سعد بن أبي وقاص في تمتعه.\nرواه الطبراني في الكبير،\nورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير،",
@@ -754,13 +842,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير،",
-        "grade_ar": "رواه الطبراني في الكبير،"
+        "grade_ar": "رواه الطبراني في الكبير،",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5953,
       "qudsi": 5953
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -774,8 +866,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجزئ في الأضحية",
-      "ms": "باب ما يجزئ في الأضحية",
-      "en": "باب ما يجزئ في الأضحية"
+      "ms": "TABMASA YANG BERKADAR",
+      "en": "ZAKAR WHICH IS ACCEPTABLE"
     },
     "arabic": "وعن ابن عباس «أن رسول الله - صلى الله عليه وسلم - أعطى سعد بن أبي وقاص جذعا من المعز فأمره أن يضحي به».\nرواه الطبراني في الكبير، والأوسط، وفيه ابن لهيعة، وفيه ضعف، ولكنه حسن الحديث مع ذلك.",
     "takhrij": "رواه الطبراني في الكبير، والأوسط، وفيه ابن لهيعة، وفيه ضعف، ولكنه حسن الحديث مع ذلك.",
@@ -785,13 +877,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، والأوسط، وفيه ابن لهيعة، وفيه ضعف، ولكنه حسن الحديث مع ذلك.",
-        "grade_ar": "رواه الطبراني في الكبير، والأوسط، وفيه ابن لهيعة، وفيه ضعف، ولكنه حسن الحديث مع ذلك."
+        "grade_ar": "رواه الطبراني في الكبير، والأوسط، وفيه ابن لهيعة، وفيه ضعف، ولكنه حسن الحديث مع ذلك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5954,
       "qudsi": 5954
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -805,8 +901,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجزئ في الأضحية",
-      "ms": "باب ما يجزئ في الأضحية",
-      "en": "باب ما يجزئ في الأضحية"
+      "ms": "TABMASA YANG BERKADAR",
+      "en": "ZAKAR WHICH IS ACCEPTABLE"
     },
     "arabic": "وعن محمد بن سيرين أن عمران بن حصين قال: أضحي بجذع أحب إلي من أن أضحي بهرم أليه أحق بالفتى أو الكرم.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -816,13 +912,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5955,
       "qudsi": 5955
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -836,8 +936,8 @@
     },
     "chapter_title": {
       "ar": "باب ما يجزئ في الأضحية",
-      "ms": "باب ما يجزئ في الأضحية",
-      "en": "باب ما يجزئ في الأضحية"
+      "ms": "TABMASA YANG BERKADAR",
+      "en": "ZAKAR WHICH IS ACCEPTABLE"
     },
     "arabic": "وعن أبي هريرة قال: كنا مع رسول الله - صلى الله عليه وسلم - جلوسا فجاءه رجل فدخل بجذع من المعز سمين سيد، وجذع من الضأن مهزول خسيس فقال: يا رسول الله، هذا الجذع من الضأن مهزول خسيس، وهذا جذع من المعز سمين سيد، وهو خيرهما أفأضحي به؟ قال: \" «ضح به، فإن لله الخير» \".\nرواه أبو يعلى من رواية حنش العبدي، ولم أجد من ترجمه.",
     "takhrij": "رواه أبو يعلى من رواية حنش العبدي، ولم أجد من ترجمه.",
@@ -847,13 +947,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى من رواية حنش العبدي، ولم أجد من ترجمه.",
-        "grade_ar": "رواه أبو يعلى من رواية حنش العبدي، ولم أجد من ترجمه."
+        "grade_ar": "رواه أبو يعلى من رواية حنش العبدي، ولم أجد من ترجمه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la.",
+        "grade_en": "Narrated by Musnad Abu Ya'la."
       }
     ],
     "numbering": {
       "universal": 5956,
       "qudsi": 5956
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -867,8 +971,8 @@
     },
     "chapter_title": {
       "ar": "باب في البقرة والبدنة",
-      "ms": "باب في البقرة والبدنة",
-      "en": "باب في البقرة والبدنة"
+      "ms": "TABBAHYUQ DAN BUDANAH",
+      "en": "TABTHE COW AND OTHER ANIMALS"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - عن النبي - صلى الله عليه وسلم - قال: \" «البقرة عن سبعة، والجزور عن سبعة في الأضاحي» \".\nرواه الطبراني في الثلاثة، وفيه حفص بن جميع، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الثلاثة، وفيه حفص بن جميع، وهو ضعيف.",
@@ -878,13 +982,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الثلاثة، وفيه حفص بن جميع، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الثلاثة، وفيه حفص بن جميع، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الثلاثة، وفيه حفص بن جميع، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Tiga Mu'jam at-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani's Three Mu'jams. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5957,
       "qudsi": 5957
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Tiga Mu'jam at-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani's Three Mu'jams. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -898,8 +1006,8 @@
     },
     "chapter_title": {
       "ar": "باب في البقرة والبدنة",
-      "ms": "باب في البقرة والبدنة",
-      "en": "باب في البقرة والبدنة"
+      "ms": "TABBAHYUQ DAN BUDANAH",
+      "en": "TABTHE COW AND OTHER ANIMALS"
     },
     "arabic": "وعن ابن عباس - رضي الله عنهما - قال: «أشرك رسول الله - صلى الله عليه وسلم - بين أصحابه يوم الحديبية سبعة في بقرة».\nرواه البزار، وفيه ليث بن أبي سليم، وهو ثقة، ولكنه مدلس.",
     "takhrij": "رواه البزار، وفيه ليث بن أبي سليم، وهو ثقة، ولكنه مدلس.",
@@ -909,13 +1017,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه ليث بن أبي سليم، وهو ثقة، ولكنه مدلس.",
-        "grade_ar": "رواه البزار، وفيه ليث بن أبي سليم، وهو ثقة، ولكنه مدلس."
+        "grade_ar": "رواه البزار، وفيه ليث بن أبي سليم، وهو ثقة، ولكنه مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 5958,
       "qudsi": 5958
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -929,8 +1041,8 @@
     },
     "chapter_title": {
       "ar": "باب في البقرة والبدنة",
-      "ms": "باب في البقرة والبدنة",
-      "en": "باب في البقرة والبدنة"
+      "ms": "TABBAHYUQ DAN BUDANAH",
+      "en": "TABTHE COW AND OTHER ANIMALS"
     },
     "arabic": "وعن ابن عباس «أن رسول الله - صلى الله عليه وسلم - ألف بين نسائه في بقرة في الأضحى».\nرواه الطبراني في الكبير، وفيه ابن لهيعة، وفيه كلام، وحديثه حسن.",
     "takhrij": "رواه الطبراني في الكبير، وفيه ابن لهيعة، وفيه كلام، وحديثه حسن.",
@@ -940,13 +1052,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه ابن لهيعة، وفيه كلام، وحديثه حسن.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه ابن لهيعة، وفيه كلام، وحديثه حسن."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه ابن لهيعة، وفيه كلام، وحديثه حسن.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5959,
       "qudsi": 5959
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -960,8 +1076,8 @@
     },
     "chapter_title": {
       "ar": "باب في البقرة والبدنة",
-      "ms": "باب في البقرة والبدنة",
-      "en": "باب في البقرة والبدنة"
+      "ms": "TABBAHYUQ DAN BUDANAH",
+      "en": "TABTHE COW AND OTHER ANIMALS"
     },
     "arabic": "وعن عبد الله بن مسعود قال: قال رسول الله - صلى الله عليه وسلم -: \" «الجزور في الأضحى عن عشرة» \".\nرواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط.",
@@ -971,13 +1087,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5960,
       "qudsi": 5960
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -991,8 +1111,8 @@
     },
     "chapter_title": {
       "ar": "باب ما ينبغي من اللبس وغيره في العيد",
-      "ms": "باب ما ينبغي من اللبس وغيره في العيد",
-      "en": "باب ما ينبغي من اللبس وغيره في العيد"
+      "ms": "TABBAYAH YANG PAKAI BERSAMA-SAMA DALAM KENAID",
+      "en": "TABWHAT IS RECOMMENDED TO WEAR DURING EID"
     },
     "arabic": "عن الحسن بن علي قال: «أمرنا رسول الله - صلى الله عليه وسلم - أن نلبس أجود ما نجد، وأن نتطيب بأجود ما نجد، وأن نضحي بأسمن ما نجد. البقرة عن سبعة، والجزور عن عشرة، وأن نظهر وعلينا السكينة والوقار».\nرواه الطبراني في الكبير، وفيه عبد الله\nبن صالح قال عبد الملك بن شعيب بن الليث: ثقة مأمون. وضعفه أحمد، وجماعة.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عبد الله",
@@ -1002,13 +1122,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عبد الله",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله"
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5961,
       "qudsi": 5961
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1022,8 +1146,8 @@
     },
     "chapter_title": {
       "ar": "باب الاشتراك في الأضحية",
-      "ms": "باب الاشتراك في الأضحية",
-      "en": "باب الاشتراك في الأضحية"
+      "ms": "TABSYUKARAKAN DALAM SYAHADAH",
+      "en": "TABSHARING THE SACRIFICE"
     },
     "arabic": "عن أبي الأشد السلمي، عن أبيه، عن جده قال: كنت سابع سبعة مع رسول الله - صلى الله عليه وسلم - قال: «فأمرنا فجمع لكل منا درهم فاشترينا أضحية بسبعة الدراهم» فقلنا: يا رسول الله، لقد أغلينا بها. فقال النبي - صلى الله عليه وسلم -: \" «إن أفضل الضحايا أغلاها وأسمنها» \". فأمر رسول الله - صلى الله عليه وسلم - فأخذ رجل برجل، ورجل برجل، ورجل بيد، ورجل بيد، ورجل بقرن، ورجل بقرن، وذبح السابع، وكبرنا عليها جميعا.\nرواه أحمد، وأبو الأسد لم أجد من وثقه، ولا جرحه، وكذلك أبوه، وقيل: إن جده عمرو بن عبسة.\nقلت: وتأتي أحاديث في جواز ذلك في أضحية النبي - صلى الله عليه وسلم - إن شاء الله.",
     "takhrij": "رواه أحمد، وأبو الأسد لم أجد من وثقه، ولا جرحه، وكذلك أبوه، وقيل: إن جده عمرو بن عبسة.\nقلت: وتأتي أحاديث في جواز ذلك في أضحية النبي - صلى الله عليه وسلم - إن شاء الله.",
@@ -1033,13 +1157,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو الأسد لم أجد من وثقه، ولا جرحه، وكذلك أبوه، وقيل: إن جده عمرو بن عبسة.\nقلت: وتأتي أحاديث في جواز ذلك في أضحية النبي - صلى الله عليه وسلم - إن شاء الله.",
-        "grade_ar": "رواه أحمد، وأبو الأسد لم أجد من وثقه، ولا جرحه، وكذلك أبوه، وقيل: إن جده عمرو بن عبسة.\nقلت: وتأتي أحاديث في جواز ذلك في أضحية النبي - صلى الله عليه وسلم - إن شاء الله."
+        "grade_ar": "رواه أحمد، وأبو الأسد لم أجد من وثقه، ولا جرحه، وكذلك أبوه، وقيل: إن جده عمرو بن عبسة.\nقلت: وتأتي أحاديث في جواز ذلك في أضحية النبي - صلى الله عليه وسلم - إن شاء الله.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 5962,
       "qudsi": 5962
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1053,8 +1181,8 @@
     },
     "chapter_title": {
       "ar": "باب الاشتراك في الأضحية",
-      "ms": "باب الاشتراك في الأضحية",
-      "en": "باب الاشتراك في الأضحية"
+      "ms": "TABSYUKARAKAN DALAM SYAHADAH",
+      "en": "TABSHARING THE SACRIFICE"
     },
     "arabic": "وعن عبد الله بن هشام -، وقد أدرك النبي - صلى الله عليه وسلم -: «أن أمه أتت به النبي - صلى الله عليه وسلم - فمسح برأسه، ودعا له، وكان يضحي بالشاة الواحدة عن جميع أهله».\nقلت: هو في الصحيح، وغيره خلا ذكر الأضحية.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "قلت: هو في الصحيح، وغيره خلا ذكر الأضحية.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -1064,13 +1192,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هو في الصحيح، وغيره خلا ذكر الأضحية.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: هو في الصحيح، وغيره خلا ذكر الأضحية.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: هو في الصحيح، وغيره خلا ذكر الأضحية.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5963,
       "qudsi": 5963
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1084,8 +1216,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يشتري الأضحية ثم يستبدل بها",
-      "ms": "باب فيمن يشتري الأضحية ثم يستبدل بها",
-      "en": "باب فيمن يشتري الأضحية ثم يستبدل بها"
+      "ms": "TABBADAN YANG BELI SYAHADAH LAGI MENGUBALNYA",
+      "en": "TABWHOM BUYS A SACRIFICE THEN REPLACES IT"
     },
     "arabic": "عن ابن عباس في الرجل يشتري البدنة أو الأضحية فيبيعها ويشتري أسمن منها. فذكر رخصة.\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -1095,13 +1227,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5964,
       "qudsi": 5964
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1115,8 +1251,8 @@
     },
     "chapter_title": {
       "ar": "باب النحر يوم ينحرون والفطر يوم يفطرون",
-      "ms": "باب النحر يوم ينحرون والفطر يوم يفطرون",
-      "en": "باب النحر يوم ينحرون والفطر يوم يفطرون"
+      "ms": "TABQORQAN YAH YAMINAN YAH YAMUQAN",
+      "en": "TABTHE DAY OF SACRIFICE WHEN SACRIFICES ARE DONE AND DAY OF FASTING WHEN FASTING IS BROKEN"
     },
     "arabic": "عن عائشة، عن النبي - صلى الله عليه وسلم - قال: \" «النحر يوم ينحرون، والفطر يوم يفطرون» \".\nرواه الطبراني في الأوسط، وفيه يزيد بن عياض، وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه يزيد بن عياض، وهو متروك.",
@@ -1126,13 +1262,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه يزيد بن عياض، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه يزيد بن عياض، وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه يزيد بن عياض، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 5965,
       "qudsi": 5965
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1146,8 +1286,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "عن أبي رافع قال: «ضحى رسول الله - صلى الله عليه وسلم - بكبشين أملحين موجوءين خصيين فقال: أحدهما عمن شهد بالتوحيد ولي بالبلاغ، والآخر عنه، وعن أهل بيته. قال: فكان رسول الله - صلى الله عليه وسلم - قد كفانا المئونة».\nرواه أحمد، وإسناده حسن، ولفظه عنده.",
     "takhrij": "رواه أحمد، وإسناده حسن، ولفظه عنده.",
@@ -1157,13 +1297,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وإسناده حسن، ولفظه عنده.",
-        "grade_ar": "رواه أحمد، وإسناده حسن، ولفظه عنده."
+        "grade_ar": "رواه أحمد، وإسناده حسن، ولفظه عنده.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Ahmad. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 5966,
       "qudsi": 5966
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1177,8 +1321,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن أبى رافع مولى رسول الله - صلى الله عليه وسلم - قال: «كان رسول الله - صلى الله\nعليه وسلم - إذا ضحى اشترى كبشين سمينين أقرنين أملحين. فإذا صلى وخطب أتى بأحدهما، وهو في مصلاه فذبحه. ثم قال: \" اللهم هذا عن أمتي جميعا من شهد لك بالتوحيد وشهد لي بالبلاغ \". ثم يؤتى بالآخر فيذبحه، ثم يقول: \" اللهم هذا عن محمد وآل محمد \". فيطعمهما جميعا المساكين. ويأكل هو وأهله منهما. قال: فلبثنا سنين ليس أحد من بني هاشم يضحي قد كفانا الله برسول الله - صلى الله عليه وسلم - الغرم والمئونة».\nرواه البزار، وأحمد بنحوه، ورواه الطبراني في الكبير بنحوه.",
     "takhrij": "رواه البزار، وأحمد بنحوه، ورواه الطبراني في الكبير بنحوه.",
@@ -1188,13 +1332,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وأحمد بنحوه، ورواه الطبراني في الكبير بنحوه.",
-        "grade_ar": "رواه البزار، وأحمد بنحوه، ورواه الطبراني في الكبير بنحوه."
+        "grade_ar": "رواه البزار، وأحمد بنحوه، ورواه الطبراني في الكبير بنحوه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5967,
       "qudsi": 5967
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1208,8 +1356,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "ولأبي رافع في الأوسط قال: «ذبح رسول الله - صلى الله عليه وسلم - كبشا، ثم قال: \" هذا عني، وعن أمتي» \".\nرواه في الكبير بنحوه، وإسناد أحمد، والبزار حسن.",
     "takhrij": "رواه في الكبير بنحوه، وإسناد أحمد، والبزار حسن.",
@@ -1219,13 +1367,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه في الكبير بنحوه، وإسناد أحمد، والبزار حسن.",
-        "grade_ar": "رواه في الكبير بنحوه، وإسناد أحمد، والبزار حسن."
+        "grade_ar": "رواه في الكبير بنحوه، وإسناد أحمد، والبزار حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 5968,
       "qudsi": 5968
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1239,8 +1391,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن جابر بن عبد الله «أن رسول الله - صلى الله عليه وسلم - أتى بكبشين أقرنين أملحين عظيمين موجوءين فأضجع أحدهما [وقال: \" بسم الله والله أكبر، اللهم عن محمد وآل محمد \" ثم أضجع الآخر فقال: \"بسم الله والله أكبر عن محمد وأمته من شهد لك بالتوحيد وشهد لي بالبلاغ» \".\nرواه أبو يعلى، وإسناده حسن. ولجابر حديث رواه أبو داود باختصار.",
     "takhrij": "رواه أبو يعلى، وإسناده حسن. ولجابر حديث رواه أبو داود باختصار.",
@@ -1250,13 +1402,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وإسناده حسن. ولجابر حديث رواه أبو داود باختصار.",
-        "grade_ar": "رواه أبو يعلى، وإسناده حسن. ولجابر حديث رواه أبو داود باختصار."
+        "grade_ar": "رواه أبو يعلى، وإسناده حسن. ولجابر حديث رواه أبو داود باختصار.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 5969,
       "qudsi": 5969
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1270,8 +1426,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن أبي سعيد «أن رسول الله - صلى الله عليه وسلم - أتي يوم النحر بكبشين أملحين. فذكر أحدهما فقال: \" هذا عن محمد وأهل أبيته \"، وذكر الآخر، وقال: \" هذا عن من لم يضح من أمتي». قلت: له في (السنن): \" أنه ضحى بكبش أقرن فحيل \" فقط.\nرواه البزار وهذا لفظه، وأحمد باختصار ورجاله ثقات.",
     "takhrij": "رواه البزار وهذا لفظه، وأحمد باختصار ورجاله ثقات.",
@@ -1281,13 +1437,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وهذا لفظه، وأحمد باختصار ورجاله ثقات.",
-        "grade_ar": "رواه البزار وهذا لفظه، وأحمد باختصار ورجاله ثقات."
+        "grade_ar": "رواه البزار وهذا لفظه، وأحمد باختصار ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5970,
       "qudsi": 5970
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1301,8 +1461,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن أبي الدرداء قال: «ضحى رسول الله صلى الله عليه وسلم بكبشين جذعين موجوأين».\nرواه أحمد والطبراني في الكبير، وقال: إنهما أهديا إليه وفيه: الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
     "takhrij": "رواه أحمد والطبراني في الكبير، وقال: إنهما أهديا إليه وفيه: الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
@@ -1312,13 +1472,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني في الكبير، وقال: إنهما أهديا إليه وفيه: الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
-        "grade_ar": "رواه أحمد والطبراني في الكبير، وقال: إنهما أهديا إليه وفيه: الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس."
+        "grade_ar": "رواه أحمد والطبراني في الكبير، وقال: إنهما أهديا إليه وفيه: الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 5971,
       "qudsi": 5971
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1332,8 +1496,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن أنس قال: «ضحى رسول الله - صلى الله عليه وسلم - بكبشين أقرنين أملحين، فقرب أحدهما فقال: \" بسم الله [اللهم] منك ولك هذا عن محمد وأهل بيته \". وقرب الآخر وقال: \" بسم الله اللهم منك ولك هذا عن من وحدك من أمتي» \".\nرواه أبو يعلى، والطبراني في الأوسط. وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
     "takhrij": "رواه أبو يعلى، والطبراني في الأوسط. وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
@@ -1343,13 +1507,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والطبراني في الأوسط. وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
-        "grade_ar": "رواه أبو يعلى، والطبراني في الأوسط. وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس."
+        "grade_ar": "رواه أبو يعلى، والطبراني في الأوسط. وفيه الحجاج بن أرطاة، وهو ثقة، ولكنه مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 5972,
       "qudsi": 5972
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1363,8 +1531,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن أبي طلحة رضي الله عنه «أن النبي - صلى الله عليه وسلم - ضحى بكبشين أملحين، فقال عند ذبح الأول: \" عن محمد وآل محمد \". وقال عند ذبح الثاني: \" عن من آمن بي وصدقني من أمتي» \".\nرواه أبو يعلى، والطبراني، في الكبير والأوسط من رواية إسحاق بن عبد الله بن أبي طلحة عن جده، ولم يدركه، ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، والطبراني، في الكبير والأوسط من رواية إسحاق بن عبد الله بن أبي طلحة عن جده، ولم يدركه، ورجاله رجال الصحيح.",
@@ -1374,13 +1542,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والطبراني، في الكبير والأوسط من رواية إسحاق بن عبد الله بن أبي طلحة عن جده، ولم يدركه، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، والطبراني، في الكبير والأوسط من رواية إسحاق بن عبد الله بن أبي طلحة عن جده، ولم يدركه، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، والطبراني، في الكبير والأوسط من رواية إسحاق بن عبد الله بن أبي طلحة عن جده، ولم يدركه، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 5973,
       "qudsi": 5973
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1394,8 +1566,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن أبي هريرة رضي الله عنه قال: «ضحى رسول الله - صلى الله عليه وسلم - بكبشين أقرنين أملحين: أحدهما عنه، وعن أهل بيته، والآخر عنه، وعن من لم يضح من أمته».\nقلت: رواه ابن ماجه على الشك عن أبي هريرة، أو عن عائشة.\nرواه الطبراني في الأوسط، وفيه: عيسى بن عبد الرحمن بن أبي فروة، وهو ضعيف.",
     "takhrij": "قلت: رواه ابن ماجه على الشك عن أبي هريرة، أو عن عائشة.\nرواه الطبراني في الأوسط، وفيه: عيسى بن عبد الرحمن بن أبي فروة، وهو ضعيف.",
@@ -1405,13 +1577,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه ابن ماجه على الشك عن أبي هريرة، أو عن عائشة.\nرواه الطبراني في الأوسط، وفيه: عيسى بن عبد الرحمن بن أبي فروة، وهو ضعيف.",
-        "grade_ar": "قلت: رواه ابن ماجه على الشك عن أبي هريرة، أو عن عائشة.\nرواه الطبراني في الأوسط، وفيه: عيسى بن عبد الرحمن بن أبي فروة، وهو ضعيف."
+        "grade_ar": "قلت: رواه ابن ماجه على الشك عن أبي هريرة، أو عن عائشة.\nرواه الطبراني في الأوسط، وفيه: عيسى بن عبد الرحمن بن أبي فروة، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5974,
       "qudsi": 5974
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1425,8 +1601,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن ابن عباس قال: «ضحى رسول الله صلى الله عليه وسلم بكبش أقرن أعين فحل».\nرواه الطبراني في الأوسط والكبير وهذا لفظه، وإسناده حسن.",
     "takhrij": "رواه الطبراني في الأوسط والكبير وهذا لفظه، وإسناده حسن.",
@@ -1436,13 +1612,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والكبير وهذا لفظه، وإسناده حسن.",
-        "grade_ar": "رواه الطبراني في الأوسط والكبير وهذا لفظه، وإسناده حسن."
+        "grade_ar": "رواه الطبراني في الأوسط والكبير وهذا لفظه، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 5975,
       "qudsi": 5975
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1456,8 +1636,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن ابن عباس قال: «كان رسول الله - صلى الله عليه وسلم - يضحي\nبكبشين أملحين يضع رجله على صفاحهما إذا أراد أن يذبح ويقول: \" اللهم منك ولك اللهم تقبل من محمد» \".\nرواه الطبراني في الكبير، وفيه عبد الله بن خراش وثقه ابن حبان، وضعفه جماعة.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش وثقه ابن حبان، وضعفه جماعة.",
@@ -1467,13 +1647,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش وثقه ابن حبان، وضعفه جماعة.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش وثقه ابن حبان، وضعفه جماعة."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش وثقه ابن حبان، وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5976,
       "qudsi": 5976
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1487,8 +1671,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن حذيفة - وهو ابن أسيد - قال: «كان رسول الله - صلى الله عليه وسلم - يقرب كبشين أملحين فيذبح أحدهما فيقول: \" اللهم هذا عن محمد وآل محمد \" وقرب الآخر وقال: \" اللهم هذا عن أمتي لمن شهد لك بالتوحيد وشهد لي بالبلاغ» \".\nرواه الطبراني في الكبير، وفيه يحيى بن نصر بن حاجب وثقه ابن عدي، وضعفه جماعة.",
     "takhrij": "رواه الطبراني في الكبير، وفيه يحيى بن نصر بن حاجب وثقه ابن عدي، وضعفه جماعة.",
@@ -1498,13 +1682,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه يحيى بن نصر بن حاجب وثقه ابن عدي، وضعفه جماعة.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه يحيى بن نصر بن حاجب وثقه ابن عدي، وضعفه جماعة."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه يحيى بن نصر بن حاجب وثقه ابن عدي، وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5977,
       "qudsi": 5977
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1518,8 +1706,8 @@
     },
     "chapter_title": {
       "ar": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "ms": "باب أضحية رسول الله صلى الله عليه وسلم",
-      "en": "باب أضحية رسول الله صلى الله عليه وسلم"
+      "ms": "TABSYAHADAH RASULLU LLAH SHALL ALAHI WALA SALLAM",
+      "en": "TABTHE SACRIFICE OF THE PROPHET PBUH"
     },
     "arabic": "وعن النعمان بن أبي فاطمة أنه اشترى كبشا أقرن أعين، وأن النبي - صلى الله عليه وسلم - رآه فقال: \" «[كأن] هذا الكبش الذي ذبح إبراهيم» \". فعمد رجل من الأنصار فاشترى للنبي - صلى الله عليه وسلم - من هذه الصفة فأخذه النبي - صلى الله عليه وسلم - فضحى به.\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -1529,13 +1717,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5978,
       "qudsi": 5978
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1549,8 +1741,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن أوصى بأن يضحى عنه",
-      "ms": "باب فيمن أوصى بأن يضحى عنه",
-      "en": "باب فيمن أوصى بأن يضحى عنه"
+      "ms": "TABBADAN YANG WAASHA UNTUK SYAHADAH DARINYA",
+      "en": "TABWHOM TESTIFIED TO HAVE A SACRIFICE MADE FOR HIM"
     },
     "arabic": "عن علي قال: «أمرني رسول الله - صلى الله عليه وسلم - أن أضحي عنه بكبشين فأنا أحب أن أفعله».\nوقال المحاربي في حديثه: ضحى عنه بكبشين: واحد عن النبي - صلى الله عليه وسلم - والآخر عنه فقيل له. فقال: إنه أمرني فلا أدعه أبدا.\nقلت: له عند أبي داود: أمرني أن أضحي عنه. من غير ذكر كبش، ولا كبشين.\nرواه عبد الله بن أحمد، وفيه أبو الحسناء، ولا يعرف روى عنه غير شريك.",
     "takhrij": "قلت: له عند أبي داود: أمرني أن أضحي عنه. من غير ذكر كبش، ولا كبشين.\nرواه عبد الله بن أحمد، وفيه أبو الحسناء، ولا يعرف روى عنه غير شريك.",
@@ -1560,13 +1752,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له عند أبي داود: أمرني أن أضحي عنه. من غير ذكر كبش، ولا كبشين.\nرواه عبد الله بن أحمد، وفيه أبو الحسناء، ولا يعرف روى عنه غير شريك.",
-        "grade_ar": "قلت: له عند أبي داود: أمرني أن أضحي عنه. من غير ذكر كبش، ولا كبشين.\nرواه عبد الله بن أحمد، وفيه أبو الحسناء، ولا يعرف روى عنه غير شريك."
+        "grade_ar": "قلت: له عند أبي داود: أمرني أن أضحي عنه. من غير ذكر كبش، ولا كبشين.\nرواه عبد الله بن أحمد، وفيه أبو الحسناء، ولا يعرف روى عنه غير شريك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 5979,
       "qudsi": 5979
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1580,8 +1776,8 @@
     },
     "chapter_title": {
       "ar": "باب النهي عن التضحية بالليل",
-      "ms": "باب النهي عن التضحية بالليل",
-      "en": "باب النهي عن التضحية بالليل"
+      "ms": "TABNAHI MENYALIN DALAM MALAM",
+      "en": "TABPROHIBITION OF SACRIFICE AT NIGHT"
     },
     "arabic": "عن ابن عباس «أن النبي - صلى الله عليه وسلم - نهى أن يضحى ليلا».\nرواه الطبراني في الكبير، وفيه سليمان بن سلمة الخبائري، وهو متروك.",
     "takhrij": "رواه الطبراني في الكبير، وفيه سليمان بن سلمة الخبائري، وهو متروك.",
@@ -1591,13 +1787,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه سليمان بن سلمة الخبائري، وهو متروك.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه سليمان بن سلمة الخبائري، وهو متروك."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه سليمان بن سلمة الخبائري، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 5980,
       "qudsi": 5980
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1611,8 +1811,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ذبح قبل الصلاة",
-      "ms": "باب فيمن ذبح قبل الصلاة",
-      "en": "باب فيمن ذبح قبل الصلاة"
+      "ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+      "en": "TABWHOM SLED BEFORE PRAYER"
     },
     "arabic": "عن عبد الله بن عمرو أن رجلا أتى النبي - صلى الله عليه وسلم - فقال: إن أبي ذبح ضحيته قبل أن يصلي؟ فقال النبي - صلى الله عليه وسلم -: \" «قل لأبيك يصلي، ثم يذبح» \".\nرواه أحمد، والطبراني في الكبير، وفيه حيي بن عبد الله المعافري، وثقه ابن معين، وغيره، وضعفه\nأحمد، وغيره، وبقية رجال الطبراني رجال الصحيح.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، وفيه حيي بن عبد الله المعافري، وثقه ابن معين، وغيره، وضعفه",
@@ -1622,13 +1822,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، وفيه حيي بن عبد الله المعافري، وثقه ابن معين، وغيره، وضعفه",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفيه حيي بن عبد الله المعافري، وثقه ابن معين، وغيره، وضعفه"
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفيه حيي بن عبد الله المعافري، وثقه ابن معين، وغيره، وضعفه",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5981,
       "qudsi": 5981
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1642,8 +1846,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ذبح قبل الصلاة",
-      "ms": "باب فيمن ذبح قبل الصلاة",
-      "en": "باب فيمن ذبح قبل الصلاة"
+      "ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+      "en": "TABWHOM SLED BEFORE PRAYER"
     },
     "arabic": "وعن جابر بن عبد الله أن رجلا ذبح قبل أن يصلي النبي - صلى الله عليه وسلم - عتودا جذعا، فقال النبي - صلى الله عليه وسلم -: \" «لا تجزئ عن أحد بعدك» \". ونهى أن يذبحوا حتى يصلوا.\nقلت: لجابر حديث في النهي عن الذبح قبل الصلاة غير هذا.\nرواه أحمد، وأبو يعلى، ورجالهما رجال الصحيح.",
     "takhrij": "قلت: لجابر حديث في النهي عن الذبح قبل الصلاة غير هذا.\nرواه أحمد، وأبو يعلى، ورجالهما رجال الصحيح.",
@@ -1653,13 +1857,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لجابر حديث في النهي عن الذبح قبل الصلاة غير هذا.\nرواه أحمد، وأبو يعلى، ورجالهما رجال الصحيح.",
-        "grade_ar": "قلت: لجابر حديث في النهي عن الذبح قبل الصلاة غير هذا.\nرواه أحمد، وأبو يعلى، ورجالهما رجال الصحيح."
+        "grade_ar": "قلت: لجابر حديث في النهي عن الذبح قبل الصلاة غير هذا.\nرواه أحمد، وأبو يعلى، ورجالهما رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la."
       }
     ],
     "numbering": {
       "universal": 5982,
       "qudsi": 5982
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1673,8 +1881,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ذبح قبل الصلاة",
-      "ms": "باب فيمن ذبح قبل الصلاة",
-      "en": "باب فيمن ذبح قبل الصلاة"
+      "ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+      "en": "TABWHOM SLED BEFORE PRAYER"
     },
     "arabic": "وعن أبي بردة بن نيار قال: شهدت العيد مع رسول الله - صلى الله عليه وسلم - قال: فخالفت امرأتي حيث غدوت إلى الصلاة إلى أضحيتي فذبحتها فصنعت منها طعاما. قال: فلما صلى بنا رسول الله - صلى الله عليه وسلم -، وانصرفت إليها جاءتني بطعام قد فرغ منه فقلت: أنى هذا؟ فقالت: أضحيتك ذبحناها وصنعنا لك منها طعاما لتغدى منها إذا جئت قال: فقلت لها: والله لقد خشيت أن يكون هذا لا ينبغي. قال: فجئت رسول الله - صلى الله عليه وسلم - فذكرت ذلك له فقال: \" «ليست بشيء فضح» \". قال: فالتمست مسنة فما وجدتها. قال: \" «فالتمس جذعا من الضأن فضح» \". قال: فرخص له رسول الله - صلى الله عليه وسلم - في الجذع من الضأن فضحى به حيث لم يجد المسنة.\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -1684,13 +1892,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5983,
       "qudsi": 5983
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1704,8 +1916,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ذبح قبل الصلاة",
-      "ms": "باب فيمن ذبح قبل الصلاة",
-      "en": "باب فيمن ذبح قبل الصلاة"
+      "ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+      "en": "TABWHOM SLED BEFORE PRAYER"
     },
     "arabic": "وعن أبي جحيفة «أن رجلا ذبح قبل أن يصلي رسول الله - صلى الله عليه وسلم - يوم النحر فقال رسول الله - صلى الله عليه وسلم -: \" لا تجزئ عنك \". فقال: يا رسول الله، إن عندي جذعة؟ فقال: \" تجزئ عنك، ولا تجزئ بعدك» \".\nرواه أبو يعلى، والطبراني في الكبير بنحوه، ورجال الجميع ثقات.",
     "takhrij": "رواه أبو يعلى، والطبراني في الكبير بنحوه، ورجال الجميع ثقات.",
@@ -1715,13 +1927,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، والطبراني في الكبير بنحوه، ورجال الجميع ثقات.",
-        "grade_ar": "رواه أبو يعلى، والطبراني في الكبير بنحوه، ورجال الجميع ثقات."
+        "grade_ar": "رواه أبو يعلى، والطبراني في الكبير بنحوه، ورجال الجميع ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 5984,
       "qudsi": 5984
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1735,8 +1951,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ذبح قبل الصلاة",
-      "ms": "باب فيمن ذبح قبل الصلاة",
-      "en": "باب فيمن ذبح قبل الصلاة"
+      "ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+      "en": "TABWHOM SLED BEFORE PRAYER"
     },
     "arabic": "وعن أبي هريرة، عن النبي - صلى الله عليه وسلم - أنه قال في يوم أضحى: \" «من كان ذبح \" - أحسبه قال - \" قبل الصلاة فليعد ذبيحته» \".\nرواه البزار، وفيه بكر بن سليمان البصري وثقه الذهبي، وروى عنه جماعة، وبقية رجاله موثقون.",
     "takhrij": "رواه البزار، وفيه بكر بن سليمان البصري وثقه الذهبي، وروى عنه جماعة، وبقية رجاله موثقون.",
@@ -1746,13 +1962,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه بكر بن سليمان البصري وثقه الذهبي، وروى عنه جماعة، وبقية رجاله موثقون.",
-        "grade_ar": "رواه البزار، وفيه بكر بن سليمان البصري وثقه الذهبي، وروى عنه جماعة، وبقية رجاله موثقون."
+        "grade_ar": "رواه البزار، وفيه بكر بن سليمان البصري وثقه الذهبي، وروى عنه جماعة، وبقية رجاله موثقون.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 5985,
       "qudsi": 5985
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1766,8 +1986,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن ذبح قبل الصلاة",
-      "ms": "باب فيمن ذبح قبل الصلاة",
-      "en": "باب فيمن ذبح قبل الصلاة"
+      "ms": "TABBADAN YANG SELAMAT SEKANG SELAMAT",
+      "en": "TABWHOM SLED BEFORE PRAYER"
     },
     "arabic": "وعن سهل بن حثمة أن أبا بردة بن نيار ذبح ذبيحته بسحر فلما انصرف ذكر ذلك لرسول الله - صلى الله عليه وسلم - فقال: \" «من ذبح قبل الصلاة فليست تلك الأضحية إنما الأضحية ما ذبح بعد الصلاة اذهب فضح» \". فقال: يا رسول الله، ما أخذ شيئا أضحية وما عندي إلا جذاع من المعز فقال: \" «اذهب فضح بها وليست فيها رخصة لأحد بعدك» \".\nرواه الطبراني في الأوسط، قال الذهبي: حديثه منكر، وذكر له حديثا غير هذا والله أعلم.",
     "takhrij": "رواه الطبراني في الأوسط، قال الذهبي: حديثه منكر، وذكر له حديثا غير هذا والله أعلم.",
@@ -1777,13 +1997,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، قال الذهبي: حديثه منكر، وذكر له حديثا غير هذا والله أعلم.",
-        "grade_ar": "رواه الطبراني في الأوسط، قال الذهبي: حديثه منكر، وذكر له حديثا غير هذا والله أعلم."
+        "grade_ar": "رواه الطبراني في الأوسط، قال الذهبي: حديثه منكر، وذكر له حديثا غير هذا والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5986,
       "qudsi": 5986
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1797,8 +2021,8 @@
     },
     "chapter_title": {
       "ar": "باب متى يخرج وقت الذبح في الأضحى",
-      "ms": "باب متى يخرج وقت الذبح في الأضحى",
-      "en": "باب متى يخرج وقت الذبح في الأضحى"
+      "ms": "TABMASA WAKTU YANG KELUAR BAYAHAN DALAM AYAHU",
+      "en": "TABWHEN THE TIME OF SACRIFICE IS OUT IN EID"
     },
     "arabic": "عن جبير بن مطعم، عن النبي - صلى الله عليه وسلم - قال: \" «كل عرفات موقف وارفعوا عن عرفات\nوكل مزدلفة موقف. وارفعوا عن محسر، وكل فجاج منى منحر، وكل أيام التشريق ذبح» \".\nرواه أحمد.",
     "takhrij": "رواه أحمد.",
@@ -1808,13 +2032,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد.",
-        "grade_ar": "رواه أحمد."
+        "grade_ar": "رواه أحمد.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 5987,
       "qudsi": 5987
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1828,8 +2056,8 @@
     },
     "chapter_title": {
       "ar": "باب متى يخرج وقت الذبح في الأضحى",
-      "ms": "باب متى يخرج وقت الذبح في الأضحى",
-      "en": "باب متى يخرج وقت الذبح في الأضحى"
+      "ms": "TABMASA WAKTU YANG KELUAR BAYAHAN DALAM AYAHU",
+      "en": "TABWHEN THE TIME OF SACRIFICE IS OUT IN EID"
     },
     "arabic": "وروى الطبراني في الأوسط عنه: \" «أيام التشريق كلها ذبح» \".\nورجال أحمد، وغيره ثقات.",
     "takhrij": "",
@@ -1853,8 +2081,8 @@
     },
     "chapter_title": {
       "ar": "باب الإعانة على الذبح",
-      "ms": "باب الإعانة على الذبح",
-      "en": "باب الإعانة على الذبح"
+      "ms": "TABSAYANATATATAN DALAM BAYAHAN",
+      "en": "TABSUPPORT IN SACRIFICE"
     },
     "arabic": "عن أبي الخير أن رجلا من الأنصار حدثه «عن رسول الله - صلى الله عليه وسلم - أنه أضجع أضحيته ليذبحها فقال رسول الله - صلى الله عليه وسلم - للرجل: \" أعني على ضحيتي» \". فأعانه.\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -1864,13 +2092,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5989,
       "qudsi": 5989
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1884,8 +2116,8 @@
     },
     "chapter_title": {
       "ar": "باب الأكل من الأضحية",
-      "ms": "باب الأكل من الأضحية",
-      "en": "باب الأكل من الأضحية"
+      "ms": "TABMAKAN MENAKAN BAYAHAN",
+      "en": "TABEATING FROM THE SACRIFICE"
     },
     "arabic": "عن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: \" «إذا ضحى أحدكم فليأكل من أضحيته» \".\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -1895,13 +2127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 5990,
       "qudsi": 5990
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1915,8 +2151,8 @@
     },
     "chapter_title": {
       "ar": "باب الأكل من الأضحية",
-      "ms": "باب الأكل من الأضحية",
-      "en": "باب الأكل من الأضحية"
+      "ms": "TABMAKAN MENAKAN BAYAHAN",
+      "en": "TABEATING FROM THE SACRIFICE"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «ليأكل كل رجل من أضحيته» \".\nرواه الطبراني في الكبير، وفيه عبد الله بن خراش، وثقه ابن حبان، وقال: ربما أخطأ، وضعفه الجمهور.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش، وثقه ابن حبان، وقال: ربما أخطأ، وضعفه الجمهور.",
@@ -1926,13 +2162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش، وثقه ابن حبان، وقال: ربما أخطأ، وضعفه الجمهور.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش، وثقه ابن حبان، وقال: ربما أخطأ، وضعفه الجمهور."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله بن خراش، وثقه ابن حبان، وقال: ربما أخطأ، وضعفه الجمهور.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 5991,
       "qudsi": 5991
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1946,8 +2186,8 @@
     },
     "chapter_title": {
       "ar": "باب النهي عن إمساك لحوم الأضاحي بعد ثلاث",
-      "ms": "باب النهي عن إمساك لحوم الأضاحي بعد ثلاث",
-      "en": "باب النهي عن إمساك لحوم الأضاحي بعد ثلاث"
+      "ms": "TABNAHI MEMANPAKKAN BAYAHAN SETELAH TIGA HARI",
+      "en": "TABPROHIBITION OF RETAINING MEAT OF SACRIFICE AFTER THREE DAYS"
     },
     "arabic": "عن عبد الله بن عطاء بن إبراهيم مولى الزبير، عن أمه، وجدته أم عطاء قالتا: والله لكأننا ننظر إلى الزبير بن العوام حين أتانا على بغلة له بيضاء فقال: أيا أم عطاء، «إن رسول الله - صلى الله عليه وسلم -[قد] نهى المسلمين أن يأكلوا من لحوم نسكهم فوق ثلاث». قال: قلت: بأبي [أنت] وأمي فكيف نصنع بما أهدي لنا؟ فقال: \" أما ما أهدي لكن فشأنكن به \".\nرواه أحمد، وأبو يعلى، والطبراني في الكبير، وعبد الله بن عطاء وثقه أبو حاتم، وضعفه ابن معين، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد، وأبو يعلى، والطبراني في الكبير، وعبد الله بن عطاء وثقه أبو حاتم، وضعفه ابن معين، وبقية رجاله ثقات.",
@@ -1957,13 +2197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو يعلى، والطبراني في الكبير، وعبد الله بن عطاء وثقه أبو حاتم، وضعفه ابن معين، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد، وأبو يعلى، والطبراني في الكبير، وعبد الله بن عطاء وثقه أبو حاتم، وضعفه ابن معين، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد، وأبو يعلى، والطبراني في الكبير، وعبد الله بن عطاء وثقه أبو حاتم، وضعفه ابن معين، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5992,
       "qudsi": 5992
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1977,8 +2221,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "عن علي رضي الله عنه «أن رسول الله - صلى الله عليه وسلم - نهى عن زيارة القبور، وعن الأوعية، وأن تحبس لحوم الأضاحي بعد ثلاث، ثم قال: \" إني كنت نهيتكم عن زيارة القبور فزوروها، فإنها تذكر الآخرة ونهيتكم عن الأوعية فاشربوا فيها ونهيتكم عن كل\nما أسكر. ونهيتكم عن لحوم الأضاحي أن تحبسوها بعد ثلاث فاحتبسوا ما بدا لكم» \".\nقلت: لعلي في الصحيح: إنه نهى عن لحوم الأضاحي - فقط - من غير إذن فيها.\nرواه أحمد، وأبو يعلى، وفيه النابغة ذكره ابن أبي حاتم، ولم يوثقه، ولم يجرحه.",
     "takhrij": "قلت: لعلي في الصحيح: إنه نهى عن لحوم الأضاحي - فقط - من غير إذن فيها.\nرواه أحمد، وأبو يعلى، وفيه النابغة ذكره ابن أبي حاتم، ولم يوثقه، ولم يجرحه.",
@@ -1988,13 +2232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لعلي في الصحيح: إنه نهى عن لحوم الأضاحي - فقط - من غير إذن فيها.\nرواه أحمد، وأبو يعلى، وفيه النابغة ذكره ابن أبي حاتم، ولم يوثقه، ولم يجرحه.",
-        "grade_ar": "قلت: لعلي في الصحيح: إنه نهى عن لحوم الأضاحي - فقط - من غير إذن فيها.\nرواه أحمد، وأبو يعلى، وفيه النابغة ذكره ابن أبي حاتم، ولم يوثقه، ولم يجرحه."
+        "grade_ar": "قلت: لعلي في الصحيح: إنه نهى عن لحوم الأضاحي - فقط - من غير إذن فيها.\nرواه أحمد، وأبو يعلى، وفيه النابغة ذكره ابن أبي حاتم، ولم يوثقه، ولم يجرحه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la."
       }
     ],
     "numbering": {
       "universal": 5993,
       "qudsi": 5993
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2008,8 +2256,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن زبيد أن أبا سعيد الخدري أتى أهله فوجد قصعة من قديد الأضحى فأبى أن يأكله فأتى قتادة بن النعمان فأخبره أن النبي - صلى الله عليه وسلم - قام فقال: \" «إني كنت أمرتكم أن لا تأكلوا الأضاحي فوق ثلاثة أيام لتسعكم، وإني أحله لكم فكلوا منه ما شئتم، ولا تبيعوا لحوم الهدي والأضاحي، [وكلوا] وتصدقوا، وتمتعوا بجلودها، ولا تبيعوها، وإن أطعمتم من لحمها فكلوه إن شئتم» \".\nوقال في هذا الحديث: عن أبي سعيد [عن النبي صلى الله عليه وسلم: \" فالآن] فكلوا واتجروا وادخروا \".\nقلت: في الصحيح طرف يسير منه.\nرواه أحمد، وهو مرسل صحيح الإسناد.",
     "takhrij": "قلت: في الصحيح طرف يسير منه.\nرواه أحمد، وهو مرسل صحيح الإسناد.",
@@ -2019,13 +2267,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: في الصحيح طرف يسير منه.\nرواه أحمد، وهو مرسل صحيح الإسناد.",
-        "grade_ar": "قلت: في الصحيح طرف يسير منه.\nرواه أحمد، وهو مرسل صحيح الإسناد."
+        "grade_ar": "قلت: في الصحيح طرف يسير منه.\nرواه أحمد، وهو مرسل صحيح الإسناد.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 5994,
       "qudsi": 5994
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2039,8 +2291,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن ابن جريج قال: أخبرت أن أبا سعيد، وعن أبي الزبير، عن جابر -، ولم يبلغ أبو الزبير هذه القصة كلها - أن أبا قتادة أتى أهله فوجد قصعة ثريد من قديد الأضحى فأبى أن يأكله. فأتى قتادة بن النعمان فأخبره أن النبي - صلى الله عليه وسلم - قام فيمن حج فقال: \" «إني كنت أمرتكم» \". فذكره نحوه.\nرواه أحمد، وفي إسناد جابر راو لم يسم، وابن جريج غالب روايته عن التابعين.",
     "takhrij": "رواه أحمد، وفي إسناد جابر راو لم يسم، وابن جريج غالب روايته عن التابعين.",
@@ -2050,13 +2302,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفي إسناد جابر راو لم يسم، وابن جريج غالب روايته عن التابعين.",
-        "grade_ar": "رواه أحمد، وفي إسناد جابر راو لم يسم، وابن جريج غالب روايته عن التابعين."
+        "grade_ar": "رواه أحمد، وفي إسناد جابر راو لم يسم، وابن جريج غالب روايته عن التابعين.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 5995,
       "qudsi": 5995
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2070,8 +2326,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن أبي سعيد قال: «كان رسول الله - صلى الله عليه وسلم - نهانا أن نأكل لحوم نسكنا فوق ثلاث». قال: فخرجت في سفر، ثم قدمت على أهلي وذلك بعد الأضحى بأيام. قال: فأتتني صاحبتي بسلق قد جعلت فيه قديدا فقلت لها: أنى لك هذا القديد؟ قالت: من ضحايانا. فقلت لها: ألم ينهنا رسول الله - صلى الله عليه وسلم - عن أن نأكلها فوق ثلاث؟ قال: فقالت: إنه قد رخص للناس بعد ذلك [قال: فلم أصدقها حتى بعثت إلى أخي قتادة بن النعمان، وكان بدريا أسأله عن ذلك. قال فبعث إلي أن كل طعامك، فقد صدقت، قد أرخص رسول الله صلى الله عليه وسلم للمسلمين في ذلك].\nقلت: حديث أبي سعيد في الصحيح، وإنما أخرجته لحديث امرأته.\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "قلت: حديث أبي سعيد في الصحيح، وإنما أخرجته لحديث امرأته.\nرواه أحمد، ورجاله ثقات.",
@@ -2081,13 +2337,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: حديث أبي سعيد في الصحيح، وإنما أخرجته لحديث امرأته.\nرواه أحمد، ورجاله ثقات.",
-        "grade_ar": "قلت: حديث أبي سعيد في الصحيح، وإنما أخرجته لحديث امرأته.\nرواه أحمد، ورجاله ثقات."
+        "grade_ar": "قلت: حديث أبي سعيد في الصحيح، وإنما أخرجته لحديث امرأته.\nرواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 5996,
       "qudsi": 5996
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2101,8 +2361,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - عن النبي - صلى الله عليه وسلم - أنه قال: \" «إني كنت نهيتكم عن زيارة القبور فزوروها ونهيتكم أن تختبئوا لحوم الأضاحي فوق ثلاث فاحبسوا ونهيتكم عن الظروف فانتبذوا فيها واجتنبوا كل مسكر» \".\nقلت: وتأتي طرق في هذا المعنى في الأشربة إن شاء الله.\nرواه أحمد، وأبو يعلى، وفيه فرقد\nالسبخي وهو ضعيف.",
     "takhrij": "قلت: وتأتي طرق في هذا المعنى في الأشربة إن شاء الله.\nرواه أحمد، وأبو يعلى، وفيه فرقد",
@@ -2112,13 +2372,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: وتأتي طرق في هذا المعنى في الأشربة إن شاء الله.\nرواه أحمد، وأبو يعلى، وفيه فرقد",
-        "grade_ar": "قلت: وتأتي طرق في هذا المعنى في الأشربة إن شاء الله.\nرواه أحمد، وأبو يعلى، وفيه فرقد"
+        "grade_ar": "قلت: وتأتي طرق في هذا المعنى في الأشربة إن شاء الله.\nرواه أحمد، وأبو يعلى، وفيه فرقد",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la."
       }
     ],
     "numbering": {
       "universal": 5997,
       "qudsi": 5997
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2132,8 +2396,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن سليمان بن أبي سليمان عن أمه أم سليمان، وكلاهما كان ثقة قالت: دخلت على عائشة زوج النبي - صلى الله عليه وسلم - فسألتها عن لحوم الأضاحي قد «كان رسول الله - صلى الله عليه وسلم - نهى عنها، ثم رخص». قدم علي بن أبي طالب من سفر فأتته فاطمة بلحم من ضحاياها فقال: أولم ينه عنه رسول الله - صلى الله عليه وسلم -؟ قالت: إنه قد رخص فيها.\nقلت: حديث عائشة في الصحيح خاليا عن حديث فاطمة ولذلك ذكره الإمام أحمد في مسند فاطمة.\nرواه أحمد، والطبراني في الأوسط وقال: لم ترو أم سليمان غير هذا الحديث. قلت: وثقت كما نقل في المسند، وبقية رجال أحمد ثقات.",
     "takhrij": "قلت: حديث عائشة في الصحيح خاليا عن حديث فاطمة ولذلك ذكره الإمام أحمد في مسند فاطمة.\nرواه أحمد، والطبراني في الأوسط وقال: لم ترو أم سليمان غير هذا الحديث. قلت: وثقت كما نقل في المسند، وبقية رجال أحمد ثقات.",
@@ -2143,13 +2407,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: حديث عائشة في الصحيح خاليا عن حديث فاطمة ولذلك ذكره الإمام أحمد في مسند فاطمة.\nرواه أحمد، والطبراني في الأوسط وقال: لم ترو أم سليمان غير هذا الحديث. قلت: وثقت كما نقل في المسند، وبقية رجال أحمد ثقات.",
-        "grade_ar": "قلت: حديث عائشة في الصحيح خاليا عن حديث فاطمة ولذلك ذكره الإمام أحمد في مسند فاطمة.\nرواه أحمد، والطبراني في الأوسط وقال: لم ترو أم سليمان غير هذا الحديث. قلت: وثقت كما نقل في المسند، وبقية رجال أحمد ثقات."
+        "grade_ar": "قلت: حديث عائشة في الصحيح خاليا عن حديث فاطمة ولذلك ذكره الإمام أحمد في مسند فاطمة.\nرواه أحمد، والطبراني في الأوسط وقال: لم ترو أم سليمان غير هذا الحديث. قلت: وثقت كما نقل في المسند، وبقية رجال أحمد ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 5998,
       "qudsi": 5998
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2163,8 +2431,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن أنس، عن النبي - صلى الله عليه وسلم - «أنه نهى عن نبيذ الجر، وعن لحوم الأضاحي أن يمسكها فوق ثلاثة أيام. وعن زيارة القبور، ثم قال: \" إني كنت نهيتكم عن نبيذ الجر فانتبذوا فيما بدا لكم، فإن الوعاء لا يحل شيئا، ولا يحرمه. ونهيتكم عن لحوم الأضاحي أن تحبسوها فوق ثلاث فاحبسوا ما بدا لكم ونهيتكم عن زيارة القبور فزوروها، فإنها تذكر الآخرة» \".\nرواه البزار، وأحمد - ويأتي حديثه في الأشربة -، وفيه الحارث بن نبهان، وهو ضعيف.",
     "takhrij": "رواه البزار، وأحمد - ويأتي حديثه في الأشربة -، وفيه الحارث بن نبهان، وهو ضعيف.",
@@ -2174,13 +2442,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وأحمد - ويأتي حديثه في الأشربة -، وفيه الحارث بن نبهان، وهو ضعيف.",
-        "grade_ar": "رواه البزار، وأحمد - ويأتي حديثه في الأشربة -، وفيه الحارث بن نبهان، وهو ضعيف."
+        "grade_ar": "رواه البزار، وأحمد - ويأتي حديثه في الأشربة -، وفيه الحارث بن نبهان، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 5999,
       "qudsi": 5999
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2194,8 +2466,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن عبد الله بن عمرو، عن رسول الله - صلى الله عليه وسلم - «أنه نهى عن أكل لحوم الأضاحي بعد ثلاث، وعن النبيذ في الجر، وعن زيارة القبور فلما كان بعد ذلك قال رسول الله - صلى الله عليه وسلم -: \" كنت نهيتكم عن لحوم الأضاحي بعد ثلاث فكلوا ما شئتم. ونهيتكم عن النبيذ في الجر فاشربوا، وكل مسكر حرام ونهيتكم عن زيارة القبور فزوروها، ولا تقولوا ما أسخط الله عز وجل» \".\nرواه الطبراني في الصغير، والأوسط، وفيه يزيد بن جابر الأزدي والد عبد الرحمن الحافظ، ولم أجد من ترجمه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الصغير، والأوسط، وفيه يزيد بن جابر الأزدي والد عبد الرحمن الحافظ، ولم أجد من ترجمه، وبقية رجاله ثقات.",
@@ -2205,13 +2477,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، والأوسط، وفيه يزيد بن جابر الأزدي والد عبد الرحمن الحافظ، ولم أجد من ترجمه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الصغير، والأوسط، وفيه يزيد بن جابر الأزدي والد عبد الرحمن الحافظ، ولم أجد من ترجمه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الصغير، والأوسط، وفيه يزيد بن جابر الأزدي والد عبد الرحمن الحافظ، ولم أجد من ترجمه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6000,
       "qudsi": 6000
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2225,8 +2501,8 @@
     },
     "chapter_title": {
       "ar": "باب جواز الأكل بعد ثلاث",
-      "ms": "باب جواز الأكل بعد ثلاث",
-      "en": "باب جواز الأكل بعد ثلاث"
+      "ms": "TABBAYAH MENAKAN SETELAH TIGA HARI",
+      "en": "TABPERMISSION TO EAT AFTER THREE DAYS"
     },
     "arabic": "وعن ابن عمر، عن النبي - صلى الله عليه وسلم - قال: \" «إني كنت نهيتكم عن نبيذ الجر، وإني كنت نهيتكم عن زيارة القبور، وإني كنت نهيتكم عن الأضاحي. ألا وإن الأوعية لا تحل شيئا، ولا تحرمه. ألا وزوروا القبور، فإنها ترق القلب \". زاد عبد الله في حديثه: \" ألا وإني نهيتكم عن لحوم الأضاحي فكلوا وادخروا ما شئتم» \".\nقلت: له في الصحيح: النهي عن لحم الأضاحي والأوعية من غير إذن في شيء من ذلك بعد.\nرواه الطبراني في الكبير، وفيه يزيد بن أبان الرقاشي، وفيه ضعف، وقد وثق.",
     "takhrij": "قلت: له في الصحيح: النهي عن لحم الأضاحي والأوعية من غير إذن في شيء من ذلك بعد.\nرواه الطبراني في الكبير، وفيه يزيد بن أبان الرقاشي، وفيه ضعف، وقد وثق.",
@@ -2236,13 +2512,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له في الصحيح: النهي عن لحم الأضاحي والأوعية من غير إذن في شيء من ذلك بعد.\nرواه الطبراني في الكبير، وفيه يزيد بن أبان الرقاشي، وفيه ضعف، وقد وثق.",
-        "grade_ar": "قلت: له في الصحيح: النهي عن لحم الأضاحي والأوعية من غير إذن في شيء من ذلك بعد.\nرواه الطبراني في الكبير، وفيه يزيد بن أبان الرقاشي، وفيه ضعف، وقد وثق."
+        "grade_ar": "قلت: له في الصحيح: النهي عن لحم الأضاحي والأوعية من غير إذن في شيء من ذلك بعد.\nرواه الطبراني في الكبير، وفيه يزيد بن أبان الرقاشي، وفيه ضعف، وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6001,
       "qudsi": 6001
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2256,8 +2536,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "عن ابن عباس قال: «استأذنت قريش رسول الله - صلى الله عليه وسلم - في العتيرة فقالوا: يا رسول الله، نعتر في رجب؟ فقال لهم رسول الله - صلى الله عليه وسلم -: \" أعتر كعتر الجاهلية؟، ولكن من أحب منكم أن يذبح لله [فيأكل] ويتصدق. فليفعل» \".\nوكان عترهم: أنهم كانوا يذبحون، ثم يعمدون إلى دماء ذبائحهم فيمسحون بها رءوس نصبهم.\nرواه الطبراني في الكبير، وفيه إسماعيل بن إبراهيم بن أبي حبيبة وثقه ابن معين، وضعفه الناس.",
     "takhrij": "رواه الطبراني في الكبير، وفيه إسماعيل بن إبراهيم بن أبي حبيبة وثقه ابن معين، وضعفه الناس.",
@@ -2267,13 +2547,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه إسماعيل بن إبراهيم بن أبي حبيبة وثقه ابن معين، وضعفه الناس.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه إسماعيل بن إبراهيم بن أبي حبيبة وثقه ابن معين، وضعفه الناس."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه إسماعيل بن إبراهيم بن أبي حبيبة وثقه ابن معين، وضعفه الناس.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6002,
       "qudsi": 6002
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2287,8 +2571,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "وعن أبي العشراء، عن أبيه «أن النبي - صلى الله عليه وسلم - سئل عن العتيرة فحسنها».\nرواه الطبراني في الكبير، وفيه عبد الرحمن بن قيس الضبي، ولم أجد من ترجمه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عبد الرحمن بن قيس الضبي، ولم أجد من ترجمه، وبقية رجاله ثقات.",
@@ -2298,13 +2582,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عبد الرحمن بن قيس الضبي، ولم أجد من ترجمه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الرحمن بن قيس الضبي، ولم أجد من ترجمه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الرحمن بن قيس الضبي، ولم أجد من ترجمه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6003,
       "qudsi": 6003
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2318,8 +2606,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "وعن سمرة قال: «أتاه - يعني النبي - صلى الله عليه وسلم - رجل من الأنصار يستفتيه عن الرجل: ما الذي يحل له، والذي يحرم عليه من ماله، ونسكه، وماشيته، وعتره، وفرعه من نتاج إبله وغنمه؟ فقال له رسول الله - صلى الله عليه وسلم -: \" أحل لك الطيبات، وأحرم عليك الخبائث، إلا أن تفتقر إلى طعام، فتأكل منه حتى تستغني عنه \".\nوأنه سأله الرجل حينئذ، فقال: ما فقري الذي آكل ذلك إذا بلغته؟ أم غناي الذي يغنيني عنه؟ فقال رسول الله صلى الله عليه وسلم: \" إذا كنت ترجو نتاجا، فتبلغ بلحوم ماشيتك إلى نتاجك، أو كنت ترجو غيثا تظنه مدركا، فتبلغ إليه بلحوم ماشيتك، أو كنت ترجو ميرة تنالها، فتبلغها بلحوم ماشيتك، وإذا كنت لا ترجو من ذلك شيئا، فأطعم أهلك ما بدا لك حتى تستغني عنه\". قال الأعرابي: وما غناي الذي أدعه إذا وجدته؟ قال: \" إذا رويت أهلك غبوقا من اللبن، فاجتنب ما حرم عليك من الطعام وأما مالك فإنه ميسور كله ليس فيه حرام،، غير أن في نتاجك من إبلك فرعا، وفي نتاجك من غنمك فرعا، تغذوه ماشيتك حتى تستغني، ثم إن شئت فأطعمه أهلك، وإن شئت تصدقت بلحمه\"\nوأمره أن يعتر من الغنم من كل مائة عتيرة.»\nقلت: هكذا وجدته في الأصل.\nرواه الطبراني في الكبير، وإسناده حسن.",
     "takhrij": "قلت: هكذا وجدته في الأصل.\nرواه الطبراني في الكبير، وإسناده حسن.",
@@ -2329,13 +2617,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هكذا وجدته في الأصل.\nرواه الطبراني في الكبير، وإسناده حسن.",
-        "grade_ar": "قلت: هكذا وجدته في الأصل.\nرواه الطبراني في الكبير، وإسناده حسن."
+        "grade_ar": "قلت: هكذا وجدته في الأصل.\nرواه الطبراني في الكبير، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Sanadnya hasan.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 6004,
       "qudsi": 6004
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2349,8 +2641,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "وعن يزيد بن عبد الله المزني، عن أبيه «أن رسول الله - صلى الله عليه وسلم - قال: \" في الإبل فرع، وفي الغنم فرع» \".\nرواه الطبراني في الكبير، والأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات.",
@@ -2360,13 +2652,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، والأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6005,
       "qudsi": 6005
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2380,8 +2676,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "وعن عائشة أنها سمعت رسول الله - صلى الله عليه وسلم - يأمر بالفرعة من الغنم، من خمسة واحد.\nقلت: لها عند أبي داود: \" من كل خمسين شاة شاة \". من غير ذكر الفرعة.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
     "takhrij": "قلت: لها عند أبي داود: \" من كل خمسين شاة شاة \". من غير ذكر الفرعة.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
@@ -2391,13 +2687,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: لها عند أبي داود: \" من كل خمسين شاة شاة \". من غير ذكر الفرعة.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: لها عند أبي داود: \" من كل خمسين شاة شاة \". من غير ذكر الفرعة.\nرواه أبو يعلى، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: لها عند أبي داود: \" من كل خمسين شاة شاة \". من غير ذكر الفرعة.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6006,
       "qudsi": 6006
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2411,8 +2711,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "وعن أنس قال: قال رجل: يا رسول الله، إنا كنا نعتر في الجاهلية فما تأمرنا؟ قال: \" «اذبحوا في أي شهر ما كان وبروا\nالله وأطعموا» \".\nرواه الطبراني في الأوسط من رواية معاوية بن واهب، عن عمه أنيس، وكلاهما لا أعرفه.",
     "takhrij": "رواه الطبراني في الأوسط من رواية معاوية بن واهب، عن عمه أنيس، وكلاهما لا أعرفه.",
@@ -2422,13 +2722,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط من رواية معاوية بن واهب، عن عمه أنيس، وكلاهما لا أعرفه.",
-        "grade_ar": "رواه الطبراني في الأوسط من رواية معاوية بن واهب، عن عمه أنيس، وكلاهما لا أعرفه."
+        "grade_ar": "رواه الطبراني في الأوسط من رواية معاوية بن واهب، عن عمه أنيس، وكلاهما لا أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6007,
       "qudsi": 6007
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2442,8 +2746,8 @@
     },
     "chapter_title": {
       "ar": "باب في الفرعة والعتيرة",
-      "ms": "باب في الفرعة والعتيرة",
-      "en": "باب في الفرعة والعتيرة"
+      "ms": "TABBAHYUQ DAN ALMATATATATAN",
+      "en": "TABTHE GROUP AND THE FLOCK"
     },
     "arabic": "وعن ابن عمر «أن النبي - صلى الله عليه وسلم - سئل عنها يوم عرفة قال: \" هي حق». يعني: العتيرة.\nرواه الطبراني في الأوسط.",
     "takhrij": "رواه الطبراني في الأوسط.",
@@ -2453,12 +2757,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط.",
-        "grade_ar": "رواه الطبراني في الأوسط."
+        "grade_ar": "رواه الطبراني في الأوسط.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6008,
       "qudsi": 6008
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   }
 ]

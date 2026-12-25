@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "عن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: \" «إن الله خلق آدم من تراب ثم جعله طينا، ثم تركه حتى إذا كان حمأ مسنونا خلقه وصوره، ثم تركه حتى إذا كان صلصالا كالفخار - قال: فكان إبليس يمر به فيقول: لقد خلقت لأمر عظيم - ثم نفخ الله فيه من روحه، فكان أول شيء جرى فيه الروح بصره وخياشيمه فعطس فلقاه أنه حمد ربه فقال الرب: يرحمك ربك. ثم قال: يا آدم، اذهب إلى أولئك النفر فقل لهم وانظر ما يقولون. فجاء فسلم عليهم فقالوا: وعليك السلام ورحمة الله. فجاء إلى ربه فقال: ماذا قالوا لك؟ - وهو أعلم بما قالوا له - قال: يا رب، لما سلمت عليهم قالوا: وعليك السلام ورحمة الله. قال: يا آدم، هذه تحيتك وتحية ذريتك. قال: يا رب، وما ذريتي؟ قال: اختر يدي يا آدم. قال: أختار يمين ربي، وكلتا يدي ربي يمين، فبسط الله كفه، فإذا كل ما هو كائن من ذريته في كف الرحمن عز وجل» \". فذكر الحديث.\nرواه أبو يعلى، وفيه إسماعيل بن رافع قال البخاري: ثقة مقارب الحديث، وضعفه الجمهور، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، وفيه إسماعيل بن رافع قال البخاري: ثقة مقارب الحديث، وضعفه الجمهور، وبقية رجاله رجال الصحيح.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه إسماعيل بن رافع قال البخاري: ثقة مقارب الحديث، وضعفه الجمهور، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، وفيه إسماعيل بن رافع قال البخاري: ثقة مقارب الحديث، وضعفه الجمهور، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، وفيه إسماعيل بن رافع قال البخاري: ثقة مقارب الحديث، وضعفه الجمهور، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 13747,
       "qudsi": 13747
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -42,8 +46,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي موسى - رفعه - قال: \" «لما أخرج الله آدم من الجنة، زوده من ثمار الجنة وعلمه صنعة كل شيء، فثماركم هذه من ثمار الجنة، غير أن هذه تغير وتلك لا تتغير» \".\nرواه البزار والطبراني ورجاله\nثقات.",
     "takhrij": "رواه البزار والطبراني ورجاله",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار والطبراني ورجاله",
-        "grade_ar": "رواه البزار والطبراني ورجاله"
+        "grade_ar": "رواه البزار والطبراني ورجاله",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13748,
       "qudsi": 13748
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -73,8 +81,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي بريدة - رفعه - قال: \" «لو أن بكاء داود - صلى الله عليه وسلم - وبكاء جميع أهل الأرض يعدل ببكاء آدم ما عدله» \".\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13749,
       "qudsi": 13749
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -104,8 +116,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي ذر قال: «قلت: يا رسول الله، آدم أنبي كان؟ قال: \" نعم كان نبيا رسولا كلمه الله قبلا قال له: {يا آدم اسكن أنت وزوجك الجنة} [البقرة: 35، الأعراف: 19]» \".\nرواه الطبراني في الأوسط، وأحمد بنحوه في حديث طويل، وفيه المسعودي وقد اختلط.",
     "takhrij": "رواه الطبراني في الأوسط، وأحمد بنحوه في حديث طويل، وفيه المسعودي وقد اختلط.",
@@ -115,13 +127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وأحمد بنحوه في حديث طويل، وفيه المسعودي وقد اختلط.",
-        "grade_ar": "رواه الطبراني في الأوسط، وأحمد بنحوه في حديث طويل، وفيه المسعودي وقد اختلط."
+        "grade_ar": "رواه الطبراني في الأوسط، وأحمد بنحوه في حديث طويل، وفيه المسعودي وقد اختلط.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 13750,
       "qudsi": 13750
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -135,8 +151,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «ألا أخبركم بأفضل الملائكة؟ جبريل عليه السلام، وأفضل النبيين آدم، وأفضل الأيام يوم الجمعة، وأفضل الشهور شهر رمضان، وأفضل الليالي ليلة القدر، وأفضل النساء مريم بنت عمران» \".\nرواه الطبراني، وفيه نافع بن هرمز وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه نافع بن هرمز وهو متروك.",
@@ -146,13 +162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه نافع بن هرمز وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه نافع بن هرمز وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه نافع بن هرمز وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13751,
       "qudsi": 13751
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -166,8 +186,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن عبد الرحمن بن قتادة السلمي: سمعت رسول الله - صلى الله عليه وسلم - يقول: \" خلق الله آدم \". قال: فذكر الحديث.\nرواه الطبراني وإسناده حسن.",
     "takhrij": "رواه الطبراني وإسناده حسن.",
@@ -177,13 +197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وإسناده حسن.",
-        "grade_ar": "رواه الطبراني وإسناده حسن."
+        "grade_ar": "رواه الطبراني وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Sanadnya hasan.",
+        "grade_en": "Narrated by Al-Tabarani. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 13752,
       "qudsi": 13752
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -197,8 +221,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي برزة قال: \" إن آدم لما طوطى عن كلام الملائكة، وكان يستأنس لكلامهم، بكى على باب الجنة مائة سنة، فقال الله تعالى: يا آدم، ما يحزنك؟ قال: كيف لا أحزن وقد أهبطتني من الجنة، ولا أدري أعود إليها أم لا؟ فقال الله: يا آدم قل: اللهم لا إله إلا أنت وحدك لا شريك لك، سبحانك اللهم وبحمدك، رب إني عملت سوءا وظلمت نفسي، فاغفر لي إنك أنت أرحم الراحمين. والثانية: اللهم لا إله إلا أنت وحدك لا شريك لك، سبحانك رب إني ظلمت نفسي، فاغفر لي إنك أنت أرحم الراحمين. والثالثة: اللهم لا إله إلا أنت سبحانك وبحمدك لا شريك لك، رب عملت سوءا وظلمت نفسي، فاغفر لي إنك أنت التواب الرحيم. فهذه الكلمات التي أنزل الله على محمد - صلى الله عليه وسلم -: {فتلقى آدم من ربه كلمات فتاب عليه إنه هو التواب الرحيم} [البقرة: 37] قال: وهي لولده من بعده. وقال آدم لابن له يقال له: هبة الله - ويسميه أهل التوراة وأهل الإنجيل شيث -: تعبد لربك وسله: يردني إلى الجنة أم لا؟ فتعبد وسأل فأوحى الله إليه: إني أرده إلى الجنة. قال: أي رب إني لم آمن أبي، أحسب أن أبي سيسألني العلامة. فألقى الله إليه سوارا من أسورة الجنة، فلما أتاه قال: ما وراءك؟ قال: أبشر قد أخبرني أنه رادك إلى الجنة. قال: فما سألته العلامة؟ فأخرج\nالسوار فعرفه فخر ساجدا، فبكى حتى سال من عينيه نهر من دموع، وآثاره تعرف بالهند، وذكر أن كنز الذهب بالهند مما ينبت من ذلك السوار، ثم قال: استطعم لي ربك من ثمر الجنة. فلما خرج من عنده مات آدم، فجاء جبريل عليه السلام فقال: إلى أين؟ فقال: إن أبي أرسلني أن أطلب إلى ربي أن يطعمه من ثمر الجنة. قال: فإن ربه قضى أن لا يأكل منها شيئا حتى يعاد إليها، وإنه قد مات فارجع فواره. فأخذ جبريل عليه السلام فغسله وكفنه وحنطه وصلى عليه، ثم قال جبريل: هكذا فاصنعوا بموتاكم \".\nرواه الطبراني، وفيه سوار بن مصعب وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه سوار بن مصعب وهو متروك.",
@@ -208,13 +232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه سوار بن مصعب وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه سوار بن مصعب وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه سوار بن مصعب وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13753,
       "qudsi": 13753
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -228,8 +256,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي بن كعب قال: قال رسول الله - صلى الله عليه وسلم -: \" «إن آدم غسلته الملائكة بماء وسدر، وكفنوه وألحدوا له ودفنوه، وقالوا: هذه سنتكم يا بني آدم في موتاكم» \".",
     "takhrij": "",
@@ -253,8 +281,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وفي رواية: \" «لما توفي آدم غسلته الملائكة بالماء وترا ولحدت له وقالت: هذه سنة آدم وولده» \".\nرواه كله الطبراني في الأوسط بإسنادين، في أحدهما الحسين بن أبي السري، وثقه ابن حبان وضعفه الجمهور وكذلك روح بن أسلم في السند الآخر، وثقه ابن حبان وضعفه الجمهور.",
     "takhrij": "رواه كله الطبراني في الأوسط بإسنادين، في أحدهما الحسين بن أبي السري، وثقه ابن حبان وضعفه الجمهور وكذلك روح بن أسلم في السند الآخر، وثقه ابن حبان وضعفه الجمهور.",
@@ -264,13 +292,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه كله الطبراني في الأوسط بإسنادين، في أحدهما الحسين بن أبي السري، وثقه ابن حبان وضعفه الجمهور وكذلك روح بن أسلم في السند الآخر، وثقه ابن حبان وضعفه الجمهور.",
-        "grade_ar": "رواه كله الطبراني في الأوسط بإسنادين، في أحدهما الحسين بن أبي السري، وثقه ابن حبان وضعفه الجمهور وكذلك روح بن أسلم في السند الآخر، وثقه ابن حبان وضعفه الجمهور."
+        "grade_ar": "رواه كله الطبراني في الأوسط بإسنادين، في أحدهما الحسين بن أبي السري، وثقه ابن حبان وضعفه الجمهور وكذلك روح بن أسلم في السند الآخر، وثقه ابن حبان وضعفه الجمهور.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 13755,
       "qudsi": 13755
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -284,8 +316,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "ms": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم",
-      "en": "باب ذكر نبينا آدم أبي البشر صلى الله عليه وسلم"
+      "ms": "باب dhikru nabiina Adami abi albasha sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning our Prophet Adam, father of mankind, may Allah bless him and grant him peace"
     },
     "arabic": "وعن عتي قال: رأيت شيخا بالمدينة يتكلم، فسألت عنه فقالوا: هذا أبي بن كعب. فقال: \" إن آدم - صلى الله عليه وسلم - حضره الموت فقال لبنيه: أي بني، إني أشتهي من ثمار الجنة. فذهبوا يطلبون له فاستقبلتهم الملائكة معهم أكفانه وحنوطه، ومعهم الفئوس والمساحي والمكاتل، فقالوا: يا بني آدم، ما تريدون وما تطلبون؟ أو ما تريدون وأين تذهبون؟ قالوا: أبونا مريض فاشتهى من ثمار الجنة. قالوا لهم: ارجعوا فقد قضي أبوكم. فجاءوا، فلما رأتهم حواء عرفتهم فلاذت بآدم، فقال: إليك عني، فإنما أتيت من قبلك، خلي بيني وبين ملائكة ربي تبارك وتعالى. فقبضوه وغسلوه وكفنوه وحنطوه، وحفروا له ولحدوا له، فصلوا عليه، ثم دخلوا قبره فوضعوه في قبره ووضعوا عليه اللبن، ثم خرجوا من القبر ثم حثوا عليه، ثم قالوا: يا بني آدم هذه سنتكم \".\nرواه عبد الله بن أحمد، ورجاله رجال الصحيح، غير عتي بن ضمرة وهو ثقة.",
     "takhrij": "رواه عبد الله بن أحمد، ورجاله رجال الصحيح، غير عتي بن ضمرة وهو ثقة.",
@@ -295,13 +327,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه عبد الله بن أحمد، ورجاله رجال الصحيح، غير عتي بن ضمرة وهو ثقة.",
-        "grade_ar": "رواه عبد الله بن أحمد، ورجاله رجال الصحيح، غير عتي بن ضمرة وهو ثقة."
+        "grade_ar": "رواه عبد الله بن أحمد، ورجاله رجال الصحيح، غير عتي بن ضمرة وهو ثقة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 13756,
       "qudsi": 13756
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -315,8 +351,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إدريس صلى الله عليه وسلم",
-      "ms": "باب في ذكر إدريس صلى الله عليه وسلم",
-      "en": "باب في ذكر إدريس صلى الله عليه وسلم"
+      "ms": "باب fi dhikri Adiis sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Idris, may Allah bless him and grant him peace"
     },
     "arabic": "عن أم سلمة أن رسول الله - صلى الله عليه وسلم - قال: \" «إن إدريس - صلى الله عليه وسلم - كان صديقا\nلملك الموت، فسأله أن يريه الجنة والنار، فصعد بإدريس فأراه النار، ففزع منها وكاد يغشى عليه، فالتف عليه ملك الموت بجناحه، فقال ملك الموت: أليس قد رأيتها؟ قال: بلى، ولم أر كاليوم قط. ثم انطلق به حتى أراه الجنة فدخلها، فقال ملك الموت: انطلق قد رأيتها. قال: إلى أين؟ قال ملك الموت: حيث جئت. قال إدريس: لا والله لا أخرج منها بعد أن دخلتها. فقيل لملك الموت: أليس أنت أدخلته إياها؟ وأنه ليس لأحد دخلها أن يخرج منها؟» \".\nرواه الطبراني في الأوسط، وفيه إبراهيم بن عبد الله بن خالد المصيصي وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه إبراهيم بن عبد الله بن خالد المصيصي وهو متروك.",
@@ -326,13 +362,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه إبراهيم بن عبد الله بن خالد المصيصي وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه إبراهيم بن عبد الله بن خالد المصيصي وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه إبراهيم بن عبد الله بن خالد المصيصي وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13757,
       "qudsi": 13757
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -346,8 +386,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر نوح صلى الله عليه وسلم",
-      "ms": "باب في ذكر نوح صلى الله عليه وسلم",
-      "en": "باب في ذكر نوح صلى الله عليه وسلم"
+      "ms": "باب fi dhikru Noahi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Noah, may Allah bless him and grant him peace"
     },
     "arabic": "عن عائشة زوج النبي - صلى الله عليه وسلم - أن رسول الله - صلى الله عليه وسلم - قال: \" «لو رحم الله من قوم نوح أحدا لرحم أم الصبي \". فقال رسول الله - صلى الله عليه وسلم -: \" كان نوح - صلى الله عليه وسلم - مكث في قومه ألف سنة إلا خمسين عاما يدعوهم، حتى كان آخر زمانه، وغرس شجرة فعظمت وذهبت كل مذهب، ثم قطعها وجعل يعملها سفينة، ويمرون عليه يسألونه، فيقول: أعملها سفينة. فيسخرون منه ويقولون: يعمل سفينة في البر، وكيف تجري؟ قال: سوف تعلمون. فلما فرغ منها وفار التنور وكثر الماء في السكك، خشيت أم الصبي عليه وكانت تحبه حبا شديدا، فخرجت إلى الجبل حتى بلغت ثلثه، فلما بلغها الماء خرجت حتى بلغت ثلثي الجبل، فلما بلغها الماء خرجت به حتى استوت به على الجبل، فلما بلغ الماء فيها، رفعته بيديها حتى ذهب بهما الماء، فلو رحم الله منهم أحدا رحم أم الصبي» \".\nرواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي، وثقه ابن معين وغيره وضعفه ابن المديني، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي، وثقه ابن معين وغيره وضعفه ابن المديني، وبقية رجاله ثقات.",
@@ -357,13 +397,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي، وثقه ابن معين وغيره وضعفه ابن المديني، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي، وثقه ابن معين وغيره وضعفه ابن المديني، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه موسى بن يعقوب الزمعي، وثقه ابن معين وغيره وضعفه ابن المديني، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13758,
       "qudsi": 13758
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -377,8 +421,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "عن أبي الطفيل قال: «قلت لابن عباس: يزعم قومك أن النبي - صلى الله عليه وسلم - سعى بين الصفا والمروة وأن ذلك سنة؟ قال: صدقوا، إن إبراهيم عليه السلام لما أمر بالمناسك عرض له الشيطان عند المسعى، فسابقه فسبقه إبراهيم عليه السلام، ثم ذهب به جبريل عليه السلام إلى جمرة العقبة، فعرض له الشيطان - قال سريج: شيطان - فرماه\nبسبع حصيات حتى ذهب، ثم عرض له عند الجمرة الوسطى، فرماه بسبع حصيات، قال: قد تله. قال يونس: ولم تله للجبين، وعلى إسماعيل قميص أبيض، قال: أبت ليس لي ثوب تكفنني فيه غيره، فاخلعه حتى تكفنني فيه، فعالجه ليخلعه، فنودي من خلفه: (أن يا إبراهيم قد صدقت الرؤيا). فالتفت إبراهيم فإذا هو بكبش أبيض أقرن أعين» \". قلت: فذكر الحديث وقد تقدم في الحج.\nرواه أحمد، ورجاله رجال الصحيح، غير أبي عاصم الغنوي وهو ثقة.\nوقد تقدم له طريق رواها أحمد والطبراني، وفيها أن الذبيح إسحاق، وفيها عطاء بن السائب وقد اختلط.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح، غير أبي عاصم الغنوي وهو ثقة.",
@@ -388,13 +432,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح، غير أبي عاصم الغنوي وهو ثقة.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح، غير أبي عاصم الغنوي وهو ثقة."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح، غير أبي عاصم الغنوي وهو ثقة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 13759,
       "qudsi": 13759
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -408,8 +456,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: قال رسول الله - صلى الله عليه وسلم -: \" «إن الله اتخذ إبراهيم خليلا» \".\nرواه الطبراني، وفيه يحيى الحماني وهو ضعيف.",
     "takhrij": "رواه الطبراني، وفيه يحيى الحماني وهو ضعيف.",
@@ -419,13 +467,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه يحيى الحماني وهو ضعيف.",
-        "grade_ar": "رواه الطبراني، وفيه يحيى الحماني وهو ضعيف."
+        "grade_ar": "رواه الطبراني، وفيه يحيى الحماني وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13760,
       "qudsi": 13760
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -439,8 +491,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن سمرة قال: كان رسول الله - صلى الله عليه وسلم - يقول لنا: \" «إن الأنبياء يوم القيامة كل اثنين منهم خليلان دون سائرهم \". قال: \" فخليل منهم يومئذ خليل الله إبراهيم عليه السلام» \".\nرواه الطبراني، وفيه من لم أعرفهم.",
     "takhrij": "رواه الطبراني، وفيه من لم أعرفهم.",
@@ -450,13 +502,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه من لم أعرفهم.",
-        "grade_ar": "رواه الطبراني، وفيه من لم أعرفهم."
+        "grade_ar": "رواه الطبراني، وفيه من لم أعرفهم.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 13761,
       "qudsi": 13761
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -470,8 +526,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن جابر، عن النبي - صلى الله عليه وسلم - قال: \" «لما عرج بإبراهيم رأى رجلا يفجر بامرأة، فدعا عليه فأهلك، ثم رأى رجلا على معصية، فدعا عليه، فأوحى الله إليه: إنه عبدي، وإن مصيره مني خصال ثلاث: إما أن يتوب فأتوب عليه، وإما أن يستغفرني فأغفر له، وإما أن يخرج من صلبه من يعبدني، يا إبراهيم أما علمت أن من أسمائي أني أنا الصبور؟» \".\nرواه الطبراني في الأوسط، وفيه علي بن أبي علي اللهبي وهو متروك.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه علي بن أبي علي اللهبي وهو متروك.",
@@ -481,13 +537,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه علي بن أبي علي اللهبي وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه علي بن أبي علي اللهبي وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه علي بن أبي علي اللهبي وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13762,
       "qudsi": 13762
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -501,8 +561,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن أبي هريرة أن رسول الله - صلى الله عليه وسلم - قال: \" «إن في الجنة قصرا من درة لا صدع فيه ولا وهن، أعده الله لخليله إبراهيم - صلى الله عليه وسلم» - نزلا \".\nرواه الطبراني في الأوسط، والبزار بنحوه، ورجالهما رجال الصحيح.",
     "takhrij": "رواه الطبراني في الأوسط، والبزار بنحوه، ورجالهما رجال الصحيح.",
@@ -512,13 +572,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، والبزار بنحوه، ورجالهما رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الأوسط، والبزار بنحوه، ورجالهما رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الأوسط، والبزار بنحوه، ورجالهما رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 13763,
       "qudsi": 13763
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -532,8 +596,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن جابر، عن النبي - صلى الله عليه وسلم - قال: \" «أريت الأنبياء، فأنا شبيه إبراهيم عليه السلام» \".\nرواه الطبراني في الأوسط عن شيخه مقدام بن داود وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط عن شيخه مقدام بن داود وهو ضعيف.",
@@ -543,13 +607,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط عن شيخه مقدام بن داود وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط عن شيخه مقدام بن داود وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط عن شيخه مقدام بن داود وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13764,
       "qudsi": 13764
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -563,8 +631,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن عائشة، عن النبي - صلى الله عليه وسلم - قال: \" «إن أول من يكسى من الخلائق إبراهيم - يعني يوم القيامة» - \".\nرواه البزار، وفيه ليث بن أبي سليم وهو مدلس.",
     "takhrij": "رواه البزار، وفيه ليث بن أبي سليم وهو مدلس.",
@@ -574,13 +642,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه ليث بن أبي سليم وهو مدلس.",
-        "grade_ar": "رواه البزار، وفيه ليث بن أبي سليم وهو مدلس."
+        "grade_ar": "رواه البزار، وفيه ليث بن أبي سليم وهو مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 13765,
       "qudsi": 13765
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -594,8 +666,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «لما ألقي إبراهيم في النار قال: اللهم إنك في السماء واحد، وأنا في الأرض واحد أعبدك» \".\nرواه البزار، وفيه عاصم بن عمر بن حفص، وثقه ابن حبان وقال: يخطئ ويخالف، وضعفه الجمهور.",
     "takhrij": "رواه البزار، وفيه عاصم بن عمر بن حفص، وثقه ابن حبان وقال: يخطئ ويخالف، وضعفه الجمهور.",
@@ -605,13 +677,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه عاصم بن عمر بن حفص، وثقه ابن حبان وقال: يخطئ ويخالف، وضعفه الجمهور.",
-        "grade_ar": "رواه البزار، وفيه عاصم بن عمر بن حفص، وثقه ابن حبان وقال: يخطئ ويخالف، وضعفه الجمهور."
+        "grade_ar": "رواه البزار، وفيه عاصم بن عمر بن حفص، وثقه ابن حبان وقال: يخطئ ويخالف، وضعفه الجمهور.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 13766,
       "qudsi": 13766
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -625,8 +701,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن العباس عن النبي - صلى الله عليه وسلم - قال: \" «قال داود - صلى الله عليه وسلم -: أسألك بحق آبائي إبراهيم وإسحاق ويعقوب فقال: أما إبراهيم، فألقي في النار فصبر من أجلي، وتلك بلية لم تنلك، وأما إسحاق فبذل نفسه ليذبح، فصبر من أجلي، وتلك بلية لم تنلك، وأما يعقوب، فغاب عنه يوسف وتلك بلية لم تنلك» \".\nرواه البزار، من رواية أبي سعيد، عن علي بن زيد، وأبو سعيد لم أعرفه، وعلي بن زيد ضعيف وقد وثق.",
     "takhrij": "رواه البزار، من رواية أبي سعيد، عن علي بن زيد، وأبو سعيد لم أعرفه، وعلي بن زيد ضعيف وقد وثق.",
@@ -636,13 +712,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، من رواية أبي سعيد، عن علي بن زيد، وأبو سعيد لم أعرفه، وعلي بن زيد ضعيف وقد وثق.",
-        "grade_ar": "رواه البزار، من رواية أبي سعيد، عن علي بن زيد، وأبو سعيد لم أعرفه، وعلي بن زيد ضعيف وقد وثق."
+        "grade_ar": "رواه البزار، من رواية أبي سعيد، عن علي بن زيد، وأبو سعيد لم أعرفه، وعلي بن زيد ضعيف وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 13767,
       "qudsi": 13767
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -656,8 +736,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - «عن النبي - صلى الله عليه وسلم - أنه سئل: من أكرم الناس؟ قال: \" يوسف بن يعقوب بن إسحاق ذبيح الله» \".\nرواه الطبراني، وبقية مدلس، وأبو عبيدة لم يسمع من أبيه.",
     "takhrij": "رواه الطبراني، وبقية مدلس، وأبو عبيدة لم يسمع من أبيه.",
@@ -667,13 +747,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وبقية مدلس، وأبو عبيدة لم يسمع من أبيه.",
-        "grade_ar": "رواه الطبراني، وبقية مدلس، وأبو عبيدة لم يسمع من أبيه."
+        "grade_ar": "رواه الطبراني، وبقية مدلس، وأبو عبيدة لم يسمع من أبيه.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 13768,
       "qudsi": 13768
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -687,8 +771,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن أبي الأحوص قال: فاخر أسماء بن خارجة رجلا فقال: أنا ابن الأشياخ الكرام. فقال عبد الله: ذاك يوسف بن يعقوب بن إسحاق ذبيح الله بن إبراهيم خليل الله.\nرواه الطبراني موقوفا بإسنادين، رجال أحدهما ثقات غير أن مشايخ الطبراني لم أعرفهم.",
     "takhrij": "رواه الطبراني موقوفا بإسنادين، رجال أحدهما ثقات غير أن مشايخ الطبراني لم أعرفهم.",
@@ -698,13 +782,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني موقوفا بإسنادين، رجال أحدهما ثقات غير أن مشايخ الطبراني لم أعرفهم.",
-        "grade_ar": "رواه الطبراني موقوفا بإسنادين، رجال أحدهما ثقات غير أن مشايخ الطبراني لم أعرفهم."
+        "grade_ar": "رواه الطبراني موقوفا بإسنادين، رجال أحدهما ثقات غير أن مشايخ الطبراني لم أعرفهم.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 13769,
       "qudsi": 13769
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi thiqah. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Includes trustworthy (thiqah) narrators. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -718,8 +806,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "ms": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم",
-      "en": "باب في ذكر إبراهيم الخليل وبنيه صلى الله على نبينا وعليهم وسلم"
+      "ms": "باب fi dhikri Ibrahim Khalilun wanabihuhusallalla alayhi walayhimusalam",
+      "en": "Chapter on mentioning Ibrahim the friend of Allah and his children, may Allah bless him, them, and grant them peace"
     },
     "arabic": "وعن ابن عباس قال: «قيل: يا رسول الله، من السيد؟ قال: \" يوسف بن يعقوب بن إسحاق بن إبراهيم \". قالوا: فما في أمتك سيد؟ قال: \" بلى، رجل أعطي مالا حلالا ورزق سماحة، فأدنى الفقير، وقلت شكاته في الناس» \".\nرواه الطبراني في الأوسط، وفيه نافع أبو هرمز وهو متروك.\nتقدم الحديث في أول الباب قبل هذا.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه نافع أبو هرمز وهو متروك.",
@@ -729,13 +817,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه نافع أبو هرمز وهو متروك.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه نافع أبو هرمز وهو متروك."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه نافع أبو هرمز وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13770,
       "qudsi": 13770
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -749,8 +841,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر إسحاق صلى الله عليه وسلم",
-      "ms": "باب ذكر إسحاق صلى الله عليه وسلم",
-      "en": "باب ذكر إسحاق صلى الله عليه وسلم"
+      "ms": "باب dhikri Ishaqi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Ismail, may Allah bless him and grant him peace"
     },
     "arabic": "عن العباس - يعني ابن عبد المطلب - عن النبي - صلى الله عليه وسلم - قال: \" «الذبيح إسحاق» \".\nرواه البزار، وفيه مبارك بن فضالة وقد ضعفه الجمهور.",
     "takhrij": "رواه البزار، وفيه مبارك بن فضالة وقد ضعفه الجمهور.",
@@ -760,13 +852,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه مبارك بن فضالة وقد ضعفه الجمهور.",
-        "grade_ar": "رواه البزار، وفيه مبارك بن فضالة وقد ضعفه الجمهور."
+        "grade_ar": "رواه البزار، وفيه مبارك بن فضالة وقد ضعفه الجمهور.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 13771,
       "qudsi": 13771
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -780,8 +876,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر إسحاق صلى الله عليه وسلم",
-      "ms": "باب ذكر إسحاق صلى الله عليه وسلم",
-      "en": "باب ذكر إسحاق صلى الله عليه وسلم"
+      "ms": "باب dhikri Ishaqi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Ismail, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «إن الله خيرني بين أن يغفر لنصف أمتي أو شفاعتي، فاخترت شفاعتي، ورجوت أن تكون أعم لأمتي، ولولا سبق الذي دعا إليه العبد الصالح، لعجلت دعوتي، إن الله لما فرج عن إسحاق كرب الذبح قيل له: يا إسحاق، سل تعطه. قال: أما والله لأتعجلنها قبل نزغات الشيطان، اللهم من مات لا يشرك بك شيئا قد أحسن، فاغفر له» \".\nرواه الطبراني\nفي الأوسط، وفيه عبد الرحمن بن زيد بن أسلم وهو ضعيف، وشيخ الطبراني لم أعرفه.",
     "takhrij": "رواه الطبراني",
@@ -791,13 +887,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني",
-        "grade_ar": "رواه الطبراني"
+        "grade_ar": "رواه الطبراني",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13772,
       "qudsi": 13772
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -811,8 +911,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر يوسف صلى الله عليه وسلم",
-      "ms": "باب ذكر يوسف صلى الله عليه وسلم",
-      "en": "باب ذكر يوسف صلى الله عليه وسلم"
+      "ms": "باب dhikru Youusi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Yusuf, may Allah bless him and grant him peace"
     },
     "arabic": "عن عبد الله - يعني ابن مسعود - قال: أعطي يوسف وأمه ثلثي حسن الناس، في الوجه والبياض وغير ذلك، فكانت المرأة إذا أتته، غطى وجهه مخافة أن تفتتن.\nرواه الطبراني موقوفا، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني موقوفا، ورجاله رجال الصحيح.",
@@ -822,13 +922,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني موقوفا، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني موقوفا، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني موقوفا، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 13773,
       "qudsi": 13773
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -842,8 +946,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر يوسف صلى الله عليه وسلم",
-      "ms": "باب ذكر يوسف صلى الله عليه وسلم",
-      "en": "باب ذكر يوسف صلى الله عليه وسلم"
+      "ms": "باب dhikru Youusi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Yusuf, may Allah bless him and grant him peace"
     },
     "arabic": "ورواه الطبراني أيضا فقال: \" أعطي يوسف وأمه ثلث الحسن. والظاهر أنه وهم، والله أعلم.",
     "takhrij": "",
@@ -867,8 +971,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر يوسف صلى الله عليه وسلم",
-      "ms": "باب ذكر يوسف صلى الله عليه وسلم",
-      "en": "باب ذكر يوسف صلى الله عليه وسلم"
+      "ms": "باب dhikru Youusi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Yusuf, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أنس قال: أعطي يوسف شطر الحسن.\nرواه أبو يعلى ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى ورجاله رجال الصحيح.",
@@ -878,13 +982,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 13775,
       "qudsi": 13775
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -898,8 +1006,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "عن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «إن الله عز وجل ناجى موسى بمائة ألف وأربعين ألف كلمة في ثلاثة أيام، فلما سمع موسى كلام الآدميين مقتهم ; لما وقع في مسامعه من كلام الرب جل وعز، وكان فيما ناجى به أن قال: يا موسى، إنه لم يتصنع لي المتصنعون بمثل الزهد في الدنيا، ولم يتقرب إلي المتقربون بمثل الورع عما حرمت عليهم، ولم يتعبد المتعبدون بمثل البكاء من خشيتي. قال موسى: يا رب البرية كلها، ويا مالك يوم الدين، ويا ذا الجلال والإكرام، ماذا أعددت لهم، وماذا جزيتهم؟ قال: أما الزهاد في الدنيا، فإني أبحتهم جنتي يتبوءون منها حيث شاءوا، وأما الورعون عما حرمت عليهم، فإنه إذا كان يوم القيامة لم يبق عبد إلا ناقشته وحاسبته إلا الورعون، فإني أستحييهم وأجلهم وأكرمهم، فأدخلهم الجنة بغير حساب، وأما البكاءون من خشيتي، فأولئك لهم الرفيق الأعلى لا يشاركون فيه» \".\nرواه الطبراني، وفيه جويبر وهو ضعيف جدا.",
     "takhrij": "رواه الطبراني، وفيه جويبر وهو ضعيف جدا.",
@@ -909,13 +1017,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه جويبر وهو ضعيف جدا.",
-        "grade_ar": "رواه الطبراني، وفيه جويبر وهو ضعيف جدا."
+        "grade_ar": "رواه الطبراني، وفيه جويبر وهو ضعيف جدا.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13776,
       "qudsi": 13776
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -929,8 +1041,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «لما كلم الله موسى، كان يبصر دبيب النمل على الصفا في الليلة المظلمة من مسيرة عشرة فراسخ» \".\nرواه الطبراني في الصغير، وفيه الحسين بن أبي جعفر الجفري وهو متروك.",
     "takhrij": "رواه الطبراني في الصغير، وفيه الحسين بن أبي جعفر الجفري وهو متروك.",
@@ -940,13 +1052,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، وفيه الحسين بن أبي جعفر الجفري وهو متروك.",
-        "grade_ar": "رواه الطبراني في الصغير، وفيه الحسين بن أبي جعفر الجفري وهو متروك."
+        "grade_ar": "رواه الطبراني في الصغير، وفيه الحسين بن أبي جعفر الجفري وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13777,
       "qudsi": 13777
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -960,8 +1076,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي ذر قال: قال رسول الله - صلى الله عليه وسلم -: \" «إذا سئلت: أي الأجلين قضى موسى؟ فقل: خيرهما وأتمهما وأبرهما، وإن سئلت: أي المرأتين تزوج؟ فقل: الصغرى منهما وهي التي جاءت فقالت: يا أبت استأجره، إن خير من استأجرت القوي الأمين. قال: ما رأيت من قوته؟ قالت: أخذ حجرا\nثقيلا فألقاه عن البئر. قال: وما الذي رأيت من أمانته؟ قالت: قال: امشي خلفي ولا تمشي أمامي» \".\nرواه الطبراني في الصغير والأوسط، والبزار باختصار، وفي إسناد الطبراني عويد بن أبي عمران الجوني، ضعفه ابن معين وغيره ووثقه ابن حبان، وبقية رجال الطبراني ثقات. وقد تقدمت أحاديث هذا الباب في سورة القصص.",
     "takhrij": "رواه الطبراني في الصغير والأوسط، والبزار باختصار، وفي إسناد الطبراني عويد بن أبي عمران الجوني، ضعفه ابن معين وغيره ووثقه ابن حبان، وبقية رجال الطبراني ثقات. وقد تقدمت أحاديث هذا الباب في سورة القصص.",
@@ -971,13 +1087,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط، والبزار باختصار، وفي إسناد الطبراني عويد بن أبي عمران الجوني، ضعفه ابن معين وغيره ووثقه ابن حبان، وبقية رجال الطبراني ثقات. وقد تقدمت أحاديث هذا الباب في سورة القصص.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط، والبزار باختصار، وفي إسناد الطبراني عويد بن أبي عمران الجوني، ضعفه ابن معين وغيره ووثقه ابن حبان، وبقية رجال الطبراني ثقات. وقد تقدمت أحاديث هذا الباب في سورة القصص."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط، والبزار باختصار، وفي إسناد الطبراني عويد بن أبي عمران الجوني، ضعفه ابن معين وغيره ووثقه ابن حبان، وبقية رجال الطبراني ثقات. وقد تقدمت أحاديث هذا الباب في سورة القصص.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 13778,
       "qudsi": 13778
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -991,8 +1111,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن جابر بن عبد الله قال: «سئل رسول الله - صلى الله عليه وسلم -: أي الأجلين قضى موسى؟ قال: \" أوفاهما» \".\nرواه الطبراني في الأوسط عن شيخه موسى بن سهل ولم أعرفه، وبقية رجاله ثقات وفي بعضهم ضعف.",
     "takhrij": "رواه الطبراني في الأوسط عن شيخه موسى بن سهل ولم أعرفه، وبقية رجاله ثقات وفي بعضهم ضعف.",
@@ -1002,13 +1122,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط عن شيخه موسى بن سهل ولم أعرفه، وبقية رجاله ثقات وفي بعضهم ضعف.",
-        "grade_ar": "رواه الطبراني في الأوسط عن شيخه موسى بن سهل ولم أعرفه، وبقية رجاله ثقات وفي بعضهم ضعف."
+        "grade_ar": "رواه الطبراني في الأوسط عن شيخه موسى بن سهل ولم أعرفه، وبقية رجاله ثقات وفي بعضهم ضعف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 13779,
       "qudsi": 13779
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1022,8 +1146,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن عبد الله بن مسعود قال: قال رسول الله - صلى الله عليه وسلم -: \" «كأني أنظر إلى موسى في هذا الوادي محرما بين قطوانيتين» \".\nرواه الطبراني، وفيه يزيد بن سنان الرهاوي وهو متروك.",
     "takhrij": "رواه الطبراني، وفيه يزيد بن سنان الرهاوي وهو متروك.",
@@ -1033,13 +1157,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه يزيد بن سنان الرهاوي وهو متروك.",
-        "grade_ar": "رواه الطبراني، وفيه يزيد بن سنان الرهاوي وهو متروك."
+        "grade_ar": "رواه الطبراني، وفيه يزيد بن سنان الرهاوي وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13780,
       "qudsi": 13780
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1053,8 +1181,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن عبد الله بن مسعود قال: كان طول موسى - صلى الله عليه وسلم - اثني عشر ذراعا، وعصاه اثني عشر ذراعا، ووثبته اثني عشر ذراعا، فضرب عوج بن عناق فما أصاب منه إلا كعبه.\nرواه الطبراني، وفيه المسعودي وقد اختلط، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني، وفيه المسعودي وقد اختلط، وبقية رجاله ثقات.",
@@ -1064,13 +1192,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه المسعودي وقد اختلط، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه المسعودي وقد اختلط، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه المسعودي وقد اختلط، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13781,
       "qudsi": 13781
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1084,8 +1216,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن جابر قال: لما كلم الله تبارك وتعالى موسى - صلى الله عليه وسلم - يوم الطور، كلمه بغير الكلام الذي كلمه به يوم ناداه، فقال له موسى: يا رب، هذا كلامك الذي كلمتني به؟ قال: يا موسى، إنما كلمتك بقوة عشرة آلاف لسان، ولي قوة الألسن كلها وأقوى من ذلك. فلما رجع موسى إلى بني إسرائيل قالوا: يا موسى، صف لنا كلام الرحمن عز وجل. قال: لا تستطيعونه، ألم تروا إلى أصوات الصواعق التي تقبل في أجلى جلاوة سمعتموه؟ فذاك قريب منه وليس به.\nرواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف.",
     "takhrij": "رواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف.",
@@ -1095,13 +1227,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف.",
-        "grade_ar": "رواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف."
+        "grade_ar": "رواه البزار، وفيه الفضل بن عيسى الرقاشي وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13782,
       "qudsi": 13782
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1115,8 +1251,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: \" «كان ملك الموت يأتي الناس عيانا، قال: فأتى موسى فلطمه، ففقأ عينيه، فأتى ربه عز وجل فقال: يا رب، عبدك موسى فقأ عيني، ولولا كرامته عليك لعتبت به - قال يونس: لشققت عليه - قال له: اذهب إلى عبدي فقل له: ليضع يده على جلد أو مسك ثور، فله بكل شعرة وارت يده سنة. فأتاه فقال: ما بعد هذا؟ قال: الموت. قال: فالآن. قال: فشمه شمة فقبض روحه - قال يونس: فرد الله عز وجل إليه عينه، فكان يأتي الناس خفية» - \". قلت:\nفي الصحيح طرف منه.\nرواه أحمد والبزار، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد والبزار، ورجاله رجال الصحيح.",
@@ -1126,13 +1262,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والبزار، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد والبزار، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد والبزار، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 13783,
       "qudsi": 13783
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1146,8 +1286,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي سعيد قال: قال رسول الله - صلى الله عليه وسلم -: \" «رأيت موسى - صلى الله عليه وسلم - عند الكثيب الأحمر يصلي في قبره» \".\nرواه البزار، والطبراني في الأوسط، وفيه صلة بن سليمان وهو متروك.",
     "takhrij": "رواه البزار، والطبراني في الأوسط، وفيه صلة بن سليمان وهو متروك.",
@@ -1157,13 +1297,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الأوسط، وفيه صلة بن سليمان وهو متروك.",
-        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه صلة بن سليمان وهو متروك."
+        "grade_ar": "رواه البزار، والطبراني في الأوسط، وفيه صلة بن سليمان وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 13784,
       "qudsi": 13784
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Awsat (al-Tabarani). Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1177,8 +1321,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن ابن عباس، «أن النبي - صلى الله عليه وسلم - مر على موسى عليه السلام وهو قائم يصلي في قبره».\nرواه الطبراني، وفيه فياض بن محمد وجماعة لم أعرفهم، وقد روى عن فياض ثلاثة: موسى بن إسماعيل، ومحمد بن عبد الله النجار الرقي، وأبو يوسف الصيدلاني.",
     "takhrij": "رواه الطبراني، وفيه فياض بن محمد وجماعة لم أعرفهم، وقد روى عن فياض ثلاثة: موسى بن إسماعيل، ومحمد بن عبد الله النجار الرقي، وأبو يوسف الصيدلاني.",
@@ -1188,13 +1332,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه فياض بن محمد وجماعة لم أعرفهم، وقد روى عن فياض ثلاثة: موسى بن إسماعيل، ومحمد بن عبد الله النجار الرقي، وأبو يوسف الصيدلاني.",
-        "grade_ar": "رواه الطبراني، وفيه فياض بن محمد وجماعة لم أعرفهم، وقد روى عن فياض ثلاثة: موسى بن إسماعيل، ومحمد بن عبد الله النجار الرقي، وأبو يوسف الصيدلاني."
+        "grade_ar": "رواه الطبراني، وفيه فياض بن محمد وجماعة لم أعرفهم، وقد روى عن فياض ثلاثة: موسى بن إسماعيل، ومحمد بن عبد الله النجار الرقي، وأبو يوسف الصيدلاني.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 13785,
       "qudsi": 13785
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1208,8 +1356,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "ms": "باب ذكر موسى الكليم صلى الله عليه وسلم",
-      "en": "باب ذكر موسى الكليم صلى الله عليه وسلم"
+      "ms": "باب dhikru Muusi alkalemus sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning Musa the Spoken to, may Allah bless him and grant him peace"
     },
     "arabic": "وعن الشعبي، عن جابر بن عبد الله أو غيره من أصحاب رسول الله - صلى الله عليه وسلم - قال: قال رسول الله - صلى الله عليه وسلم -: \" «أنا أول إفاقة، فأرفع رأسي، فإذا برجل بيني وبين العرش، فقيل: هذا موسى - صلى الله عليه وسلم - فإن كان في الأرض فقد أفاق قبلي».\nرواه البزار، وفيه مجالد بن سعيد وهو مختلف فيه، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه البزار، وفيه مجالد بن سعيد وهو مختلف فيه، وبقية رجاله رجال الصحيح.",
@@ -1219,13 +1367,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه مجالد بن سعيد وهو مختلف فيه، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه البزار، وفيه مجالد بن سعيد وهو مختلف فيه، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه البزار، وفيه مجالد بن سعيد وهو مختلف فيه، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 13786,
       "qudsi": 13786
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1239,8 +1391,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "عن أبي هريرة، عن النبي - صلى الله عليه وسلم - قال: \" «إني لأرجو إن طال بي عمر أن ألقى عيسى بن مريم - صلى الله عليه وسلم - فإن عجل بي موت فمن لقيه منكم فليقرئه مني السلام» \".\nرواه أحمد مرفوعا وموقوفا ورجالهما رجال الصحيح.",
     "takhrij": "رواه أحمد مرفوعا وموقوفا ورجالهما رجال الصحيح.",
@@ -1250,13 +1402,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد مرفوعا وموقوفا ورجالهما رجال الصحيح.",
-        "grade_ar": "رواه أحمد مرفوعا وموقوفا ورجالهما رجال الصحيح."
+        "grade_ar": "رواه أحمد مرفوعا وموقوفا ورجالهما رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 13787,
       "qudsi": 13787
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1270,8 +1426,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «ألا إن عيسى بن مريم ليس بيني وبينه نبي ولا رسول، إلا أنه خليفتي في أمتي من بعدي، ألا إنه يقتل الدجال، ويكسر الصليب، ويضع الجزية، وتضع الحرب أوزارها، ألا فمن أدركه منكم فليقرأ عليه السلام» \". قلت: في الصحيح بعضه.\nرواه الطبراني في الصغير والأوسط، وفيه محمد بن عقبة السدوسي، وثقه ابن حبان وضعفه أبو حاتم.",
     "takhrij": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن عقبة السدوسي، وثقه ابن حبان وضعفه أبو حاتم.",
@@ -1281,13 +1437,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن عقبة السدوسي، وثقه ابن حبان وضعفه أبو حاتم.",
-        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن عقبة السدوسي، وثقه ابن حبان وضعفه أبو حاتم."
+        "grade_ar": "رواه الطبراني في الصغير والأوسط، وفيه محمد بن عقبة السدوسي، وثقه ابن حبان وضعفه أبو حاتم.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 13788,
       "qudsi": 13788
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1301,8 +1461,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي هريرة أن رسول الله - صلى الله عليه وسلم - قال: \" «ينزل عيسى بن مريم فيمكث في الناس أربعين سنة» \".\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -1312,13 +1472,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13789,
       "qudsi": 13789
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1332,8 +1496,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أوس بن أوس، عن النبي - صلى الله عليه وسلم - قال: \" «ينزل عيسى بن مريم عند المنارة البيضاء شرقي دمشق» \".\nرواه الطبراني، ورجاله ثقات.",
     "takhrij": "رواه الطبراني، ورجاله ثقات.",
@@ -1343,13 +1507,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13790,
       "qudsi": 13790
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1363,8 +1531,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "وعن الشعبي قال: قال رجل عند المغيرة بن شعبة صلى الله على محمد خاتم الأنبياء لا نبي بعده. فقال المغيرة: حسبك\nأن تقول خاتم الأنبياء، فإنا كنا نحدث أن عيسى بن مريم خارج، فإن كان خارجا فقد كان قبله وبعده.\nرواه الطبراني، وفيه مجالد بن سعيد وهو ضعيف، وقد ضعفه جماعة ووثق، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني، وفيه مجالد بن سعيد وهو ضعيف، وقد ضعفه جماعة ووثق، وبقية رجاله ثقات.",
@@ -1374,13 +1542,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه مجالد بن سعيد وهو ضعيف، وقد ضعفه جماعة ووثق، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني، وفيه مجالد بن سعيد وهو ضعيف، وقد ضعفه جماعة ووثق، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني، وفيه مجالد بن سعيد وهو ضعيف، وقد ضعفه جماعة ووثق، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13791,
       "qudsi": 13791
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1394,8 +1566,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "وعن عبد الله بن سلام قال: يدفن عيسى بن مريم عليه السلام مع رسول الله - صلى الله عليه وسلم - وصاحبيه - رضي الله عنهما - فيكون قبره رابعا.\nرواه الطبراني، وفيه عثمان بن الضحاك، وثقه ابن حبان وضعفه أبو داود، وقد ذكر المزي رحمه الله هذا في ترجمته، وعزاه إلى الترمذي وقال: حسن، ولم أجده في الأطراف، والله أعلم.",
     "takhrij": "رواه الطبراني، وفيه عثمان بن الضحاك، وثقه ابن حبان وضعفه أبو داود، وقد ذكر المزي رحمه الله هذا في ترجمته، وعزاه إلى الترمذي وقال: حسن، ولم أجده في الأطراف، والله أعلم.",
@@ -1405,13 +1577,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه عثمان بن الضحاك، وثقه ابن حبان وضعفه أبو داود، وقد ذكر المزي رحمه الله هذا في ترجمته، وعزاه إلى الترمذي وقال: حسن، ولم أجده في الأطراف، والله أعلم.",
-        "grade_ar": "رواه الطبراني، وفيه عثمان بن الضحاك، وثقه ابن حبان وضعفه أبو داود، وقد ذكر المزي رحمه الله هذا في ترجمته، وعزاه إلى الترمذي وقال: حسن، ولم أجده في الأطراف، والله أعلم."
+        "grade_ar": "رواه الطبراني، وفيه عثمان بن الضحاك، وثقه ابن حبان وضعفه أبو داود، وقد ذكر المزي رحمه الله هذا في ترجمته، وعزاه إلى الترمذي وقال: حسن، ولم أجده في الأطراف، والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13792,
       "qudsi": 13792
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1425,8 +1601,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "ms": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم",
-      "en": "باب ذكر المسيح عيسى بن مريم صلى الله عليه وسلم"
+      "ms": "باب dhikri almasihi Isa bin Maryam sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the Messiah Isa bin Maryam, may Allah bless him and grant him peace"
     },
     "arabic": "وعن فاطمة بنت رسول الله - صلى الله عليه وسلم - قالت: قال لي رسول الله - صلى الله عليه وسلم -: \" «إن عيسى بن مريم مكث في بني إسرائيل أربعين سنة» \".\nرواه أبو يعلى عن الحسين بن علي بن الأسود، ضعفه الأزدي، ووثقه ابن حبان ويحيى بن جعدة لم يدرك فاطمة.",
     "takhrij": "رواه أبو يعلى عن الحسين بن علي بن الأسود، ضعفه الأزدي، ووثقه ابن حبان ويحيى بن جعدة لم يدرك فاطمة.",
@@ -1436,13 +1612,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى عن الحسين بن علي بن الأسود، ضعفه الأزدي، ووثقه ابن حبان ويحيى بن جعدة لم يدرك فاطمة.",
-        "grade_ar": "رواه أبو يعلى عن الحسين بن علي بن الأسود، ضعفه الأزدي، ووثقه ابن حبان ويحيى بن جعدة لم يدرك فاطمة."
+        "grade_ar": "رواه أبو يعلى عن الحسين بن علي بن الأسود، ضعفه الأزدي، ووثقه ابن حبان ويحيى بن جعدة لم يدرك فاطمة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 13793,
       "qudsi": 13793
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1456,8 +1636,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "ms": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "en": "باب ذكر نبي الله داود صلى الله عليه وسلم"
+      "ms": "باب dhikru nabi lloh Dawudi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the prophet Dawud, may Allah bless him and grant him peace"
     },
     "arabic": "عن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «أول من جحد آدم عليه السلام - قالها ثلاث مرات - إن الله عز وجل لما خلقه مسح ظهره، وأخرج ذريته، فعرضهم عليه، فرأى فيهم رجلا يزهر، فقال: أي رب، من هذا؟ قال: هذا ابنك داود. قال: كم عمره؟ قال: ستون. قال: أي رب، زد في عمره قال: لا، إلا أن تزيده أنت من عمرك. فزاده أربعين سنة من عمره، فكتب الله عليه كتابا وأشهد عليه الملائكة، فلما أراد أن يقبض روحه قال: قد بقي من أجلي أربعون. فقيل له: إنك قد جعلته لابنك داود. قال: فجحد، فأخرج الله عز وجل الكتاب وأقام عليه البينة، فأتمها لداود مائة سنة، وأتمها لآدم عمره ألف سنة» \".\nرواه أحمد والطبراني، وقال في أوله: لما نزلت آية الدين وقال: كم عمره؟ قال: ستون سنة، والباقي بمعناه، وفيه علي بن زيد وضعفه الجمهور، وبقية رجاله ثقات.",
     "takhrij": "رواه أحمد والطبراني، وقال في أوله: لما نزلت آية الدين وقال: كم عمره؟ قال: ستون سنة، والباقي بمعناه، وفيه علي بن زيد وضعفه الجمهور، وبقية رجاله ثقات.",
@@ -1467,13 +1647,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني، وقال في أوله: لما نزلت آية الدين وقال: كم عمره؟ قال: ستون سنة، والباقي بمعناه، وفيه علي بن زيد وضعفه الجمهور، وبقية رجاله ثقات.",
-        "grade_ar": "رواه أحمد والطبراني، وقال في أوله: لما نزلت آية الدين وقال: كم عمره؟ قال: ستون سنة، والباقي بمعناه، وفيه علي بن زيد وضعفه الجمهور، وبقية رجاله ثقات."
+        "grade_ar": "رواه أحمد والطبراني، وقال في أوله: لما نزلت آية الدين وقال: كم عمره؟ قال: ستون سنة، والباقي بمعناه، وفيه علي بن زيد وضعفه الجمهور، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13794,
       "qudsi": 13794
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1487,8 +1671,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "ms": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "en": "باب ذكر نبي الله داود صلى الله عليه وسلم"
+      "ms": "باب dhikru nabi lloh Dawudi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the prophet Dawud, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي الدرداء قال: «وكان رسول الله - صلى الله عليه وسلم - إذا ذكر داود - صلى الله عليه وسلم - قال: \" كان أعبد البشر» \".\nرواه البزار وفيه حديث طويل وإسناده حسن.",
     "takhrij": "رواه البزار وفيه حديث طويل وإسناده حسن.",
@@ -1498,13 +1682,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار وفيه حديث طويل وإسناده حسن.",
-        "grade_ar": "رواه البزار وفيه حديث طويل وإسناده حسن."
+        "grade_ar": "رواه البزار وفيه حديث طويل وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 13795,
       "qudsi": 13795
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1518,8 +1706,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "ms": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "en": "باب ذكر نبي الله داود صلى الله عليه وسلم"
+      "ms": "باب dhikru nabi lloh Dawudi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the prophet Dawud, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي هريرة أن رسول الله - صلى الله عليه وسلم - قال: \" «كان داود النبي - صلى الله عليه وسلم - فيه غيرة شديدة، فكان إذا خرج\nأغلقت الأبواب فلم يدخل على أهله أحد حتى يرجع، قال: فخرج ذات يوم وغلقت الأبواب، فأقبلت امرأته تطلع إلى الدار، فإذا رجل قائم وسط الدار، فقالت لمن في البيت: من أين دخل هذا الرجل الدار، والدار مغلقة؟ والله ليفتضحن بداود. فجاء داود، فإذا الرجل قائم وسط الدار فقال له داود: من أنت؟ قال: أنا الذي لا أهاب الملوك ولا يمتنع مني الحجاب. قال له داود: أنت إذا والله ملك الموت، مرحبا بأمر الله. فزمل داود مكانه حيث قبضت نفسه، حتى فرغ من شأنه وطلعت عليه الشمس، قال سليمان للطير: أظلي على داود. فأظلت عليه الطير حتى أظلمت عليهم الأرض، قال لها سليمان - صلى الله عليه وسلم -: اقبضي جناحا \". فقال أبو هريرة: يرينا رسول الله - صلى الله عليه وسلم - كيف فعلت الطير، وقبض رسول الله - صلى الله عليه وسلم - يده، وصلت عليه يومئذ المصرخية».\nرواه أحمد، وفيه المطلب بن عبد الله بن حنطب، وثقه أبو زرعة وغيره، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، وفيه المطلب بن عبد الله بن حنطب، وثقه أبو زرعة وغيره، وبقية رجاله رجال الصحيح.",
@@ -1529,13 +1717,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه المطلب بن عبد الله بن حنطب، وثقه أبو زرعة وغيره، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وفيه المطلب بن عبد الله بن حنطب، وثقه أبو زرعة وغيره، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، وفيه المطلب بن عبد الله بن حنطب، وثقه أبو زرعة وغيره، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 13796,
       "qudsi": 13796
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1549,8 +1741,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "ms": "باب ذكر نبي الله داود صلى الله عليه وسلم",
-      "en": "باب ذكر نبي الله داود صلى الله عليه وسلم"
+      "ms": "باب dhikru nabi lloh Dawudi sallallahu alayhi wasalam",
+      "en": "Chapter on mentioning the prophet Dawud, may Allah bless him and grant him peace"
     },
     "arabic": "وعن أبي الدرداء أن رسول الله - صلى الله عليه وسلم - قال لأصحابه: \" «لقد قبض الله روح داود عليه السلام من بين أصحابه، فما فتنوا ولا بدلوا، ولقد مكث أصحاب المسيح على سننه وهديه مائتي سنة» \".\nرواه الطبراني، ورجاله ثقات، وفي بعضهم خلاف.",
     "takhrij": "رواه الطبراني، ورجاله ثقات، وفي بعضهم خلاف.",
@@ -1560,13 +1752,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله ثقات، وفي بعضهم خلاف.",
-        "grade_ar": "رواه الطبراني، ورجاله ثقات، وفي بعضهم خلاف."
+        "grade_ar": "رواه الطبراني، ورجاله ثقات، وفي بعضهم خلاف.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13797,
       "qudsi": 13797
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1580,8 +1776,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله سليمان بن داود عليهما السلام",
-      "ms": "باب ذكر نبي الله سليمان بن داود عليهما السلام",
-      "en": "باب ذكر نبي الله سليمان بن داود عليهما السلام"
+      "ms": "باب dhikru nabi lloh Sulaiman bin Dawudi alayhimas-salam",
+      "en": "Chapter on mentioning the prophet Sulaiman, son of Dawud, may they be at peace"
     },
     "arabic": "عن أبي موسى، عن النبي - صلى الله عليه وسلم - قال: \" «أول من صنعت له النورة ودخل الحمام سليمان بن داود، فلما دخله ووجد حره وغمه قال: أوه من عذاب الله، أوه أوه، قبل أن لا ينفع أوه» \".\nرواه الطبراني في الأوسط والكبير، وفيه إسماعيل بن عبد الرحمن الأودي وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط والكبير، وفيه إسماعيل بن عبد الرحمن الأودي وهو ضعيف.",
@@ -1591,13 +1787,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والكبير، وفيه إسماعيل بن عبد الرحمن الأودي وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط والكبير، وفيه إسماعيل بن عبد الرحمن الأودي وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط والكبير، وفيه إسماعيل بن عبد الرحمن الأودي وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13798,
       "qudsi": 13798
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1611,8 +1811,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله سليمان بن داود عليهما السلام",
-      "ms": "باب ذكر نبي الله سليمان بن داود عليهما السلام",
-      "en": "باب ذكر نبي الله سليمان بن داود عليهما السلام"
+      "ms": "باب dhikru nabi lloh Sulaiman bin Dawudi alayhimas-salam",
+      "en": "Chapter on mentioning the prophet Sulaiman, son of Dawud, may they be at peace"
     },
     "arabic": "وعن ابن عباس، عن النبي - صلى الله عليه وسلم - قال: \" «كان سليمان نبي الله - صلى الله عليه وسلم - إذا قام في مصلاه رأى شجرة نابتة بين يديه، فيقول لها: ما اسمك؟ فتقول: كذا. فيقول: لأي شيء أنت؟ فتقول: لكذا فإن كانت لغرس غرس، وإن كانت لداء كتب، فبينا هو ذات يوم يصلي إذا شجرة بين يديه، فقال لها: ما اسمك؟ قالت: الخرنوب. قال: لأي شيء أنت؟ قالت: لخراب هذا البيت. قال سليمان: اللهم عم على الجن موتي حتى يعلم الإنس أن الجن لا تعلم الغيب. قال:\nفنحتها عصا يتوكأ عليها، فأكلتها الأرضة فسقط [ت فخر] فحزروا أكلها - والجن تعمل - الأرضة فوجدوه حولا، فتبينت الإنس أن الجن لو كانوا يعلمون الغيب ما لبثوا حولا في العذاب المهين» \". وكان ابن عباس يقرؤها هكذا، فشكرت الجن الأرضة فكانت تأتيها بالماء حيث كانت.\nرواه الطبراني والبزار بنحوه، مرفوعا وموقوفا، وفيه عطاء وقد اختلط، وبقية رجالهما رجال الصحيح.",
     "takhrij": "رواه الطبراني والبزار بنحوه، مرفوعا وموقوفا، وفيه عطاء وقد اختلط، وبقية رجالهما رجال الصحيح.",
@@ -1622,13 +1822,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني والبزار بنحوه، مرفوعا وموقوفا، وفيه عطاء وقد اختلط، وبقية رجالهما رجال الصحيح.",
-        "grade_ar": "رواه الطبراني والبزار بنحوه، مرفوعا وموقوفا، وفيه عطاء وقد اختلط، وبقية رجالهما رجال الصحيح."
+        "grade_ar": "رواه الطبراني والبزار بنحوه، مرفوعا وموقوفا، وفيه عطاء وقد اختلط، وبقية رجالهما رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani.",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13799,
       "qudsi": 13799
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1642,8 +1846,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر نبي الله أيوب عليه السلام",
-      "ms": "باب ذكر نبي الله أيوب عليه السلام",
-      "en": "باب ذكر نبي الله أيوب عليه السلام"
+      "ms": "باب dhikru nabi lloh Ayubi alayhis-salam",
+      "en": "Chapter on mentioning the prophet Ayub, may he be at peace"
     },
     "arabic": "عن أنس بن مالك أن رسول الله - صلى الله عليه وسلم - قال: \" «إن نبي الله أيوب كان في بلائه ثماني عشرة سنة، فرفضه القريب والبعيد إلا رجلان من إخوانه، كانا من أخص إخوانه كانا يغدوان إليه ويروحان إليه، فقال أحدهما لصاحبه: تعلم والله لقد أذنب أيوب ذنبا ما أذنبه أحد. قال صاحبه: وما ذاك؟ قال: منذ ثماني عشرة سنة لم يرحمه الله فيكشف الله عنه. فلما راحا إليه، لم يصبر الرجل حتى ذكر ذلك له، قال أيوب: ما أدري ما تقول، إلا أن الله يعلم أني كنت أمر على الرجلين يتنازعان فيذكران الله، فأرجع إلى بيتي فأكفر عنهما، كراهية أن يذكر الله إلا في حق. قال: وكان يخرج إلى حاجته، فإذا قضى حاجته أمسكت امرأته بيده حتى يبلغ، فلما كان ذات يوم أبطأ عليها، وأوحي إلى أيوب في مكانه أن {اركض برجلك هذا مغتسل بارد وشراب} [ص: 42] فاستبطأته فتلقته ينتظروا، وأقبل عليها قد أذهب الله ما به من البلاء وهو على أحسن ما كان، فلما رأته قالت: أي بارك الله فيك، هل رأيت نبي الله هذا المبتلى؟ ووالله على ذلك ما رأيت أحدا أشبه به مذ كان صحيحا منك. قال: فإني أنا هو. وكان له أندران: أندر للقمح وأندر للشعير، فبعث الله سحابتين، فلما كانت إحداهما على أندر القمح فرغت فيه الذهب حتى فاض، وأفرغت الأخرى على أندر الشعير الورق حتى فاض» \".\nرواه أبو يعلى والبزار، ورجال البزار رجال الصحيح.",
     "takhrij": "رواه أبو يعلى والبزار، ورجال البزار رجال الصحيح.",
@@ -1653,13 +1857,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى والبزار، ورجال البزار رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى والبزار، ورجال البزار رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى والبزار، ورجال البزار رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 13800,
       "qudsi": 13800
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1673,8 +1881,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "ms": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "en": "باب في ذكر يحيى بن زكريا عليهما السلام"
+      "ms": "باب fi dhikri Yahya bin Zakariyya alayhimas-salam",
+      "en": "Chapter on mentioning Yahya bin Zakariyya, may they be at peace"
     },
     "arabic": "عن ابن عباس قال: «كنت في حلقة في المسجد نتذاكر فضائل الأنبياء أيهم أفضل، فذكرنا نوحا وطول عبادته ربه، وذكرنا إبراهيم خليل الرحمن، وذكرنا\nموسى مكلم الله، وذكرنا عيسى بن مريم، وذكرنا رسول الله - صلى الله عليه وسلم - فبينا نحن كذلك إذ خرج علينا رسول الله - صلى الله عليه وسلم - فقال: \" ما تذكرون بينكم؟ \". قلنا: يا رسول الله، ذكرنا فضائل الأنبياء أيهم أفضل، فذكرنا نوحا وطول عبادته ربه، وذكرنا إبراهيم خليل الرحمن، وذكرنا موسى مكلم الله، وذكرنا عيسى بن مريم، وذكرناك يا رسول الله، قال: \" فمن فضلتم؟ \". فقلنا: فضلناك يا رسول الله، بعثك الله إلى الناس كافة، وغفر لك ما تقدم من ذنبك وما تأخر، وأنت خاتم الأنبياء. فقال رسول الله - صلى الله عليه وسلم -: \" ما ينبغي أن يكون أحد خيرا من يحيى بن زكريا \". قلنا: يا رسول الله، وكيف ذاك؟ قال: \" ألم تسمعوا كيف نعته في القرآن {يايحيى خذ الكتاب بقوة وآتيناه الحكم صبيا} [مريم: 12] إلى قوله تعالى: {حيا} [مريم: 15] {مصدقا بكلمة من الله وسيدا وحصورا ونبيا من الصالحين} [آل عمران: 39] لم يعمل سيئة ولم يهم بها» \".\nرواه البزار والطبراني، وفيه علي بن زيد بن جدعان وضعفه الجمهور، وبقية رجاله ثقات.",
     "takhrij": "رواه البزار والطبراني، وفيه علي بن زيد بن جدعان وضعفه الجمهور، وبقية رجاله ثقات.",
@@ -1684,13 +1892,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار والطبراني، وفيه علي بن زيد بن جدعان وضعفه الجمهور، وبقية رجاله ثقات.",
-        "grade_ar": "رواه البزار والطبراني، وفيه علي بن زيد بن جدعان وضعفه الجمهور، وبقية رجاله ثقات."
+        "grade_ar": "رواه البزار والطبراني، وفيه علي بن زيد بن جدعان وضعفه الجمهور، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13801,
       "qudsi": 13801
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1704,8 +1916,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "ms": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "en": "باب في ذكر يحيى بن زكريا عليهما السلام"
+      "ms": "باب fi dhikri Yahya bin Zakariyya alayhimas-salam",
+      "en": "Chapter on mentioning Yahya bin Zakariyya, may they be at peace"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «ما من أحد من ولد آدم إلا قد أخطأ، أو هم [بخطيئة] ليس يحيى بن زكريا» \".\nرواه أحمد، وأبو يعلى، والبزار، وزاد: \" فإنه لم يهم بها ولم يعملها \". والطبراني، وفيه علي بن زيد وضعفه الجمهور وقد وثق، وبقية رجال أحمد رجال الصحيح.",
     "takhrij": "رواه أحمد، وأبو يعلى، والبزار، وزاد: \" فإنه لم يهم بها ولم يعملها \". والطبراني، وفيه علي بن زيد وضعفه الجمهور وقد وثق، وبقية رجال أحمد رجال الصحيح.",
@@ -1715,13 +1927,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وأبو يعلى، والبزار، وزاد: \" فإنه لم يهم بها ولم يعملها \". والطبراني، وفيه علي بن زيد وضعفه الجمهور وقد وثق، وبقية رجال أحمد رجال الصحيح.",
-        "grade_ar": "رواه أحمد، وأبو يعلى، والبزار، وزاد: \" فإنه لم يهم بها ولم يعملها \". والطبراني، وفيه علي بن زيد وضعفه الجمهور وقد وثق، وبقية رجال أحمد رجال الصحيح."
+        "grade_ar": "رواه أحمد، وأبو يعلى، والبزار، وزاد: \" فإنه لم يهم بها ولم يعملها \". والطبراني، وفيه علي بن زيد وضعفه الجمهور وقد وثق، وبقية رجال أحمد رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, At-Tabarani.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13802,
       "qudsi": 13802
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, At-Tabarani.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1735,8 +1951,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "ms": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "en": "باب في ذكر يحيى بن زكريا عليهما السلام"
+      "ms": "باب fi dhikri Yahya bin Zakariyya alayhimas-salam",
+      "en": "Chapter on mentioning Yahya bin Zakariyya, may they be at peace"
     },
     "arabic": "وعن عبد الله بن عمرو قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا ينبغي لأحد أن يقول: أنا خير من يحيى بن زكريا، ما هم بخطيئة \". أحسبه قال: \" ولا عملها» \".\nرواه البزار، ورجاله ثقات.",
     "takhrij": "رواه البزار، ورجاله ثقات.",
@@ -1746,13 +1962,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، ورجاله ثقات.",
-        "grade_ar": "رواه البزار، ورجاله ثقات."
+        "grade_ar": "رواه البزار، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13803,
       "qudsi": 13803
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1766,8 +1986,8 @@
     },
     "chapter_title": {
       "ar": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "ms": "باب في ذكر يحيى بن زكريا عليهما السلام",
-      "en": "باب في ذكر يحيى بن زكريا عليهما السلام"
+      "ms": "باب fi dhikri Yahya bin Zakariyya alayhimas-salam",
+      "en": "Chapter on mentioning Yahya bin Zakariyya, may they be at peace"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" «كل بني آدم يلقى الله يوم القيامة بذنب، وقد يعذبه عليه إن شاء أو يرحمه، إلا يحيى بن زكريا، فإنه كان \" سيدا وحصورا ونبيا من الصالحين \". وأهوى النبي - صلى الله عليه وسلم - إلى قذاة من الأرض فأخذها وقال: \" ذكره مثل هذه القذاة» \".\nرواه الطبراني في الأوسط، وفيه حجاج بن سليمان الرعيني، وثقه ابن حبان وغيره وضعفه أبو زرعة وغيره، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه حجاج بن سليمان الرعيني، وثقه ابن حبان وغيره وضعفه أبو زرعة وغيره، وبقية رجاله ثقات.",
@@ -1777,13 +1997,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه حجاج بن سليمان الرعيني، وثقه ابن حبان وغيره وضعفه أبو زرعة وغيره، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه حجاج بن سليمان الرعيني، وثقه ابن حبان وغيره وضعفه أبو زرعة وغيره، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه حجاج بن سليمان الرعيني، وثقه ابن حبان وغيره وضعفه أبو زرعة وغيره، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13804,
       "qudsi": 13804
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1797,8 +2021,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر يونس عليه السلام",
-      "ms": "باب ذكر يونس عليه السلام",
-      "en": "باب ذكر يونس عليه السلام"
+      "ms": "باب dhikru Yunusi alayhis-salam",
+      "en": "Chapter on mentioning Yunus, may he be at peace"
     },
     "arabic": "عن ابن عباس أن رسول الله - صلى الله عليه وسلم - قال: «لا ينبغي لأحد أن يقول: أنا عند الله خير من يونس بن متى».\nرواه الطبراني، وفيه أبو يحيى القتات وهو ضعيف وقد وثق.",
     "takhrij": "رواه الطبراني، وفيه أبو يحيى القتات وهو ضعيف وقد وثق.",
@@ -1808,13 +2032,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، وفيه أبو يحيى القتات وهو ضعيف وقد وثق.",
-        "grade_ar": "رواه الطبراني، وفيه أبو يحيى القتات وهو ضعيف وقد وثق."
+        "grade_ar": "رواه الطبراني، وفيه أبو يحيى القتات وهو ضعيف وقد وثق.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13805,
       "qudsi": 13805
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1828,8 +2056,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "عن أبي ذر قال: «أتيت النبي - صلى الله عليه وسلم - وهو في المسجد فجلست فقال: \" يا أبا ذر، هل صليت؟ \". فقلت: لا. قال: \" قم فصل \". قال: فقمت فصليت، ثم جلست فقال: \" يا أبا ذر، تعوذ بالله من شر شياطين الإنس والجن \". قال: قلت: يا رسول الله، وللإنس شياطين؟ قال: \" نعم \". قلت: يا رسول الله، الصلاة؟ قال: \" خير موضوع، من شاء أقل ومن شاء أكثر \". قال: قلت: يا رسول الله، فالصوم؟ قال: \" فرض مجزئ وعند الله مزيد \". قلت: يا رسول الله، فالصدقة؟ قال: \" أضعاف مضاعفة \". قال: قلت: فأيها أفضل؟ قال: \" جهد من مقل أو سر إلى فقير \". قلت: يا رسول الله، أي الأنبياء كان أول؟ قال: \" آدم \". قلت: يا رسول الله، ونبي كان؟ قال: \" نعم، نبي مكلم \". قلت: يا رسول الله، كم المرسلون؟ قال: \" ثلاثمائة وبضعة عشر، جما غفيرا \". أو قال مرة: \" خمسة عشر \". قلت: يا رسول الله، آدم نبي؟ قال: نعم، مكلم \". قال: قلت: يا رسول الله، أيما أنزل عليك أعظم؟ قال: \" آية الكرسي {الله لا إله إلا هو الحي القيوم} [البقرة: 255]». قلت: روى النسائي طرفا منه.\nرواه أحمد، وقد تقدم هو وحديث أبي أمامة، والكلام عليهما في العلم في حسن السؤال.",
     "takhrij": "رواه أحمد، وقد تقدم هو وحديث أبي أمامة، والكلام عليهما في العلم في حسن السؤال.",
@@ -1839,13 +2067,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وقد تقدم هو وحديث أبي أمامة، والكلام عليهما في العلم في حسن السؤال.",
-        "grade_ar": "رواه أحمد، وقد تقدم هو وحديث أبي أمامة، والكلام عليهما في العلم في حسن السؤال."
+        "grade_ar": "رواه أحمد، وقد تقدم هو وحديث أبي أمامة، والكلام عليهما في العلم في حسن السؤال.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 13806,
       "qudsi": 13806
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1859,8 +2091,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن أبي أمامة «أن رجلا قال: يا رسول الله، أنبي كان آدم؟ قال: \" نعم \". قال: كم كان بينه وبين نوح؟ قال: \" عشرة قرون \". قال: كم كان بين نوح وإبراهيم؟ قال: \" عشرة قرون \". قال: يا رسول الله، كم كانت الرسل؟ قال: \" ثلاثمائة وثلاثة عشر».\nرواه الطبراني، ورجاله رجال الصحيح، غير أحمد بن خليد الحلبي وهو ثقة.",
     "takhrij": "رواه الطبراني، ورجاله رجال الصحيح، غير أحمد بن خليد الحلبي وهو ثقة.",
@@ -1870,13 +2102,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني، ورجاله رجال الصحيح، غير أحمد بن خليد الحلبي وهو ثقة.",
-        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح، غير أحمد بن خليد الحلبي وهو ثقة."
+        "grade_ar": "رواه الطبراني، ورجاله رجال الصحيح، غير أحمد بن خليد الحلبي وهو ثقة.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 13807,
       "qudsi": 13807
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, At-Tabarani. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Tabarani. Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1890,8 +2126,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن أنس بن مالك قال: قال رسول الله - صلى الله عليه وسلم -: «بعث الله ثمانية آلاف نبي، أربعة آلاف إلى بني إسرائيل، وأربعة آلاف إلى سائر الناس».\nرواه أبو يعلى، وفيه موسى بن عبيدة الربذي وهو ضعيف جدا.",
     "takhrij": "رواه أبو يعلى، وفيه موسى بن عبيدة الربذي وهو ضعيف جدا.",
@@ -1901,13 +2137,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه موسى بن عبيدة الربذي وهو ضعيف جدا.",
-        "grade_ar": "رواه أبو يعلى، وفيه موسى بن عبيدة الربذي وهو ضعيف جدا."
+        "grade_ar": "رواه أبو يعلى، وفيه موسى بن عبيدة الربذي وهو ضعيف جدا.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13808,
       "qudsi": 13808
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1921,8 +2161,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم -: \" «لقد سر في ظل سرحة سبعون نبيا لا سرف ولا عرد ولا تعبل» \" رواه أبو يعلى من رواية الأعمش، عن عبد الله بن ذكوان، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "",
@@ -1946,8 +2186,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن أنس بن مالك قال: «بعث نبي الله - صلى الله عليه وسلم - بعد ثمانية آلاف نبي، منهم أربعة آلاف من بني إسرائيل».\nرواه الطبراني في الأوسط، وفيه إبراهيم بن مهاجر بن مسمار وهو ضعيف، ووثقه ابن معين، ويزيد الرقاشي وثق على ضعفه.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه إبراهيم بن مهاجر بن مسمار وهو ضعيف، ووثقه ابن معين، ويزيد الرقاشي وثق على ضعفه.",
@@ -1957,13 +2197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه إبراهيم بن مهاجر بن مسمار وهو ضعيف، ووثقه ابن معين، ويزيد الرقاشي وثق على ضعفه.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه إبراهيم بن مهاجر بن مسمار وهو ضعيف، ووثقه ابن معين، ويزيد الرقاشي وثق على ضعفه."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه إبراهيم بن مهاجر بن مسمار وهو ضعيف، ووثقه ابن معين، ويزيد الرقاشي وثق على ضعفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13810,
       "qudsi": 13810
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1977,8 +2221,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن ابن عباس قال: الأنبياء من بني إسرائيل إلا عشرة: نوح وهود ولوط وصالح وشعيب وإبراهيم وإسماعيل وإسحاق\nوعيسى ومحمد صلى الله عليهم، وليس من نبي إلا له اسمان، إلا عيسى ويعقوب عليهما السلام.\nرواه الطبراني موقوفا، ورجاله ثقات.",
     "takhrij": "رواه الطبراني موقوفا، ورجاله ثقات.",
@@ -1988,13 +2232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني موقوفا، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني موقوفا، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني موقوفا، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 13811,
       "qudsi": 13811
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2008,8 +2256,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن أنس بن مالك قال: قال رسول الله - صلى الله عليه وسلم -: «الأنبياء أحياء في قبورهم يصلون».\nرواه أبو يعلى والبزار، ورجال أبي يعلى ثقات.",
     "takhrij": "رواه أبو يعلى والبزار، ورجال أبي يعلى ثقات.",
@@ -2019,13 +2267,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى والبزار، ورجال أبي يعلى ثقات.",
-        "grade_ar": "رواه أبو يعلى والبزار، ورجال أبي يعلى ثقات."
+        "grade_ar": "رواه أبو يعلى والبزار، ورجال أبي يعلى ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 13812,
       "qudsi": 13812
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Musnad al-Bazzar. Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Musnad al-Bazzar. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2039,8 +2291,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن أبي هريرة قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: «والذي نفس أبي القاسم بيده، لينزلن عيسى بن مريم إماما مقسطا وحكما عدلا، فليكسرن الصليب، ويقتلن الخنزير، وليصلحن ذات البين، وليذهبن الشحناء، وليعرضن المال فلا يقبله أحد، ثم لئن قام على قبري فقال: يا محمد، لأجيبنه». قلت: هو في الصحيح باختصار.\nرواه أبو يعلى، ورجاله رجال الصحيح.",
     "takhrij": "رواه أبو يعلى، ورجاله رجال الصحيح.",
@@ -2050,13 +2302,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أبو يعلى، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 13813,
       "qudsi": 13813
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2070,8 +2326,8 @@
     },
     "chapter_title": {
       "ar": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "ms": "باب ذكر الأنبياء صلى الله عليهم وسلم",
-      "en": "باب ذكر الأنبياء صلى الله عليهم وسلم"
+      "ms": "باب dhikri llnabiya salayhumussalam",
+      "en": "Chapter on mentioning the prophets, may Allah bless them and grant them peace"
     },
     "arabic": "وعن أنس بن مالك قال: «سمعت رسول الله - صلى الله عليه وسلم - يقول: \" كان فيمن خلا من إخواني من الأنبياء ثمانية آلاف نبي، ثم كان عيسى بن مريم، ثم كنت أنا».\nرواه أبو يعلى، وفيه محمد بن ثابت العبدي وهو ضعيف، وهذا الحديث في ترجمته.",
     "takhrij": "رواه أبو يعلى، وفيه محمد بن ثابت العبدي وهو ضعيف، وهذا الحديث في ترجمته.",
@@ -2081,13 +2337,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه محمد بن ثابت العبدي وهو ضعيف، وهذا الحديث في ترجمته.",
-        "grade_ar": "رواه أبو يعلى، وفيه محمد بن ثابت العبدي وهو ضعيف، وهذا الحديث في ترجمته."
+        "grade_ar": "رواه أبو يعلى، وفيه محمد بن ثابت العبدي وهو ضعيف، وهذا الحديث في ترجمته.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 13814,
       "qudsi": 13814
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2101,8 +2361,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في الخضر عليه السلام",
-      "ms": "باب ما جاء في الخضر عليه السلام",
-      "en": "باب ما جاء في الخضر عليه السلام"
+      "ms": "باب ma jaa fi lkhuddr alayhis-salam",
+      "en": "Chapter on what was mentioned regarding Khuddr, may he be at peace"
     },
     "arabic": "«عن أنس بن مالك قال: خرجت مع رسول الله - صلى الله عليه وسلم - في بعض الليالي أحمل له الطهور، إذ سمع مناديا فقال: \" يا أنس صه \". فقال: اللهم أعني على ما ينجيني مما خوفتني منه. فقال النبي - صلى الله عليه وسلم -: \" لو قال أختها \". فكأن الرجل لقن ما أراد رسول الله - صلى الله عليه وسلم - قال: وارزقني شوق الصادقين إلى ما شوقتهم إليه. فقال النبي - صلى الله عليه وسلم -: \" يا أنس، ضع الطهور وائت هذا المنادي، فقل له أن يدعو لرسول الله - صلى الله عليه وسلم - أن يعينه على ما ابتعثه به، وادع لأمته أن يأخذوا ما أتاهم به نبيهم بالحق \". فأتيته فقلت: ادع لرسول الله - صلى الله عليه وسلم - أن يعينه الله على ما ابتعثه به، وادع لأمته أن يأخذوا ما أتاهم به نبيهم بالحق. فقال: ومن أرسلك؟ فكرهت أن أعلمه ولم أستأذن رسول الله - صلى الله عليه وسلم - فقلت: وما عليك رحمك الله بما سألتك؟ فقال: أولا تخبرني من أرسلك؟ فأتيت رسول الله - صلى الله عليه وسلم - فأخبرته بما قال، فقال: \" قل له: أنا رسول رسول الله - صلى الله عليه وسلم - \". فقال لي: مرحبا برسول الله، ومرحبا برسوله، أنا أحق أن آتيه، أقرئ\nرسول الله السلام وقل له: الخضر يقرئك السلام ويقول لك: إن الله قد فضلك على النبيين كما فضل شهر رمضان على سائر الشهور، وفضل أمتك على الأمم كما فضل يوم الجمعة على سائر الأيام. فلما وليت عنه سمعته يقول: اللهم اجعلني من هذه الأمة المرحومة المرشدة المتاب عليها».\nرواه الطبراني في الأوسط، وفيه الوضاح بن عباد الكوفي، تكلم فيه أبو الحسين بن المنادي، وشيخ الطبراني بشر بن علي بن بشر العمي لم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه الوضاح بن عباد الكوفي، تكلم فيه أبو الحسين بن المنادي، وشيخ الطبراني بشر بن علي بن بشر العمي لم أعرفه، وبقية رجاله ثقات.",
@@ -2112,13 +2372,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه الوضاح بن عباد الكوفي، تكلم فيه أبو الحسين بن المنادي، وشيخ الطبراني بشر بن علي بن بشر العمي لم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه الوضاح بن عباد الكوفي، تكلم فيه أبو الحسين بن المنادي، وشيخ الطبراني بشر بن علي بن بشر العمي لم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه الوضاح بن عباد الكوفي، تكلم فيه أبو الحسين بن المنادي، وشيخ الطبراني بشر بن علي بن بشر العمي لم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 13815,
       "qudsi": 13815
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2132,8 +2396,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في الخضر عليه السلام",
-      "ms": "باب ما جاء في الخضر عليه السلام",
-      "en": "باب ما جاء في الخضر عليه السلام"
+      "ms": "باب ma jaa fi lkhuddr alayhis-salam",
+      "en": "Chapter on what was mentioned regarding Khuddr, may he be at peace"
     },
     "arabic": "وعن أبي أمامة أن رسول الله - صلى الله عليه وسلم - قال: «ألا أحدثكم، عن الخضر؟ \". قالوا: بلى يا رسول الله، قال: \" بينما هو ذات يوم يمشي في سوق بني إسرائيل، أبصره رجل مكاتب فقال: تصدق علي، بارك الله فيك. فقال الخضر: آمنت بالله، ما شاء الله من أمر يكون، ما عندي شيء أعطيكه. فقال المسكين: أسألك بوجه الله لما تصدقت علي، فإني نظرت السماحة في وجهك، ورجوت البركة عندك. فقال الخضر: آمنت بالله، ما عندي شيء أعطيكه إلا أن تأخذني فتبيعني. فقال المسكين: وهل يستقيم هذا؟ قال: نعم [الحق] أقول لقد سألتني بأمر عظيم، أما إني لا أخيبك بوجه ربي بعني. قال: فقدمه إلى السوق فباعه بأربعمائة درهم، فمكث عند المشتري زمانا لا يستعمله في شيء، فقال له: إنك إنما اشتريتني التماس خير عندي، فأوصني بعمل. قال: أكره أن أشق عليك، إنك شيخ كبير ضعيف. قال: ليس يشق علي. قال: قم فانقل هذه الحجارة. وكان لا ينقلها دون ستة نفر في يوم، فخلى الرجل لبعض حاجته ثم انصرف وقد نقل الحجارة في ساعة، قال: أحسنت وأجملت وأطقت ما لم أرك تطيقه. قال: ثم عرض للرجل سفر فقال: إني أحسبك أمينا، فاخلفني في أهلي خلافة حسنة. قال: وأوصني بعمل. قال: إني أكره أن أشق عليك. قال: ليس يشق علي. قال: فاضرب من اللبن لبيتي حتى أقدم عليك. قال: فمر الرجل لسفره. قال: فرجع الرجل وقد تشيد بناؤه، فقال: أسألك بوجه الله، ما سبيلك وما أمرك؟ قال: سألتني بوجه الله، ووجه الله أوقعني في العبودية. فقال الخضر: سأخبرك من أنا، أنا الخضر الذي سمعت به، سألني رجل مسكين صدقة فلم يكن عندي شيء أعطيه، فسألني بوجه الله فأمكنته من رقبتي فباعني، وأخبرك أنه من سئل بوجه الله فرد سائله وهو\nيقدر، وقف يوم القيامة جلد ولا لحم له، عظم يتقعقع. فقال الرجل: آمنت بالله، شققت عليك يا نبي الله ولم أعلم. قال: لا بأس، أحسنت واتقيت. فقال الرجل: بأبي أنت وأمي يا نبي الله، احكم في أهلي ومالي بما شئت، أو اختر، فأخلي سبيلك. قال: أحب أن تخلي سبيلي فأعبد ربي. فخلى سبيله. فقال الخضر: الحمد لله الذي أوثقني في العبودية ثم نجاني منها».\nرواه الطبراني ورجاله موثقون، إلا أن بقية مدلس. ويأتي حديث آخر في وفاة سيدنا رسول الله صلى الله عليه وسلم في الخضر.",
     "takhrij": "رواه الطبراني ورجاله موثقون، إلا أن بقية مدلس. ويأتي حديث آخر في وفاة سيدنا رسول الله صلى الله عليه وسلم في الخضر.",
@@ -2143,13 +2407,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني ورجاله موثقون، إلا أن بقية مدلس. ويأتي حديث آخر في وفاة سيدنا رسول الله صلى الله عليه وسلم في الخضر.",
-        "grade_ar": "رواه الطبراني ورجاله موثقون، إلا أن بقية مدلس. ويأتي حديث آخر في وفاة سيدنا رسول الله صلى الله عليه وسلم في الخضر."
+        "grade_ar": "رواه الطبراني ورجاله موثقون، إلا أن بقية مدلس. ويأتي حديث آخر في وفاة سيدنا رسول الله صلى الله عليه وسلم في الخضر.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13816,
       "qudsi": 13816
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2163,8 +2431,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في خالد بن سنان",
-      "ms": "باب ما جاء في خالد بن سنان",
-      "en": "باب ما جاء في خالد بن سنان"
+      "ms": "باب ma jaa fi Khaalid bin Sunan",
+      "en": "Chapter on what was mentioned regarding Khalid bin Sunan"
     },
     "arabic": "عن ابن عباس، أن رجلا من بني عبس يقال له: خالد بن سنان قال لقومه: أنا أطفئ عنكم نار الحرتين. فقال له عمارة بن زياد - رجل من قومه -: والله ما قلت لنا يا خالد قط إلا حقا، فما شأنك وشأن نار الحرتين؟ تزعم أنك تطفئها؟ قال: فانطلق معه عمارة بن زياد في ناس من قومه حتى أتوها وهي تخرج من شق جبل في حرة يقال لها: حرة أشجع، فخط لهم خالد خطة فأجلسهم فيها وقال: إن أبطأت عنكم فلا تدعوني باسمي. فخرجت كأنها خيل شقر يتبع بعضها بعضا، فاستقبلها خالد [فجعل] يضربها بعصاه ويقول: بدا بدا كل منتهى مردا زعم ابن راعية المعزى أني لا أخرج منها وثيابي تندى، حتى دخل معها الشق فأبطأ عليهم. قال: فقال عمارة بن زياد: فوالله لو كان صاحبكم حيا لقد خرج إليكم بعد. فقالوا: إنه قد نهانا أن ندعوه باسمه. قال: فادعوه باسمه، فوالله لو كان صاحبكم حيا لقد خرج بعد. فقال: إنه قد نهانا أن ندعوه باسمه.، قال: فدعوه باسمه فخرج إليهم آخذا برأسه قال: ألم أنهكم أن تدعوني باسمي؟ فقد والله قتلتموني، فادفنوني، فإذا مرت بكم الحمر فيها حمار أبتر فانبشوني، فإنكم ستجدوني حيا. قال: فمرت بهم الحمر فيها حمار أبتر، فقال: انبشوه، فإنه أمرنا أن ننبشه. فقال عمارة بن زياد: لا تحدث مضر عنا أنا ننبش موتانا، والله لا تنبشوه أبدا. قال: وقد كان خالد أخبرهم أن في عكم امرأته لوحين، فإذا أشكل عليكم أمر فانظروا فيهما فإنكم سترون ما تسألون عنه، ولا تمسهما حائض. قال: فلما رجعوا إلى امرأته سألوها عنهما، فأخرجتهما وهي حائض، فذهب ما كان فيهما من\nعلم. قال: وقال أبو يونس: قال سماك: «إن ابن خالد بن سنان أتى النبي - صلى الله عليه وسلم - فقال النبي - صلى الله عليه وسلم -: \" مرحبا بابن أخي».\nرواه الطبراني موقوفا، وفيه المعلى بن مهدي، ضعفه أبو حاتم قال: يأتي أحيانا بالمناكير. قلت: وهذا منها.",
     "takhrij": "رواه الطبراني موقوفا، وفيه المعلى بن مهدي، ضعفه أبو حاتم قال: يأتي أحيانا بالمناكير. قلت: وهذا منها.",
@@ -2174,13 +2442,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني موقوفا، وفيه المعلى بن مهدي، ضعفه أبو حاتم قال: يأتي أحيانا بالمناكير. قلت: وهذا منها.",
-        "grade_ar": "رواه الطبراني موقوفا، وفيه المعلى بن مهدي، ضعفه أبو حاتم قال: يأتي أحيانا بالمناكير. قلت: وهذا منها."
+        "grade_ar": "رواه الطبراني موقوفا، وفيه المعلى بن مهدي، ضعفه أبو حاتم قال: يأتي أحيانا بالمناكير. قلت: وهذا منها.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 13817,
       "qudsi": 13817
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2194,8 +2466,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في خالد بن سنان",
-      "ms": "باب ما جاء في خالد بن سنان",
-      "en": "باب ما جاء في خالد بن سنان"
+      "ms": "باب ma jaa fi Khaalid bin Sunan",
+      "en": "Chapter on what was mentioned regarding Khalid bin Sunan"
     },
     "arabic": "وعن ابن عباس قال: «ذكر خالد بن سنان عند النبي - صلى الله عليه وسلم - فقال: \" ذاك نبي ضيعه قومه» \".\nرواه البزار والطبراني، إلا أنه قال: «جاءت بنت خالد بن سنان إلى النبي - صلى الله عليه وسلم - فبسط لها ثوبه». وفيه قيس بن الربيع، وقد وثقه شعبة والثوري، ولكن ضعفه أحمد مع ورعه، وابن معين، وهذا الحديث معارض للحديث الصحيح قوله - صلى الله عليه وسلم -: «أنا أولى الناس بعيسى بن مريم، الأنبياء إخوة لعلات، وليس بيني وبينه نبي». قال البزار: رواه الثوري، عن سالم، عن سعيد بن جبير مرسلا.",
     "takhrij": "رواه البزار والطبراني، إلا أنه قال: «جاءت بنت خالد بن سنان إلى النبي - صلى الله عليه وسلم - فبسط لها ثوبه». وفيه قيس بن الربيع، وقد وثقه شعبة والثوري، ولكن ضعفه أحمد مع ورعه، وابن معين، وهذا الحديث معارض للحديث الصحيح قوله - صلى الله عليه وسلم -: «أنا أولى الناس بعيسى بن مريم، الأنبياء إخوة لعلات، وليس بيني وبينه نبي». قال البزار: رواه الثوري، عن سالم، عن سعيد بن جبير مرسلا.",
@@ -2205,12 +2477,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار والطبراني، إلا أنه قال: «جاءت بنت خالد بن سنان إلى النبي - صلى الله عليه وسلم - فبسط لها ثوبه». وفيه قيس بن الربيع، وقد وثقه شعبة والثوري، ولكن ضعفه أحمد مع ورعه، وابن معين، وهذا الحديث معارض للحديث الصحيح قوله - صلى الله عليه وسلم -: «أنا أولى الناس بعيسى بن مريم، الأنبياء إخوة لعلات، وليس بيني وبينه نبي». قال البزار: رواه الثوري، عن سالم، عن سعيد بن جبير مرسلا.",
-        "grade_ar": "رواه البزار والطبراني، إلا أنه قال: «جاءت بنت خالد بن سنان إلى النبي - صلى الله عليه وسلم - فبسط لها ثوبه». وفيه قيس بن الربيع، وقد وثقه شعبة والثوري، ولكن ضعفه أحمد مع ورعه، وابن معين، وهذا الحديث معارض للحديث الصحيح قوله - صلى الله عليه وسلم -: «أنا أولى الناس بعيسى بن مريم، الأنبياء إخوة لعلات، وليس بيني وبينه نبي». قال البزار: رواه الثوري، عن سالم، عن سعيد بن جبير مرسلا."
+        "grade_ar": "رواه البزار والطبراني، إلا أنه قال: «جاءت بنت خالد بن سنان إلى النبي - صلى الله عليه وسلم - فبسط لها ثوبه». وفيه قيس بن الربيع، وقد وثقه شعبة والثوري، ولكن ضعفه أحمد مع ورعه، وابن معين، وهذا الحديث معارض للحديث الصحيح قوله - صلى الله عليه وسلم -: «أنا أولى الناس بعيسى بن مريم، الأنبياء إخوة لعلات، وليس بيني وبينه نبي». قال البزار: رواه الثوري، عن سالم، عن سعيد بن جبير مرسلا.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 13818,
       "qudsi": 13818
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, At-Tabarani. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Tabarani. Chain contains a disconnection (inqita'/irsal)."
   }
 ]

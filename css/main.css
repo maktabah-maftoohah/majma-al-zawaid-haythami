@@ -447,21 +447,68 @@ body {
   align-items: center;
 }
 
-.copy-btn {
+.copy-btn, .evidence-btn {
   background: transparent;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 0.35rem 0.6rem;
+  padding: 0.35rem 0.65rem;
   font-size: 0.75rem;
+  font-weight: 600;
   color: var(--text-secondary);
   cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
   transition: all var(--transition-fast);
 }
 
-.copy-btn:hover {
+.copy-btn:hover, .evidence-btn:hover {
   background: var(--bg-elevated);
   color: var(--primary);
   border-color: var(--primary);
+}
+
+.evidence-btn {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.hadith-actions {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.translation-box {
+  background: var(--primary-subtle);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.15rem;
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.trans-note {
+  margin-top: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.book-summary {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.takhrij-i18n {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+  line-height: 1.55;
 }
 
 .hadith-chapter {

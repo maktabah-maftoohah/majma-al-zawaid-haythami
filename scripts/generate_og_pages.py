@@ -35,7 +35,7 @@ def main() -> None:
 
     book_files = sorted(HADITHS_DIR.glob("*.json"))
     today = time.strftime("%Y-%m-%d")
-    urls = [f"{BASE_URL}/"]
+    urls = [f"{BASE_URL}/", f"{BASE_URL}/flipbook.html"]
     count = 0
 
     for bf in book_files:

@@ -11,8 +11,8 @@
     },
     "chapter_title": {
       "ar": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "ms": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "en": "باب بماذا يحلف والنهي عن الحلف بغير الله"
+      "ms": "Bab bimadhail-halfalwani'al-halfal-gayril-illah",
+      "en": "Regarding Oaths and Prohibition of Oaths to Others than God"
     },
     "arabic": "«عن سهل بن حنيف أن رسول الله - صلى الله عليه وسلم - بعثه قال: \" أنت رسولي إلى أهل مكة. قل: إن رسول الله - صلى الله عليه وسلم - يقرأ عليكم السلام ويأمركم بثلاث: لا تحلفوا بغير الله» فذكر الحديث، وقد تقدم.\nرواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
     "takhrij": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
@@ -22,13 +22,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
-        "grade_ar": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف."
+        "grade_ar": "رواه أحمد، وفيه عبد الكريم بن أبي المخارق، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6895,
       "qudsi": 6895
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -42,8 +46,8 @@
     },
     "chapter_title": {
       "ar": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "ms": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "en": "باب بماذا يحلف والنهي عن الحلف بغير الله"
+      "ms": "Bab bimadhail-halfalwani'al-halfal-gayril-illah",
+      "en": "Regarding Oaths and Prohibition of Oaths to Others than God"
     },
     "arabic": "وعن سمرة أن رسول الله - صلى الله عليه وسلم - قال: «لا تحلفوا بالطواغيت، ولا تحلفوا بآبائكم واحلفوا بالله».\nرواه البزار، والطبراني في الكبير وزاد: «واحلفوا بالله، فإنه أحب إليه أن تحلفوا به. ولا تحلفوا بحلف الشيطان».\nوفي إسناد الطبراني مساتير، وإسناد البزار ضعيف.",
     "takhrij": "رواه البزار، والطبراني في الكبير وزاد: «واحلفوا بالله، فإنه أحب إليه أن تحلفوا به. ولا تحلفوا بحلف الشيطان».",
@@ -53,13 +57,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، والطبراني في الكبير وزاد: «واحلفوا بالله، فإنه أحب إليه أن تحلفوا به. ولا تحلفوا بحلف الشيطان».",
-        "grade_ar": "رواه البزار، والطبراني في الكبير وزاد: «واحلفوا بالله، فإنه أحب إليه أن تحلفوا به. ولا تحلفوا بحلف الشيطان»."
+        "grade_ar": "رواه البزار، والطبراني في الكبير وزاد: «واحلفوا بالله، فإنه أحب إليه أن تحلفوا به. ولا تحلفوا بحلف الشيطان».",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6896,
       "qudsi": 6896
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -73,8 +81,8 @@
     },
     "chapter_title": {
       "ar": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "ms": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "en": "باب بماذا يحلف والنهي عن الحلف بغير الله"
+      "ms": "Bab bimadhail-halfalwani'al-halfal-gayril-illah",
+      "en": "Regarding Oaths and Prohibition of Oaths to Others than God"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم: «من حلف على يمين فهو كما قال. إن قال: إني يهودي فهو يهودي. وإن قال: إني نصراني فهو نصراني. وإن قال: إني مجوسي فهو مجوسي».\nرواه أبو يعلى، وفيه عبيس بن ميمون، وهو متروك.",
     "takhrij": "رواه أبو يعلى، وفيه عبيس بن ميمون، وهو متروك.",
@@ -84,13 +92,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه عبيس بن ميمون، وهو متروك.",
-        "grade_ar": "رواه أبو يعلى، وفيه عبيس بن ميمون، وهو متروك."
+        "grade_ar": "رواه أبو يعلى، وفيه عبيس بن ميمون، وهو متروك.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi matruk (ditinggalkan).",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains a discarded (matruk) narrator."
       }
     ],
     "numbering": {
       "universal": 6897,
       "qudsi": 6897
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi matruk (ditinggalkan).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains a discarded (matruk) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -104,8 +116,8 @@
     },
     "chapter_title": {
       "ar": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "ms": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "en": "باب بماذا يحلف والنهي عن الحلف بغير الله"
+      "ms": "Bab bimadhail-halfalwani'al-halfal-gayril-illah",
+      "en": "Regarding Oaths and Prohibition of Oaths to Others than God"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: «جاء يهودي إلى النبي - صلى الله عليه وسلم - فقال: نعم الأمة أمتك لولا أنهم يعدلون. فقال: \" كيف يعدلون؟ \". قال: يقولون: ما شاء الله وشئت. قال: \" قولوا: ثم شئت \".\nوقال أيضا: نعم الأمة أمتك لولا أنهم يشركون. قال: يقولون بحق فلان وبحياة فلان. فقال النبي - صلى الله عليه وسلم: \" من كان حالفا فلا يحلف إلا بالله».\nرواه الطبراني في الكبير، وفيه عبيد بن القاسم، وهو كذاب متروك.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عبيد بن القاسم، وهو كذاب متروك.",
@@ -115,13 +127,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عبيد بن القاسم، وهو كذاب متروك.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عبيد بن القاسم، وهو كذاب متروك."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عبيد بن القاسم، وهو كذاب متروك.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 6898,
       "qudsi": 6898
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi matruk (ditinggalkan). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a discarded (matruk) narrator. Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -135,8 +151,8 @@
     },
     "chapter_title": {
       "ar": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "ms": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "en": "باب بماذا يحلف والنهي عن الحلف بغير الله"
+      "ms": "Bab bimadhail-halfalwani'al-halfal-gayril-illah",
+      "en": "Regarding Oaths and Prohibition of Oaths to Others than God"
     },
     "arabic": "وعن عبد الله قال: لأن أحلف بالله كاذبا أحب إلي من أن أحلف بغيره وأنا صادق.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -146,13 +162,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6899,
       "qudsi": 6899
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -166,8 +186,8 @@
     },
     "chapter_title": {
       "ar": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "ms": "باب بماذا يحلف والنهي عن الحلف بغير الله",
-      "en": "باب بماذا يحلف والنهي عن الحلف بغير الله"
+      "ms": "Bab bimadhail-halfalwani'al-halfal-gayril-illah",
+      "en": "Regarding Oaths and Prohibition of Oaths to Others than God"
     },
     "arabic": "وعن عبد الله قال: لا تحلفوا بحلف الشيطان أن يقول أحدكم: وعزة الله. ولكن قولوا كما قال الله: [الله] رب العزة.\nرواه الطبراني في الكبير،\nوفيه عبد الرحمن المسعودي، وهو ثقة، ولكنه اختلط.",
     "takhrij": "رواه الطبراني في الكبير،",
@@ -177,13 +197,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير،",
-        "grade_ar": "رواه الطبراني في الكبير،"
+        "grade_ar": "رواه الطبراني في الكبير،",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6900,
       "qudsi": 6900
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -197,8 +221,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف بالأمانة",
-      "ms": "باب فيمن يحلف بالأمانة",
-      "en": "باب فيمن يحلف بالأمانة"
+      "ms": "Bab fa'innal-halfatil-amanah",
+      "en": "Regarding Oaths on Trust"
     },
     "arabic": "عن ابن عمر «أن النبي - صلى الله عليه وسلم - سمع رجلا يحلف بالأمانة، فقال: \" ألست الذي تحلف بالأمانة؟».\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -208,13 +232,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6901,
       "qudsi": 6901
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -228,8 +256,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "عن أبي موسى قال: «اختصم رجلان إلى النبي - صلى الله عليه وسلم - في أرض أحدهما من [أهل] حضرموت قال: فجعل يحلف أحدهما، فضج الآخر وقال: إذا ذهب بأرضي. فقال: \" إن هو اقتطعها بيمينه ظلما كان ممن لا ينظر الله إليه يوم القيامة، ولا يزكيه وله عذاب أليم \" قال: وورع الآخر فردها».\nرواه أحمد، والبزار، وأبو يعلى والطبراني في الكبير والأوسط، وإسناده حسن.",
     "takhrij": "رواه أحمد، والبزار، وأبو يعلى والطبراني في الكبير والأوسط، وإسناده حسن.",
@@ -239,13 +267,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والبزار، وأبو يعلى والطبراني في الكبير والأوسط، وإسناده حسن.",
-        "grade_ar": "رواه أحمد، والبزار، وأبو يعلى والطبراني في الكبير والأوسط، وإسناده حسن."
+        "grade_ar": "رواه أحمد، والبزار، وأبو يعلى والطبراني في الكبير والأوسط، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 6902,
       "qudsi": 6902
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad Abu Ya'la, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -259,8 +291,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن عدي بن عميرة قال: «خاصم رجل من كندة يقال له: امرؤ القيس بن عابس رجلا من حضرموت إلى رسول الله - صلى الله عليه وسلم - فقضى على الحضرمي بالبينة، فلم يكن له بينة، فقضى على امرئ القيس باليمين، فقال الحضرمي: [إن] أمكنته من اليمين يا رسول الله ذهبت والله - أو ورب الكعبة - أرضي. فقال النبي - صلى الله عليه وسلم: \" من حلف على يمين كاذبة ليقتطع بها مال أحد لقي الله عز وجل وهو عليه غضبان \". قال رجاء: وتلا رسول الله - صلى الله عليه وسلم: {إن الذين يشترون بعهد الله وأيمانهم ثمنا قليلا} [آل عمران: 77] فقال امرؤ القيس: ماذا لمن تركها يا رسول الله؟ قال: \" الجنة \". قال: فأشهدك أني قد تركتها له كلها».\nرواه أحمد، والطبراني في الكبير، ورجالهما ثقات.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، ورجالهما ثقات.",
@@ -270,13 +302,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، ورجالهما ثقات.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، ورجالهما ثقات."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، ورجالهما ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 6903,
       "qudsi": 6903
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -290,8 +326,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن العرس بن عميرة «أن رجلا من حضرموت وامرأ القيس بن عابس كان بينه وبين آخر خصومة له في أرض، فأتوا النبي - صلى الله عليه وسلم - فسأل رسول الله - صلى الله عليه وسلم - الحضرمي البينة فلم يكن له بينة فقضى على امرئ القيس باليمين فقال الحضرمي: يا رسول الله، إن أمكنته من اليمين ذهب والله بأرضي. فقال رسول الله - صلى الله عليه وسلم: \" من حلف على يمين كاذبة ليقتطع بها مال امرئ مسلم لقي الله وهو عليه غضبان \". ودعا رسول الله - صلى الله عليه وسلم - امرأ القيس فتلا عليه الآية: \" {إن الذين يشترون بعهد الله وأيمانهم ثمنا قليلا} [آل عمران: 77]\nالآية \". فقال امرؤ القيس: يا رسول الله، فما لمن تركها؟ قال: \" الجنة \". قال: فإني أشهدك أني قد تركتها».\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -301,13 +337,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6904,
       "qudsi": 6904
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -321,8 +361,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن عياض بن خالد قال: «رأيت رجلين يختصمان عند معقل بن يسار، فقال معقل بن يسار: قال رسول الله - صلى الله عليه وسلم: \" من حلف على يمين ليقتطع بها مال رجل لقي الله تبارك وتعالى وهو عليه غضبان».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -332,13 +372,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6905,
       "qudsi": 6905
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -352,8 +396,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي هريرة قال: أشهد لسمعت رسول الله - صلى الله عليه وسلم - يقول: «ما من عبد أو أمة يحلف عند هذا المنبر على يمين آثمة ولو على سواك رطب إلا وجبت له النار».\nرواه أحمد، ورجاله ثقات.",
     "takhrij": "رواه أحمد، ورجاله ثقات.",
@@ -363,13 +407,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6906,
       "qudsi": 6906
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -383,8 +431,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي سلمة أن مروان قال: اذهبوا فأصلحوا بين هذين - لسعيد بن زيد وأروى بنت أويس - فأتينا سعيد بن زيد، فقال: أترون أني قد انتقصت حقها شيئا؟ أشهد لسمعت رسول الله - صلى الله عليه وسلم - يقول: «من أخذ شبرا من الأرض بغير حقه طوقه من سبع أرضين. ومن تولى قوما بغير إذنهم فعليه لعنة الله. ومن اقتطع مال امرئ مسلم بيمين فلا بارك الله له فيه».\nرواه أحمد، وفي الصحيح منه: «من اقتطع شبرا من الأرض طوقه من سبع أرضين»، رواه أحمد، ورجاله ثقات.\nورواه البزار باختصار، وأبو يعلى بتمامه.",
     "takhrij": "رواه أحمد، وفي الصحيح منه: «من اقتطع شبرا من الأرض طوقه من سبع أرضين»، رواه أحمد، ورجاله ثقات.",
@@ -394,13 +442,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفي الصحيح منه: «من اقتطع شبرا من الأرض طوقه من سبع أرضين»، رواه أحمد، ورجاله ثقات.",
-        "grade_ar": "رواه أحمد، وفي الصحيح منه: «من اقتطع شبرا من الأرض طوقه من سبع أرضين»، رواه أحمد، ورجاله ثقات."
+        "grade_ar": "رواه أحمد، وفي الصحيح منه: «من اقتطع شبرا من الأرض طوقه من سبع أرضين»، رواه أحمد، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6907,
       "qudsi": 6907
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -414,8 +466,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي سود قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: «اليمين الفاجرة التي يقتطع بها الرجل مال المسلم تعقم الرحم».\nرواه أحمد، والطبراني في الكبير، وفيه رجل لم يسم.",
     "takhrij": "رواه أحمد، والطبراني في الكبير، وفيه رجل لم يسم.",
@@ -425,13 +477,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والطبراني في الكبير، وفيه رجل لم يسم.",
-        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفيه رجل لم يسم."
+        "grade_ar": "رواه أحمد، والطبراني في الكبير، وفيه رجل لم يسم.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6908,
       "qudsi": 6908
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -445,8 +501,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن عبد الرحمن بن عوف أن النبي - صلى الله عليه وسلم - قال: «اليمين الفاجرة تذهب المال أو تذهب بالمال».\nرواه البزار، ورجاله رجال الصحيح إلا أن أبا سلمة لم يصح سماعه من أبيه، والله أعلم.",
     "takhrij": "رواه البزار، ورجاله رجال الصحيح إلا أن أبا سلمة لم يصح سماعه من أبيه، والله أعلم.",
@@ -456,13 +512,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، ورجاله رجال الصحيح إلا أن أبا سلمة لم يصح سماعه من أبيه، والله أعلم.",
-        "grade_ar": "رواه البزار، ورجاله رجال الصحيح إلا أن أبا سلمة لم يصح سماعه من أبيه، والله أعلم."
+        "grade_ar": "رواه البزار، ورجاله رجال الصحيح إلا أن أبا سلمة لم يصح سماعه من أبيه، والله أعلم.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6909,
       "qudsi": 6909
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -476,8 +536,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: «من حلف على يمين مصبورة، وهو فيها كاذب فليتبوأ مقعده من النار».\nرواه الطبراني\nفي الأوسط، وفيه محمد بن عبد الله بن علاثة وثقه ابن معين، وضعفه غيره، ورد تضعيفه.",
     "takhrij": "رواه الطبراني",
@@ -487,13 +547,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني",
-        "grade_ar": "رواه الطبراني"
+        "grade_ar": "رواه الطبراني",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 6910,
       "qudsi": 6910
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -507,8 +571,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: «إن أعجل الطاعة ثوابا صلة الرحم، إن أعجل الطاعة ثوابا صلة الرحم. وإن أهل البيت ليكونون فجارا فتنموا أموالهم ويكثر عددهم إذا وصلوا أرحامهم. وإن أعجل المعصية عقوبة البغي واليمين الغموس تذهب المال وتثقل في الرحم وتذر الديار بلاقع».\nرواه الطبراني في الأوسط، وفيه أبو الدهماء الأصعب وثقه النفيلي، وضعفه ابن حبان.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه أبو الدهماء الأصعب وثقه النفيلي، وضعفه ابن حبان.",
@@ -518,13 +582,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه أبو الدهماء الأصعب وثقه النفيلي، وضعفه ابن حبان.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه أبو الدهماء الأصعب وثقه النفيلي، وضعفه ابن حبان."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه أبو الدهماء الأصعب وثقه النفيلي، وضعفه ابن حبان.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6911,
       "qudsi": 6911
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -538,8 +606,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن سلمة بن الأكوع أن رسول الله - صلى الله عليه وسلم - قال على المنبر: «لا يحلف أحد على يمين كاذبة إلا تبوأ مقعده من النار».\nرواه الطبراني في الأوسط والكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط والكبير، ورجاله ثقات.",
@@ -549,13 +617,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط والكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط والكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6912,
       "qudsi": 6912
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -569,8 +641,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن جابر قال: قال رسول الله - صلى الله عليه وسلم -: «من حلف على يمين كاذبة يقتطع بها مال امرئ مسلم لقي الله يوم القيامة وهو عليه غضبان».\nقلت: له حديث رواه أبو داود غير هذا.\nرواه الطبراني في الصغير، والأوسط، وفيه عبد الله بن بزيع، وهو لين، وبقية رجاله ثقات.",
     "takhrij": "قلت: له حديث رواه أبو داود غير هذا.\nرواه الطبراني في الصغير، والأوسط، وفيه عبد الله بن بزيع، وهو لين، وبقية رجاله ثقات.",
@@ -580,13 +652,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له حديث رواه أبو داود غير هذا.\nرواه الطبراني في الصغير، والأوسط، وفيه عبد الله بن بزيع، وهو لين، وبقية رجاله ثقات.",
-        "grade_ar": "قلت: له حديث رواه أبو داود غير هذا.\nرواه الطبراني في الصغير، والأوسط، وفيه عبد الله بن بزيع، وهو لين، وبقية رجاله ثقات."
+        "grade_ar": "قلت: له حديث رواه أبو داود غير هذا.\nرواه الطبراني في الصغير، والأوسط، وفيه عبد الله بن بزيع، وهو لين، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6913,
       "qudsi": 6913
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -600,8 +676,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن الأشعث بن قيس «أن معاذا كان بينه وبين رجل خصومة فقضى باليمين على أحدهما فقال الآخر: يا رسول الله تتركه يحلف فيذهب بها؟ فقال النبي - صلى الله عليه وسلم -: \" فإنه إن حلف كاذبا \" فقال قولا شديدا».\nقلت: له حديث في الصحيح غير هذا.\nرواه الطبراني في الأوسط، وفيه محمد بن سلام المنبجي قيل في ترجمته: له غرائب. وبقية رجاله رجال الصحيح.",
     "takhrij": "قلت: له حديث في الصحيح غير هذا.\nرواه الطبراني في الأوسط، وفيه محمد بن سلام المنبجي قيل في ترجمته: له غرائب. وبقية رجاله رجال الصحيح.",
@@ -611,13 +687,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: له حديث في الصحيح غير هذا.\nرواه الطبراني في الأوسط، وفيه محمد بن سلام المنبجي قيل في ترجمته: له غرائب. وبقية رجاله رجال الصحيح.",
-        "grade_ar": "قلت: له حديث في الصحيح غير هذا.\nرواه الطبراني في الأوسط، وفيه محمد بن سلام المنبجي قيل في ترجمته: له غرائب. وبقية رجاله رجال الصحيح."
+        "grade_ar": "قلت: له حديث في الصحيح غير هذا.\nرواه الطبراني في الأوسط، وفيه محمد بن سلام المنبجي قيل في ترجمته: له غرائب. وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6914,
       "qudsi": 6914
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -631,8 +711,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن الأشعث بن قيس قال: سمعت رسول الله - صلى الله عليه وسلم - يقول: «من حلف على يمين صبر يقتطع بها مال امرئ مسلم لقي الله عز وجل وهو عليه غضبان عفا عنه أو عاقبه».\nقلت: هو في الصحيح خلا قوله: \" عفا عنه أو عاقبه \".\nرواه الطبراني في الكبير والأوسط، وفي إسناد الكبير عمر بن محمد بن يحيى بن سعيد بن العاص، ولم أجد من ترجمه، وبقية رجاله ثقات، وفي إسناد الأوسط: كذاب.",
     "takhrij": "قلت: هو في الصحيح خلا قوله: \" عفا عنه أو عاقبه \".\nرواه الطبراني في الكبير والأوسط، وفي إسناد الكبير عمر بن محمد بن يحيى بن سعيد بن العاص، ولم أجد من ترجمه، وبقية رجاله ثقات، وفي إسناد الأوسط: كذاب.",
@@ -642,13 +722,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هو في الصحيح خلا قوله: \" عفا عنه أو عاقبه \".\nرواه الطبراني في الكبير والأوسط، وفي إسناد الكبير عمر بن محمد بن يحيى بن سعيد بن العاص، ولم أجد من ترجمه، وبقية رجاله ثقات، وفي إسناد الأوسط: كذاب.",
-        "grade_ar": "قلت: هو في الصحيح خلا قوله: \" عفا عنه أو عاقبه \".\nرواه الطبراني في الكبير والأوسط، وفي إسناد الكبير عمر بن محمد بن يحيى بن سعيد بن العاص، ولم أجد من ترجمه، وبقية رجاله ثقات، وفي إسناد الأوسط: كذاب."
+        "grade_ar": "قلت: هو في الصحيح خلا قوله: \" عفا عنه أو عاقبه \".\nرواه الطبراني في الكبير والأوسط، وفي إسناد الكبير عمر بن محمد بن يحيى بن سعيد بن العاص، ولم أجد من ترجمه، وبقية رجاله ثقات، وفي إسناد الأوسط: كذاب.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dituduh berdusta.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains a narrator accused of fabrication."
       }
     ],
     "numbering": {
       "universal": 6915,
       "qudsi": 6915
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang dituduh berdusta.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah). Contains a narrator accused of fabrication."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -662,8 +746,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي هريرة قال: قال رسول الله - صلى الله عليه وسلم -: \" إن الله جل ذكره أذن لي أن أحدث عن ديك قد مزقت رجليه الأرض، وعنقه منثن تحت العرش، وهو يقول: سبحانك ما أعظمك ربنا. فيرد عليه: ما علم ذلك من حلف بي كاذبا \".\nرواه الطبراني\nفي الأوسط، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني",
@@ -673,13 +757,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني",
-        "grade_ar": "رواه الطبراني"
+        "grade_ar": "رواه الطبراني",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani.",
+        "grade_en": "Narrated by Al-Tabarani."
       }
     ],
     "numbering": {
       "universal": 6916,
       "qudsi": 6916
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani.",
+    "takhrij_en": "Narrated by Al-Tabarani."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -693,8 +781,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن جابر بن عتيك أنه سمع رسول الله - صلى الله عليه وسلم - يقول: «من اقتطع مال امرئ بيمينه حرم الله عليه الجنة وأوجب له النار \". قيل: يا رسول الله، وإن شيء يسير؟ قال: \" وإن كان سواكا».\nرواه الطبراني في الكبير، ورجاله رجال الصحيح خلا أبا سفيان بن جابر بن عتيك ذكره ابن أبي حاتم، وروى عنه غير واحد من أهل الصحيح، ولم يتكلم فيه أحد.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح خلا أبا سفيان بن جابر بن عتيك ذكره ابن أبي حاتم، وروى عنه غير واحد من أهل الصحيح، ولم يتكلم فيه أحد.",
@@ -704,13 +792,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح خلا أبا سفيان بن جابر بن عتيك ذكره ابن أبي حاتم، وروى عنه غير واحد من أهل الصحيح، ولم يتكلم فيه أحد.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح خلا أبا سفيان بن جابر بن عتيك ذكره ابن أبي حاتم، وروى عنه غير واحد من أهل الصحيح، ولم يتكلم فيه أحد."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح خلا أبا سفيان بن جابر بن عتيك ذكره ابن أبي حاتم، وروى عنه غير واحد من أهل الصحيح، ولم يتكلم فيه أحد.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6917,
       "qudsi": 6917
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -724,8 +816,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن الحارث بن البرصاء قال: سمعت رسول الله - صلى الله عليه وسلم - يقول، وهو يمشي بين جمرتين من الجمار، وهو يقول: \" «من أخذ شيئا من مال امرئ مسلم بيمين فاجرة فليتبوأ بيتا في النار» \".\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -735,13 +827,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6918,
       "qudsi": 6918
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -755,8 +851,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن عمران بن حصين أن النبي - صلى الله عليه وسلم - قال: «من حلف على يمين كاذبة متعمدا فليتبوأ مقعده من النار».\nرواه الطبراني في الكبير، وفيه عمر بن إبراهيم العبدي، وهو ثقة، وفيه كلام.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عمر بن إبراهيم العبدي، وهو ثقة، وفيه كلام.",
@@ -766,13 +862,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عمر بن إبراهيم العبدي، وهو ثقة، وفيه كلام.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عمر بن إبراهيم العبدي، وهو ثقة، وفيه كلام."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عمر بن إبراهيم العبدي، وهو ثقة، وفيه كلام.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 6919,
       "qudsi": 6919
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -786,8 +886,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "«وعن عمران بن حصين قال: كنا نعد اليمين الغموس من الكبائر».\nرواه الطبراني في الكبير، وفيه كثير أبو الفضل روى عنه جماعة، ولم يضعفه أحد، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، وفيه كثير أبو الفضل روى عنه جماعة، ولم يضعفه أحد، وبقية رجاله ثقات.",
@@ -797,13 +897,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه كثير أبو الفضل روى عنه جماعة، ولم يضعفه أحد، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه كثير أبو الفضل روى عنه جماعة، ولم يضعفه أحد، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه كثير أبو الفضل روى عنه جماعة، ولم يضعفه أحد، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6920,
       "qudsi": 6920
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -817,8 +921,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن ثعلبة قال: قال رسول الله - صلى الله عليه وسلم -: \" أيما امرئ اقتطع [حق امرئ] بيمين كاذبة [كانت] نكتة سوداء من سرسال في قلبه لا يغيرها شيء إلى يوم القيامة.\nرواه الطبراني وفيه عبيد الله بن ثعلبة الأنصاري، ولم أعرفه، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني وفيه عبيد الله بن ثعلبة الأنصاري، ولم أعرفه، وبقية رجاله ثقات.",
@@ -828,13 +932,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني وفيه عبيد الله بن ثعلبة الأنصاري، ولم أعرفه، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني وفيه عبيد الله بن ثعلبة الأنصاري، ولم أعرفه، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني وفيه عبيد الله بن ثعلبة الأنصاري، ولم أعرفه، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 6921,
       "qudsi": 6921
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Para perawinya adalah thiqah (dipercayai). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Its narrators are trustworthy (thiqah). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -848,8 +956,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "ms": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا",
-      "en": "باب فيمن يحلف يمينا كاذبة يقتطع بها مالا"
+      "ms": "Bab fa'innal-halfal-yamani-kadhabah-taquttu-bihmaala",
+      "en": "Regarding False Oaths That Deplete Property"
     },
     "arabic": "وعن أبي رهم السمعي قال: قال رسول الله - صلى الله عليه وسلم -: «إن من أسرق السراق من يسرق لسان الأمير. وإن من أعظم الخطايا من اقتطع مال امرئ مسلم بغير حق. وإن من الحسنات عيادة المريض، وإن من تمام عيادته أن تضع يدك عليه وتسأله كيف هو. وإن من أفضل الشفاعات: أن تشفع بين اثنين في نكاح حتى تجمع بينهما. وإن من لبسة الأنبياء قبل السراويل، وإن مما يستجاب عنده الدعاء: العطاس».\nقلت: روى ابن ماجه بعضه.\nرواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
     "takhrij": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
@@ -859,13 +967,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
-        "grade_ar": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر."
+        "grade_ar": "قلت: روى ابن ماجه بعضه.\nرواه الطبراني في الكبير، ورجاله ثقات، وفي بعضهم كلام لا يضر.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6922,
       "qudsi": 6922
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -879,8 +991,8 @@
     },
     "chapter_title": {
       "ar": "باب الورع والخوف من الحلف",
-      "ms": "باب الورع والخوف من الحلف",
-      "en": "باب الورع والخوف من الحلف"
+      "ms": "Bab al-Wara' wal-Khawfumin-al-Half",
+      "en": "Reverence and Fear Regarding Oaths"
     },
     "arabic": "عن جبير بن مطعم أنه افتدى يمينه بعشرة آلاف درهم، ثم قال: ورب هذه الكعبة لو حلفت حلفت صادقا إنما هو شيء افتديت به يميني.\nرواه الطبراني في الأوسط، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله ثقات.",
@@ -890,13 +1002,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6923,
       "qudsi": 6923
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -910,8 +1026,8 @@
     },
     "chapter_title": {
       "ar": "باب الورع والخوف من الحلف",
-      "ms": "باب الورع والخوف من الحلف",
-      "en": "باب الورع والخوف من الحلف"
+      "ms": "Bab al-Wara' wal-Khawfumin-al-Half",
+      "en": "Reverence and Fear Regarding Oaths"
     },
     "arabic": "وعن الأشعث بن قيس قال: اشتريت يميني مرة بسبعين ألفا.\nرواه الطبراني في الأوسط، وفيه عيسى بن المسيب البجلي، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عيسى بن المسيب البجلي، وهو ضعيف.",
@@ -921,13 +1037,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عيسى بن المسيب البجلي، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عيسى بن المسيب البجلي، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عيسى بن المسيب البجلي، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6924,
       "qudsi": 6924
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -941,8 +1061,8 @@
     },
     "chapter_title": {
       "ar": "باب الورع والخوف من الحلف",
-      "ms": "باب الورع والخوف من الحلف",
-      "en": "باب الورع والخوف من الحلف"
+      "ms": "Bab al-Wara' wal-Khawfumin-al-Half",
+      "en": "Reverence and Fear Regarding Oaths"
     },
     "arabic": "وعن\nعبد القاهر بن السري قال: اختفى رجل عند أبي السوار العدوي زمن الحجاج بن يوسف فقيل للحجاج: إنه عند أبي السوار. فبعث إليه فأحضره، فقال له: الرجل عندك! فقال: ليس عندي. قال: وإلا فأم السوار طالق - يعني امرأة أبي السوار - فقال: ما خرجت من عندها وأنا أنوي طلاقها. قال: وإلا فأنت بريء من الإسلام، قال فإلى أين تذهب؟ فخلى سبيله.\nرواه الطبراني في الصغير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الصغير، ورجاله ثقات.",
@@ -952,13 +1072,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الصغير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الصغير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6925,
       "qudsi": 6925
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -972,8 +1096,8 @@
     },
     "chapter_title": {
       "ar": "باب كيف يحلف",
-      "ms": "باب كيف يحلف",
-      "en": "باب كيف يحلف"
+      "ms": "Bab kya'yal-half",
+      "en": "How to Take an Oath"
     },
     "arabic": "عن الشعبي أن المقداد بن الأسود استقرض من عثمان سبعة آلاف درهم، فلما طلبها منه قال: إنما هي أربعة آلاف. فخاصمه إلى عمر فقال عثمان: أقرضته سبعة آلاف وقال المقداد: يحلف أنها سبعة آلاف، فقال عثمان: قد أنصفت، [فأبى أن يحلف] فقال: خذ ما أعطاك. فقال: والله الذي لا إله إلا هو إنها سبعة آلاف. قال: فما منعك أن تحلف أن هذا ليل، وهذا النهار؟.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -983,13 +1107,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6926,
       "qudsi": 6926
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1003,8 +1131,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستثناء في اليمين",
-      "ms": "باب الاستثناء في اليمين",
-      "en": "باب الاستثناء في اليمين"
+      "ms": "Bab al-Istighathah fil-Yamani",
+      "en": "Exceptions in Oaths"
     },
     "arabic": "عن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «والله لأغزون قريشا \". ثم قال: \" إن شاء الله \". ثم قال: والله لأغزون قريشا \". ثم قال: \" إن شاء الله \". ثم قال: \" والله لأغزون قريشا \". ثم قال: \" إن شاء الله» \".\nرواه الطبراني في الأوسط، ورجاله رجال الصحيح. ورواه أبو يعلى بنحوه.",
     "takhrij": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح. ورواه أبو يعلى بنحوه.",
@@ -1014,13 +1142,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح. ورواه أبو يعلى بنحوه.",
-        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح. ورواه أبو يعلى بنحوه."
+        "grade_ar": "رواه الطبراني في الأوسط، ورجاله رجال الصحيح. ورواه أبو يعلى بنحوه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6927,
       "qudsi": 6927
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la, Al-Mu'jam al-Awsat (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la, Al-Mu'jam al-Awsat (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1034,8 +1166,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستثناء في اليمين",
-      "ms": "باب الاستثناء في اليمين",
-      "en": "باب الاستثناء في اليمين"
+      "ms": "Bab al-Istighathah fil-Yamani",
+      "en": "Exceptions in Oaths"
     },
     "arabic": "وعن ابن عباس في قوله عز وجل: \" {واذكر ربك إذا نسيت} [الكهف: 24] \" الاستثناء؛ فاستثن إذا ذكرت، قال: هي خاصة لرسول الله - صلى الله عليه وسلم - وليس لأحد أن يستثني إلا في صلة اليمين.\nرواه الطبراني في الأوسط والصغير، وفيه عبد العزيز بن حصين، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط والصغير، وفيه عبد العزيز بن حصين، وهو ضعيف.",
@@ -1045,13 +1177,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط والصغير، وفيه عبد العزيز بن حصين، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط والصغير، وفيه عبد العزيز بن حصين، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط والصغير، وفيه عبد العزيز بن حصين، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6928,
       "qudsi": 6928
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani), Al-Mu'jam al-Saghir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani), Al-Mu'jam al-Saghir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1065,8 +1201,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستثناء في اليمين",
-      "ms": "باب الاستثناء في اليمين",
-      "en": "باب الاستثناء في اليمين"
+      "ms": "Bab al-Istighathah fil-Yamani",
+      "en": "Exceptions in Oaths"
     },
     "arabic": "وعن أبي هريرة «أن رسول الله - صلى الله عليه وسلم - قال: \" إن من تمام إيمان العبد أن يستثني في كل حديث» \".\nرواه الطبراني في الأوسط، وفيه عبد الله بن سعيد بن أبي سعيد، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عبد الله بن سعيد بن أبي سعيد، وهو ضعيف.",
@@ -1076,13 +1212,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عبد الله بن سعيد بن أبي سعيد، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن سعيد بن أبي سعيد، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن سعيد بن أبي سعيد، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6929,
       "qudsi": 6929
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1096,8 +1236,8 @@
     },
     "chapter_title": {
       "ar": "باب الاستثناء في اليمين",
-      "ms": "باب الاستثناء في اليمين",
-      "en": "باب الاستثناء في اليمين"
+      "ms": "Bab al-Istighathah fil-Yamani",
+      "en": "Exceptions in Oaths"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: من حلف على يمين فقال: إن شاء الله، فقد استثنى.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن القاسم لم يدرك ابن مسعود.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن القاسم لم يدرك ابن مسعود.",
@@ -1107,13 +1247,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن القاسم لم يدرك ابن مسعود.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن القاسم لم يدرك ابن مسعود."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن القاسم لم يدرك ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 6930,
       "qudsi": 6930
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1127,8 +1271,8 @@
     },
     "chapter_title": {
       "ar": "باب إبرار القسم",
-      "ms": "باب إبرار القسم",
-      "en": "باب إبرار القسم"
+      "ms": "Bab Ibraari-al-Qism",
+      "en": "Discharging an Oath"
     },
     "arabic": "عن عائشة قالت: «أهدت إليها امرأة تمرا في طبق فأكلت بعضا، وبقي بعض\nفقالت: أقسمت عليك إلا أكلت بقيته. فقال النبي - صلى الله عليه وسلم -: \" أبريها، فإن الإثم على المحنث» \".\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "رواه أحمد، ورجاله رجال الصحيح.",
@@ -1138,13 +1282,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "رواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6931,
       "qudsi": 6931
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1158,8 +1306,8 @@
     },
     "chapter_title": {
       "ar": "باب إبرار القسم",
-      "ms": "باب إبرار القسم",
-      "en": "باب إبرار القسم"
+      "ms": "Bab Ibraari-al-Qism",
+      "en": "Discharging an Oath"
     },
     "arabic": "وعن أبي أمامة الباهلي قال: «كان رسول الله - صلى الله عليه وسلم - عند عائشة فجاءتها جارية لها أو مولاة بقديد، فقالت: كلي هذه يا سيدتي، فقد أعجبني طيبها. فقالت: أخريها عني. فأقسمت عليها، فقالت: أخريها عني. فقال النبي - صلى الله عليه وسلم -: \" إن أحنثتيها كان عليك إثمها» \".\nرواه الطبراني في الكبير، وفيه علي بن يزيد، وهو ضعيف، وقد وثقه بعضهم.",
     "takhrij": "رواه الطبراني في الكبير، وفيه علي بن يزيد، وهو ضعيف، وقد وثقه بعضهم.",
@@ -1169,13 +1317,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه علي بن يزيد، وهو ضعيف، وقد وثقه بعضهم.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه علي بن يزيد، وهو ضعيف، وقد وثقه بعضهم."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه علي بن يزيد، وهو ضعيف، وقد وثقه بعضهم.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6932,
       "qudsi": 6932
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1189,8 +1341,8 @@
     },
     "chapter_title": {
       "ar": "باب إبرار القسم",
-      "ms": "باب إبرار القسم",
-      "en": "باب إبرار القسم"
+      "ms": "Bab Ibraari-al-Qism",
+      "en": "Discharging an Oath"
     },
     "arabic": "وعن عبد الله - يعني ابن مسعود - قال: «أمرنا بإبرار القسم».\nرواه الطبراني في الكبير، وفيه عيسى بن المسيب، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عيسى بن المسيب، وهو ضعيف.",
@@ -1200,13 +1352,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عيسى بن المسيب، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عيسى بن المسيب، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عيسى بن المسيب، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6933,
       "qudsi": 6933
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1220,8 +1376,8 @@
     },
     "chapter_title": {
       "ar": "باب إبرار القسم",
-      "ms": "باب إبرار القسم",
-      "en": "باب إبرار القسم"
+      "ms": "Bab Ibraari-al-Qism",
+      "en": "Discharging an Oath"
     },
     "arabic": "وعن أبي حازم أن ابن عمر مر على رجل ومعه غنيمات له، فقال: بكم تبيع غنمك هذه؟ بكذا وكذا فحلف أن لا يبيعها، فانطلق ابن عمر فقضى حاجته فمر عليه، فقال: يا أبا عبد الرحمن خذها بالذي أعطيتني قال: حلفت على يمين فلم أكن لأعين الشيطان عليك، وأن أحنثك.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -1231,13 +1387,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6934,
       "qudsi": 6934
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1251,8 +1411,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "عن أبي سعيد الخدري أن رسول الله - صلى الله عليه وسلم - قال: \" «من حلف على يمين فرأى خيرا منها فكفارتها تركها» \".\nرواه أحمد، وإسناده حسن.",
     "takhrij": "رواه أحمد، وإسناده حسن.",
@@ -1262,13 +1422,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وإسناده حسن.",
-        "grade_ar": "رواه أحمد، وإسناده حسن."
+        "grade_ar": "رواه أحمد، وإسناده حسن.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan.",
+        "grade_en": "Narrated by Musnad Ahmad. Its chain is hasan (good)."
       }
     ],
     "numbering": {
       "universal": 6935,
       "qudsi": 6935
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Sanadnya hasan.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its chain is hasan (good)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1282,8 +1446,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن ابن عباس عن رسول الله - صلى الله عليه وسلم - قال: \" «من حلف على يمين فرأى غيرها فليأتها، فإنها كفارتها إلا طلاقا أو عتاقا» \".\nرواه الطبراني في الكبير، وفيه يحيى بن عمرو بن مالك النكري رماه حماد بن زيد بالكذب، وضعفه غيره، وقال الدارقطني: صويلح يعتبر به.",
     "takhrij": "رواه الطبراني في الكبير، وفيه يحيى بن عمرو بن مالك النكري رماه حماد بن زيد بالكذب، وضعفه غيره، وقال الدارقطني: صويلح يعتبر به.",
@@ -1293,13 +1457,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه يحيى بن عمرو بن مالك النكري رماه حماد بن زيد بالكذب، وضعفه غيره، وقال الدارقطني: صويلح يعتبر به.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه يحيى بن عمرو بن مالك النكري رماه حماد بن زيد بالكذب، وضعفه غيره، وقال الدارقطني: صويلح يعتبر به."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه يحيى بن عمرو بن مالك النكري رماه حماد بن زيد بالكذب، وضعفه غيره، وقال الدارقطني: صويلح يعتبر به.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6936,
       "qudsi": 6936
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1313,8 +1481,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن ابن عمر قال: قال رسول الله - صلى الله عليه وسلم -: \" «من حلف على يمين فرأى غيرها [يعني] خيرا منها، فكفارتها تركها» \".\nرواه أبو يعلى، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
     "takhrij": "رواه أبو يعلى، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
@@ -1324,13 +1492,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أبو يعلى، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
-        "grade_ar": "رواه أبو يعلى، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف."
+        "grade_ar": "رواه أبو يعلى، وفيه محمد بن عبد الرحمن بن البيلماني، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6937,
       "qudsi": 6937
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Abu Ya'la. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Abu Ya'la. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1344,8 +1516,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن أنس «أن أبا موسى استحمل النبي - صلى الله عليه وسلم - فوافق منه شغلا فقال: \" والله لا أحملك \". فلما قفا دعاه فحمله، فقال: يا رسول الله إنك حلفت أن لا تحملني قال: \" فأنا أحلف لأحملنك» \".\nرواه أحمد، والبزار، ورجال أحمد رجال الصحيح.",
     "takhrij": "رواه أحمد، والبزار، ورجال أحمد رجال الصحيح.",
@@ -1355,13 +1527,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، والبزار، ورجال أحمد رجال الصحيح.",
-        "grade_ar": "رواه أحمد، والبزار، ورجال أحمد رجال الصحيح."
+        "grade_ar": "رواه أحمد، والبزار، ورجال أحمد رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
       }
     ],
     "numbering": {
       "universal": 6938,
       "qudsi": 6938
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar.",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1375,8 +1551,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن عمران بن حصين قال: «أتيت النبي - صلى الله عليه وسلم - أستحمله في نفر من قومي، فقال: \" والله ما أحملكم والله ما عندي ما أحملكم عليه \" مرتين. فأتي النبي - صلى الله عليه وسلم - بثلاثة\nأجمال غر الذرى، فأرسل إلينا فحملنا، فلما مضينا قلت لأصحابي: ما أراه أن يبارك لنا فيها، وقد حلف رسول الله - صلى الله عليه وسلم - أن لا يحملنا، ثم حملنا. فرجعنا إليه فأخبرناه بيمينه فقال: \" لم أنس يميني، ولكني إذا حلفت على يمين فرأيت غيرها خيرا منها فعلت الذي هو خير وكفرت عن يميني» \".\nرواه الطبراني في الكبير، وفي الأوسط طرف منه، وفيه سعيد بن زربى، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الكبير، وفي الأوسط طرف منه، وفيه سعيد بن زربى، وهو ضعيف.",
@@ -1386,13 +1562,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفي الأوسط طرف منه، وفيه سعيد بن زربى، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير، وفي الأوسط طرف منه، وفيه سعيد بن زربى، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير، وفي الأوسط طرف منه، وفيه سعيد بن زربى، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6939,
       "qudsi": 6939
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1406,8 +1586,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وروي في الكبير بإسناد إلى عمران بن حصين أيضا: أن أبا موسى أتى النبي - صلى الله عليه وسلم - يستحمله، قال: فذكر الحديث. أحاله على حديثه الطويل هذا.\nوفيه إبراهيم بن محمد بن عرق ضعفه الذهبي.",
     "takhrij": "",
@@ -1431,8 +1611,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن أبي الدرداء قال: «أفاء الله على رسوله - صلى الله عليه وسلم - إبلا ففرقها، فقال أبو موسى: أجدني يا رسول الله فقال: \" لا \". فقال له ثلاثا فقال النبي - صلى الله عليه وسلم -: \" والله لا أفعل \". وبقي أربع غر الذرى، فقال: \" خذهن يا أبا موسى \". فقال: يا رسول الله إني استجديتك فمنعتني وحلفت، فأشفقت أن يكون دخل على رسول الله - صلى الله عليه وسلم - وهم فقال: \" إني إذا حلفت فرأيت غير ذلك أفضل كفرت عن يميني وأتيت الذي هو أفضل» \".\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -1442,13 +1622,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6941,
       "qudsi": 6941
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1462,8 +1646,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن معاوية بن الحكم السلمي قال: «قلت: يا رسول الله إني رجل أحلف على الشيء، ثم أندم عليه فقال رسول الله - صلى الله عليه وسلم -: \" من حلف على يمين فرأى غيرها خيرا منها فليأت الذي هو خير ويكفر عن يمينه» \".\nرواه الطبراني في الأوسط، وفيه من لم أعرفه.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
@@ -1473,13 +1657,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 6942,
       "qudsi": 6942
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1493,8 +1681,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن عبد الرحمن بن أذينة، عن أبيه قال: قال رسول الله - صلى الله عليه وسلم -: \" «من حلف على يمين فرأى غيرها خيرا منها فليأت الذي هو خير وليكفر عن يمينه» \".\nرواه الطبراني في الكبير، وعبد الله بن أذينة ثقة، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، وعبد الله بن أذينة ثقة، وبقية رجاله رجال الصحيح.",
@@ -1504,13 +1692,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وعبد الله بن أذينة ثقة، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، وعبد الله بن أذينة ثقة، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، وعبد الله بن أذينة ثقة، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 6943,
       "qudsi": 6943
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1524,8 +1716,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "وعن عبد الله بن عمرو قال: قال رسول الله - صلى الله عليه وسلم -: \" «من حلف على يمين فرأى خيرا منها، فليكفر عن يمينه، وليأت الذي هو خير» \".\nرواه الطبراني في الكبير، وفيه مسلم بن خالد الزنجي وثقه ابن حبان وغيره، وضعفه أحمد وغيره.",
     "takhrij": "رواه الطبراني في الكبير، وفيه مسلم بن خالد الزنجي وثقه ابن حبان وغيره، وضعفه أحمد وغيره.",
@@ -1535,13 +1727,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه مسلم بن خالد الزنجي وثقه ابن حبان وغيره، وضعفه أحمد وغيره.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه مسلم بن خالد الزنجي وثقه ابن حبان وغيره، وضعفه أحمد وغيره."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه مسلم بن خالد الزنجي وثقه ابن حبان وغيره، وضعفه أحمد وغيره.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6944,
       "qudsi": 6944
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1555,8 +1751,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "ms": "باب فيمن حلف على يمين فرأى خيرا منها",
-      "en": "باب فيمن حلف على يمين فرأى خيرا منها"
+      "ms": "Bab fa'innal-halfatil-yamani-faraa'a-khairan-min-ha",
+      "en": "Regarding an Oath where a Better Thing is Found"
     },
     "arabic": "«وعن أم سلمة أنها حلفت في غلام لها استعتقها قالت: لا أعتقها الله من النار إن أعتقته أبدا. ثم مكثت ما شاء الله،\nثم قالت: سبحان الله، سمعت رسول الله - صلى الله عليه وسلم - يقول: \" من حلف على يمين فرأى خيرا منها فليكفر عن يمينه، ثم يفعل الذي هو خير \". فأعتقت العبد، ثم كفرت عن يمينها».\nرواه الطبراني في الكبير، ورجاله ثقات إلا أن عبد الله بن حسن لم يسمع من أم سلمة.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات إلا أن عبد الله بن حسن لم يسمع من أم سلمة.",
@@ -1566,13 +1762,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات إلا أن عبد الله بن حسن لم يسمع من أم سلمة.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات إلا أن عبد الله بن حسن لم يسمع من أم سلمة."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات إلا أن عبد الله بن حسن لم يسمع من أم سلمة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 6945,
       "qudsi": 6945
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1586,8 +1786,8 @@
     },
     "chapter_title": {
       "ar": "باب في لغو اليمين",
-      "ms": "باب في لغو اليمين",
-      "en": "باب في لغو اليمين"
+      "ms": "Bab fil-Ghawilil-Yamani",
+      "en": "Regarding the Breaking of an Oath"
     },
     "arabic": "عن معاوية بن حيدة «أن رسول الله - صلى الله عليه وسلم - مر بقوم يترامون وهم يحلفون: أخطأت والله أصبت والله. فلما رأوا رسول الله - صلى الله عليه وسلم - أمسكوا فقال: \" ارموا، فإنما أيمان الرماة لغو لا حنث فيها، ولا كفارة» \".\nرواه الطبراني في الصغير، ورجاله ثقات إلا أن شيخ الطبراني يوسف بن يعقوب بن عبد العزيز الثقفي لم أجد من وثقه، ولا جرحه.",
     "takhrij": "رواه الطبراني في الصغير، ورجاله ثقات إلا أن شيخ الطبراني يوسف بن يعقوب بن عبد العزيز الثقفي لم أجد من وثقه، ولا جرحه.",
@@ -1597,13 +1797,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الصغير، ورجاله ثقات إلا أن شيخ الطبراني يوسف بن يعقوب بن عبد العزيز الثقفي لم أجد من وثقه، ولا جرحه.",
-        "grade_ar": "رواه الطبراني في الصغير، ورجاله ثقات إلا أن شيخ الطبراني يوسف بن يعقوب بن عبد العزيز الثقفي لم أجد من وثقه، ولا جرحه."
+        "grade_ar": "رواه الطبراني في الصغير، ورجاله ثقات إلا أن شيخ الطبراني يوسف بن يعقوب بن عبد العزيز الثقفي لم أجد من وثقه، ولا جرحه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6946,
       "qudsi": 6946
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1617,8 +1821,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في النذر",
-      "ms": "باب ما جاء في النذر",
-      "en": "باب ما جاء في النذر"
+      "ms": "Bab ma-ja'afil-Nazr",
+      "en": "Regarding Vows"
     },
     "arabic": "عن ابن عباس «أن رسول الله - صلى الله عليه وسلم - أتاه رجل يستفتيه كان جعل على نفسه بدنة في يمين حلفها، فأفتاه ببدنة من الإبل وزجر الرجل أن يعود».\nرواه الطبراني في الكبير، وفيه القاسم بن فياض وثقه أبو داود، وضعفه ابن معين، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، وفيه القاسم بن فياض وثقه أبو داود، وضعفه ابن معين، وبقية رجاله ثقات.",
@@ -1628,13 +1832,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه القاسم بن فياض وثقه أبو داود، وضعفه ابن معين، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه القاسم بن فياض وثقه أبو داود، وضعفه ابن معين، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه القاسم بن فياض وثقه أبو داود، وضعفه ابن معين، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6947,
       "qudsi": 6947
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1648,8 +1856,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في النذر",
-      "ms": "باب ما جاء في النذر",
-      "en": "باب ما جاء في النذر"
+      "ms": "Bab ma-ja'afil-Nazr",
+      "en": "Regarding Vows"
     },
     "arabic": "وعن ابن عمر قال: «نهى رسول الله - صلى الله عليه وسلم - عن النذر وأمرنا بالوفاء به».\nرواه الطبراني في الكبير بإسنادين، ورجال أحدهما رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير بإسنادين، ورجال أحدهما رجال الصحيح.",
@@ -1659,13 +1867,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير بإسنادين، ورجال أحدهما رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير بإسنادين، ورجال أحدهما رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير بإسنادين، ورجال أحدهما رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6948,
       "qudsi": 6948
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1679,8 +1891,8 @@
     },
     "chapter_title": {
       "ar": "باب ما جاء في النذر",
-      "ms": "باب ما جاء في النذر",
-      "en": "باب ما جاء في النذر"
+      "ms": "Bab ma-ja'afil-Nazr",
+      "en": "Regarding Vows"
     },
     "arabic": "وعن كعب بن عجرة قال: «بعث رسول الله - صلى الله عليه وسلم - سرية فقال: \" لئن سلمهم الله لأشكرنه \". أو قال: \" علي إن سلمهم الله أن أشكره \". فغنموا وسلموا فقال: \" اللهم لك الحمد شكرا ولك المن فضلا \". فانتظره الناس يصنع شيئا فلم يروه يصنع شيئا، فقالوا: يا رسول الله إنك قلت، للذي قال. فقال: \" أولم أقل: اللهم لك الحمد شكرا ولك المن فضلا»؟ \".\nرواه الطبراني في الكبير، وفيه سليمان بن سالم المدني، وهو ضعيف.\nقلت: ويأتي حديث النواس بن سمعان في باب: لا نذر في معصية.",
     "takhrij": "رواه الطبراني في الكبير، وفيه سليمان بن سالم المدني، وهو ضعيف.\nقلت: ويأتي حديث النواس بن سمعان في باب: لا نذر في معصية.",
@@ -1690,13 +1902,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه سليمان بن سالم المدني، وهو ضعيف.\nقلت: ويأتي حديث النواس بن سمعان في باب: لا نذر في معصية.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه سليمان بن سالم المدني، وهو ضعيف.\nقلت: ويأتي حديث النواس بن سمعان في باب: لا نذر في معصية."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه سليمان بن سالم المدني، وهو ضعيف.\nقلت: ويأتي حديث النواس بن سمعان في باب: لا نذر في معصية.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6949,
       "qudsi": 6949
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1710,8 +1926,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن نذر نذرا ولم يسم شيئا",
-      "ms": "باب فيمن نذر نذرا ولم يسم شيئا",
-      "en": "باب فيمن نذر نذرا ولم يسم شيئا"
+      "ms": "Bab fa'innanzaranzaranwalaman-sha'a",
+      "en": "Regarding Vows Where Something Was Not Specified"
     },
     "arabic": "عن الحكم وطلحة بن مصرف قالا: جاء معقل بن سنان إلى عبد الله فسأله\nعن رجل نذر نذرا، ولم يسم شيئا قال: يعتق نسمة.\nرواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن طلحة والحكم لم يسمعا من ابن مسعود.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن طلحة والحكم لم يسمعا من ابن مسعود.",
@@ -1721,13 +1937,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن طلحة والحكم لم يسمعا من ابن مسعود.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن طلحة والحكم لم يسمعا من ابن مسعود."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح إلا أن طلحة والحكم لم يسمعا من ابن مسعود.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 6950,
       "qudsi": 6950
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1741,8 +1961,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "قال جابر: قال النبي - صلى الله عليه وسلم -: \" «لا وفاء لنذر في معصية الله عز وجل» \".\nرواه أحمد، وسليمان بن موسى، قيل: إنه لم يسمع من جابر.\nورواه برجال الصحيح، وهو موقوف على جابر.",
     "takhrij": "رواه أحمد، وسليمان بن موسى، قيل: إنه لم يسمع من جابر.",
@@ -1752,13 +1972,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وسليمان بن موسى، قيل: إنه لم يسمع من جابر.",
-        "grade_ar": "رواه أحمد، وسليمان بن موسى، قيل: إنه لم يسمع من جابر."
+        "grade_ar": "رواه أحمد، وسليمان بن موسى، قيل: إنه لم يسمع من جابر.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Musnad Ahmad. Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 6951,
       "qudsi": 6951
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1772,8 +1996,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن رجل: «أنه حج مع ذي قرابة له مقرونا به. فرآه النبي - صلى الله عليه وسلم - فقال: \" ما هذا؟ \". فقال: إنه نذر. فأمر بالقران أن يقطع».\nرواه أحمد، وفيه من لم يسم من رواته.",
     "takhrij": "رواه أحمد، وفيه من لم يسم من رواته.",
@@ -1783,13 +2007,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه من لم يسم من رواته.",
-        "grade_ar": "رواه أحمد، وفيه من لم يسم من رواته."
+        "grade_ar": "رواه أحمد، وفيه من لم يسم من رواته.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 6952,
       "qudsi": 6952
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1803,8 +2031,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن عبد الله بن عمرو «أن رسول الله - صلى الله عليه وسلم - أدرك رجلين وهما مقترنان يمشيان إلى البيت، فقال رسول الله - صلى الله عليه وسلم -: \" ما بال القران؟ \". قالا: يا رسول الله نذرنا أن نمشي إلى البيت مقترنين. فقال رسول الله - صلى الله عليه وسلم -: \" ليس هذا نذرا \" - فقطع قرانهما - \" إنما النذر ما ابتغي به وجه الله عز وجل» \".\nقلت: روى أبو داود طرفا من آخره.\nرواه أحمد، وفيه عبد الرحمن بن أبي الزناد، وقد وثقه جماعة، وضعفه آخرون.",
     "takhrij": "قلت: روى أبو داود طرفا من آخره.\nرواه أحمد، وفيه عبد الرحمن بن أبي الزناد، وقد وثقه جماعة، وضعفه آخرون.",
@@ -1814,13 +2042,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: روى أبو داود طرفا من آخره.\nرواه أحمد، وفيه عبد الرحمن بن أبي الزناد، وقد وثقه جماعة، وضعفه آخرون.",
-        "grade_ar": "قلت: روى أبو داود طرفا من آخره.\nرواه أحمد، وفيه عبد الرحمن بن أبي الزناد، وقد وثقه جماعة، وضعفه آخرون."
+        "grade_ar": "قلت: روى أبو داود طرفا من آخره.\nرواه أحمد، وفيه عبد الرحمن بن أبي الزناد، وقد وثقه جماعة، وضعفه آخرون.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 6953,
       "qudsi": 6953
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1834,8 +2066,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن ابن عباس قال: «مر رسول الله - صلى الله عليه وسلم - على رجلين مقرونين حاجين نذرا، فقال: \" انزعا قرانكما \". فقالا: يا رسول الله إنه نذر. فقال رسول الله - صلى الله عليه وسلم -: \" انزعا قرانكما، ثم حجا» \".\nرواه الطبراني في الأوسط، وفيه محمد بن كريب، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن كريب، وهو ضعيف.",
@@ -1845,13 +2077,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن كريب، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن كريب، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن كريب، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6954,
       "qudsi": 6954
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1865,8 +2101,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن ابن عباس «أن رسول الله - صلى الله عليه وسلم - بينما هو في بعض أسفاره قريبا من مكة فإذا هو بامرأة ناشرة شعرها قال: \" ما هذه؟ \". قالوا: امرأة من قريش نذرت أن تحج ناشرة شعرها فأمرها أن تختمر».\nرواه البزار، وفيه يحيى بن أبي يحيى، وهو غير الذي في الميزان، فإن هذا روى عنه الفضل بن سهل الأعرج، وروى هو عن زيد بن الحباب، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه البزار، وفيه يحيى بن أبي يحيى، وهو غير الذي في الميزان، فإن هذا روى عنه الفضل بن سهل الأعرج، وروى هو عن زيد بن الحباب، وبقية رجاله رجال الصحيح.",
@@ -1876,13 +2112,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه البزار، وفيه يحيى بن أبي يحيى، وهو غير الذي في الميزان، فإن هذا روى عنه الفضل بن سهل الأعرج، وروى هو عن زيد بن الحباب، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه البزار، وفيه يحيى بن أبي يحيى، وهو غير الذي في الميزان، فإن هذا روى عنه الفضل بن سهل الأعرج، وروى هو عن زيد بن الحباب، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه البزار، وفيه يحيى بن أبي يحيى، وهو غير الذي في الميزان، فإن هذا روى عنه الفضل بن سهل الأعرج، وروى هو عن زيد بن الحباب، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6955,
       "qudsi": 6955
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1896,8 +2136,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن ابن عباس قال: قال رسول الله - صلى الله عليه وسلم -: \" «لا نذر إلا فيما أطيع الله عز وجل فيه، ولا نذر في قطيعة رحم، ولا طلاق ولا عتاق فيما لا يملك» \".\nرواه الطبراني في الكبير والأوسط وزاد: \" «ولا يمين في غصب» \". وأسقط: \" ولا نذر في قطيعة رحم \". ورجال الكبير ثقات.",
     "takhrij": "رواه الطبراني في الكبير والأوسط وزاد: \" «ولا يمين في غصب» \". وأسقط: \" ولا نذر في قطيعة رحم \". ورجال الكبير ثقات.",
@@ -1907,13 +2147,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط وزاد: \" «ولا يمين في غصب» \". وأسقط: \" ولا نذر في قطيعة رحم \". ورجال الكبير ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط وزاد: \" «ولا يمين في غصب» \". وأسقط: \" ولا نذر في قطيعة رحم \". ورجال الكبير ثقات."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط وزاد: \" «ولا يمين في غصب» \". وأسقط: \" ولا نذر في قطيعة رحم \". ورجال الكبير ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 6956,
       "qudsi": 6956
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani). Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1927,8 +2171,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن علي بن\nأبي طالب قال: «حفظت لكم من رسول الله - صلى الله عليه وسلم - ستا: \" لا طلاق إلا من بعد نكاح، ولا عتاق إلا من بعد ملك، ولا وفاء لنذر في معصية» \".\nقلت: وهو بتمامه في الطلاق.\nرواه الطبراني في الصغير، ورجاله ثقات.",
     "takhrij": "قلت: وهو بتمامه في الطلاق.\nرواه الطبراني في الصغير، ورجاله ثقات.",
@@ -1938,13 +2182,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: وهو بتمامه في الطلاق.\nرواه الطبراني في الصغير، ورجاله ثقات.",
-        "grade_ar": "قلت: وهو بتمامه في الطلاق.\nرواه الطبراني في الصغير، ورجاله ثقات."
+        "grade_ar": "قلت: وهو بتمامه في الطلاق.\nرواه الطبراني في الصغير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6957,
       "qudsi": 6957
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Saghir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Saghir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1958,8 +2206,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن عبد الله بن عمرو «أن رسول الله - صلى الله عليه وسلم - خطب الناس في يوم شديد الحر فرأى رجلا قائما كأنه أعرابي في الشمس، فقال له النبي - صلى الله عليه وسلم -: \" ما لي أراك قائما؟ \". قال: نذرت أن لا أجلس حتى تفرغ من خطبتك. فقال له النبي - صلى الله عليه وسلم -: \" اجلس ليس هذا بنذر إنما النذر ما أريد به وجه الله عز وجل» \".\nرواه الطبراني في الأوسط، وفيه عبد الله بن نافع المدني، وهو ضعيف.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه عبد الله بن نافع المدني، وهو ضعيف.",
@@ -1969,13 +2217,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه عبد الله بن نافع المدني، وهو ضعيف.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن نافع المدني، وهو ضعيف."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه عبد الله بن نافع المدني، وهو ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6958,
       "qudsi": 6958
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -1989,8 +2241,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن جابر قال: «نذر أبو إسرائيل أن يقوم يوما في الشمس يوما إلى الليل، ولا يتكلم فأمره النبي - صلى الله عليه وسلم - أن يقعد ويتكلم».\nرواه الطبراني في الأوسط، وفيه حجاج بن أرطاة، وهو مدلس.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه حجاج بن أرطاة، وهو مدلس.",
@@ -2000,13 +2252,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه حجاج بن أرطاة، وهو مدلس.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه حجاج بن أرطاة، وهو مدلس."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه حجاج بن أرطاة، وهو مدلس.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6959,
       "qudsi": 6959
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2020,8 +2276,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن النواس بن سمعان الكلابي قال: «سرقت ناقة رسول الله - صلى الله عليه وسلم - الجدعاء، فقال رسول الله - صلى الله عليه وسلم -: \" لئن ردها الله عز وجل علي لأشكرن ربي عز وجل \". فوقعت في حي من أحياء العرب فيه امرأة مسلمة فكانت الإبل إذا سرحت سرحت متوحدة فإذا بركت الإبل بركت متوحدة واضعة بجرانها. فقالت المرأة: كأني بهذه الناقة تمثل بشيء فأوقع الله في خلدها أن تهرب عليها فوجدت من القوم غفلة فقعدت عليها، ثم حركتها، فصبحت بها المدينة، فلما رآها المسلمون فرحوا بها ومشوا بجنبها حتى أتوا رسول الله - صلى الله عليه وسلم - فلما رآها قال: \" الحمد لله \". فقالت المرأة: يا رسول الله إني نذرت إن أنجاني الله عليها لأنحرها وأطعم لحمها المساكين. فقال رسول الله - صلى الله عليه وسلم -: \" بئس ما جزيتيها. لا نذر لك إلا فيما ملكت يمينك \" فانتظرنا هل يحدث رسول الله - صلى الله عليه وسلم - صوما أو صلاة فظنوا أنه قد نسي، فقالوا: يا رسول الله، إنك قلت: \" لئن ردها الله تعالى علي لأشكرن ربي \". فقال: \" أولم أقل: الحمد لله؟» \".\nرواه الطبراني في الكبير والأوسط، وفيه عمرو بن واقد القرشي، وقد وثقه محمد بن المبارك الصوري ورد عليه، وقد ضعفه الأئمة وترك حديثه.",
     "takhrij": "رواه الطبراني في الكبير والأوسط، وفيه عمرو بن واقد القرشي، وقد وثقه محمد بن المبارك الصوري ورد عليه، وقد ضعفه الأئمة وترك حديثه.",
@@ -2031,13 +2287,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط، وفيه عمرو بن واقد القرشي، وقد وثقه محمد بن المبارك الصوري ورد عليه، وقد ضعفه الأئمة وترك حديثه.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه عمرو بن واقد القرشي، وقد وثقه محمد بن المبارك الصوري ورد عليه، وقد ضعفه الأئمة وترك حديثه."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط، وفيه عمرو بن واقد القرشي، وقد وثقه محمد بن المبارك الصوري ورد عليه، وقد ضعفه الأئمة وترك حديثه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6960,
       "qudsi": 6960
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2051,8 +2311,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن عبد الله بن بدر أن النبي - صلى الله عليه وسلم - قال: \" «لا نذر في معصية» \".\nرواه الطبراني في الكبير، وفيه أبو الحويرث ضعفه أحمد وغيره، ووثقه ابن حبان، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، وفيه أبو الحويرث ضعفه أحمد وغيره، ووثقه ابن حبان، وبقية رجاله ثقات.",
@@ -2062,13 +2322,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه أبو الحويرث ضعفه أحمد وغيره، ووثقه ابن حبان، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو الحويرث ضعفه أحمد وغيره، ووثقه ابن حبان، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه أبو الحويرث ضعفه أحمد وغيره، ووثقه ابن حبان، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6961,
       "qudsi": 6961
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2082,8 +2346,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن أبي ثعلبة قال: «أتيت رسول الله - صلى الله عليه وسلم - قلت: يا رسول الله إني نذرت أن أنحر ذودا لي على صنم من أصنام الجاهلية؟ قال: \" أوف بنذرك، ولا تأثم بربك \" ثم قال رسول الله - صلى الله عليه وسلم -: \" لا وفاء لنذر في معصية، ولا قطيعة رحم، ولا فيما لا يملك» \".\nرواه الطبراني في الكبير في حديث طويل تقدم بتمامه في اللقطة، وفيه أبو فروة يزيد بن سنان وثقه أبو حاتم، وغيره، وضعفه جماعة.",
     "takhrij": "رواه الطبراني في الكبير في حديث طويل تقدم بتمامه في اللقطة، وفيه أبو فروة يزيد بن سنان وثقه أبو حاتم، وغيره، وضعفه جماعة.",
@@ -2093,13 +2357,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير في حديث طويل تقدم بتمامه في اللقطة، وفيه أبو فروة يزيد بن سنان وثقه أبو حاتم، وغيره، وضعفه جماعة.",
-        "grade_ar": "رواه الطبراني في الكبير في حديث طويل تقدم بتمامه في اللقطة، وفيه أبو فروة يزيد بن سنان وثقه أبو حاتم، وغيره، وضعفه جماعة."
+        "grade_ar": "رواه الطبراني في الكبير في حديث طويل تقدم بتمامه في اللقطة، وفيه أبو فروة يزيد بن سنان وثقه أبو حاتم، وغيره، وضعفه جماعة.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6962,
       "qudsi": 6962
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2113,8 +2381,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "«وعن كردم بن قيس قال: قلت: يا رسول الله إني نذرت لأنحرن ذودا لي مكان كذا وكذا، قال: \" أوف بنذرك لا نذر في قطيعة رحم، ولا فيما لا يملك ابن آدم» \".\nرواه الطبراني في حديث طويل يأتي في النكاح إن شاء الله، وفيه من لم أعرفه.",
     "takhrij": "رواه الطبراني في حديث طويل يأتي في النكاح إن شاء الله، وفيه من لم أعرفه.",
@@ -2124,13 +2392,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في حديث طويل يأتي في النكاح إن شاء الله، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني في حديث طويل يأتي في النكاح إن شاء الله، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني في حديث طويل يأتي في النكاح إن شاء الله، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 6963,
       "qudsi": 6963
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh At-Tabarani. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Tabarani. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2144,8 +2416,8 @@
     },
     "chapter_title": {
       "ar": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "ms": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله",
-      "en": "باب لا نذر في معصية إنما النذر ما ابتغي به وجه الله"
+      "ms": "Bab la-nazrin-fi-ma'siyatin-finnazririmabtaghibahuwajah-Allah",
+      "en": "No Vows Against Sin; Vows Must Serve God's Pleasure"
     },
     "arabic": "وعن علي بن زيد بن جدعان أن صفوان بن المعطل نذر أن يضرب حسان بن ثابت بالسيف ضربة.\nرواه الطبراني في الكبير. وعلي بن زيد فيه كلام، وحديثه حسن، وهو مرسل، وبقية رجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير. وعلي بن زيد فيه كلام، وحديثه حسن، وهو مرسل، وبقية رجاله ثقات.",
@@ -2155,13 +2427,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير. وعلي بن زيد فيه كلام، وحديثه حسن، وهو مرسل، وبقية رجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير. وعلي بن زيد فيه كلام، وحديثه حسن، وهو مرسل، وبقية رجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير. وعلي بن زيد فيه كلام، وحديثه حسن، وهو مرسل، وبقية رجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 6964,
       "qudsi": 6964
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2175,8 +2451,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن خلط في نذره قربة وغيرها",
-      "ms": "باب فيمن خلط في نذره قربة وغيرها",
-      "en": "باب فيمن خلط في نذره قربة وغيرها"
+      "ms": "Bab fa'innakhallal-fii-nazrihi-qurbatun-waghairah",
+      "en": "Regarding Mixing Vows with Charity or Other Acts"
     },
     "arabic": "عن علي قال: «جاء رجل إلى النبي - صلى الله عليه وسلم - قال: إني نذرت أن أنحر ناقتي وكيت وكيت قال: \" أما ناقتك فانحرها، وأما كيت وكيت فمن الشيطان» \".\nرواه أحمد، وفيه جابر الجعفي، وهو ضعيف، وقد وثقه شعبة والثوري.",
     "takhrij": "رواه أحمد، وفيه جابر الجعفي، وهو ضعيف، وقد وثقه شعبة والثوري.",
@@ -2186,13 +2462,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه جابر الجعفي، وهو ضعيف، وقد وثقه شعبة والثوري.",
-        "grade_ar": "رواه أحمد، وفيه جابر الجعفي، وهو ضعيف، وقد وثقه شعبة والثوري."
+        "grade_ar": "رواه أحمد، وفيه جابر الجعفي، وهو ضعيف، وقد وثقه شعبة والثوري.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6965,
       "qudsi": 6965
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2206,8 +2486,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن خلط في نذره قربة وغيرها",
-      "ms": "باب فيمن خلط في نذره قربة وغيرها",
-      "en": "باب فيمن خلط في نذره قربة وغيرها"
+      "ms": "Bab fa'innakhallal-fii-nazrihi-qurbatun-waghairah",
+      "en": "Regarding Mixing Vows with Charity or Other Acts"
     },
     "arabic": "وعن أبي إسرائيل قال: «دخل النبي - صلى الله عليه وسلم - المسجد، وأبو إسرائيل يصلي. قيل للنبي - صلى الله عليه وسلم -: هو ذا يا رسول الله لا يقعد، ولا يكلم الناس، ولا يستظل، وهو يريد الصيام. فقال رسول الله - صلى الله عليه وسلم -: \" ليقعد وليكلم الناس وليستظل وليصم» \".\nرواه أحمد والطبراني في الكبير إلا أنه قال عن أبي إسرائيل قال: «رآه النبي - صلى الله عليه وسلم -، وهو قائم في الشمس، فقال: \" ما له؟ \" قالوا: نذر أن يقوم في الشمس». فذكر نحوه.\nورجال أحمد، رجال الصحيح.\nباب: فيمن نذر أن يحج ماشيا أو يخزم أنفه أو غير ذلك.",
     "takhrij": "رواه أحمد والطبراني في الكبير إلا أنه قال عن أبي إسرائيل قال: «رآه النبي - صلى الله عليه وسلم -، وهو قائم في الشمس، فقال: \" ما له؟ \" قالوا: نذر أن يقوم في الشمس». فذكر نحوه.",
@@ -2217,13 +2497,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد والطبراني في الكبير إلا أنه قال عن أبي إسرائيل قال: «رآه النبي - صلى الله عليه وسلم -، وهو قائم في الشمس، فقال: \" ما له؟ \" قالوا: نذر أن يقوم في الشمس». فذكر نحوه.",
-        "grade_ar": "رواه أحمد والطبراني في الكبير إلا أنه قال عن أبي إسرائيل قال: «رآه النبي - صلى الله عليه وسلم -، وهو قائم في الشمس، فقال: \" ما له؟ \" قالوا: نذر أن يقوم في الشمس». فذكر نحوه."
+        "grade_ar": "رواه أحمد والطبراني في الكبير إلا أنه قال عن أبي إسرائيل قال: «رآه النبي - صلى الله عليه وسلم -، وهو قائم في الشمس، فقال: \" ما له؟ \" قالوا: نذر أن يقوم في الشمس». فذكر نحوه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6966,
       "qudsi": 6966
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2237,8 +2521,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 5 -",
-      "ms": "12 - 10 - 5 -",
-      "en": "12 - 10 - 5 -"
+      "ms": "27 - 26 - 3 -",
+      "en": "27-26-3"
     },
     "arabic": "عن ابن عباس «أن عقبة بن عامر أتى النبي - صلى الله عليه وسلم - فذكر أن\nأخته نذرت أن تمشي إلى البيت قال: \" مر أختك أن تركب ولتهد بدنة» \".\nقلت: رواه أبو داود خلا قوله: \" بدنة \".\nرواه أحمد، ورجاله رجال الصحيح.",
     "takhrij": "قلت: رواه أبو داود خلا قوله: \" بدنة \".\nرواه أحمد، ورجاله رجال الصحيح.",
@@ -2248,13 +2532,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه أبو داود خلا قوله: \" بدنة \".\nرواه أحمد، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: رواه أبو داود خلا قوله: \" بدنة \".\nرواه أحمد، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: رواه أبو داود خلا قوله: \" بدنة \".\nرواه أحمد، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6967,
       "qudsi": 6967
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad Ahmad. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2268,8 +2556,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 5 -",
-      "ms": "12 - 10 - 5 -",
-      "en": "12 - 10 - 5 -"
+      "ms": "27 - 26 - 3 -",
+      "en": "27-26-3"
     },
     "arabic": "وعن عائشة، قالت: «أتى رجل النبي - صلى الله عليه وسلم - فقال: \" إن أختي نذرت أن تمشي إلى البيت قال: \" مر أختك أن تركب إن الله عز وجل غني عن تعذيب أختك نفسها» \".\nرواه الطبراني في الأوسط، وفيه محمد بن كثير الكوفي ضعفه أحمد، والبخاري وابن المديني، ووثقه ابن معين.",
     "takhrij": "رواه الطبراني في الأوسط، وفيه محمد بن كثير الكوفي ضعفه أحمد، والبخاري وابن المديني، ووثقه ابن معين.",
@@ -2279,13 +2567,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الأوسط، وفيه محمد بن كثير الكوفي ضعفه أحمد، والبخاري وابن المديني، ووثقه ابن معين.",
-        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن كثير الكوفي ضعفه أحمد، والبخاري وابن المديني، ووثقه ابن معين."
+        "grade_ar": "رواه الطبراني في الأوسط، وفيه محمد بن كثير الكوفي ضعفه أحمد، والبخاري وابن المديني، ووثقه ابن معين.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6968,
       "qudsi": 6968
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2299,8 +2591,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 5 -",
-      "ms": "12 - 10 - 5 -",
-      "en": "12 - 10 - 5 -"
+      "ms": "27 - 26 - 3 -",
+      "en": "27-26-3"
     },
     "arabic": "وعن عمران بن حصين قال: «ما قام فينا رسول الله - صلى الله عليه وسلم - خطيبا إلا أمرنا بالصدقة، ونهانا عن المثلة، قال: وقال: \" ألا إن من المثلة أن ينذر الرجل أن يخزم أنفه، ألا وإن من المثلة أن ينذر الرجل أن يحج ماشيا فليهد هديا وليركب» \".\nقلت: رواه أبو داود باختصار: خزم الأنف، والحج.\nرواه أحمد والبزار بنحوه، والطبراني في الكبير، ورجال أحمد رجال الصحيح. ولفظ الطبراني: «أن النبي - صلى الله عليه وسلم - نهى عن المثلة، ويقول: \" إن المثلة أن يحلف الرجل أن يحج مقرونا أو ماشيا، ومن حلف على شيء من ذلك فليكفر عن يمينه، ثم ليركب» \".",
     "takhrij": "قلت: رواه أبو داود باختصار: خزم الأنف، والحج.\nرواه أحمد والبزار بنحوه، والطبراني في الكبير، ورجال أحمد رجال الصحيح. ولفظ الطبراني: «أن النبي - صلى الله عليه وسلم - نهى عن المثلة، ويقول: \" إن المثلة أن يحلف الرجل أن يحج مقرونا أو ماشيا، ومن حلف على شيء من ذلك فليكفر عن يمينه، ثم ليركب» \".",
@@ -2310,13 +2602,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: رواه أبو داود باختصار: خزم الأنف، والحج.\nرواه أحمد والبزار بنحوه، والطبراني في الكبير، ورجال أحمد رجال الصحيح. ولفظ الطبراني: «أن النبي - صلى الله عليه وسلم - نهى عن المثلة، ويقول: \" إن المثلة أن يحلف الرجل أن يحج مقرونا أو ماشيا، ومن حلف على شيء من ذلك فليكفر عن يمينه، ثم ليركب» \".",
-        "grade_ar": "قلت: رواه أبو داود باختصار: خزم الأنف، والحج.\nرواه أحمد والبزار بنحوه، والطبراني في الكبير، ورجال أحمد رجال الصحيح. ولفظ الطبراني: «أن النبي - صلى الله عليه وسلم - نهى عن المثلة، ويقول: \" إن المثلة أن يحلف الرجل أن يحج مقرونا أو ماشيا، ومن حلف على شيء من ذلك فليكفر عن يمينه، ثم ليركب» \"."
+        "grade_ar": "قلت: رواه أبو داود باختصار: خزم الأنف، والحج.\nرواه أحمد والبزار بنحوه، والطبراني في الكبير، ورجال أحمد رجال الصحيح. ولفظ الطبراني: «أن النبي - صلى الله عليه وسلم - نهى عن المثلة، ويقول: \" إن المثلة أن يحلف الرجل أن يحج مقرونا أو ماشيا، ومن حلف على شيء من ذلك فليكفر عن يمينه، ثم ليركب» \".",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6969,
       "qudsi": 6969
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Musnad Ahmad, Musnad al-Bazzar, Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2330,8 +2626,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 5 -",
-      "ms": "12 - 10 - 5 -",
-      "en": "12 - 10 - 5 -"
+      "ms": "27 - 26 - 3 -",
+      "en": "27-26-3"
     },
     "arabic": "«وعن بشر أنه أسلم فرد النبي - صلى الله عليه وسلم - ماله وولده، ثم لقيه النبي - صلى الله عليه وسلم - فرآه هو وابنه طلقا مقرونين بالحبل، فقال: \" ما هذا يا بشر؟ \" قال: حلفت لئن رد الله علي مالي وولدي لأحجن بيت الله مقرونا. فأخذ النبي - صلى الله عليه وسلم - الحبل فقطعه، وقال لهما: \" حجا، فإن هذا من الشيطان» \".\nرواه الطبراني في الكبير، وفيه من لم أعرفه.",
     "takhrij": "رواه الطبراني في الكبير، وفيه من لم أعرفه.",
@@ -2341,13 +2637,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه من لم أعرفه.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه من لم أعرفه."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 6970,
       "qudsi": 6970
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2361,8 +2661,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن نذر أن يذبح نفسه أو ولده",
-      "ms": "باب فيمن نذر أن يذبح نفسه أو ولده",
-      "en": "باب فيمن نذر أن يذبح نفسه أو ولده"
+      "ms": "Bab fa'innanzaran-yathbahu-nafsuawwaladihi",
+      "en": "Regarding Vows to Sacrifice Oneself or Children"
     },
     "arabic": "عن ابن عباس قال: «جاء رجل وأمه إلى النبي - صلى الله عليه وسلم -، وهو يريد الجهاد وأمه تمنعه، فقال النبي - صلى الله عليه وسلم -: \" عند أمك قر، فإن لك من الأجر عندها مثل ما لك في الجهاد» \".\nوجاء آخر، فقال: «إني نذرت أن أنحر نفسي فشغل النبي - صلى الله عليه وسلم - فذهب الرجل [وأمه] فوجد [يريد أن] ينحر نفسه. فقال النبي - صلى الله عليه وسلم -: \" الحمد لله الذي جعل في أمتي من يوفي بالنذر ويخاف يوما كان شره مستطيرا. هل لك مال؟ \". قال: نعم. قال: \" أهد مائة ناقة واجعلها في ثلاث سنين، فإنك لا تجد من يأخذها منك معا» \".\nرواه الطبراني في الكبير، وفيه رشدين بن كريب، وهو ضعيف جدا جدا.",
     "takhrij": "رواه الطبراني في الكبير، وفيه رشدين بن كريب، وهو ضعيف جدا جدا.",
@@ -2372,13 +2672,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه رشدين بن كريب، وهو ضعيف جدا جدا.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه رشدين بن كريب، وهو ضعيف جدا جدا."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه رشدين بن كريب، وهو ضعيف جدا جدا.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6971,
       "qudsi": 6971
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2392,8 +2696,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن نذر أن يذبح نفسه أو ولده",
-      "ms": "باب فيمن نذر أن يذبح نفسه أو ولده",
-      "en": "باب فيمن نذر أن يذبح نفسه أو ولده"
+      "ms": "Bab fa'innanzaran-yathbahu-nafsuawwaladihi",
+      "en": "Regarding Vows to Sacrifice Oneself or Children"
     },
     "arabic": "وعن عطاء بن أبي رباح أن رجلا أتى ابن عباس، فقال: إني نذرت لأذبحن نفسي. فقال ابن عباس: لقد كان لكم في رسول الله - صلى الله عليه وسلم - أسوة حسنة.\nرواه الطبراني في الكبير والأوسط.",
     "takhrij": "رواه الطبراني في الكبير والأوسط.",
@@ -2403,13 +2707,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير والأوسط.",
-        "grade_ar": "رواه الطبراني في الكبير والأوسط."
+        "grade_ar": "رواه الطبراني في الكبير والأوسط.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6972,
       "qudsi": 6972
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani), Al-Mu'jam al-Awsat (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani), Al-Mu'jam al-Awsat (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2423,8 +2731,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن نذر أن يذبح نفسه أو ولده",
-      "ms": "باب فيمن نذر أن يذبح نفسه أو ولده",
-      "en": "باب فيمن نذر أن يذبح نفسه أو ولده"
+      "ms": "Bab fa'innanzaran-yathbahu-nafsuawwaladihi",
+      "en": "Regarding Vows to Sacrifice Oneself or Children"
     },
     "arabic": "وفي رواية في الكبير عن ابن عباس قال: من نذر أن ينحر نفسه أو ولده فليذبح كبشا. فذكر نحوه. ورجاله رجال الصحيح.",
     "takhrij": "",
@@ -2448,8 +2756,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حرم على نفسه شيئا",
-      "ms": "باب فيمن حرم على نفسه شيئا",
-      "en": "باب فيمن حرم على نفسه شيئا"
+      "ms": "Bab fa'innaharama'al-nafsun-sha'an",
+      "en": "Regarding Restricting Oneself from Something"
     },
     "arabic": "عن مسروق قال: أتى عبد الله بضرع فأخذ يأكل منه، فقال للقوم: ادنوا. فدنا القوم وتنحى رجل منهم، فقال عبد الله: ما شأنك؟ قال: إني حرمت الضرع. قال: هذا من خطرات الشيطان؛ ادن وكل وكفر يمينك. ثم تلا: {يا أيها الذين آمنوا لا تحرموا طيبات ما أحل الله لكم} [المائدة: 87]).\nرواه الطبراني في الكبير، ورجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
@@ -2459,13 +2767,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6974,
       "qudsi": 6974
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2479,8 +2791,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن حرم على نفسه شيئا",
-      "ms": "باب فيمن حرم على نفسه شيئا",
-      "en": "باب فيمن حرم على نفسه شيئا"
+      "ms": "Bab fa'innaharama'al-nafsun-sha'an",
+      "en": "Regarding Restricting Oneself from Something"
     },
     "arabic": "وعن أبي البختري قال: كان بين رجل من أصحاب عبد الله، وبين امرأته كلام فقالت: ما أدمك وأدم عيالك إلا من لبن شاتي. فأقسم أن لا يأكل من لبنها شيئا. فضافهم ضيف فأدمت لهم بلبن شاتها، فقال الرجل: لقد علمت أني لا آكله. فقالت المرأة: والله لئن لم تأكله لا آكله. فقال الضيف: والله لئن لم تأكلا لا آكله. فباتا بغير عشاء. فنمى الحديث إلى عبد الله، فجاء الرجل إلى عبد الله فقال له عبد الله: ما الذي حال بينك وبين أهلك؟ قال: أما إنه لم يكن طلاق، ولا ظهار، ولا إيلاء، ثم قص عليه القصة. فقال [له] عبد الله: أقسمت عليك إذا رجعت [إلى أهلك] أن يكون أول ما تصنع أن تأكل من لبن هذه الشاة، وقد أرى أن تطيب لنفسك أن تكفر عن يمينك.\nرواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط، ولكنه ثقة، وبقية رجاله رجال الصحيح.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط، ولكنه ثقة، وبقية رجاله رجال الصحيح.",
@@ -2490,13 +2802,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط، ولكنه ثقة، وبقية رجاله رجال الصحيح.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط، ولكنه ثقة، وبقية رجاله رجال الصحيح."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عطاء بن السائب، وقد اختلط، ولكنه ثقة، وبقية رجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
       }
     ],
     "numbering": {
       "universal": 6975,
       "qudsi": 6975
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah perawi Sahih (al-Bukhari/Muslim). Mengandungi perawi thiqah.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are those of the Sahih. Includes trustworthy (thiqah) narrators."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2510,8 +2826,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن نوى فعل خير",
-      "ms": "باب فيمن نوى فعل خير",
-      "en": "باب فيمن نوى فعل خير"
+      "ms": "Bab fa'innana'wal-fa'il-khair",
+      "en": "Regarding Intentioning Good Deeds"
     },
     "arabic": "عن خوات بن جبير قال: «مرضت فعادني النبي - صلى الله عليه وسلم - فلما برئت قال: \" صح جسمك يا خوات ف لله بما وعدته \". قلت: ما وعدت الله شيئا. قال: \" إنه ليس من مريض يمرض إلا نذر شيئا أو نوى شيئا من الخير. فف لله بما وعدته» \".\nرواه الطبراني في الكبير، وفيه عبد الله بن إسحاق الهاشمي ضعفه العقيلي.\nباب: فيمن نذر نذرا في الجاهلية، ثم أسلم.",
     "takhrij": "رواه الطبراني في الكبير، وفيه عبد الله بن إسحاق الهاشمي ضعفه العقيلي.",
@@ -2521,13 +2837,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، وفيه عبد الله بن إسحاق الهاشمي ضعفه العقيلي.",
-        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله بن إسحاق الهاشمي ضعفه العقيلي."
+        "grade_ar": "رواه الطبراني في الكبير، وفيه عبد الله بن إسحاق الهاشمي ضعفه العقيلي.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
       }
     ],
     "numbering": {
       "universal": 6976,
       "qudsi": 6976
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2541,8 +2861,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 9 -",
-      "ms": "12 - 10 - 9 -",
-      "en": "12 - 10 - 9 -"
+      "ms": "27 - 26 - 2 -",
+      "en": "27-26-2"
     },
     "arabic": "عن كردم بن سفيان «أنه سأل رسول الله - صلى الله عليه وسلم - عن نذر نذره في الجاهلية، فقال له رسول الله - صلى الله عليه وسلم -: \" ألوثن أو لنصب؟ \". قال: لا، ولكن لله تبارك وتعالى. قال: \" فأوف لله تبارك وتعالى ما جعلت له. انحر على ثوابه وأوف نذرك» \".\nرواه أحمد، وفيه من لا يعرف.",
     "takhrij": "رواه أحمد، وفيه من لا يعرف.",
@@ -2552,13 +2872,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه من لا يعرف.",
-        "grade_ar": "رواه أحمد، وفيه من لا يعرف."
+        "grade_ar": "رواه أحمد، وفيه من لا يعرف.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 6977,
       "qudsi": 6977
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2572,8 +2896,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 9 -",
-      "ms": "12 - 10 - 9 -",
-      "en": "12 - 10 - 9 -"
+      "ms": "27 - 26 - 2 -",
+      "en": "27-26-2"
     },
     "arabic": "وعن ابنة كردمة عن أبيها «أنه سأل رسول الله - صلى الله عليه وسلم - فقال: إني نذرت أن أنحر ثلاثة من إبلي، فقال: \" إن كان على جمع من إجماع الجاهلية أو على عيد من أعياد الجاهلية أو على وثن فلا. وإن كان على غير ذلك فاقض نذرك \". قال: يا رسول الله إن على أم هذه [الجارية] مشيا أفأمشي عنها؟ قال: \" نعم» \".\nرواه أحمد، وفيه من لم أعرفه.",
     "takhrij": "رواه أحمد، وفيه من لم أعرفه.",
@@ -2583,13 +2907,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه من لم أعرفه.",
-        "grade_ar": "رواه أحمد، وفيه من لم أعرفه."
+        "grade_ar": "رواه أحمد، وفيه من لم أعرفه.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+        "grade_en": "Narrated by Musnad Ahmad. Contains narrator(s) unknown to al-Haythami."
       }
     ],
     "numbering": {
       "universal": 6978,
       "qudsi": 6978
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad. Mengandungi perawi yang tidak dikenali oleh Al-Haythami.",
+    "takhrij_en": "Narrated by Musnad Ahmad. Contains narrator(s) unknown to al-Haythami."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2603,8 +2931,8 @@
     },
     "chapter_title": {
       "ar": "12 - 10 - 9 -",
-      "ms": "12 - 10 - 9 -",
-      "en": "12 - 10 - 9 -"
+      "ms": "27 - 26 - 2 -",
+      "en": "27-26-2"
     },
     "arabic": "وعن ابن عباس «أن سعد بن عبادة استفتى رسول الله - صلى الله عليه وسلم - في نذر كان على أمه في الجاهلية ماتت قبل أن تقضيه، فأمره أن يقضيه عنها».\nقلت: هو في الصحيح خلا قوله: في الجاهلية.\nرواه البزار، ورجاله رجال الصحيح.",
     "takhrij": "قلت: هو في الصحيح خلا قوله: في الجاهلية.\nرواه البزار، ورجاله رجال الصحيح.",
@@ -2614,13 +2942,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "قلت: هو في الصحيح خلا قوله: في الجاهلية.\nرواه البزار، ورجاله رجال الصحيح.",
-        "grade_ar": "قلت: هو في الصحيح خلا قوله: في الجاهلية.\nرواه البزار، ورجاله رجال الصحيح."
+        "grade_ar": "قلت: هو في الصحيح خلا قوله: في الجاهلية.\nرواه البزار، ورجاله رجال الصحيح.",
+        "grade_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+        "grade_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
       }
     ],
     "numbering": {
       "universal": 6979,
       "qudsi": 6979
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad al-Bazzar. Para perawinya adalah perawi Sahih (al-Bukhari/Muslim).",
+    "takhrij_en": "Narrated by Musnad al-Bazzar. Its narrators are those of the Sahih."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2634,8 +2966,8 @@
     },
     "chapter_title": {
       "ar": "باب قضاء النذر عن الميت",
-      "ms": "باب قضاء النذر عن الميت",
-      "en": "باب قضاء النذر عن الميت"
+      "ms": "Bab Qada'il-Nazri'an-maytyi",
+      "en": "Discharging Vows Made on Behalf of the Dead"
     },
     "arabic": "عن محمد بن كريب، عن أبيه، عن ابن عباس، وعن سنان بن عبد الله الجهني: «أن عمته حدثته: أنها أتت النبي - صلى الله عليه وسلم - فقالت: يا رسول الله توفيت أمي وعليها مشي إلى الكعبة نذر، فقال النبي - صلى الله عليه وسلم -: \" هل تستطيعين أن تمشي عنها؟ \". قالت: نعم. قال: \" فامشي عن أمك \". قالت: أويجزئ ذلك عنها؟ قال: \" نعم أرأيت لو كان على أمك دين، ثم قضيته عنها هل كان يقبل منك؟ \". قالت: نعم. فقال النبي - صلى الله عليه وسلم -: \" الله أحق بذلك» \".\nرواه الطبراني في الكبير. ومحمد بن كريب ضعيف.",
     "takhrij": "رواه الطبراني في الكبير. ومحمد بن كريب ضعيف.",
@@ -2645,13 +2977,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير. ومحمد بن كريب ضعيف.",
-        "grade_ar": "رواه الطبراني في الكبير. ومحمد بن كريب ضعيف."
+        "grade_ar": "رواه الطبراني في الكبير. ومحمد بن كريب ضعيف.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
       }
     ],
     "numbering": {
       "universal": 6980,
       "qudsi": 6980
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Mengandungi perawi yang dhaif.",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Contains a weak (da'if) narrator."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2665,8 +3001,8 @@
     },
     "chapter_title": {
       "ar": "باب قضاء النذر عن الميت",
-      "ms": "باب قضاء النذر عن الميت",
-      "en": "باب قضاء النذر عن الميت"
+      "ms": "Bab Qada'il-Nazri'an-maytyi",
+      "en": "Discharging Vows Made on Behalf of the Dead"
     },
     "arabic": "وعن مروان بن قيس، وكان قد أخذ الرعية عن أهله على عهد النبي - صلى الله عليه وسلم - قال: «جاء رجل إلى رسول الله - صلى الله عليه وسلم - فقال: يا رسول الله إن أبي توفي، وقد جعل عليه أن يمشي إلى مكة، وأن ينحر بدنة، ولم يترك مالا فهل يقضي عنه أن يمشى عنه، وأن ينحر عنه بدنة من مالي؟ فقال النبي - صلى الله عليه وسلم -: \" نعم، اقض عنه، وانحر عنه وامش عنه. أرأيت لو كان على أبيك دين لرجل فقضيت عنه من مالك أليس يرجع الرجل راضيا؟ [و] الله تعالى أحق\nأن يرضى» \".\nرواه الطبراني في الكبير، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير، ورجاله ثقات.",
@@ -2676,13 +3012,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
       }
     ],
     "numbering": {
       "universal": 6981,
       "qudsi": 6981
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah)."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2696,8 +3036,8 @@
     },
     "chapter_title": {
       "ar": "باب قضاء النذر عن الميت",
-      "ms": "باب قضاء النذر عن الميت",
-      "en": "باب قضاء النذر عن الميت"
+      "ms": "Bab Qada'il-Nazri'an-maytyi",
+      "en": "Discharging Vows Made on Behalf of the Dead"
     },
     "arabic": "وعن عبد الله بن عمرو «أن العاص بن وائل نذر في الجاهلية أن ينحر مائة بدنة، وأن هشام بن العاص نحر حصته خمسين بدنة، وأن عمرا سأل النبي - صلى الله عليه وسلم - عن ذلك، فقال: \" أما أبوك فلو كان أقر بالتوحيد فصمت وتصدقت عنه نفعه ذلك» \".\nرواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس.",
     "takhrij": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس.",
@@ -2707,13 +3047,17 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس.",
-        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس."
+        "grade_ar": "رواه أحمد، وفيه الحجاج بن أرطاة، وهو مدلس.",
+        "grade_ms": "Diriwayatkan oleh Musnad Ahmad.",
+        "grade_en": "Narrated by Musnad Ahmad."
       }
     ],
     "numbering": {
       "universal": 6982,
       "qudsi": 6982
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Musnad Ahmad.",
+    "takhrij_en": "Narrated by Musnad Ahmad."
   },
   {
     "collection_id": "majma-al-zawaid-haythami",
@@ -2727,8 +3071,8 @@
     },
     "chapter_title": {
       "ar": "باب فيمن نذر الصلاة في بيت المقدس",
-      "ms": "باب فيمن نذر الصلاة في بيت المقدس",
-      "en": "باب فيمن نذر الصلاة في بيت المقدس"
+      "ms": "Bab fa'innanzaral-Salat-fibaitil-Maqdis",
+      "en": "Regarding Vows to Pray in Al-Maqdis"
     },
     "arabic": "عن عطاء بن أبي رباح قال: «جاء الشريد إلى رسول الله - صلى الله عليه وسلم - يوم [الفتح]، فقال: يا رسول الله إني نذرت إن الله عز وجل فتح عليك مكة أن أصلي في بيت المقدس، فقال النبي - صلى الله عليه وسلم -: \" ها هنا فصل \" ثلاث مرات».\nرواه الطبراني في الكبير مرسلا، ورجاله ثقات.",
     "takhrij": "رواه الطبراني في الكبير مرسلا، ورجاله ثقات.",
@@ -2738,12 +3082,16 @@
       {
         "scholar": "Al-Hafiz Nur ad-Din al-Haythami",
         "grade": "رواه الطبراني في الكبير مرسلا، ورجاله ثقات.",
-        "grade_ar": "رواه الطبراني في الكبير مرسلا، ورجاله ثقات."
+        "grade_ar": "رواه الطبراني في الكبير مرسلا، ورجاله ثقات.",
+        "grade_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+        "grade_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
       }
     ],
     "numbering": {
       "universal": 6983,
       "qudsi": 6983
-    }
+    },
+    "takhrij_ms": "Diriwayatkan oleh Al-Mu'jam al-Kabir (at-Tabarani). Para perawinya adalah thiqah (dipercayai). Terdapat keterputusan pada sanad (munqati'/mursal).",
+    "takhrij_en": "Narrated by Al-Mu'jam al-Kabir (al-Tabarani). Its narrators are trustworthy (thiqah). Chain contains a disconnection (inqita'/irsal)."
   }
 ]
