@@ -1,0 +1,15 @@
+{
+  "name": "majma-al-zawaid-haythami",
+  "version": "1.0.0",
+  "description": "Maktabah Maftoohah — Majma' al-Zawa'id (Al-Haythami)",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "serve": "python scripts/serve.py --port 8000",
+    "verify": "python scripts/verify_project.py && python scripts/verify_data_integrity.py",
+    "test": "npm run verify"
+  },
+  "keywords": ["islamic-library", "hadith", "zero-build", "pwa", "maktabah-maftoohah"],
+  "author": "Maktabah Maftoohah",
+  "license": "MIT"
+}
